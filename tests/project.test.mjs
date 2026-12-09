@@ -1,0 +1,99 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+
+const base = process.cwd();
+const readJson = (path) => JSON.parse(readFileSync(`${base}/${path}`, 'utf8'));
+const jobs = readJson('data/jobs.json');
+const companies = readJson('data/companies.json');
+const contacts = readJson('data/contacts.json');
+const closed = ['Cerrada', 'Expirada', 'Descartada'];
+
+test('107 vacantes verificadas, Nº fila contiguo 1–107, sin duplicar Link original', () => {
+  assert.equal(jobs.length, 107);
+  const nums = jobs.map((j) => j['Nº fila']).sort((a, b) => a - b);
+  assert.deepEqual(nums, Array.from({ length: 107 }, (_, i) => i + 1));
+  const links = jobs.map((j) => j['Link original']).filter((x) => x && x !== 'No verificado');
+  assert.equal(new Set(links).size, links.length);
+  for (const field of ['Cargo','Empresa','Estado','Modalidad','Ubicación','Turnos','Horas','Rotación','Seniority','Tipo','Salario','Fecha publicación','Fecha expira','Última revisión','Fuente','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Renta','Salud','Seguridad','Traslado','Alojamiento','Viajes','Empleador legal','Marca','Fuente URL','Nº empresa']) assert.ok(jobHasField(field), field);
+});
+
+function jobHasField(field) { return jobs.every((job) => Object.hasOwn(job, field)); }
+
+test('Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-ranking cerrada/expirada', () => {
+  const match = ['Alto','Medio','Bajo','No evaluado'];
+  const ranking = ['A','B','C','D','E'];
+  const familia = ['TI','Adyacente','No TI','No evaluado'];
+  for (const job of jobs) {
+    assert.ok(match.includes(job['Match con perfil']), `Match ${job['Nº fila']}`);
+    assert.ok(ranking.includes(job.Ranking), `Ranking ${job['Nº fila']}`);
+    assert.ok(familia.includes(job['Familia de cargo']), `Familia ${job['Nº fila']}`);
+    assert.equal(typeof job['Porcentaje ingreso'], 'number', `Porcentaje type ${job['Nº fila']}`);
+    assert.ok(Number.isFinite(job['Porcentaje ingreso']) && job['Porcentaje ingreso'] >= 0 && job['Porcentaje ingreso'] <= 100, `Porcentaje ${job['Nº fila']}`);
+    assert.ok(['Sí','No','No verificado','No aplica'].includes(job['Ley inclusión']));
+    if (closed.includes(job.Estado) || job.Cerrada || job.Estado === 'Expirada' || job.Estado === 'Cerrada') { assert.equal(job.Ranking, 'E'); assert.equal(job['Porcentaje ingreso'], 0); }
+    if (job.Estado === 'Expirada') assert.equal(job.Estado, 'Expirada');
+    if (job.Estado === 'Cerrada') assert.equal(job.Cerrada, true);
+    assert.ok(!/^(test|prueba|dummy)(\s|$)/i.test(job.Cargo || ''));
+  }
+});
+
+test('222 empresas, Nº empresa contiguo 1–222', () => {
+  assert.equal(companies.length, 222);
+  const nums = companies.map((c) => c['Nº empresa']).sort((a, b) => a - b);
+  assert.deepEqual(nums, Array.from({ length: 222 }, (_, i) => i + 1));
+});
+
+test('Contactos no autoenviados; Fundation verificada; correo extra verificado', () => {
+  assert.ok(contacts.every((c) => c.ContactoEnviado !== true));
+  const fundation = contacts.find((c) => c.Empresa === 'Fundación Descúbreme');
+  assert.ok(fundation);
+  assert.equal(fundation.Correo, 'contacto@descubreme.cl');
+  assert.match(fundation.FuenteURL, /https:\/\/www\.descubreme\.cl\/quiero-trabajar\//);
+  assert.match(readFileSync(`${base}/index.html`, 'utf8'), /contacto@descubreme\.cl/);
+});
+
+test('Sin información personal ni CV incluido; CV plantilla vacía', () => {
+  const source = ['index.html','app.js','README.md','CV_TEMPLATE.md','data/jobs.json','data/companies.json','data/contacts.json'].map((f) => readFileSync(`${base}/${f}`, 'utf8')).join('\n');
+  assert.doesNotMatch(source, /Daniel Alejandro Órdenes Véliz/i);
+  assert.doesNotMatch(source, /daniel\.ordenes\.v01@gmail\.com/i);
+  assert.doesNotMatch(source, /CV-Daniel-Ordenes-Analista-Programador\.docx/i);
+  assert.doesNotMatch(source, /CV_Daniel_Ordenes\.docx/i);
+  assert.doesNotMatch(source, /\+56\s*9\s*2004\s*7210/);
+  assert.doesNotMatch(source, /Chimbarongo, O'Higgins, Chile/i);
+  assert.ok(!existsSync(`${base}/public/cv/CV-Daniel-Ordenes-Analista-Programador.docx`));
+  assert.ok(existsSync(`${base}/CV_TEMPLATE.md`));
+});
+
+test('Borradores masivos locales: .eml X-Unsent + mailto + CSV; no SMTP/auto-postular/contacto', () => {
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  for (const id of ['make-mailto','make-eml','make-csv-drafts','select-visible','clear-selected','attachment','reviewed']) assert.match(html, new RegExp(`id="${id}"`));
+  assert.match(app, /X-Unsent: 1/);
+  assert.match(app, /multipart\/mixed/);
+  assert.match(app, /Content-Disposition: attachment/);
+  assert.doesNotMatch(app, /nodemailer|smtp|sendMail|sendEmail|postularAutomaticamente|autoPostular/i);
+  assert.match(html, /No auto-postular\. No contacto automático\./);
+  assert.match(html, /No scraping LinkedIn\./);
+});
+
+test('Proyecto estático GitHub Pages + actualización diaria + no auto-postular', () => {
+  assert.ok(existsSync(`${base}/.github/workflows/pages.yml`));
+  assert.ok(existsSync(`${base}/.github/workflows/daily-scan.yml`));
+  assert.ok(existsSync(`${base}/scripts/daily-scan.mjs`));
+  assert.ok(existsSync(`${base}/scripts/schedule-daily.ps1`));
+  const daily = readFileSync(`${base}/scripts/daily-scan.mjs`, 'utf8');
+  assert.match(daily, /verifiedJobsAdded: 0/);
+  assert.match(daily, /applicationsSent: 0/);
+  assert.match(daily, /contactsSent: 0/);
+  assert.match(daily, /matchRankingChanged: 0/);
+  assert.doesNotMatch(daily, /notion-create-pages|notion-update-page.*Empleo Tracker/i);
+});
+
+test('Generated JS data exists and no secrets', () => {
+  for (const file of ['data/jobs.js','data/companies.js','data/contacts.js']) assert.ok(existsSync(`${base}/${file}`));
+  const root = readdirSync(base);
+  assert.ok(!root.includes('.env'));
+  const source = readFileSync(`${base}/app.js`, 'utf8');
+  assert.doesNotMatch(source, /Bearer\s+[A-Za-z0-9_-]+|ghp_[A-Za-z0-9]+|ntn_[A-Za-z0-9]+/);
+});

@@ -1,0 +1,18 @@
+{
+  "name": "empleo-tracker-plus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Buscador verificado de empleo Chile + remoto/LATAM. TI, adyacente y no TI. Proyecto estático sin información personal.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build-data.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "scan": "node scripts/daily-scan.mjs",
+    "backup": "node scripts/backup.mjs",
+    "schedule:daily": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule-daily.ps1"
+  },
+  "keywords": ["empleo", "chile", "remoto", "LATAM", "inclusión", "TI", "adyacente", "no-TI", "github-pages"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

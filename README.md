@@ -1,0 +1,118 @@
+# Empleo Tracker
+
+**Proyecto estático, objetivo, reutilizable y sin información personal.** Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM**. Familias **TI**, **Adyacente**, **No TI**. No auto-postular. No contacto automático. No inventar.
+
+Datos incluidos: **107 vacantes**, **222 empresas**, contactos verificados / no verificados, condiciones, inclusión Ley N°21.015, match verificado sin auto re-ranking, cerrada/expirada sin borrar. No se incluye nombre, CV propio, teléfono, correo personal, dirección, foto, documentos ni claves.
+
+## Abrir
+
+### GitHub Pages
+
+1. Hacer **fork** o crear un repositorio propio.
+2. Subir esta carpeta al repositorio; rama `main`.
+3. **Settings → Pages → Source: GitHub Actions**.
+4. El workflow `.github/workflows/pages.yml` ejecuta `npm test`, construye datos y publica.
+5. URL típica: `https://USUARIO.github.io/REPOSITORIO/`.
+
+### Netlify / Cloudflare Pages / Vercel
+
+- **Publish directory:** `.`
+- **Build command:** `npm run build && npm test` (o simplemente `npm test`)
+- **Node:** `18+`; recomendado `20`.
+
+### Local
+
+```sh
+npm test
+npm start
+# http://localhost:4173
+```
+
+También se puede servir con `python -m http.server`. Los datos se cargan con `<script>`, no requieren backend. Abrir `index.html` directamente puede funcionar, pero servir HTTP es recomendado.
+
+## Qué hace
+
+- Buscar por cargo, empresa, requisitos, keywords, ubicación, notas.
+- Filtrar `Match`, `Ranking`, `Familia`, `Estado`, `Modalidad`, ubicación, inclusión, condiciones.
+- Filtros rápidos abiertas, A/B, match alto, TI, adyacente, no TI, remoto/LATAM, inclusión, cerrada, expirada.
+- Ver todos los campos verificados y `No verificado`.
+- Ver empresas; separar marca / empleador legal / concesionaria / contratista si está verificado.
+- Ver contactos verificados y no verificados; fuentes; contacto RRHH; correo; WhatsApp listado.
+- Seleccionar **varias empresas** para crear:
+  - enlaces `mailto`;
+  - **un `.eml` por empresa**, con mensaje revisado y adjunto opcional elegido localmente;
+  - CSV de destinatarios / borradores.
+- **No envía** `.eml`, `mailto`, correo, WhatsApp, LinkedIn ni formularios. La persona revisa y pulsa enviar.
+- Generar plantilla CV vacía `CV_TEMPLATE.md`. El CV real se adjunta localmente; no se sube.
+- Exportar vacantes CSV, contactos CSV, respaldos completos con `npm run backup`.
+- Páginas separadas incluidas en respaldos `Final_Table.md`, `Final_Table_Short.md`, JSON, CSV.
+
+## “Más automático” sin contacto silencioso
+
+Puedes automatizar **creación de borradores para muchas empresas**, no enviar sin revisión.
+
+- **Una empresa:** crear `mailto` / `.eml`, revisar y enviar manual.
+- **Varias empresas:** seleccionar, crear `.eml` por destinatario, revisar cada uno, enviar manual.
+- **CSV:** importar destinatarios + plantilla en un programa de correo **solo después de revisión**; no incluye SMTP ni claves.
+- **No masivo** sin canal oficial, permiso, revisión previa, límite diario, lista blanca, posibilidad de cancelar, registro y no-spam. Máximo recomendado ~3/day para postulaciones individuales, no contacto masivo. No contactar si la vacante no está verificada o el contacto no está verificado.
+
+## Contacto verificado adicional
+
+**Fundación Descúbreme · Quiero Trabajar**
+Fuente: https://www.descubreme.cl/quiero-trabajar/
+Correo verificado: `contacto@descubreme.cl`
+Botón original: **ENVIAR CURRICULUM**.
+
+Condiciones publicadas: mayor de 18; autónomo/a; credencial de discapacidad (o tramitando) o pensión invalidez; curriculum vitae actualizado. No verifica vacante concreta ni que una persona cumpla las condiciones. Fundación Descúbreme tiene verificada **medida alternativa** Ley N°21.015; no implica `Ley inclusión=Sí` para terceros.
+
+## Reglas de datos
+
+- `Match con perfil`: `Alto`, `Medio`, `Bajo`, `No evaluado`.
+- `Ranking`: `A`, `B`, `C`, `D`, `E`.
+- `Familia de cargo`: `TI`, `Adyacente`, `No TI`, `No evaluado`.
+- `Porcentaje ingreso`: `0–100`, **heurístico, no probabilidad empírica**.
+- `Estado`: `Abierta`, `Por revisar`, `Postulada`, `En proceso`, `Cerrada`, `Expirada`, `Descartada`.
+- `Cerrada`, `Expirada`, `Descartada`: `Ranking=E`, `Porcentaje=0`, no borrar; conservar link + fuente + historial.
+- `No verificado` no es `No`; ausencia no es cierre; error/bloqueo no es expiración.
+- No inventar salario, renta, contacto, match, ranking, porcentaje, cierre, expiración, seniority, tipo, licencia, salud, seguridad, traslado, alojamiento, viajes, movilidad, ajustes, empleador legal, marca, requisitos, fuente, postulación.
+- `Ley inclusión=Sí` solo con evidencia verificada + empleador + tamaño + regla + obligación + **Credencial de Discapacidad vigente**; **Ley N°21.015 art. 157 bis**, **empleador legal 100+**, **1%** PcD/asignatarias pensión invalidez, medidas alternativas verificadas. No sumar grupo/marca/franquicia/contratistas.
+- `Nº fila`, `Nº empresa`; contiguo `1–107`, `1–222` en respaldo actual; conservar `Nº fila`, `Nº empresa`, `Cerrada`, `Expirada`, `Match`, `Ranking`, `Porcentaje`.
+- No auto-postular; no contacto; no scraping LinkedIn; no perfil LinkedIn; no `n8n`; no `Make`; no bulk; no auto re-ranking; no test records; no secrets.
+
+## Actualización cada día
+
+### GitHub Actions
+
+`.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2`, detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. Artifacts 30 días. Para publicar novedades verificadas, crear un PR revisado; no merge automático.
+
+`checks`, `renderingChecks`, `candidates`, `rejectedOrBlocked`, `verifiedJobsAdded=0`. Bloqueos `blocked`, `captcha`, `Cargando`, `Espere`, `Just a moment`, `403`, `404`, `DNS`, `TLS`, `rendering`, `no_matching`, `no_verified`, `match_insufficient`, `source_conflict`, `closed`, `expired`, `query_limit`, `mcp_missing`. No retry idéntico; cambiar método. No closure.
+
+### Windows + OpenCode verificado
+
+Requiere `opencode` instalado + autenticado + permisos Notion si se usa Notion. No `--auto`. No claves en repo.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\schedule-daily.ps1
+# O ejecutar hoy:
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\run-daily-opencode.ps1
+# Cancelar:
+schtasks /Delete /TN EmpleoTrackerPlusDaily /F
+```
+
+Diario 08:00. Prompt `automation/daily-update-prompt.txt`. Salida local `reports/daily/YYYY-MM-DD.md`, `.json`, logs. Crea página Notion privada `Actualización diaria verificada - YYYY-MM-DD`, si permisos. No modifica `Empleo Tracker`, `Empresas`, `Perfil base`, originales. No test. No auto-postular/contacto. No auto re-ranking. Si no hay novedades verificadas, `Sin novedades verificadas` + fuentes + bloqueos + pendientes.
+
+## Respaldo
+
+```sh
+npm run backup
+```
+
+Crea `backups/YYYY-MM-DD/`: `jobs.json`, `companies.json`, `contacts.json`, `jobs.csv`, `companies.csv`, `contacts.csv`, `jobs.md`, `Final_Table.md`, `Final_Table_Short.md`. No borrar cerradas/expiradas. No modificar originales. Notion es fuente principal si el usuario la usa; este proyecto es respaldo + interfaz estática. Ver `docs/NOTION.md`.
+
+## Fuentes / actualizar datos
+
+`data/jobs.json`, `data/companies.json`, `data/contacts.json` son respaldo verificado. `data/sources.json` lista fuentes. Ejecutar `npm run build`. Para incorporar novedades, verificar original + vigencia + duplicado + todos los campos; mantener `No verificado`; no inventar match/ranking/porcentaje; no re-ranking; no contacto. No incluir datos personales. Conservar originales.
+
+## Seguridad
+
+Sin backend, sin telemetría, sin secrets, sin auto envío, sin scraping LinkedIn, sin auto-postular. El adjunto de correo se lee en navegador y no se sube. Los `.eml` generados son borradores locales. Revisar datos personales antes de compartir. No incluir tokens GitHub, Notion, SMTP, contraseñas, credenciales, CVs, fotos ni datos de salud. No revelar credenciales. No contactar empresas sin decisión de persona.

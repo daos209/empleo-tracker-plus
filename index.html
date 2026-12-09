@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Buscador verificado de empleo Chile + remoto/LATAM. TI, adyacente y no TI. Contactos y borradores para varias empresas. Sin información personal incluida.">
+  <title>Empleo Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <h1>Empleo Tracker</h1>
+    <p>Vacantes verificadas · Chile + remoto/LATAM · TI, adyacente y no TI</p>
+    <p class="notice"><strong>No auto-postular. No contacto automático. No inventar datos.</strong> Revisar cada vacante, contacto y mensaje antes de actuar. No scraping LinkedIn.</p>
+  </header>
+
+  <nav aria-label="Secciones">
+    <button type="button" class="tab active" data-tab="vacantes">Vacantes</button>
+    <button type="button" class="tab" data-tab="empresas">Empresas</button>
+    <button type="button" class="tab" data-tab="contactos">Contactos</button>
+    <button type="button" class="tab" data-tab="cv">CV</button>
+    <button type="button" class="tab" data-tab="diario">Cada día</button>
+  </nav>
+
+  <main id="contenido">
+    <section id="vacantes" class="panel active" aria-labelledby="vacantes-title">
+      <h2 id="vacantes-title">Vacantes</h2>
+      <div id="stats" class="stats" aria-live="polite"></div>
+
+      <form id="filters" class="filters">
+        <label class="wide">Buscar
+          <input id="search" type="search" placeholder="Cargo, empresa, requisitos, palabra clave, ubicación">
+        </label>
+        <label>Match
+          <select id="match"><option value="">Todos</option><option>Alto</option><option>Medio</option><option>Bajo</option><option value="No evaluado">No evaluado</option></select>
+        </label>
+        <label>Ranking
+          <select id="ranking"><option value="">Todos</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select>
+        </label>
+        <label>Familia
+          <select id="familia"><option value="">Todas</option><option>TI</option><option>Adyacente</option><option value="No TI">No TI</option><option value="No evaluado">No evaluado</option></select>
+        </label>
+        <label>Estado
+          <select id="estado"><option value="">Todos</option><option>Abierta</option><option value="Por revisar">Por revisar</option><option>Postulada</option><option value="En proceso">En proceso</option><option>Cerrada</option><option>Expirada</option><option>Descartada</option></select>
+        </label>
+        <label>Modalidad
+          <select id="modalidad"><option value="">Todas</option><option>Remoto</option><option>Híbrido</option><option>Presencial</option><option value="Remoto + residencia">Remoto + residencia</option><option value="No verificado">No verificado</option></select>
+        </label>
+        <label>Ubicación <input id="ubicacion" type="search" placeholder="Santiago, Rancagua, Chile, LATAM"></label>
+        <label>Inclusión
+          <select id="inclusion"><option value="">Todas</option><option value="Sí">Sí verificado</option><option value="No verificado">No verificado</option><option value="No">No</option><option value="No aplica">No aplica</option></select>
+        </label>
+        <label>Condición
+          <select id="condition">
+            <option value="">Todas</option><option value="licencia-b">Licencia B</option><option value="vehiculo">Vehículo propio</option><option value="traslado">Traslado</option><option value="alojamiento">Alojamiento</option><option value="viajes">Viajes</option><option value="noche">Noche</option><option value="7x7">7x7</option><option value="7x2">7x2</option><option value="rotativo">Turnos / rotativo</option><option value="faena">Faena / terreno</option><option value="salud">Salud</option><option value="seguridad">Seguridad</option>
+          </select>
+        </label>
+        <label>Orden
+          <select id="sort">
+            <option value="porcentaje-desc">Porcentaje ↓</option><option value="porcentaje-asc">Porcentaje ↑</option><option value="ranking-asc">Ranking A→E</option><option value="numero-asc">Nº fila</option><option value="empresa-asc">Empresa A→Z</option><option value="fecha-desc">Revisión reciente</option>
+          </select>
+        </label>
+        <label class="check"><input id="hide-closed" type="checkbox"> Ocultar cerrada/expirada/descartada</label>
+        <div class="filter-actions"><button type="reset">Limpiar</button><button id="export-jobs" type="button">Exportar CSV</button></div>
+      </form>
+
+      <div class="quick" aria-label="Filtros rápidos">
+        <button type="button" data-preset="all">Todos</button>
+        <button type="button" data-preset="open">Abiertas</button>
+        <button type="button" data-preset="alto">Match=Alto</button>
+        <button type="button" data-preset="ab">A/B verificados</button>
+        <button type="button" data-preset="remoto">Remoto / LATAM</button>
+        <button type="button" data-preset="ti">TI</button>
+        <button type="button" data-preset="adyacente">Adyacente</button>
+        <button type="button" data-preset="no-ti">No TI</button>
+        <button type="button" data-preset="inclusion">Inclusión verificada</button>
+        <button type="button" data-preset="cerrada">Cerrada</button>
+        <button type="button" data-preset="expirada">Expirada</button>
+      </div>
+
+      <p id="result-count" class="muted"></p>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Pct</th><th>Familia</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Ley inclusión</th><th></th></tr></thead>
+          <tbody id="jobs-body"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="empty" hidden>Sin resultados con estos filtros. No significa que no exista; no marcar cerrada ni expirada. Prueba otra fuente o método.</p>
+
+      <details class="help">
+        <summary>Qué significa cada valor</summary>
+        <ul>
+          <li><strong>Match con perfil:</strong> Alto / Medio / Bajo / No evaluado; no promesa de contratación.</li>
+          <li><strong>Ranking:</strong> A/B/C/D/E. Cerrada, expirada o descartada ⇒ E. No auto re-ranking.</li>
+          <li><strong>Porcentaje ingreso:</strong> 0–100 heurístico, no probabilidad empírica. Cerrada/expirada/descartada ⇒ 0.</li>
+          <li><strong>Familia:</strong> TI / Adyacente / No TI / No evaluado.</li>
+          <li><strong>No verificado:</strong> no inventar salario, renta, contacto, salud, seguridad, traslado, alojamiento, viajes, licencia, ajustes, empleador legal, marca, requisitos, fuente, fecha, match ni cierre.</li>
+          <li><strong>Ley inclusión=Sí:</strong> evidencia + empleador + tamaño + regla + obligación + credencial de discapacidad vigente; Ley N°21.015 art. 157 bis; empleador legal 100+; 1%; medidas alternativas verificadas.</li>
+          <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="empresas" class="panel" aria-labelledby="empresas-title">
+      <h2 id="empresas-title">Empresas</h2>
+      <p class="muted">Empresa objetivo no equivale a vacante abierta. No confundir marca, empleador legal, concesionaria ni contratista. Datos incompletos permanecen <strong>No verificado</strong>.</p>
+      <label>Buscar <input id="company-search" type="search" placeholder="Empresa, sector, región, roles, correo, fuente"></label>
+      <p id="company-count" class="muted"></p>
+      <div id="companies" class="cards"></div>
+    </section>
+
+    <section id="contactos" class="panel" aria-labelledby="contactos-title">
+      <h2 id="contactos-title">Contactos y borradores para varias empresas</h2>
+      <p class="muted">Incluye correos verificados y no verificados por separado. Nada se envía automáticamente. Selecciona varias empresas para crear <strong>borradores `.eml`, `mailto` y CSV</strong>. Revisar destinatario, vacante, match, CV, datos personales, permisos y contenido antes de enviar. No spam, no contacto masivo sin revisión. Si se implementa envío automático en otra instalación, exige consentimiento/canal oficial, lista blanca, límite diario, registro, posibilidad de cancelar y revisión previa; este proyecto no incluye SMTP ni claves.</p>
+
+      <div id="contact-stats" class="stats"></div>
+      <div class="toolbar">
+        <label>Buscar <input id="contact-search" type="search" placeholder="Empresa, correo, contacto, sector, región, roles"></label>
+        <label>Mostrar
+          <select id="contact-filter"><option value="">Todos</option><option value="email">Con correo verificado</option><option value="no-email">Sin correo verificado</option><option value="hr">Contacto RRHH / nombre</option><option value="whatsapp">WhatsApp listado</option><option value="source">Con fuente</option></select>
+        </label>
+        <button id="select-visible" type="button">Seleccionar visibles con correo</button>
+        <button id="clear-selected" type="button">Limpiar selección</button>
+        <button id="export-contacts" type="button">CSV contactos</button>
+      </div>
+
+      <fieldset class="message-box">
+        <legend>Mensaje para borradores</legend>
+        <label>Asunto <input id="subject" type="text" value="Consulta / envío de curriculum vitae"></label>
+        <label>Mensaje<textarea id="message" rows="10">Estimados/as:
+
+Adjunto mi curriculum vitae. Me interesa conocer si hay oportunidades compatibles con mi perfil.
+
+Quedo atento/a.
+
+Saludos cordiales,
+[Tu nombre]</textarea></label>
+        <label>Adjuntar CV o documento (opcional; queda en tu navegador; no se sube)<input id="attachment" type="file"></label>
+        <label class="check"><input id="reviewed" type="checkbox"> Confirmo que revisé destinatarios, mensaje, adjuntos y condiciones; esto no enviará nada.</label>
+      </fieldset>
+
+      <div class="toolbar">
+        <button id="make-mailto" type="button">Crear enlaces `mailto`</button>
+        <button id="make-eml" type="button" disabled>Crear `.eml` por empresa</button>
+        <button id="make-csv-drafts" type="button">CSV borradores</button>
+      </div>
+      <div id="draft-output" class="cards"></div>
+
+      <article class="card verified-source">
+        <h3>Fundación Descúbreme · canal verificado</h3>
+        <p>Fuente oficial: <a href="https://www.descubreme.cl/quiero-trabajar/" target="_blank" rel="noopener">Quiero Trabajar</a>. Botón original <strong>ENVIAR CURRICULUM</strong>. Correo verificado: <a href="mailto:contacto@descubreme.cl">contacto@descubreme.cl</a>.</p>
+        <p>Condiciones publicadas: mayor de 18, autónomo/a, credencial de discapacidad (o tramitando) o pensión de invalidez; curriculum vitae actualizado. No verifica vacante concreta ni que una persona cumpla las condiciones.</p>
+        <p>Medida alternativa Ley N°21.015 verificada de Fundación Descúbreme; no implica <code>Ley inclusión=Sí</code> para otra empresa. <a href="https://www.descubreme.cl/cumplimiento-ley-de-inclusion-laboral-21-015-a-traves-de-la-medida-subsidiaria" target="_blank" rel="noopener">Fuente</a></p>
+      </article>
+
+      <h3>Otras fuentes inclusivas</h3>
+      <ul>
+        <li><a href="https://chile.empleosinclusivos.com/" target="_blank" rel="noopener">Empleos Inclusivos</a></li><li><a href="https://www.empleosnexo.cl/" target="_blank" rel="noopener">Empleos Nexo</a></li><li><a href="https://www.senadis.gob.cl/" target="_blank" rel="noopener">SENADIS</a></li><li><a href="https://www.reinchile.cl/" target="_blank" rel="noopener">ReIN Chile</a></li><li><a href="https://www.fundalurp.cl/" target="_blank" rel="noopener">Fundalurp</a></li><li><a href="https://incluyeme.com/" target="_blank" rel="noopener">Incluyeme</a></li><li><a href="https://www.jobsora.cl/" target="_blank" rel="noopener">Jobsora</a></li>
+      </ul>
+      <p class="muted">Etiquetas como apto, inclusivo, ReIN, SENADIS, Fundalurp, Incluyeme, Jobsora, publica vacantes, postulación espontánea o contacto no prueban <code>Ley inclusión=Sí</code>.</p>
+    </section>
+
+    <section id="cv" class="panel" aria-labelledby="cv-title">
+      <h2 id="cv-title">CV honesto</h2>
+      <p class="muted">Este proyecto no incluye información personal, CV propio, teléfono, correo personal, dirección, documentos ni credenciales. Usa un CV verificado y adjúntalo localmente. No se sube ni se guarda.</p>
+      <a class="button" href="CV_TEMPLATE.md" download>Plantilla CV Markdown</a>
+      <div class="checklist">
+        <h3>Revisión antes de enviar</h3>
+        <label><input type="checkbox"> Datos personales mínimos necesarios.</label>
+        <label><input type="checkbox"> Experiencia, estudios, certificados y resultados verificados.</label>
+        <label><input type="checkbox"> No inventar conocimientos ni tecnologías.</label>
+        <label><input type="checkbox"> Corrección de nombres, fechas, empresas, cargos y contactos.</label>
+        <label><input type="checkbox"> Versiones separadas por tipo de vacante, sin borrar el original.</label>
+        <label><input type="checkbox"> Lenguaje claro, conciso y accesible; sin datos innecesarios.</label>
+      </div>
+      <article class="card"><h3>Carta por vacante</h3><p>Abre una vacante y revisa sus requisitos. Crea una carta con evidencia verificada; no inventar match, salario, contacto, fecha, resultados, certificados ni experiencia.</p></article>
+    </section>
+
+    <section id="diario" class="panel" aria-labelledby="diario-title">
+      <h2 id="diario-title">Cada día</h2>
+      <p>Actualización diaria verificada: fuentes revisadas, novedades, cerradas/expiradas sin borrar, condiciones, inclusión, match sin auto re-ranking, respaldo local + Notion + GitHub. No auto-postular, no contacto, no test.</p>
+      <div class="cards">
+        <article class="card"><h3>GitHub Pages</h3><p><code>.github/workflows/pages.yml</code></p></article>
+        <article class="card"><h3>Scan diario</h3><p><code>.github/workflows/daily-scan.yml</code></p></article>
+        <article class="card"><h3>Windows</h3><p><code>scripts/schedule-daily.ps1</code></p></article>
+        <article class="card"><h3>Verificación</h3><p><code>npm test</code></p></article>
+      </div>
+      <p><a class="button" href="docs/AUTOMATIZACION.md" target="_blank" rel="noopener">Instrucciones</a></p>
+    </section>
+  </main>
+  <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
+  <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script src="data/jobs.js"></script>
+  <script src="data/companies.js"></script>
+  <script src="data/contacts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
