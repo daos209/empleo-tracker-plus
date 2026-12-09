@@ -58,14 +58,23 @@ Puedes automatizar **creación de borradores para muchas empresas**, no enviar s
 - **CSV:** importar destinatarios + plantilla en un programa de correo **solo después de revisión**; no incluye SMTP ni claves.
 - **No masivo** sin canal oficial, permiso, revisión previa, límite diario, lista blanca, posibilidad de cancelar, registro y no-spam. Máximo recomendado ~3/day para postulaciones individuales, no contacto masivo. No contactar si la vacante no está verificada o el contacto no está verificado.
 
-## Contacto verificado adicional
+## Canales inclusivos verificados
 
-**Fundación Descúbreme · Quiero Trabajar**
-Fuente: https://www.descubreme.cl/quiero-trabajar/
-Correo verificado: `contacto@descubreme.cl`
-Botón original: **ENVIAR CURRICULUM**.
+El proyecto incluye **7 canales de empleo inclusivo** con correo y fuente oficial, además de las empresas. En la interfaz usa el filtro **“Solo canales inclusivos”**. No son vacantes confirmadas ni prueban `Ley inclusión=Sí` para un empleador.
 
-Condiciones publicadas: mayor de 18; autónomo/a; credencial de discapacidad (o tramitando) o pensión invalidez; curriculum vitae actualizado. No verifica vacante concreta ni que una persona cumpla las condiciones. Fundación Descúbreme tiene verificada **medida alternativa** Ley N°21.015; no implica `Ley inclusión=Sí` para terceros.
+| Canal | Correo verificado | Fuente oficial |
+|---|---|---|
+| Fundación Descúbreme | `contacto@descubreme.cl` | https://www.descubreme.cl/quiero-trabajar/ |
+| Fundación Empleos Inclusivos | `contacto@empleosinclusivos.com` | https://empleosinclusivos.com/ |
+| Fundación Neo Inclusión / Empleos Nexo | `contacto@fundacionneoinclusion.cl` | https://www.fundacionneoinclusion.cl/centro-de-apoyo-al-empleo |
+| Fundación Wazú | `hola@fundacionwazu.cl` | https://fundacionwazu.cl/ |
+| Fundación Emplea | `activacionlaboral@fundacionemplea.cl` | https://fundacionemplea.cl/?programasempresa=intermediacion-laboral |
+| ExpoInclusión / Incluye Laboral | `contacto@expoinclusion.cl` | https://www.expoinclusion.cl/ |
+| OMIL Ñuñoa · Inclusión Laboral | `omil@nunoa.cl` | https://www.nunoa.cl/servicios-y-tramites/inclusion-para-personas-en-situacion-de-discapacidad-pesd |
+
+Cada ficha muestra los requisitos publicados y el uso recomendado del correo. El correo de Descúbreme era solo un ejemplo: por eso se incorporaron varios canales. Algunos son de orientación o intermediación; otros son portales o ferias. Verifica siempre la vigencia y las condiciones en la fuente original antes de enviar. Un correo verificado no es una autorización para contacto masivo.
+
+**Fundación Descúbreme:** condiciones publicadas: mayor de 18; autónomo/a; credencial de discapacidad (o tramitando) o pensión invalidez; curriculum vitae actualizado. No verifica vacante concreta ni que una persona cumpla las condiciones. Su **medida alternativa** Ley N°21.015 no implica `Ley inclusión=Sí` para terceros.
 
 ## Reglas de datos
 

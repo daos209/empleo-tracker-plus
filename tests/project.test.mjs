@@ -44,13 +44,38 @@ test('222 empresas, Nº empresa contiguo 1–222', () => {
   assert.deepEqual(nums, Array.from({ length: 222 }, (_, i) => i + 1));
 });
 
-test('Contactos no autoenviados; Fundation verificada; correo extra verificado', () => {
+test('Contactos no autoenviados; 7 canales inclusivos verificados con fuente y correo', () => {
   assert.ok(contacts.every((c) => c.ContactoEnviado !== true));
-  const fundation = contacts.find((c) => c.Empresa === 'Fundación Descúbreme');
-  assert.ok(fundation);
-  assert.equal(fundation.Correo, 'contacto@descubreme.cl');
+  const channels = contacts.filter((c) => c.TipoContacto === 'Canal inclusivo');
+  assert.equal(channels.length, 7);
+  const expected = new Map([
+    ['Fundación Descúbreme', 'contacto@descubreme.cl'],
+    ['Fundación Empleos Inclusivos', 'contacto@empleosinclusivos.com'],
+    ['Fundación Neo Inclusión / Empleos Nexo', 'contacto@fundacionneoinclusion.cl'],
+    ['Fundación Wazú', 'hola@fundacionwazu.cl'],
+    ['Fundación Emplea', 'activacionlaboral@fundacionemplea.cl'],
+    ['ExpoInclusión / Incluye Laboral', 'contacto@expoinclusion.cl'],
+    ['OMIL Ñuñoa - Inclusión Laboral', 'omil@nunoa.cl']
+  ]);
+  for (const [name, email] of expected) {
+    const channel = channels.find((c) => c.Empresa === name);
+    assert.ok(channel, name);
+    assert.equal(channel.Correo, email, name);
+    assert.match(channel.FuenteURL, /^https:\/\//, name);
+    assert.equal(channel.LeyInclusion, 'No verificado', name);
+    assert.equal(channel.Match, 'No evaluado', name);
+    assert.equal(channel.ContactoEnviado, false, name);
+    assert.ok(!String(channel.ContactoRRHH).includes('@'), name);
+    assert.ok(String(channel.Requisitos).length > 20, name);
+    assert.ok(String(channel.UsoCorreo).length > 20, name);
+  }
+  assert.equal(new Set(channels.map((c) => c.Correo)).size, channels.length);
+  const omil = channels.find((c) => c.Empresa === 'OMIL Ñuñoa - Inclusión Laboral');
+  assert.doesNotMatch(omil.Requisitos, /cédula/i);
+  assert.match(omil.Requisitos, /Bolsa Nacional de Empleo/);
+  assert.equal(channels.find((c) => c.Empresa === 'Fundación Emplea').Región, 'No verificado');
+  const fundation = channels.find((c) => c.Empresa === 'Fundación Descúbreme');
   assert.match(fundation.FuenteURL, /https:\/\/www\.descubreme\.cl\/quiero-trabajar\//);
-  assert.match(readFileSync(`${base}/index.html`, 'utf8'), /contacto@descubreme\.cl/);
 });
 
 test('Sin información personal ni CV incluido; CV plantilla vacía', () => {

@@ -111,14 +111,14 @@
     </section>
 
     <section id="contactos" class="panel" aria-labelledby="contactos-title">
-      <h2 id="contactos-title">Contactos y borradores para varias empresas</h2>
-      <p class="muted">Incluye correos verificados y no verificados por separado. Nada se envía automáticamente. Selecciona varias empresas para crear <strong>borradores `.eml`, `mailto` y CSV</strong>. Revisar destinatario, vacante, match, CV, datos personales, permisos y contenido antes de enviar. No spam, no contacto masivo sin revisión. Si se implementa envío automático en otra instalación, exige consentimiento/canal oficial, lista blanca, límite diario, registro, posibilidad de cancelar y revisión previa; este proyecto no incluye SMTP ni claves.</p>
+      <h2 id="contactos-title">Contactos, canales inclusivos y borradores</h2>
+      <p class="muted">Incluye empresas y <strong>canales verificados de empleo inclusivo</strong> (fundaciones, portales y OMIL), con correo y fuente oficial. Nada se envía automáticamente. Selecciona uno o varios destinatarios para crear <strong>borradores `.eml`, `mailto` y CSV</strong>. Revisar destinatario, vacante, match, CV, datos personales, permisos y contenido antes de enviar. No spam, no contacto masivo sin revisión. No hay SMTP ni claves.</p>
 
       <div id="contact-stats" class="stats"></div>
       <div class="toolbar">
-        <label>Buscar <input id="contact-search" type="search" placeholder="Empresa, correo, contacto, sector, región, roles"></label>
+        <label>Buscar <input id="contact-search" type="search" placeholder="Empresa, canal, correo, sector, región, requisitos"></label>
         <label>Mostrar
-          <select id="contact-filter"><option value="">Todos</option><option value="email">Con correo verificado</option><option value="no-email">Sin correo verificado</option><option value="hr">Contacto RRHH / nombre</option><option value="whatsapp">WhatsApp listado</option><option value="source">Con fuente</option></select>
+          <select id="contact-filter"><option value="">Todos</option><option value="canal">Solo canales inclusivos</option><option value="empresa">Solo empresas</option><option value="email">Con correo verificado</option><option value="no-email">Sin correo verificado</option><option value="hr">Contacto RRHH / nombre</option><option value="whatsapp">WhatsApp listado</option><option value="source">Con fuente</option></select>
         </label>
         <button id="select-visible" type="button">Seleccionar visibles con correo</button>
         <button id="clear-selected" type="button">Limpiar selección</button>
@@ -148,16 +148,23 @@ Saludos cordiales,
       <div id="contacts" class="cards"></div>
       <div id="draft-output" class="cards"></div>
 
-      <article class="card verified-source">
-        <h3>Fundación Descúbreme · canal verificado</h3>
-        <p>Fuente oficial: <a href="https://www.descubreme.cl/quiero-trabajar/" target="_blank" rel="noopener">Quiero Trabajar</a>. Botón original <strong>ENVIAR CURRICULUM</strong>. Correo verificado: <a href="mailto:contacto@descubreme.cl">contacto@descubreme.cl</a>.</p>
-        <p>Condiciones publicadas: mayor de 18, autónomo/a, credencial de discapacidad (o tramitando) o pensión de invalidez; curriculum vitae actualizado. No verifica vacante concreta ni que una persona cumpla las condiciones.</p>
-        <p>Medida alternativa Ley N°21.015 verificada de Fundación Descúbreme; no implica <code>Ley inclusión=Sí</code> para otra empresa. <a href="https://www.descubreme.cl/cumplimiento-ley-de-inclusion-laboral-21-015-a-traves-de-la-medida-subsidiaria" target="_blank" rel="noopener">Fuente</a></p>
-      </article>
+      <details class="help" open>
+        <summary>7 canales inclusivos verificados</summary>
+        <p>Fundación Descúbreme, Fundación Empleos Inclusivos, Fundación Neo Inclusión / Empleos Nexo, Fundación Wazú, Fundación Emplea, ExpoInclusión / Incluye Laboral y OMIL Ñuñoa. Cada tarjeta incluye su correo, fuente oficial, requisitos publicados y uso recomendado del correo.</p>
+        <p>Son canales de orientación, intermediación o búsqueda; <strong>no son vacantes confirmadas</strong> y no prueban <code>Ley inclusión=Sí</code> para un empleador. Revisa condiciones y vigencia antes de enviar.</p>
+      </details>
 
       <h3>Otras fuentes inclusivas</h3>
       <ul>
-        <li><a href="https://chile.empleosinclusivos.com/" target="_blank" rel="noopener">Empleos Inclusivos</a></li><li><a href="https://www.empleosnexo.cl/" target="_blank" rel="noopener">Empleos Nexo</a></li><li><a href="https://www.senadis.gob.cl/" target="_blank" rel="noopener">SENADIS</a></li><li><a href="https://www.reinchile.cl/" target="_blank" rel="noopener">ReIN Chile</a></li><li><a href="https://www.fundalurp.cl/" target="_blank" rel="noopener">Fundalurp</a></li><li><a href="https://incluyeme.com/" target="_blank" rel="noopener">Incluyeme</a></li><li><a href="https://www.jobsora.cl/" target="_blank" rel="noopener">Jobsora</a></li>
+        <li><a href="https://www.empleosnexo.cl/" target="_blank" rel="noopener">Empleos Nexo</a></li>
+        <li><a href="https://www.senadis.gob.cl/" target="_blank" rel="noopener">SENADIS</a></li>
+        <li><a href="https://www.reinchile.cl/" target="_blank" rel="noopener">ReIN Chile</a></li>
+        <li><a href="https://www.fundalurp.cl/" target="_blank" rel="noopener">Fundalurp</a></li>
+        <li><a href="https://incluyeme.com/" target="_blank" rel="noopener">Incluyeme</a></li>
+        <li><a href="https://www.jobsora.cl/" target="_blank" rel="noopener">Jobsora</a></li>
+        <li><a href="https://avanzainclusion.cl/inclusion-laboral" target="_blank" rel="noopener">AVANZA Inclusión</a></li>
+        <li><a href="https://fundaciontacal.cl/" target="_blank" rel="noopener">Fundación Tacal</a></li>
+        <li><a href="https://espacio-inclusivo.cl/" target="_blank" rel="noopener">Fundación Espacio Inclusivo</a></li>
       </ul>
       <p class="muted">Etiquetas como apto, inclusivo, ReIN, SENADIS, Fundalurp, Incluyeme, Jobsora, publica vacantes, postulación espontánea o contacto no prueban <code>Ley inclusión=Sí</code>.</p>
     </section>

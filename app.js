@@ -44,16 +44,19 @@ function sourceOf(contact) {
 function filteredContacts() {
   const query = norm($('contact-search')?.value);
   const filter = $('contact-filter')?.value || '';
-  return contacts.filter((c) => {
-    const haystack = norm([c.Empresa, c.Correo, c.ContactoRRHH, c.WhatsApp, c.FuenteURL, c.Sector, c.Región, c['Roles TI probables'], c.Notas].join(' '));
+  const result = contacts.filter((c) => {
+    const haystack = norm([c.Empresa, c.Correo, c.ContactoRRHH, c.WhatsApp, c.FuenteURL, c.Sector, c.Región, c.TipoContacto, c.Ofrece, c.Requisitos, c.UsoCorreo, c['Roles TI probables'], c.Nota].join(' '));
     if (query && !haystack.includes(query)) return false;
     if (filter === 'email' && !contactEmails(c).length) return false;
     if (filter === 'no-email' && contactEmails(c).length) return false;
     if (filter === 'hr' && !isKnown(c.ContactoRRHH)) return false;
     if (filter === 'whatsapp' && !isKnown(c.WhatsApp)) return false;
     if (filter === 'source' && !isKnown(c.FuenteURL)) return false;
+    if (filter === 'canal' && safe(c.TipoContacto, 'Empresa') !== 'Canal inclusivo') return false;
+    if (filter === 'empresa' && safe(c.TipoContacto, 'Empresa') !== 'Empresa') return false;
     return true;
   });
+  return result.sort((a, b) => (safe(a.TipoContacto, 'Empresa') === 'Canal inclusivo' ? 0 : 1) - (safe(b.TipoContacto, 'Empresa') === 'Canal inclusivo' ? 0 : 1));
 }
 
 function renderStats() {
@@ -173,12 +176,19 @@ function renderContacts() {
   if (!$('contacts')) return;
   const result = filteredContacts();
   const allEmail = contacts.filter((c) => contactEmails(c).length);
+  const channelCount = contacts.filter((c) => safe(c.TipoContacto, 'Empresa') === 'Canal inclusivo').length;
   const selectedCount = document.querySelectorAll('[data-contact-select]:checked').length;
-  $('contact-stats').innerHTML = [['Empresas', contacts.length], ['Con correo verificado / listado', allEmail.length], ['Sin correo verificado', contacts.length - allEmail.length], ['Contacto RRHH', contacts.filter((c) => isKnown(c.ContactoRRHH)).length], ['WhatsApp listado', contacts.filter((c) => isKnown(c.WhatsApp)).length], ['Seleccionadas', selectedCount]].map(([label, value]) => `<div class="stat"><strong>${value}</strong><span>${esc(label)}</span></div>`).join('');
+  $('contact-stats').innerHTML = [['Contactos / canales', contacts.length], ['Canales inclusivos', channelCount], ['Empresas', contacts.length - channelCount], ['Con correo verificado / listado', allEmail.length], ['Sin correo verificado', contacts.length - allEmail.length], ['Seleccionadas', selectedCount]].map(([label, value]) => `<div class="stat"><strong>${value}</strong><span>${esc(label)}</span></div>`).join('');
   $('contacts').innerHTML = result.map((c, index) => {
     const emails = contactEmails(c);
     const id = `contact-${String(c.Nº_empresa || index).replace(/[^\w-]/g, '-')}-${index}`;
-    return `<article class="card contact-card"><label class="check contact-select"><input type="checkbox" data-contact-select value="${esc(c.Nº_empresa || index)}"> Seleccionar</label><h3>${esc(contactName(c))}</h3><p class="muted">${esc(safe(c.Sector))} · ${esc(safe(c.Región))}</p><p><strong>Correo:</strong> ${emails.length ? emails.map((email) => `<a href="mailto:${esc(email)}">${esc(email)}</a>`).join(', ') : `<span class="unknown">${esc(safe(c.Correo, UNKNOWN))}</span>`}</p><p><strong>Contacto RRHH:</strong> ${esc(safe(c.ContactoRRHH))}</p><p><strong>WhatsApp listado:</strong> ${esc(safe(c.WhatsApp))}</p><p><strong>Fuente:</strong> ${sourceOf(c).startsWith('http') ? `<a href="${esc(sourceOf(c))}" target="_blank" rel="noopener">Verificar</a>` : esc(sourceOf(c))}</p>${isKnown(c.Nota) ? `<p class="muted">${esc(c.Nota)}</p>` : ''}<input type="hidden" data-contact-key="${esc(id)}"></article>`;
+    const type = safe(c.TipoContacto, 'Empresa');
+    const details = [
+      isKnown(c.Ofrece) ? `<p><strong>Ofrece:</strong> ${esc(c.Ofrece)}</p>` : '',
+      isKnown(c.Requisitos) ? `<p><strong>Requisitos:</strong> ${esc(c.Requisitos)}</p>` : '',
+      isKnown(c.UsoCorreo) ? `<p><strong>Uso del correo:</strong> ${esc(c.UsoCorreo)}</p>` : ''
+    ].join('');
+    return `<article class="card contact-card"><label class="check contact-select"><input type="checkbox" data-contact-select value="${esc(c.Nº_empresa || index)}"> Seleccionar</label><h3>${esc(contactName(c))}</h3><p class="muted"><span class="type-badge">${esc(type)}</span> ${esc(safe(c.Sector))} · ${esc(safe(c.Región))}</p><p><strong>Correo:</strong> ${emails.length ? emails.map((email) => `<a href="mailto:${esc(email)}">${esc(email)}</a>`).join(', ') : `<span class="unknown">${esc(safe(c.Correo, UNKNOWN))}</span>`}</p>${isKnown(c.ContactoRRHH) ? `<p><strong>Contacto RRHH:</strong> ${esc(c.ContactoRRHH)}</p>` : ''}${isKnown(c.WhatsApp) ? `<p><strong>WhatsApp listado:</strong> ${esc(c.WhatsApp)}</p>` : ''}${details}<p><strong>Fuente:</strong> ${sourceOf(c).startsWith('http') ? `<a href="${esc(sourceOf(c))}" target="_blank" rel="noopener">Verificar</a>` : esc(sourceOf(c))}</p>${isKnown(c.Nota) ? `<p class="muted">${esc(c.Nota)}</p>` : ''}<input type="hidden" data-contact-key="${esc(id)}"></article>`;
   }).join('') || '<p class="empty">Sin resultados. No inventar contacto.</p>';
   document.querySelectorAll('[data-contact-select]').forEach((checkbox) => checkbox.addEventListener('change', renderContactStatsOnly));
   $('make-eml').disabled = !$('reviewed')?.checked;
@@ -298,8 +308,8 @@ function exportJobsCsv() {
 
 function exportContactsCsv(recipientsOnly = false) {
   const data = recipientsOnly ? currentRecipients() : contacts;
-  const headers = ['Nº_empresa','Empresa','Correo','ContactoRRHH','WhatsApp','FuenteURL','Match','LeyInclusion','ContactoEnviado','Nota'];
-  const rows = data.map((c) => [c.Nº_empresa, contactName(c), contactEmails(c).join('; ') || safe(c.Correo), c.ContactoRRHH, c.WhatsApp, sourceOf(c), c.Match, c.LeyInclusion, c.ContactoEnviado === true ? 'sí' : 'no', c.Nota].map((v) => v ?? UNKNOWN));
+  const headers = ['Nº_empresa','Empresa','TipoContacto','Sector','Región','Correo','ContactoRRHH','WhatsApp','FuenteURL','Ofrece','Requisitos','UsoCorreo','Match','LeyInclusion','ContactoEnviado','UltimaRevision','Nota'];
+  const rows = data.map((c) => [c.Nº_empresa, contactName(c), safe(c.TipoContacto, 'Empresa'), c.Sector, c.Región, contactEmails(c).join('; ') || safe(c.Correo), c.ContactoRRHH, c.WhatsApp, sourceOf(c), c.Ofrece, c.Requisitos, c.UsoCorreo, c.Match, c.LeyInclusion, c.ContactoEnviado === true ? 'sí' : 'no', c.UltimaRevision, c.Nota].map((v) => v ?? UNKNOWN));
   downloadText(recipientsOnly ? 'empleo-tracker-borradores.csv' : 'empleo-tracker-contactos.csv', '\ufeff' + csv(headers, rows), 'text/csv;charset=utf-8');
 }
 
@@ -360,6 +370,6 @@ $('make-csv-drafts').addEventListener('click', renderCsvDrafts);
 
 render();
 
-// `contacts` includes Fundación Descúbreme; keep Fundation source link available in rendered source.
+// `contacts` includes verified employers and inclusion channels; keep source links available in rendered output.
 void contacts;
 void showToast;

@@ -26,6 +26,6 @@ Workflow `daily-scan.yml`, `cron`, `workflow_dispatch`. Output artifact. Para ac
 - Inclusión `Sí` vs `No verificado`; evidencia + empleador + tamaño + regla + obligación + credencial + medidas alternativas.
 - Condiciones `remoto`, `híbrido`, `presencial`, `noche`, `7x2`, `7x7`, `rotativo`, `faena`, `traslado`, `alojamiento`, `viajes`, `salud`, `seguridad`, `salario`, `renta`, `match insuficiente`, `closed`, `expired`.
 - Fuentes `DuocLaboral`, `3M`, `Fundación Descúbreme`, `Empleos Inclusión`, `Empleos Inclusivos`, `Empleos Nexo`, `SENADIS`, `ReIN`, `Fundalurp`, `Incluyeme`, `Jobsora`, `ChileTrabajos`, `Laborum`, `GetOnBoard`, `PwC`, `BNE`, `Corfo`, `SENCE`.
-- Contacto `contacto@descubreme.cl` Fundation verificado; no auto enviar.
+- 7 canales inclusivos verificados (Descúbreme, Empleos Inclusivos, Neo Inclusión/Empleos Nexo, Wazú, Emplea, ExpoInclusión/Incluye Laboral y OMIL Ñuñoa); no auto enviar.
 - Bloqueos no closure; conflicto no expira; `No verificado`; `rendering`, `blocked`, `captcha`, `query_limit`, `mcp_missing`, `source_conflict`, `no_matching`, `not_found`.
 - Pendientes verificados y acciones manuales.
