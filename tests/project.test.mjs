@@ -90,6 +90,14 @@ test('Proyecto estático GitHub Pages + actualización diaria + no auto-postular
   assert.doesNotMatch(daily, /notion-create-pages|notion-update-page.*Empleo Tracker/i);
 });
 
+test('Todos los IDs usados por app.js existen en index.html', () => {
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const ids = [...new Set([...app.matchAll(/\$\('([^']+)'\)/g)].map((match) => match[1]))];
+  assert.ok(ids.length > 0);
+  for (const id of ids) assert.match(html, new RegExp(`id="${id}"`), `Falta id="${id}"`);
+});
+
 test('Generated JS data exists and no secrets', () => {
   for (const file of ['data/jobs.js','data/companies.js','data/contacts.js']) assert.ok(existsSync(`${base}/${file}`));
   const root = readdirSync(base);

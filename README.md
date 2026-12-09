@@ -1,5 +1,7 @@
 # Empleo Tracker
 
+**Demo pública:** https://daos209.github.io/empleo-tracker-plus/
+
 **Proyecto estático, objetivo, reutilizable y sin información personal.** Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM**. Familias **TI**, **Adyacente**, **No TI**. No auto-postular. No contacto automático. No inventar.
 
 Datos incluidos: **107 vacantes**, **222 empresas**, contactos verificados / no verificados, condiciones, inclusión Ley N°21.015, match verificado sin auto re-ranking, cerrada/expirada sin borrar. No se incluye nombre, CV propio, teléfono, correo personal, dirección, foto, documentos ni claves.
