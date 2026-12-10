@@ -7,7 +7,9 @@ const write = (name, globalName, value) => fs.writeFileSync(`${base}/data/${name
 const jobs = readJson('jobs');
 const companies = readJson('companies');
 const contacts = readJson('contacts');
+const candidateData = readJson('candidates');
 write('jobs', 'EMPLEO_JOBS', jobs);
 write('companies', 'EMPLEO_COMPANIES', companies);
 write('contacts', 'EMPLEO_CONTACTS', contacts);
-console.log(`${jobs.length} vacantes · ${companies.length} empresas · ${contacts.length} contactos`);
+write('candidates', 'EMPLEO_CANDIDATES', candidateData);
+console.log(`${jobs.length} vacantes · ${companies.length} empresas · ${contacts.length} contactos · ${candidateData.candidates?.length || 0} candidatos`);

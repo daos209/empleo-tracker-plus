@@ -17,6 +17,7 @@
 
   <nav aria-label="Secciones">
     <button type="button" class="tab active" data-tab="vacantes">Vacantes</button>
+    <button type="button" class="tab" data-tab="nuevos">Nuevos</button>
     <button type="button" class="tab" data-tab="empresas">Empresas</button>
     <button type="button" class="tab" data-tab="contactos">Contactos</button>
     <button type="button" class="tab" data-tab="cv">CV</button>
@@ -101,6 +102,33 @@
           <li><strong>Búsqueda amplia:</strong> se incluyen ofertas generales y empresas sin etiqueta de inclusión; la ausencia de etiqueta no excluye. <code>Ley inclusión=No verificado</code> es un dato pendiente, no un “No”.</li>
           <li><strong>Ley inclusión=Sí:</strong> evidencia + empleador + tamaño + regla + obligación + credencial de discapacidad vigente; Ley N°21.015 art. 157 bis; empleador legal 100+; 1%; medidas alternativas verificadas.</li>
           <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="nuevos" class="panel" aria-labelledby="nuevos-title">
+      <h2 id="nuevos-title">Nuevos hallazgos</h2>
+      <p class="muted">La búsqueda programada corre sola en GitHub Actions y guarda candidatos nuevos para que los veas al día siguiente. Son <strong>candidatos sin verificar</strong>, no vacantes confirmadas: no se agregan a Vacantes, no reciben match/ranking automático y no se postula por ti.</p>
+      <div id="candidate-stats" class="stats" aria-live="polite"></div>
+      <div class="toolbar">
+        <button id="refresh-candidates" type="button">Actualizar lista programada</button>
+        <button id="run-live-search" class="primary" type="button">Buscar ahora (en vivo)</button>
+        <a class="button" id="run-full-search" href="https://github.com/daos209/empleo-tracker-plus/actions/workflows/daily-scan.yml" target="_blank" rel="noopener">Ejecutar búsqueda completa en GitHub</a>
+      </div>
+      <p id="candidate-live-status" class="muted" role="status">Cargando última ejecución...</p>
+      <div class="toolbar">
+        <label>Buscar candidato <input id="candidate-search" type="search" placeholder="Cargo, empresa, fuente, ubicación, modalidad"></label>
+        <label class="check"><input id="candidate-only-new" type="checkbox"> Solo primera detección hoy</label>
+      </div>
+      <div id="candidate-list" class="cards"></div>
+      <details class="help" open>
+        <summary>Cómo funciona la búsqueda automática y manual</summary>
+        <ul>
+          <li><strong>Automática:</strong> GitHub Actions ejecuta el scan a diario y publica los candidatos nuevos en esta pestaña. No necesitas escribir instrucciones cada día.</li>
+          <li><strong>Actualizar lista programada:</strong> vuelve a leer el último archivo publicado, sin ejecutar el scan.</li>
+          <li><strong>Buscar ahora (en vivo):</strong> consulta ahora fuentes remotas compatibles desde tu navegador. Los resultados en vivo no se guardan ni se envían.</li>
+          <li><strong>Búsqueda completa en GitHub:</strong> abre el workflow para ejecutarlo manualmente con todas las fuentes, incluido DuocLaboral. Requiere sesión de GitHub; el botón no envía tu CV ni postula.</li>
+          <li>Un candidato no es una vacante verificada. Abre el original y revisa vigencia, requisitos, condiciones, duplicado e inclusión antes de postular.</li>
         </ul>
       </details>
     </section>
@@ -190,11 +218,12 @@ Saludos cordiales,
 
     <section id="diario" class="panel" aria-labelledby="diario-title">
       <h2 id="diario-title">Cada día</h2>
-      <p>Actualización diaria verificada: fuentes revisadas, novedades, cerradas/expiradas sin borrar, condiciones, inclusión, match sin auto re-ranking, respaldo local + Notion + GitHub. No auto-postular, no contacto, no test.</p>
+      <p>La búsqueda programada corre sola en GitHub Actions, guarda candidatos nuevos y publica la página actualizada. No necesitas escribir instrucciones cada día. Los candidatos quedan separados de las vacantes verificadas; no hay auto-postulación, contacto automático, match inventado ni re-ranking.</p>
       <div class="cards">
-        <article class="card"><h3>GitHub Pages</h3><p><code>.github/workflows/pages.yml</code></p></article>
-        <article class="card"><h3>Scan diario</h3><p><code>.github/workflows/daily-scan.yml</code></p></article>
-        <article class="card"><h3>Windows</h3><p><code>scripts/schedule-daily.ps1</code></p></article>
+        <article class="card"><h3>Búsqueda automática</h3><p><code>.github/workflows/daily-scan.yml</code> · diaria · candidatos en <code>data/candidates.json</code></p></article>
+        <article class="card"><h3>Nuevos</h3><p>Pestaña <strong>Nuevos</strong>: revisar candidatos, abrir el original y verificar antes de postular.</p></article>
+        <article class="card"><h3>Búsqueda manual</h3><p>Botón <strong>Buscar ahora</strong> para consulta en vivo; botón <strong>Ejecutar búsqueda completa</strong> para el workflow con todas las fuentes.</p></article>
+        <article class="card"><h3>GitHub Pages</h3><p><code>.github/workflows/pages.yml</code> publica cada cambio de <code>main</code>.</p></article>
         <article class="card"><h3>Verificación</h3><p><code>npm test</code></p></article>
       </div>
       <p><a class="button" href="docs/AUTOMATIZACION.md" target="_blank" rel="noopener">Instrucciones</a></p>
@@ -206,6 +235,7 @@ Saludos cordiales,
   <script src="data/jobs.js"></script>
   <script src="data/companies.js"></script>
   <script src="data/contacts.js"></script>
+  <script src="data/candidates.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

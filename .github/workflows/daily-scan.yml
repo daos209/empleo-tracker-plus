@@ -1,23 +1,43 @@
-name: Daily verified scan
+name: Daily candidate search
 
 on:
   schedule:
-    - cron: "0 12 * * *" # diario; revisar zona horaria de GitHub. No contacto ni auto-postular.
+    - cron: "0 12 * * *" # diario 12:00 UTC ≈ 09:00 Chile en horario de verano; puede variar en invierno.
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: daily-candidate-search
+  cancel-in-progress: false
 
 jobs:
   scan:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Run daily source scan; candidates remain unverified
+      - name: Search sources; candidates remain unverified
         run: node scripts/daily-scan.mjs
+      - name: Validate data and generate browser files
+        run: npm test
+      - name: Commit new candidates so Pages publishes them
+        run: |
+          if git diff --quiet -- data/candidates.json data/candidates.js; then
+            echo "Sin cambios en candidatos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/candidates.json data/candidates.js
+          git commit -m "Update daily job candidates $(date -u +%F)"
+          git push
       - name: Upload scan report
         uses: actions/upload-artifact@v4
         with:

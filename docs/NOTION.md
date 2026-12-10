@@ -25,11 +25,19 @@ Origen posible:
 - La vista principal puede conservar un filtro de match; usar `Todas las ofertas` para revisar el universo completo.
 - La ausencia de etiqueta de inclusión no excluye ni cambia el resto de campos.
 
+## Candidatos automáticos (pestaña Nuevos)
+
+- `data/candidates.json` guarda candidatos diarios detectados por GitHub Actions.
+- Son **sin verificar**: `Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`.
+- No se agregan automáticamente a `Empleo Tracker` ni a `data/jobs.json`; no reciben match/ranking/porcentaje; no se contacta ni postula.
+- Pestaña pública: `https://daos209.github.io/empleo-tracker-plus/` → **Nuevos**. La búsqueda automática corre a diario; la manual se hace con los botones de esa pestaña.
+- Notion no se sincroniza automáticamente sin una integración/token; no inventar sincronización. Para pasar un candidato al tracker, verificar original y actualizar de forma revisada.
+
 ## Exportar
 
 - `npm run backup`.
 - Desde la interfaz exportar CSV vacantes + contactos.
-- `data/jobs.json`, `data/companies.json`, `data/contacts.json`.
+- `data/jobs.json`, `data/companies.json`, `data/contacts.json`, `data/candidates.json`.
 - Página diaria `Actualización diaria verificada - YYYY-MM-DD`, privada.
 - `Final_Table.md`, `Final_Table_Short.md`, `Final_Table_output.txt` si existe.
 - `Final_Table` no reemplaza verificación original.

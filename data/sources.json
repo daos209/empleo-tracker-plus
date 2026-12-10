@@ -1,7 +1,7 @@
 [
   {"name":"DuocLaboral Ofertas laborales","url":"https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0","scan":"duoc","query":"3M"},
-  {"name":"DuocLaboral Prácticas","url":"https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1","scan":"http"},
-  {"name":"DuocLaboral Otros empleos","url":"https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=2","scan":"http"},
+  {"name":"DuocLaboral Prácticas","url":"https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1","scan":"duoc"},
+  {"name":"DuocLaboral Otros empleos","url":"https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=2","scan":"duoc"},
   {"name":"3M Chile","url":"https://www.3mchile.cl/","scan":"http"},
   {"name":"3M Workday","url":"https://3m.wd1.myworkdayjobs.com/Search","scan":"workday3m","query":"Chile"},
   {"name":"Fundación Descúbreme","url":"https://www.descubreme.cl/quiero-trabajar/","scan":"http"},
@@ -23,7 +23,8 @@
   {"name":"Trabaja en el Estado","url":"https://www.trabajaenelgobierno.cl/","scan":"http"},
   {"name":"Corfo","url":"https://www.corfo.cl/","scan":"http"},
   {"name":"SENCE","url":"https://www.sence.cl/","scan":"http"},
-  {"name":"Remotive","url":"https://remotive.com/","scan":"http"},
+  {"name":"Remotive API","url":"https://remotive.com/api/remote-jobs?limit=100","scan":"remotive"},
+  {"name":"Jobicy LATAM API","url":"https://jobicy.com/api/v2/remote-jobs?count=50&geo=latam","scan":"jobicy"},
   {"name":"WeWorkRemotely","url":"https://weworkremotely.com/","scan":"http"},
   {"name":"HireLATAM","url":"https://hirelatam.com/","scan":"http"}
 ]

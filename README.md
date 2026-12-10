@@ -4,7 +4,7 @@
 
 **Proyecto estático, objetivo, reutilizable y sin información personal.** Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM**. Familias **TI**, **Adyacente**, **No TI**. La búsqueda incluye ofertas generales, aunque no declaren inclusión. No auto-postular. No contacto automático. No inventar.
 
-Datos incluidos: **107 vacantes**, **222 empresas**, contactos verificados / no verificados, condiciones, inclusión Ley N°21.015, match verificado sin auto re-ranking, cerrada/expirada sin borrar. No se incluye nombre, CV propio, teléfono, correo personal, dirección, foto, documentos ni claves.
+Datos incluidos: **107 vacantes**, **222 empresas**, contactos verificados / no verificados, **candidatos diarios sin verificar** en `data/candidates.json`, condiciones, inclusión Ley N°21.015, match verificado sin auto re-ranking, cerrada/expirada sin borrar. No se incluye nombre, CV propio, teléfono, correo personal, dirección, foto, documentos ni claves.
 
 ## Abrir
 
@@ -38,6 +38,7 @@ También se puede servir con `python -m http.server`. Los datos se cargan con `<
 - Filtrar `Match`, `Ranking`, `Familia`, `Estado`, `Modalidad`, ubicación, inclusión, condiciones.
 - Filtros rápidos abiertas, A/B, match alto, TI, adyacente, no TI, remoto/LATAM, inclusión verificada, inclusión no verificada, cerrada, expirada.
 - Búsqueda amplia: incluye ofertas generales y empresas sin etiqueta de inclusión. `Ley inclusión=No verificado` no excluye ni equivale a `No`.
+- Pestaña **Nuevos**: búsqueda automática diaria + actualización manual + búsqueda en vivo.
 - Ver todos los campos verificados y `No verificado`.
 - Ver empresas; separar marca / empleador legal / concesionaria / contratista si está verificado.
 - Ver contactos verificados y no verificados; fuentes; contacto RRHH; correo; WhatsApp listado.
@@ -49,6 +50,16 @@ También se puede servir con `python -m http.server`. Los datos se cargan con `<
 - Generar plantilla CV vacía `CV_TEMPLATE.md`. El CV real se adjunta localmente; no se sube.
 - Exportar vacantes CSV, contactos CSV, respaldos completos con `npm run backup`.
 - Páginas separadas incluidas en respaldos `Final_Table.md`, `Final_Table_Short.md`, JSON, CSV.
+
+## Búsqueda automática y manual: pestaña Nuevos
+
+- **Automática:** `.github/workflows/daily-scan.yml` corre a diario (12:00 UTC; aproximadamente 09:00 en Chile con horario de verano, puede variar) y también con `workflow_dispatch`. Busca en DuocLaboral, 3M, Remotive, Jobicy y fuentes generales, guarda candidatos en `data/candidates.json`, ejecuta `npm test`, hace commit y publica Pages. No necesitas escribir instrucciones cada día.
+- **Al día siguiente:** los candidatos nuevos aparecen en la pestaña **Nuevos** con `Primera detección` y enlace al original. GitHub puede retrasar la ejecución; no es una hora exacta garantizada.
+- **Actualizar lista programada:** vuelve a leer el último `data/candidates.json` sin ejecutar el scan.
+- **Buscar ahora (en vivo):** consulta desde tu navegador Remotive y Jobicy (fuentes con CORS). Los resultados en vivo no se guardan ni se envían.
+- **Búsqueda completa en GitHub:** abre el workflow para ejecutarlo manualmente con todas las fuentes, incluido DuocLaboral. Requiere sesión de GitHub. Una página estática no puede lanzar Actions sin token/backend; por eso este botón abre el workflow.
+- **Candidato ≠ vacante verificada:** no se agrega a `data/jobs.json`, no recibe `Match`, `Ranking` ni `Porcentaje` automático, no se postula y no se contacta. Verifica original, vigencia, requisitos, condiciones, duplicado e inclusión antes de actuar.
+- **Sin secretos en el repo:** el workflow usa el `GITHUB_TOKEN` de Actions con permiso de escritura para publicar candidatos. No hay SMTP, LinkedIn, WhatsApp ni postulación automática.
 
 ## “Más automático” sin contacto silencioso
 
@@ -95,7 +106,9 @@ Cada ficha muestra los requisitos publicados y el uso recomendado del correo. El
 
 ### GitHub Actions
 
-`.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes generales e inclusivas + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2`, detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. El alcance es **todas las ofertas**, no solo las etiquetadas como inclusivas. Artifacts 30 días. Para publicar novedades verificadas, crear un PR revisado; no merge automático.
+`.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes generales e inclusivas + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2` + **Remotive API** + **Jobicy LATAM API**, detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. El alcance es **todas las ofertas**, no solo las etiquetadas como inclusivas.
+
+Los candidatos se guardan en `data/candidates.json` con `Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`. El workflow ejecuta `npm test`, hace commit de `data/candidates.json` + `data/candidates.js` con `GITHUB_TOKEN` y Pages publica la actualización; no hay auto-merge de vacantes verificadas ni cambios al tracker. Artifacts 30 días. Para publicar novedades verificadas al tracker, crear un PR revisado; no merge automático.
 
 `checks`, `renderingChecks`, `candidates`, `rejectedOrBlocked`, `verifiedJobsAdded=0`. Bloqueos `blocked`, `captcha`, `Cargando`, `Espere`, `Just a moment`, `403`, `404`, `DNS`, `TLS`, `rendering`, `no_matching`, `no_verified`, `match_insufficient`, `source_conflict`, `closed`, `expired`, `query_limit`, `mcp_missing`. No retry idéntico; cambiar método. No closure.
 
@@ -119,11 +132,11 @@ Diario 08:00. Prompt `automation/daily-update-prompt.txt`. Salida local `reports
 npm run backup
 ```
 
-Crea `backups/YYYY-MM-DD/`: `jobs.json`, `companies.json`, `contacts.json`, `jobs.csv`, `companies.csv`, `contacts.csv`, `jobs.md`, `Final_Table.md`, `Final_Table_Short.md`. No borrar cerradas/expiradas. No modificar originales. Notion es fuente principal si el usuario la usa; este proyecto es respaldo + interfaz estática. Ver `docs/NOTION.md`.
+Crea `backups/YYYY-MM-DD/`: `jobs.json`, `companies.json`, `contacts.json`, `candidates.json`, `jobs.csv`, `companies.csv`, `contacts.csv`, `candidates.csv`, `jobs.md`, `Final_Table.md`, `Final_Table_Short.md`. No borrar cerradas/expiradas. No modificar originales. Notion es fuente principal si el usuario la usa; este proyecto es respaldo + interfaz estática. Ver `docs/NOTION.md`.
 
 ## Fuentes / actualizar datos
 
-`data/jobs.json`, `data/companies.json`, `data/contacts.json` son respaldo verificado. `data/sources.json` lista fuentes. Ejecutar `npm run build`. Para incorporar novedades, verificar original + vigencia + duplicado + todos los campos; mantener `No verificado`; no inventar match/ranking/porcentaje; no re-ranking; no contacto. No incluir datos personales. Conservar originales.
+`data/jobs.json`, `data/companies.json`, `data/contacts.json` son respaldo verificado. `data/candidates.json` es la bandeja diaria de candidatos **sin verificar**, separada del tracker. `data/sources.json` lista fuentes. Ejecutar `npm run build`. Para incorporar novedades verificadas, verificar original + vigencia + duplicado + todos los campos; mantener `No verificado`; no inventar match/ranking/porcentaje; no re-ranking; no contacto. No incluir datos personales. Conservar originales.
 
 ## Seguridad
 

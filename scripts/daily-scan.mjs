@@ -7,20 +7,83 @@ const sources = JSON.parse(await readFile(`${base}/data/sources.json`, 'utf8'));
 const existingJobs = JSON.parse(await readFile(`${base}/data/jobs.json`, 'utf8'));
 const existingLinks = new Set(existingJobs.map((j) => normalizeLink(j['Link original'])).filter(Boolean));
 const outputDir = `${base}/reports/daily`;
+const candidatesFile = `${base}/data/candidates.json`;
 await mkdir(outputDir, { recursive: true });
 
-const candidates = [];
+const discovered = [];
 const checks = [];
 const errors = [];
 const renderingChecks = [];
+const UNKNOWN = 'No verificado';
+const LATAM_RE = /worldwide|anywhere|latam|latinoam|south america|americas|chile|argentina|peru|colombia|mexico|uruguay|paraguay|bolivia|ecuador|venezuela|brasil|brazil|costa rica|panama|dominicana|guatemala|honduras|el salvador|nicaragua|cuba|puerto rico/i;
+
+let storedCandidateData = { generatedAt: null, date: null, searchScope: 'all_jobs_including_unlabeled', candidates: [] };
+try { storedCandidateData = JSON.parse(await readFile(candidatesFile, 'utf8')); } catch {}
+const storedCandidates = new Map();
+for (const item of (storedCandidateData.candidates || [])) {
+  const key = candidateKey(item);
+  if (key && !existingLinks.has(normalizeLink(item['Link original']))) storedCandidates.set(key, item);
+}
 
 function normalizeLink(value) {
   if (!value || value === 'No verificado') return '';
   try { const url = new URL(String(value)); url.hash = ''; return url.toString().replace(/\/$/, ''); } catch { return String(value).trim(); }
 }
 
-function match3m(value) { return /(?:^|[^a-z0-9])3m(?:$|[^a-z0-9])/i.test(String(value || '')); }
+function candidateKey(item) {
+  const link = normalizeLink(item['Link original']);
+  return link || `${String(item.Fuente || '')}|${String(item.Empresa || '')}|${String(item.Cargo || '')}`;
+}
+
+function makeCandidate(data) {
+  return {
+    Cargo: data.Cargo || UNKNOWN,
+    Empresa: data.Empresa || UNKNOWN,
+    Fuente: data.Fuente || UNKNOWN,
+    'Fuente URL': data['Fuente URL'] || UNKNOWN,
+    'Link original': data['Link original'] || UNKNOWN,
+    'Ubicación': data['Ubicación'] || UNKNOWN,
+    'Modalidad': data['Modalidad'] || UNKNOWN,
+    'Tipo': data['Tipo'] || UNKNOWN,
+    'Salario': data['Salario'] || UNKNOWN,
+    'Publicado': data['Publicado'] || UNKNOWN,
+    'Estado': 'Candidato sin verificar',
+    'Ley inclusión': 'No verificado',
+    'Match con perfil': 'No evaluado',
+    'Ranking': 'No verificado',
+    'Porcentaje ingreso': null,
+    'Primera detección': today,
+    'Última detección': today,
+    'Notas': data.Notas || 'Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.'
+  };
+}
+
+function saveCandidate(item) {
+  const link = normalizeLink(item['Link original']);
+  if (link && existingLinks.has(link)) return;
+  const key = candidateKey(item);
+  if (!key) return;
+  const previous = storedCandidates.get(key);
+  const record = {
+    ...item,
+    'Primera detección': previous?.['Primera detección'] || item['Primera detección'] || today,
+    'Última detección': today
+  };
+  storedCandidates.set(key, record);
+  if (!discovered.some((candidate) => candidateKey(candidate) === key)) discovered.push(record);
+}
+
+function isLatamOrWorldwide(value) { return LATAM_RE.test(String(value || '')); }
 function matchChile(value) { return /(?:^|[\s",])CL(?:[\s",]|$)|Chile|Santiago|Providencia|cl-/i.test(String(value || '')); }
+
+function jobicySalary(job) {
+  if (!job.salaryMin && !job.salaryMax) return UNKNOWN;
+  const currency = job.salaryCurrency || '';
+  const period = job.salaryPeriod || '';
+  const min = job.salaryMin ?? '';
+  const max = job.salaryMax ? `-${job.salaryMax}` : '';
+  return `${currency} ${min}${max} ${period}`.replace(/\s+/g, ' ').trim();
+}
 
 async function fetchWithTimeout(url, options = {}, timeout = 20000) {
   const response = await fetch(url, { redirect: 'follow', ...options, headers: { 'User-Agent': 'EmpleoTrackerPlus/1.0 verified-daily-scan', Accept: '*/*', ...(options.headers || {}) }, signal: AbortSignal.timeout(timeout) });
@@ -59,11 +122,15 @@ async function scanDuoc(source) {
     checks.push({ name: `${name} /jobs/search`, url: apiUrl, status: response.ok ? 'reachable' : 'blocked', returned: Array.isArray(jobs) ? jobs.length : 0 });
     if (Array.isArray(jobs)) {
       for (const item of jobs) {
-        if (!match3m(`${item.name} ${item.company}`)) continue;
         const link = item.showUrl ? new URL(item.showUrl, 'https://duoclaboral.cl').toString() : source.url;
-        const normalized = normalizeLink(link);
-        if (existingLinks.has(normalized)) continue;
-        candidates.push({ source: name, kind: 'candidate_unverified', Cargo: item.name || 'No verificado', Empresa: item.company || 'No verificado', 'Link original': link, Estado: 'No verificado', 'Match con perfil': 'No evaluado', Ranking: 'No verificado', 'Porcentaje ingreso': null, 'Familia de cargo': 'No evaluado', 'Última revisión': today, Notas: 'Candidato autodescubierto; verificar original, vigencia, requisitos, condiciones, duplicado, match; no auto-postular.' });
+        saveCandidate(makeCandidate({
+          Cargo: item.name || UNKNOWN,
+          Empresa: item.company || UNKNOWN,
+          Fuente: name,
+          'Fuente URL': source.url,
+          'Link original': link,
+          Notas: 'Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.'
+        }));
       }
     }
   } catch (error) { errors.push({ name, url: apiUrl, status: 'blocked', error: String(error?.message || error) }); }
@@ -90,7 +157,15 @@ async function scanWorkday3m(source) {
         if (!matchChile(serialized)) continue;
         const link = `https://3m.wd1.myworkdayjobs.com/search${item.externalPath || ''}`;
         matches.push({ title: item.title, locationsText: item.locationsText, externalPath: item.externalPath, link });
-        if (!existingLinks.has(normalizeLink(link))) candidates.push({ source: name, kind: 'candidate_unverified', Cargo: item.title || 'No verificado', Empresa: '3M', 'Link original': link, Estado: 'No verificado', 'Match con perfil': 'No evaluado', Ranking: 'No verificado', 'Porcentaje ingreso': null, 'Familia de cargo': 'No evaluado', 'Última revisión': today, Notas: 'Candidato 3M; verificar original, Chile, vigencia, requisitos, condiciones, duplicado, match. No auto-postular.' });
+        saveCandidate(makeCandidate({
+          Cargo: item.title || UNKNOWN,
+          Empresa: '3M',
+          Fuente: name,
+          'Fuente URL': source.url,
+          'Link original': link,
+          'Ubicación': item.locationsText || UNKNOWN,
+          Notas: 'Candidato 3M; verificar original, Chile, vigencia, requisitos, condiciones, duplicado, match. No auto-postular.'
+        }));
       }
       if (!postings.length) break;
       offset += 20;
@@ -101,15 +176,82 @@ async function scanWorkday3m(source) {
   } catch (error) { errors.push({ name, url, status: 'blocked', error: String(error?.message || error), scanned, reportedTotal }); }
 }
 
+async function scanRemotive(source) {
+  const url = source.url;
+  try {
+    const response = await fetchWithTimeout(url);
+    const json = await response.json();
+    const all = Array.isArray(json.jobs) ? json.jobs : [];
+    const jobs = all.filter((job) => isLatamOrWorldwide(job.candidate_required_location));
+    checks.push({ name: source.name, url, status: 'scanned', returned: all.length, matches: jobs.length });
+    for (const job of jobs) {
+      saveCandidate(makeCandidate({
+        Cargo: job.title || UNKNOWN,
+        Empresa: job.company_name || UNKNOWN,
+        Fuente: source.name,
+        'Fuente URL': url,
+        'Link original': job.url || UNKNOWN,
+        'Ubicación': job.candidate_required_location || UNKNOWN,
+        'Modalidad': 'Remoto',
+        'Tipo': job.job_type || UNKNOWN,
+        'Salario': job.salary || UNKNOWN,
+        'Publicado': job.publication_date ? String(job.publication_date).slice(0, 10) : UNKNOWN,
+        Notas: 'Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.'
+      }));
+    }
+  } catch (error) { errors.push({ name: source.name, url, status: 'blocked', error: String(error?.message || error) }); }
+}
+
+async function scanJobicy(source) {
+  const url = source.url;
+  try {
+    const response = await fetchWithTimeout(url);
+    const json = await response.json();
+    const all = Array.isArray(json.jobs) ? json.jobs : [];
+    const jobs = all.filter((job) => isLatamOrWorldwide(job.jobGeo));
+    checks.push({ name: source.name, url, status: 'scanned', returned: all.length, matches: jobs.length });
+    for (const job of jobs) {
+      saveCandidate(makeCandidate({
+        Cargo: job.jobTitle || UNKNOWN,
+        Empresa: job.companyName || UNKNOWN,
+        Fuente: source.name,
+        'Fuente URL': url,
+        'Link original': job.url || UNKNOWN,
+        'Ubicación': job.jobGeo || UNKNOWN,
+        'Modalidad': 'Remoto',
+        'Tipo': Array.isArray(job.jobType) ? job.jobType.join(', ') : (job.jobType || UNKNOWN),
+        'Salario': jobicySalary(job),
+        'Publicado': job.pubDate ? String(job.pubDate).slice(0, 10) : UNKNOWN,
+        Notas: 'Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.'
+      }));
+    }
+  } catch (error) { errors.push({ name: source.name, url, status: 'blocked', error: String(error?.message || error) }); }
+}
+
 for (const source of sources) {
   if (source.scan === 'duoc') await scanDuoc(source);
   else if (source.scan === 'workday3m') await scanWorkday3m(source);
+  else if (source.scan === 'remotive') await scanRemotive(source);
+  else if (source.scan === 'jobicy') await scanJobicy(source);
   else await checkUrl(source);
 }
 
-const uniqueCandidates = [...new Map(candidates.map((c) => [normalizeLink(c['Link original']) || `${c.Empresa}-${c.Cargo}`, c])).values()];
-const report = { generatedAt: new Date().toISOString(), date: today, mode: 'daily_verified_scan_candidates_only', searchScope: 'all_jobs_including_unlabeled', verifiedJobsCount: existingJobs.length, verifiedJobsAdded: 0, verifiedJobsChanged: 0, matchRankingChanged: 0, contactsSent: 0, applicationsSent: 0, closedOrExpiredChanged: 0, testRecordsChanged: 0, checks, renderingChecks, candidates: uniqueCandidates, rejectedOrBlocked: errors, existingLinkCount: existingLinks.size, instructions: ['No auto-postular. No contacto. No LinkedIn. No contacto automático.', 'Search all jobs and companies, including those without an inclusion label or inclusive channel. Absence of a label is not exclusion and is not No; keep Ley inclusión=No verificado until evidence.', 'Candidate != verified. Verify original link + active + no duplicate + all conditions before separate verified update.', 'Match, Ranking, Porcentaje not auto-assigned; no auto re-ranking.', 'No verificado != cerrada ni expirada. Blocked/rendering/captcha/403/404/DNS/TLS/no_matching/source_conflict/query_limit/mcp_missing not closure.', 'Preserve originals, closed/expired Ranking=E Porcentaje=0, Cerrada, Expirada, Nº fila, Nº empresa. No test.', 'Review verified inclusion channels only from their official sources if chosen by a person; no automatic CV sending.'] };
+const uniqueCandidates = [...new Map(discovered.map((candidate) => [candidateKey(candidate), candidate])).values()];
+const storedList = [...storedCandidates.values()]
+  .sort((a, b) => String(b['Primera detección'] || '').localeCompare(String(a['Primera detección'] || '')) || String(a.Cargo || '').localeCompare(String(b.Cargo || '')))
+  .slice(0, 300);
+const candidateData = {
+  generatedAt: new Date().toISOString(),
+  date: today,
+  searchScope: 'all_jobs_including_unlabeled',
+  source: 'GitHub Actions daily-scan',
+  candidateCount: storedList.length,
+  candidates: storedList
+};
+await writeFile(candidatesFile, JSON.stringify(candidateData, null, 2) + '\n');
+
+const report = { generatedAt: new Date().toISOString(), date: today, mode: 'daily_candidate_scan', searchScope: 'all_jobs_including_unlabeled', verifiedJobsCount: existingJobs.length, verifiedJobsAdded: 0, verifiedJobsChanged: 0, matchRankingChanged: 0, contactsSent: 0, applicationsSent: 0, closedOrExpiredChanged: 0, testRecordsChanged: 0, newCandidates: uniqueCandidates.length, candidateCount: storedList.length, candidates: uniqueCandidates, checks, renderingChecks, rejectedOrBlocked: errors, existingLinkCount: existingLinks.size, instructions: ['No auto-postular. No contacto. No LinkedIn. No contacto automático.', 'Search all jobs and companies, including those without an inclusion label or inclusive channel. Absence of a label is not exclusion and is not No; keep Ley inclusión=No verificado until evidence.', 'Candidates are saved in data/candidates.json, not data/jobs.json. Candidate != verified. Verify original link + active + no duplicate + all conditions before separate verified update.', 'Match, Ranking, Porcentaje not auto-assigned; no auto re-ranking.', 'No verificado != cerrada ni expirada. Blocked/rendering/captcha/403/404/DNS/TLS/no_matching/source_conflict/query_limit/mcp_missing not closure.', 'Preserve originals, closed/expired Ranking=E Porcentaje=0, Cerrada, Expirada, Nº fila, Nº empresa. No test.', 'Review verified inclusion channels only from their official sources if chosen by a person; no automatic CV sending.'] };
 await writeFile(`${outputDir}/${today}.json`, JSON.stringify(report, null, 2) + '\n');
-const md = [`# Actualización diaria verificada — ${today}`, '', `Generado: ${report.generatedAt}`, '', '## Alcance', '', '- Todas las ofertas y empresas, incluidas las que no declaran inclusión ni están en canales inclusivos.', '- La ausencia de etiqueta no excluye; `Ley inclusión=No verificado` hasta evidencia.', '', '## Resultado', '', `- Vacantes verificadas actuales: ${report.verifiedJobsCount}`, `- Novedades verificadas agregadas por este scan: 0`, `- Candidatos no verificados: ${uniqueCandidates.length}`, `- Match/Ranking/Porcentaje modificados: 0`, `- Contactos enviados: 0`, `- Postulaciones enviadas: 0`, `- Cerrada/Expirada modificadas: 0`, `- Test records modificados: 0`, '', '## Candidatos para revisión individual (NO verificados)', '', ...(uniqueCandidates.length ? uniqueCandidates.map((c) => `- ${c.Cargo} — ${c.Empresa} — ${c['Link original']}`) : ['Sin candidatos nuevos en scan automático. Sin novedades verificadas.']), '', '## Bloqueos / errores (no son cerrada ni expirada)', '', ...(errors.length ? errors.map((e) => `- ${e.name || e.source || 'Fuente'}: ${e.status || 'blocked'} — ${e.url || ''}`) : ['Sin errores registrados.']), '', '## Fuentes revisadas', '', ...sources.map((s) => `- ${s.name}: ${s.url}`), '', '## Reglas', '', 'No inventar. No auto-postular. No contacto. No LinkedIn. No auto re-ranking. No salario/renta/salud/seguridad/traslado/alojamiento/viajes/licencia/ajustes/empleador legal/marca inventados. No borrar cerrada/expirada. `Ley inclusión=Sí` solo con evidencia + empleador + tamaño + regla + obligación + credencial + medida alternativa. No spam.', ''];
+const md = [`# Actualización diaria verificada — ${today}`, '', `Generado: ${report.generatedAt}`, '', '## Alcance', '', '- Todas las ofertas y empresas, incluidas las que no declaran inclusión ni están en canales inclusivos.', '- La ausencia de etiqueta no excluye; `Ley inclusión=No verificado` hasta evidencia.', '- Candidatos guardados en `data/candidates.json`; no se agregan a `data/jobs.json` sin verificación individual.', '', '## Resultado', '', `- Vacantes verificadas actuales: ${report.verifiedJobsCount}`, `- Novedades verificadas agregadas por este scan: 0`, `- Candidatos nuevos detectados en esta ejecución: ${uniqueCandidates.length}`, `- Candidatos guardados para revisión: ${storedList.length}`, `- Match/Ranking/Porcentaje modificados: 0`, `- Contactos enviados: 0`, `- Postulaciones enviadas: 0`, `- Cerrada/Expirada modificadas: 0`, `- Test records modificados: 0`, '', '## Candidatos detectados en esta ejecución (NO verificados)', '', ...(uniqueCandidates.length ? uniqueCandidates.map((c) => `- ${c.Cargo} — ${c.Empresa} — ${c.Fuente} — ${c['Link original']}`) : ['Sin candidatos nuevos en esta ejecución. Sin novedades verificadas.']), '', '## Bloqueos / errores (no son cerrada ni expirada)', '', ...(errors.length ? errors.map((e) => `- ${e.name || e.source || 'Fuente'}: ${e.status || 'blocked'} — ${e.url || ''}`) : ['Sin errores registrados.']), '', '## Fuentes revisadas', '', ...sources.map((s) => `- ${s.name}: ${s.url}`), '', '## Reglas', '', 'No inventar. No auto-postular. No contacto. No LinkedIn. No auto re-ranking. No salario/renta/salud/seguridad/traslado/alojamiento/viajes/licencia/ajustes/empleador legal/marca inventados. No borrar cerrada/expirada. `Ley inclusión=Sí` solo con evidencia + empleador + tamaño + regla + obligación + credencial + medida alternativa. No spam.', ''];
 await writeFile(`${outputDir}/${today}.md`, md.join('\n'));
-console.log(JSON.stringify({ report: `${outputDir}/${today}.md`, json: `${outputDir}/${today}.json`, checks: checks.length, candidates: uniqueCandidates.length, errors: errors.length, verifiedJobsAdded: 0 }, null, 2));
+console.log(JSON.stringify({ report: `${outputDir}/${today}.md`, json: `${outputDir}/${today}.json`, candidatesFile, checks: checks.length, newCandidates: uniqueCandidates.length, candidatesStored: storedList.length, errors: errors.length, verifiedJobsAdded: 0 }, null, 2));

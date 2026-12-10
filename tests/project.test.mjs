@@ -7,6 +7,7 @@ const readJson = (path) => JSON.parse(readFileSync(`${base}/${path}`, 'utf8'));
 const jobs = readJson('data/jobs.json');
 const companies = readJson('data/companies.json');
 const contacts = readJson('data/contacts.json');
+const candidateData = readJson('data/candidates.json');
 const closed = ['Cerrada', 'Expirada', 'Descartada'];
 
 test('107 vacantes verificadas, Nº fila contiguo 1–107, sin duplicar Link original', () => {
@@ -97,8 +98,39 @@ test('Búsqueda amplia incluye ofertas sin etiqueta de inclusión', () => {
   assert.match(daily, /all_jobs_including_unlabeled/);
 });
 
+test('Candidatos diarios separados de vacantes y sin verificar', () => {
+  assert.ok(Array.isArray(candidateData.candidates), 'candidates array');
+  assert.equal(candidateData.searchScope, 'all_jobs_including_unlabeled');
+  for (const candidate of candidateData.candidates) {
+    for (const field of ['Cargo', 'Empresa', 'Fuente', 'Fuente URL', 'Link original', 'Estado', 'Ley inclusión', 'Match con perfil']) assert.ok(Object.hasOwn(candidate, field), field);
+    assert.equal(candidate['Estado'], 'Candidato sin verificar');
+    assert.equal(candidate['Ley inclusión'], 'No verificado');
+    assert.equal(candidate['Match con perfil'], 'No evaluado');
+    assert.equal(candidate.Ranking, 'No verificado');
+    assert.equal(candidate['Porcentaje ingreso'], null);
+    assert.ok(!/^(test|prueba|dummy)(\s|$)/i.test(candidate.Cargo || ''));
+    assert.doesNotMatch(JSON.stringify(candidate), /daniel\.ordenes\.v01@gmail\.com|\+56\s*9\s*2004\s*7210/i);
+  }
+});
+
+test('Búsqueda automática diaria + botón manual + candidatos no verificados', () => {
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const workflow = readFileSync(`${base}/.github/workflows/daily-scan.yml`, 'utf8');
+  for (const id of ['nuevos', 'candidate-stats', 'refresh-candidates', 'run-live-search', 'run-full-search', 'candidate-search', 'candidate-only-new', 'candidate-list', 'candidate-live-status']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(app, /runLiveSearch/);
+  assert.match(app, /refreshCandidates/);
+  assert.match(app, /EMPLEO_CANDIDATES/);
+  assert.match(html, /candidatos sin verificar/i);
+  assert.match(workflow, /cron:/);
+  assert.match(workflow, /workflow_dispatch/);
+  assert.match(workflow, /contents: write/);
+  assert.match(workflow, /data\/candidates\.json/);
+  assert.match(workflow, /git push/);
+});
+
 test('Sin información personal ni CV incluido; CV plantilla vacía', () => {
-  const source = ['index.html','app.js','README.md','CV_TEMPLATE.md','data/jobs.json','data/companies.json','data/contacts.json'].map((f) => readFileSync(`${base}/${f}`, 'utf8')).join('\n');
+  const source = ['index.html','app.js','README.md','CV_TEMPLATE.md','data/jobs.json','data/companies.json','data/contacts.json','data/candidates.json'].map((f) => readFileSync(`${base}/${f}`, 'utf8')).join('\n');
   assert.doesNotMatch(source, /Daniel Alejandro Órdenes Véliz/i);
   assert.doesNotMatch(source, /daniel\.ordenes\.v01@gmail\.com/i);
   assert.doesNotMatch(source, /CV-Daniel-Ordenes-Analista-Programador\.docx/i);
@@ -143,7 +175,7 @@ test('Todos los IDs usados por app.js existen en index.html', () => {
 });
 
 test('Generated JS data exists and no secrets', () => {
-  for (const file of ['data/jobs.js','data/companies.js','data/contacts.js']) assert.ok(existsSync(`${base}/${file}`));
+  for (const file of ['data/jobs.js','data/companies.js','data/contacts.js','data/candidates.js']) assert.ok(existsSync(`${base}/${file}`));
   const root = readdirSync(base);
   assert.ok(!root.includes('.env'));
   const source = readFileSync(`${base}/app.js`, 'utf8');

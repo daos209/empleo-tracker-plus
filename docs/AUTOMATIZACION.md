@@ -2,7 +2,7 @@
 
 ## Dos niveles
 
-1. **`daily-scan.mjs`**: scan automático de fuentes y detección de candidatos; no verifica, no añade, no contacta, no auto re-ranking.
+1. **`daily-scan.mjs`**: scan automático de fuentes, detección de candidatos y guardado en `data/candidates.json`; no verifica, no añade a `data/jobs.json`, no contacta, no auto re-ranking.
 2. **`run-daily-opencode.ps1`**: agente verificador diario; solo novedades verificadas; página Notion privada + respaldo local; no toca tracker original; no contacto; no auto-postular.
 
 ## Windows diario 08:00
@@ -15,7 +15,9 @@ Registra `EmpleoTrackerPlusDaily`. Cancelar `schtasks /Delete /TN EmpleoTrackerP
 
 ## GitHub diario
 
-Workflow `daily-scan.yml`, `cron`, `workflow_dispatch`. Output artifact. Para actualizar sitio verificado: rama + PR + revisión + `npm test`; no auto-merge. No commits/pushes/merges sin autorización. GitHub Pages `pages.yml` republica cuando `main` cambia.
+Workflow `daily-scan.yml`, `cron` diario 12:00 UTC + `workflow_dispatch`. Busca en DuocLaboral, 3M, Remotive, Jobicy y fuentes generales; guarda candidatos en `data/candidates.json`; ejecuta `npm test`; hace commit de `data/candidates.json` + `data/candidates.js` con `GITHUB_TOKEN`; Pages republica. Los candidatos son **sin verificar** y no modifican el tracker. Output artifact 30 días.
+
+Manual desde la página: **Actualizar lista programada** relee el último JSON; **Buscar ahora** consulta Remotive/Jobicy desde el navegador (CORS, no guarda); **Ejecutar búsqueda completa en GitHub** abre el workflow (requiere sesión; una página estática no puede lanzar Actions sin token/backend). Para actualizar sitio verificado: rama + PR + revisión + `npm test`; no auto-merge. No commits/pushes/merges sin autorización. No contacto ni auto-postulación.
 
 ## Contenido diario
 
@@ -25,7 +27,8 @@ Workflow `daily-scan.yml`, `cron`, `workflow_dispatch`. Output artifact. Para ac
 - `Match`, `Ranking`, `Porcentaje`, `Salario`, `Renta`, `Salud`, `Seguridad`, `Traslado`, `Alojamiento`, `Viajes`, `Licencia`, `Ajustes`, `Contacto`, `Fuente`: no inventar.
 - Inclusión `Sí` vs `No verificado`; evidencia + empleador + tamaño + regla + obligación + credencial + medidas alternativas.
 - Condiciones `remoto`, `híbrido`, `presencial`, `noche`, `7x2`, `7x7`, `rotativo`, `faena`, `traslado`, `alojamiento`, `viajes`, `salud`, `seguridad`, `salario`, `renta`, `match insuficiente`, `closed`, `expired`.
-- Fuentes `DuocLaboral`, `3M`, `Fundación Descúbreme`, `Empleos Inclusión`, `Empleos Inclusivos`, `Empleos Nexo`, `SENADIS`, `ReIN`, `Fundalurp`, `Incluyeme`, `Jobsora`, `ChileTrabajos`, `Laborum`, `GetOnBoard`, `PwC`, `BNE`, `Corfo`, `SENCE`.
+- Fuentes `DuocLaboral`, `3M`, `Remotive API`, `Jobicy LATAM API`, `Fundación Descúbreme`, `Empleos Inclusión`, `Empleos Inclusivos`, `Empleos Nexo`, `SENADIS`, `ReIN`, `Fundalurp`, `Incluyeme`, `Jobsora`, `ChileTrabajos`, `Laborum`, `GetOnBoard`, `PwC`, `BNE`, `Corfo`, `SENCE`.
+- Candidatos diarios: `data/candidates.json` (`Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`). Separados del tracker; no auto match/ranking; no auto postular.
 - 7 canales inclusivos verificados (Descúbreme, Empleos Inclusivos, Neo Inclusión/Empleos Nexo, Wazú, Emplea, ExpoInclusión/Incluye Laboral y OMIL Ñuñoa); no auto enviar.
 - Bloqueos no closure; conflicto no expira; `No verificado`; `rendering`, `blocked`, `captcha`, `query_limit`, `mcp_missing`, `source_conflict`, `no_matching`, `not_found`.
 - Pendientes verificados y acciones manuales.
