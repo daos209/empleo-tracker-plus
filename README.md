@@ -2,7 +2,7 @@
 
 **Demo pública:** https://daos209.github.io/empleo-tracker-plus/
 
-**Proyecto estático, objetivo, reutilizable y sin información personal.** Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM**. Familias **TI**, **Adyacente**, **No TI**. No auto-postular. No contacto automático. No inventar.
+**Proyecto estático, objetivo, reutilizable y sin información personal.** Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM**. Familias **TI**, **Adyacente**, **No TI**. La búsqueda incluye ofertas generales, aunque no declaren inclusión. No auto-postular. No contacto automático. No inventar.
 
 Datos incluidos: **107 vacantes**, **222 empresas**, contactos verificados / no verificados, condiciones, inclusión Ley N°21.015, match verificado sin auto re-ranking, cerrada/expirada sin borrar. No se incluye nombre, CV propio, teléfono, correo personal, dirección, foto, documentos ni claves.
 
@@ -36,7 +36,8 @@ También se puede servir con `python -m http.server`. Los datos se cargan con `<
 
 - Buscar por cargo, empresa, requisitos, keywords, ubicación, notas.
 - Filtrar `Match`, `Ranking`, `Familia`, `Estado`, `Modalidad`, ubicación, inclusión, condiciones.
-- Filtros rápidos abiertas, A/B, match alto, TI, adyacente, no TI, remoto/LATAM, inclusión, cerrada, expirada.
+- Filtros rápidos abiertas, A/B, match alto, TI, adyacente, no TI, remoto/LATAM, inclusión verificada, inclusión no verificada, cerrada, expirada.
+- Búsqueda amplia: incluye ofertas generales y empresas sin etiqueta de inclusión. `Ley inclusión=No verificado` no excluye ni equivale a `No`.
 - Ver todos los campos verificados y `No verificado`.
 - Ver empresas; separar marca / empleador legal / concesionaria / contratista si está verificado.
 - Ver contactos verificados y no verificados; fuentes; contacto RRHH; correo; WhatsApp listado.
@@ -84,7 +85,7 @@ Cada ficha muestra los requisitos publicados y el uso recomendado del correo. El
 - `Porcentaje ingreso`: `0–100`, **heurístico, no probabilidad empírica**.
 - `Estado`: `Abierta`, `Por revisar`, `Postulada`, `En proceso`, `Cerrada`, `Expirada`, `Descartada`.
 - `Cerrada`, `Expirada`, `Descartada`: `Ranking=E`, `Porcentaje=0`, no borrar; conservar link + fuente + historial.
-- `No verificado` no es `No`; ausencia no es cierre; error/bloqueo no es expiración.
+- `No verificado` no es `No`; ausencia de etiqueta de inclusión no excluye; ausencia no es cierre; error/bloqueo no es expiración.
 - No inventar salario, renta, contacto, match, ranking, porcentaje, cierre, expiración, seniority, tipo, licencia, salud, seguridad, traslado, alojamiento, viajes, movilidad, ajustes, empleador legal, marca, requisitos, fuente, postulación.
 - `Ley inclusión=Sí` solo con evidencia verificada + empleador + tamaño + regla + obligación + **Credencial de Discapacidad vigente**; **Ley N°21.015 art. 157 bis**, **empleador legal 100+**, **1%** PcD/asignatarias pensión invalidez, medidas alternativas verificadas. No sumar grupo/marca/franquicia/contratistas.
 - `Nº fila`, `Nº empresa`; contiguo `1–107`, `1–222` en respaldo actual; conservar `Nº fila`, `Nº empresa`, `Cerrada`, `Expirada`, `Match`, `Ranking`, `Porcentaje`.
@@ -94,7 +95,7 @@ Cada ficha muestra los requisitos publicados y el uso recomendado del correo. El
 
 ### GitHub Actions
 
-`.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2`, detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. Artifacts 30 días. Para publicar novedades verificadas, crear un PR revisado; no merge automático.
+`.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes generales e inclusivas + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2`, detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. El alcance es **todas las ofertas**, no solo las etiquetadas como inclusivas. Artifacts 30 días. Para publicar novedades verificadas, crear un PR revisado; no merge automático.
 
 `checks`, `renderingChecks`, `candidates`, `rejectedOrBlocked`, `verifiedJobsAdded=0`. Bloqueos `blocked`, `captcha`, `Cargando`, `Espere`, `Just a moment`, `403`, `404`, `DNS`, `TLS`, `rendering`, `no_matching`, `no_verified`, `match_insufficient`, `source_conflict`, `closed`, `expired`, `query_limit`, `mcp_missing`. No retry idéntico; cambiar método. No closure.
 

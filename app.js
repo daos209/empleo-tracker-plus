@@ -328,6 +328,7 @@ function setPreset(name) {
   if (name === 'adyacente') set('familia', 'Adyacente');
   if (name === 'no-ti') set('familia', 'No TI');
   if (name === 'inclusion') set('inclusion', 'Sí');
+  if (name === 'inclusion-unverified') set('inclusion', 'No verificado');
   if (name === 'cerrada') set('estado', 'Cerrada');
   if (name === 'expirada') set('estado', 'Expirada');
   renderJobs();

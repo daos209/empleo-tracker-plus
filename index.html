@@ -26,6 +26,7 @@
   <main id="contenido">
     <section id="vacantes" class="panel active" aria-labelledby="vacantes-title">
       <h2 id="vacantes-title">Vacantes</h2>
+      <p class="muted">La búsqueda incluye <strong>todas las ofertas y empresas</strong>, estén o no etiquetadas como inclusivas. <strong>Ley inclusión=No verificado</strong> no excluye ni significa que la empresa no contrate personas con discapacidad.</p>
       <div id="stats" class="stats" aria-live="polite"></div>
 
       <form id="filters" class="filters">
@@ -66,7 +67,7 @@
       </form>
 
       <div class="quick" aria-label="Filtros rápidos">
-        <button type="button" data-preset="all">Todos</button>
+        <button type="button" data-preset="all">Todas (incluye sin etiqueta)</button>
         <button type="button" data-preset="open">Abiertas</button>
         <button type="button" data-preset="alto">Match=Alto</button>
         <button type="button" data-preset="ab">A/B verificados</button>
@@ -75,6 +76,7 @@
         <button type="button" data-preset="adyacente">Adyacente</button>
         <button type="button" data-preset="no-ti">No TI</button>
         <button type="button" data-preset="inclusion">Inclusión verificada</button>
+        <button type="button" data-preset="inclusion-unverified">Inclusión no verificada</button>
         <button type="button" data-preset="cerrada">Cerrada</button>
         <button type="button" data-preset="expirada">Expirada</button>
       </div>
@@ -96,6 +98,7 @@
           <li><strong>Porcentaje ingreso:</strong> 0–100 heurístico, no probabilidad empírica. Cerrada/expirada/descartada ⇒ 0.</li>
           <li><strong>Familia:</strong> TI / Adyacente / No TI / No evaluado.</li>
           <li><strong>No verificado:</strong> no inventar salario, renta, contacto, salud, seguridad, traslado, alojamiento, viajes, licencia, ajustes, empleador legal, marca, requisitos, fuente, fecha, match ni cierre.</li>
+          <li><strong>Búsqueda amplia:</strong> se incluyen ofertas generales y empresas sin etiqueta de inclusión; la ausencia de etiqueta no excluye. <code>Ley inclusión=No verificado</code> es un dato pendiente, no un “No”.</li>
           <li><strong>Ley inclusión=Sí:</strong> evidencia + empleador + tamaño + regla + obligación + credencial de discapacidad vigente; Ley N°21.015 art. 157 bis; empleador legal 100+; 1%; medidas alternativas verificadas.</li>
           <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
         </ul>

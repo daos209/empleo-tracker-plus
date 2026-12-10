@@ -78,6 +78,25 @@ test('Contactos no autoenviados; 7 canales inclusivos verificados con fuente y c
   assert.match(fundation.FuenteURL, /https:\/\/www\.descubreme\.cl\/quiero-trabajar\//);
 });
 
+test('Búsqueda amplia incluye ofertas sin etiqueta de inclusión', () => {
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const prompt = readFileSync(`${base}/automation/daily-update-prompt.txt`, 'utf8');
+  const readme = readFileSync(`${base}/README.md`, 'utf8');
+  const daily = readFileSync(`${base}/scripts/daily-scan.mjs`, 'utf8');
+  assert.match(html, /Todas \(incluye sin etiqueta\)/);
+  assert.match(html, /data-preset="inclusion-unverified"/);
+  assert.match(html, /todas las ofertas y empresas/i);
+  assert.match(html, /Ley inclusión=No verificado<\/strong> no excluye/);
+  assert.match(app, /inclusion-unverified/);
+  assert.match(prompt, /sin etiqueta o canal de inclusión/i);
+  assert.match(prompt, /No usar inclusión como filtro obligatorio/i);
+  assert.match(prompt, /sin añadir “inclusión” a la query/i);
+  assert.match(prompt, /La ausencia de etiqueta no excluye/i);
+  assert.match(readme, /aunque no declaren inclusión/i);
+  assert.match(daily, /all_jobs_including_unlabeled/);
+});
+
 test('Sin información personal ni CV incluido; CV plantilla vacía', () => {
   const source = ['index.html','app.js','README.md','CV_TEMPLATE.md','data/jobs.json','data/companies.json','data/contacts.json'].map((f) => readFileSync(`${base}/${f}`, 'utf8')).join('\n');
   assert.doesNotMatch(source, /Daniel Alejandro Órdenes Véliz/i);

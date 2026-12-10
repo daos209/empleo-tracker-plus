@@ -18,6 +18,13 @@ Origen posible:
 **Empresas**
 `Empresa`, `Nº empresa`, `Empleador legal`, `Marca`, `Sector`, `Región`, `Comuna/ciudad`, `Tamaño`, `Correo`, `Contacto RRHH`, `WhatsApp`, `Fuente URL`, `Página empresa`, `Página empleo`, `Licencia/movilidad`, `Match con perfil`, `Modalidad`, `Ley inclusión`, `Publica vacantes`, `Postulación espontánea`, `Próximo paso`, `Notas`, `Última revisión`.
 
+## Vistas de búsqueda amplia
+
+- `Todas las ofertas`: sin filtro; incluye ofertas etiquetadas y no etiquetadas como inclusivas.
+- `Inclusión no verificada`: filtra `Ley inclusión = No verificado`; no significa que la empresa no contrate personas con discapacidad.
+- La vista principal puede conservar un filtro de match; usar `Todas las ofertas` para revisar el universo completo.
+- La ausencia de etiqueta de inclusión no excluye ni cambia el resto de campos.
+
 ## Exportar
 
 - `npm run backup`.
@@ -29,4 +36,4 @@ Origen posible:
 
 ## Reglas
 
-No borrar originales; no borrar cerrada/expirada; `Cerrada`, `Expirada`, `Ranking=E`, `Porcentaje=0`; no repetir `Link original`; no renumerar; conservar `Nº fila`, `Nº empresa`; no test; no inventar; no auto re-ranking; no contacto; no auto-postular; no LinkedIn; no campos sin respaldo.
+No borrar originales; no borrar cerrada/expirada; `Cerrada`, `Expirada`, `Ranking=E`, `Porcentaje=0`; no repetir `Link original`; no renumerar; conservar `Nº fila`, `Nº empresa`; no test; no inventar; no auto re-ranking; no contacto; no auto-postular; no LinkedIn; no campos sin respaldo. Buscar todas las ofertas y empresas, incluso sin etiqueta de inclusión; la ausencia de etiqueta no excluye.
