@@ -7,15 +7,20 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: daily-candidate-search
+  group: pages
   cancel-in-progress: false
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,7 +32,7 @@ jobs:
         run: node scripts/daily-scan.mjs
       - name: Validate data and generate browser files
         run: npm test
-      - name: Commit new candidates so Pages publishes them
+      - name: Commit new candidates
         run: |
           if git diff --quiet -- data/candidates.json data/candidates.js; then
             echo "Sin cambios en candidatos."
@@ -38,6 +43,17 @@ jobs:
           git add data/candidates.json data/candidates.js
           git commit -m "Update daily job candidates $(date -u +%F)"
           git push
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy updated page
+        id: deployment
+        uses: actions/deploy-pages@v4
       - name: Upload scan report
         uses: actions/upload-artifact@v4
         with:

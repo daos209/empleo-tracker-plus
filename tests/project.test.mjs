@@ -125,8 +125,10 @@ test('Búsqueda automática diaria + botón manual + candidatos no verificados',
   assert.match(workflow, /cron:/);
   assert.match(workflow, /workflow_dispatch/);
   assert.match(workflow, /contents: write/);
+  assert.match(workflow, /pages: write/);
   assert.match(workflow, /data\/candidates\.json/);
   assert.match(workflow, /git push/);
+  assert.match(workflow, /deploy-pages/);
 });
 
 test('Sin información personal ni CV incluido; CV plantilla vacía', () => {

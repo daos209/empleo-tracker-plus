@@ -53,7 +53,7 @@ También se puede servir con `python -m http.server`. Los datos se cargan con `<
 
 ## Búsqueda automática y manual: pestaña Nuevos
 
-- **Automática:** `.github/workflows/daily-scan.yml` corre a diario (12:00 UTC; aproximadamente 09:00 en Chile con horario de verano, puede variar) y también con `workflow_dispatch`. Busca en DuocLaboral, 3M, Remotive, Jobicy y fuentes generales, guarda candidatos en `data/candidates.json`, ejecuta `npm test`, hace commit y publica Pages. No necesitas escribir instrucciones cada día.
+- **Automática:** `.github/workflows/daily-scan.yml` corre a diario (12:00 UTC; aproximadamente 09:00 en Chile con horario de verano, puede variar) y también con `workflow_dispatch`. Busca en DuocLaboral, 3M, Remotive, Jobicy y fuentes generales, guarda candidatos en `data/candidates.json`, ejecuta `npm test`, hace commit y despliega Pages dentro del mismo workflow. No necesitas escribir instrucciones cada día.
 - **Al día siguiente:** los candidatos nuevos aparecen en la pestaña **Nuevos** con `Primera detección` y enlace al original. GitHub puede retrasar la ejecución; no es una hora exacta garantizada.
 - **Actualizar lista programada:** vuelve a leer el último `data/candidates.json` sin ejecutar el scan.
 - **Buscar ahora (en vivo):** consulta desde tu navegador Remotive y Jobicy (fuentes con CORS). Los resultados en vivo no se guardan ni se envían.
@@ -108,7 +108,7 @@ Cada ficha muestra los requisitos publicados y el uso recomendado del correo. El
 
 `.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes generales e inclusivas + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2` + **Remotive API** + **Jobicy LATAM API**, detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. El alcance es **todas las ofertas**, no solo las etiquetadas como inclusivas.
 
-Los candidatos se guardan en `data/candidates.json` con `Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`. El workflow ejecuta `npm test`, hace commit de `data/candidates.json` + `data/candidates.js` con `GITHUB_TOKEN` y Pages publica la actualización; no hay auto-merge de vacantes verificadas ni cambios al tracker. Artifacts 30 días. Para publicar novedades verificadas al tracker, crear un PR revisado; no merge automático.
+Los candidatos se guardan en `data/candidates.json` con `Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`. El workflow ejecuta `npm test`, hace commit de `data/candidates.json` + `data/candidates.js` con `GITHUB_TOKEN` y despliega Pages en el mismo run (los commits del bot no disparan otro workflow); no hay auto-merge de vacantes verificadas ni cambios al tracker. Artifacts 30 días. Para publicar novedades verificadas al tracker, crear un PR revisado; no merge automático.
 
 `checks`, `renderingChecks`, `candidates`, `rejectedOrBlocked`, `verifiedJobsAdded=0`. Bloqueos `blocked`, `captcha`, `Cargando`, `Espere`, `Just a moment`, `403`, `404`, `DNS`, `TLS`, `rendering`, `no_matching`, `no_verified`, `match_insufficient`, `source_conflict`, `closed`, `expired`, `query_limit`, `mcp_missing`. No retry idéntico; cambiar método. No closure.
 
