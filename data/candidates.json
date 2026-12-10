@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T00:28:15.576Z",
+  "generatedAt": "2026-12-10T01:08:09.809Z",
   "date": "2026-12-10",
   "searchScope": "all_jobs_including_unlabeled",
   "source": "GitHub Actions daily-scan",
-  "candidateCount": 118,
+  "candidateCount": 119,
   "candidates": [
     {
       "Cargo": "Account Executive - Brazil - Mid Market",
@@ -484,6 +484,26 @@
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-10",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+    },
+    {
+      "Cargo": "Creativo/a Audiovisual",
+      "Empresa": "Liga Mascotas",
+      "Fuente": "DuocLaboral Ofertas laborales",
+      "Fuente URL": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
+      "Link original": "https://duoclaboral.cl/trabajar-en-liga-mascotas/trabajos/creativo-a-audiovisual/1008804",
+      "Ubicación": "No verificado",
+      "Modalidad": "No verificado",
+      "Tipo": "No verificado",
+      "Salario": "No verificado",
+      "Publicado": "No verificado",
+      "Estado": "Candidato sin verificar",
+      "Ley inclusión": "No verificado",
+      "Match con perfil": "No evaluado",
+      "Ranking": "No verificado",
+      "Porcentaje ingreso": null,
+      "Primera detección": "2026-12-10",
+      "Última detección": "2026-12-10",
+      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular."
     },
     {
       "Cargo": "Cybersecurity SaaS Company - Regional Sales Director",
