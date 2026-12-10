@@ -54,7 +54,7 @@ También se puede servir con `python -m http.server`. Los datos se cargan con `<
 ## Búsqueda automática y manual: pestaña Nuevos
 
 - **Automática:** `.github/workflows/daily-scan.yml` corre a diario (12:00 UTC; aproximadamente 09:00 en Chile con horario de verano, puede variar) y también con `workflow_dispatch`. Busca en DuocLaboral, 3M, Remotive, Jobicy y fuentes generales, guarda candidatos en `data/candidates.json`, ejecuta `npm test`, hace commit y despliega Pages dentro del mismo workflow. No necesitas escribir instrucciones cada día.
-- **Al día siguiente:** los candidatos nuevos aparecen en la pestaña **Nuevos** con `Primera detección` y enlace al original. GitHub puede retrasar la ejecución; no es una hora exacta garantizada.
+- **Al día siguiente:** los candidatos nuevos aparecen en la pestaña **Nuevos** con `Primera detección` y enlace al original. GitHub puede retrasar la ejecución; no es una hora exacta garantizada. La CDN de Pages puede cachear archivos hasta ~10 minutos; si no ves el cambio, espera o usa **Actualizar lista programada**.
 - **Actualizar lista programada:** vuelve a leer el último `data/candidates.json` sin ejecutar el scan.
 - **Buscar ahora (en vivo):** consulta desde tu navegador Remotive y Jobicy (fuentes con CORS). Los resultados en vivo no se guardan ni se envían.
 - **Búsqueda completa en GitHub:** abre el workflow para ejecutarlo manualmente con todas las fuentes, incluido DuocLaboral. Requiere sesión de GitHub. Una página estática no puede lanzar Actions sin token/backend; por eso este botón abre el workflow.
