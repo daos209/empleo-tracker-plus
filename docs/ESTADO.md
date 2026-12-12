@@ -11,6 +11,15 @@
 
 También se muestra en la cabecera del sitio: **Listo para uso · 100 %**.
 
+## Próxima versión: v1.1
+
+**Estado:** planificada · **0 / 6 P0 = 0 %**.
+**Plan:** [`PLAN-V1.1.md`](PLAN-V1.1.md).
+
+Enfoque: filtros guardados, exportación de candidatos, deduplicación visible, métricas de fuentes y accesibilidad/móvil. No incluye Notion automático, LinkedIn, 3M, CV definitivo ni tarea local.
+
+La v1.1 **no reduce** el 100 % de la v1.0 y no se considera lista hasta cerrar sus 6 P0.
+
 ## Qué significa este 100 %
 
 El porcentaje mide el **alcance v1.0** definido en [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md). No mide el mercado laboral completo ni el backlog futuro.
@@ -79,7 +88,8 @@ El porcentaje mide el **alcance v1.0** definido en [`PLAN-DE-AVANCE.md`](PLAN-DE
 ## Enlaces
 
 - Sitio: https://daos209.github.io/empleo-tracker-plus/
-- Plan: [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md)
-- Último Pages: https://github.com/daos209/empleo-tracker-plus/actions/runs/49015536258
+- Plan v1.0: [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md)
+- Plan v1.1: [`PLAN-V1.1.md`](PLAN-V1.1.md)
+- Último Pages: https://github.com/daos209/empleo-tracker-plus/actions/runs/49016283336
 - Último daily scan: https://github.com/daos209/empleo-tracker-plus/actions/runs/49014728536
 - Tag: https://github.com/daos209/empleo-tracker-plus/tree/v1.0.0

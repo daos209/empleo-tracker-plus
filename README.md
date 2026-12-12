@@ -22,6 +22,16 @@ El 100 % corresponde al alcance v1.0. El backlog v1.1 y los extras bloqueados no
 
 Detalle y evidencias: [`docs/ESTADO.md`](docs/ESTADO.md).
 
+## Próxima versión: v1.1
+
+**Estado: planificada · 0/6 P0 · 0 %**
+
+Enfoque: filtros guardados, exportación de candidatos, deduplicación visible, métricas de fuentes y accesibilidad/móvil. Sin backend, sin datos personales y sin auto-contacto.
+
+No incluye Notion automático, LinkedIn, 3M, CV definitivo ni tarea local. Esos ítems no bloquean la v1.0 ni la v1.1.
+
+Plan: [`docs/PLAN-V1.1.md`](docs/PLAN-V1.1.md).
+
 ## Inicio rápido
 
 ### GitHub Pages
@@ -85,6 +95,7 @@ Detalle: [`docs/REGLAS-DE-DATOS.md`](docs/REGLAS-DE-DATOS.md).
 | Documento | Contenido |
 |---|---|
 | [`docs/ESTADO.md`](docs/ESTADO.md) | Avance para uso, porcentaje por área, evidencias y qué no bloquea el cierre. |
+| [`docs/PLAN-V1.1.md`](docs/PLAN-V1.1.md) | Plan de la próxima versión: 6 P0, fases, criterios y P1. |
 | [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md) | Plan, fases, P0, criterio de 100 % y reglas para no quedar en bucle. |
 | [`docs/INSTALACION.md`](docs/INSTALACION.md) | GitHub Pages, Netlify, Cloudflare, Vercel y uso local. |
 | [`docs/GUIA-DE-USO.md`](docs/GUIA-DE-USO.md) | Pestañas, filtros, Mi búsqueda, contactos y borradores. |
@@ -106,9 +117,9 @@ npm start       # servidor local
 
 ## Estado del proyecto
 
-La versión **1.0.0** está cerrada al **100 % de su alcance**. La búsqueda diaria sigue como operación automática de mantenimiento; las ideas nuevas van al backlog v1.1.
+La versión **1.0.0** está cerrada al **100 % de su alcance**. La búsqueda diaria sigue como operación automática de mantenimiento. La **v1.1.0** está planificada con 6 P0 y todavía en 0 %.
 
-Ver [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md).
+Ver [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md) y [`docs/PLAN-V1.1.md`](docs/PLAN-V1.1.md).
 
 ## Licencia
 

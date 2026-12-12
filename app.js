@@ -785,6 +785,7 @@ function renderReadiness() {
   if ($('readiness-percent')) $('readiness-percent').textContent = `${percentage} %`;
   if (bar) { bar.value = percentage; bar.textContent = `${percentage} %`; }
   if ($('readiness-detail')) $('readiness-detail').textContent = `${status.version || ''} · ${status.p0 || ''} P0 · ${status.tests || ''} tests`;
+  if ($('readiness-next') && status.next) $('readiness-next').textContent = `${status.next.version || ''} ${String(status.next.label || 'planificada').toLowerCase()} · ${Number(status.next.percentage) || 0} %`;
 }
 
 function switchTab(name) {
