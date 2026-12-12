@@ -209,7 +209,7 @@ gh run list --workflow=pages.yml --limit 5
 | 2026-12-10 | Búsqueda por carrera/oficio, sanitización y candidatos ampliados | Tests y prueba de UI | Hecho |
 | 2026-12-12 | Acciones actualizadas, plan de cierre y publicación | `npm test` 14/14; Pages 200; daily-scan 49014728536 success; tag `v1.0.0` | Hecho |
 | 2026-12-12 | README breve y detalles movidos a `docs/` | README 4,5 KB; 4 guías nuevas; `npm test` | Hecho |
-| 2026-12-12 | Panel de avance para uso | `docs/ESTADO.md`; 11/11 P0; tests 16/16 | Hecho |
+| 2026-12-12 | Panel de avance para uso | `docs/ESTADO.md`; banner en el sitio; 11/11 P0; tests 16/16 | Hecho |
 
 ---
 

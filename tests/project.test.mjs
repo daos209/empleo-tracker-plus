@@ -8,6 +8,7 @@ const jobs = readJson('data/jobs.json');
 const companies = readJson('data/companies.json');
 const contacts = readJson('data/contacts.json');
 const candidateData = readJson('data/candidates.json');
+const readiness = readJson('data/status.json');
 const closed = ['Cerrada', 'Expirada', 'Descartada'];
 
 test('107 vacantes verificadas, Nº fila contiguo 1–107, sin duplicar Link original', () => {
@@ -169,14 +170,24 @@ test('README breve y documentación detallada separada', () => {
 });
 
 test('Panel de estado y listo para uso consistente', () => {
-  const status = readFileSync(`${base}/docs/ESTADO.md`, 'utf8');
+  const statusDoc = readFileSync(`${base}/docs/ESTADO.md`, 'utf8');
   const readme = readFileSync(`${base}/README.md`, 'utf8');
-  assert.match(status, /Listo para uso.*100 %/);
-  assert.match(status, /11 \/ 11 P0/);
-  assert.match(status, /16\/16/);
-  assert.match(status, /299/);
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  assert.equal(readiness.ready, true);
+  assert.equal(readiness.percentage, 100);
+  assert.equal(readiness.version, 'v1.0.0');
+  assert.match(statusDoc, /Listo para uso.*100 %/);
+  assert.match(statusDoc, /11 \/ 11 P0/);
+  assert.match(statusDoc, /16\/16/);
+  assert.match(statusDoc, /299/);
   assert.match(readme, /Listo para uso.*100 %/);
   assert.match(readme, /docs\/ESTADO\.md/);
+  for (const id of ['readiness', 'readiness-label', 'readiness-percent', 'readiness-bar', 'readiness-detail']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(html, /data\/status\.js/);
+  assert.match(app, /renderReadiness/);
+  assert.match(app, /EMPLEO_STATUS/);
+  assert.ok(existsSync(`${base}/data/status.js`));
 });
 
 test('Búsqueda reutilizable por carrera u oficio para cada persona', () => {
@@ -243,7 +254,7 @@ test('Todos los IDs usados por app.js existen en index.html', () => {
 });
 
 test('Generated JS data exists and no secrets', () => {
-  for (const file of ['data/jobs.js','data/companies.js','data/contacts.js','data/candidates.js']) assert.ok(existsSync(`${base}/${file}`));
+  for (const file of ['data/jobs.js','data/companies.js','data/contacts.js','data/candidates.js','data/status.js']) assert.ok(existsSync(`${base}/${file}`));
   const root = readdirSync(base);
   assert.ok(!root.includes('.env'));
   const source = readFileSync(`${base}/app.js`, 'utf8');

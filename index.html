@@ -13,6 +13,11 @@
     <h1>Empleo Tracker</h1>
     <p>Buscador reutilizable para cualquier carrera, oficio o cargo · Chile + remoto/LATAM · TI, adyacente y no TI</p>
     <p class="notice"><strong>No auto-postular. No contacto automático. No inventar datos.</strong> Revisar cada vacante, contacto y mensaje antes de actuar. No scraping LinkedIn.</p>
+    <div id="readiness" class="readiness" role="status" aria-live="polite">
+      <div class="readiness-head"><strong id="readiness-label">Listo para uso</strong><span id="readiness-percent">100 %</span></div>
+      <progress id="readiness-bar" value="100" max="100">100 %</progress>
+      <small><span id="readiness-detail">v1.0.0 · 11/11 P0 · 16/16 tests</span> · <a href="docs/ESTADO.md" target="_blank" rel="noopener">Ver detalle</a></small>
+    </div>
   </header>
 
   <nav aria-label="Secciones">
@@ -289,6 +294,7 @@ Saludos cordiales,
   <script src="data/companies.js"></script>
   <script src="data/contacts.js"></script>
   <script src="data/candidates.js"></script>
+  <script src="data/status.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

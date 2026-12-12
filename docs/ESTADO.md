@@ -9,6 +9,8 @@
 ████████████████████ 100 %
 ```
 
+También se muestra en la cabecera del sitio: **Listo para uso · 100 %**.
+
 ## Qué significa este 100 %
 
 El porcentaje mide el **alcance v1.0** definido en [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md). No mide el mercado laboral completo ni el backlog futuro.

@@ -8,6 +8,7 @@
 | `data/companies.json` | 222 empresas. |
 | `data/contacts.json` | Contactos y 7 canales inclusivos verificados. |
 | `data/candidates.json` | Candidatos diarios **sin verificar**. |
+| `data/status.json` | Estado de avance y porcentaje listo para uso. |
 | `data/sources.json` | Fuentes del scan. |
 | `data/*.js` | Copias generadas para el navegador. |
 

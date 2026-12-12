@@ -775,6 +775,18 @@ function setPreset(name) {
 function showToast(message) { const toast = $('toast'); toast.textContent = message; toast.hidden = false; setTimeout(() => { toast.hidden = true; }, 2500); }
 function render() { renderJobs(); renderCandidates(); renderCompanies(); renderContacts(); }
 
+function renderReadiness() {
+  const status = window.EMPLEO_STATUS;
+  if (!status) return;
+  const percentage = Math.max(0, Math.min(100, Number(status.percentage) || 0));
+  const label = status.label || (status.ready ? 'Listo para uso' : 'En progreso');
+  const bar = $('readiness-bar');
+  if ($('readiness-label')) $('readiness-label').textContent = label;
+  if ($('readiness-percent')) $('readiness-percent').textContent = `${percentage} %`;
+  if (bar) { bar.value = percentage; bar.textContent = `${percentage} %`; }
+  if ($('readiness-detail')) $('readiness-detail').textContent = `${status.version || ''} · ${status.p0 || ''} P0 · ${status.tests || ''} tests`;
+}
+
 function switchTab(name) {
   const tab = document.querySelector(`.tab[data-tab="${name}"]`);
   if (!tab) return;
@@ -871,6 +883,7 @@ $('make-csv-drafts').addEventListener('click', renderCsvDrafts);
 loadProfile();
 applyProfileToForm();
 renderCareerExamples();
+renderReadiness();
 render();
 updateProfileStatus();
 const initialTab = location.hash.replace('#', '');
