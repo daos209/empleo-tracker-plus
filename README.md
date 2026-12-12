@@ -6,6 +6,22 @@
 
 Proyecto estático, reutilizable y sin información personal. Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM** para **cualquier carrera, oficio o cargo**. Familias **TI**, **Adyacente**, **No TI**. Incluye ofertas generales **aunque no declaren inclusión**. No auto-postular. No contacto automático. No inventar.
 
+## Avance para uso
+
+**Listo para uso: 100 %** · `v1.0.0`
+
+```text
+████████████████████ 100 %
+```
+
+- **11/11 P0** completados.
+- Tests **16/16** · Pages **OK** · Daily scan **OK**.
+- **107 vacantes** · **222 empresas** · **299 candidatos** sin verificar.
+
+El 100 % corresponde al alcance v1.0. El backlog v1.1 y los extras bloqueados no impiden usar el proyecto.
+
+Detalle y evidencias: [`docs/ESTADO.md`](docs/ESTADO.md).
+
 ## Inicio rápido
 
 ### GitHub Pages
@@ -68,6 +84,7 @@ Detalle: [`docs/REGLAS-DE-DATOS.md`](docs/REGLAS-DE-DATOS.md).
 
 | Documento | Contenido |
 |---|---|
+| [`docs/ESTADO.md`](docs/ESTADO.md) | Avance para uso, porcentaje por área, evidencias y qué no bloquea el cierre. |
 | [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md) | Plan, fases, P0, criterio de 100 % y reglas para no quedar en bucle. |
 | [`docs/INSTALACION.md`](docs/INSTALACION.md) | GitHub Pages, Netlify, Cloudflare, Vercel y uso local. |
 | [`docs/GUIA-DE-USO.md`](docs/GUIA-DE-USO.md) | Pestañas, filtros, Mi búsqueda, contactos y borradores. |

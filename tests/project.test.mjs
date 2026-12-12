@@ -159,13 +159,24 @@ test('Actions vigentes, Node 24 y plan de cierre 100% documentado', () => {
 test('README breve y documentación detallada separada', () => {
   const readme = readFileSync(`${base}/README.md`, 'utf8');
   assert.ok(readme.length < 8000, `README demasiado largo: ${readme.length}`);
-  const docs = ['INSTALACION.md', 'GUIA-DE-USO.md', 'REGLAS-DE-DATOS.md', 'DATOS-Y-RESPALDO.md'];
+  const docs = ['ESTADO.md', 'INSTALACION.md', 'GUIA-DE-USO.md', 'REGLAS-DE-DATOS.md', 'DATOS-Y-RESPALDO.md'];
   for (const doc of docs) {
     assert.ok(existsSync(`${base}/docs/${doc}`), doc);
     assert.match(readme, new RegExp(`docs/${doc.replace('.', '\\.')}`), doc);
   }
   assert.match(readme, /Documentación/);
   assert.match(readme, /PLAN-DE-AVANCE\.md/);
+});
+
+test('Panel de estado y listo para uso consistente', () => {
+  const status = readFileSync(`${base}/docs/ESTADO.md`, 'utf8');
+  const readme = readFileSync(`${base}/README.md`, 'utf8');
+  assert.match(status, /Listo para uso.*100 %/);
+  assert.match(status, /11 \/ 11 P0/);
+  assert.match(status, /16\/16/);
+  assert.match(status, /299/);
+  assert.match(readme, /Listo para uso.*100 %/);
+  assert.match(readme, /docs\/ESTADO\.md/);
 });
 
 test('Búsqueda reutilizable por carrera u oficio para cada persona', () => {
