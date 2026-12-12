@@ -181,6 +181,11 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | Notion sin discrepancias (asistido por chat/MCP) | Mantener local y Notion alineados sin sync automático GitHub→Notion | Dry-run diff por `Nº fila`/`Link original`; aplicar solo cambios confirmados en lotes; registro de fecha/resultado; sin duplicados |
 | Más fuentes LATAM | Aumentar cobertura | 2–3 fuentes nuevas con pruebas y sin romper scan |
 | Historial por vacante | Ver cambios | Registro de cambios verificables por vacante |
+| Filtro remoto Chile/LATAM vs global | Evitar resultados no deseados | Toggle filtro ubicación; por defecto Chile/LATAM |
+| Calidad de candidatos | Menos ruido | Dedupe URL distinta, ocultar visto, descartar local |
+| Vista postulaciones | Seguimiento manual | Lista postuladas + fecha/próximo paso, sin auto-envío |
+| Alertas locales de perfil | Detectar calces | Aviso en navegador para nuevos candidatos que calzan; sin correo |
+| Exportación manual de cambios | Respaldo/Notion | CSV/paquete diario para copiar a Notion sin sync automático |
 
 ### Bloqueados o fuera de alcance
 
