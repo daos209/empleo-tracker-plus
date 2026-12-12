@@ -509,7 +509,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Desarrollador Full Stack Java / Angular",
@@ -586,7 +590,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Devops Engineer (Azure)",
@@ -609,7 +617,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a México. No calza ubicación/perfil Chile.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Director of Sales",
@@ -2454,7 +2466,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular."
+      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12 en DuocLaboral. Soporte TI remoto 100% Chile, 2+ años, mesa de ayuda. Agregada a vacantes verificadas.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Staff Corporate IT Engineer",

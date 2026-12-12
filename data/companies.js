@@ -5573,5 +5573,30 @@ window.EMPLEO_COMPANIES = [
     "Próximo paso": "Revisar vacante verificada y confirmar requisitos reales antes de postular.",
     "Notas": "Empresa vista en DuocLaboral. Datos no verificados más allá de la publicación.",
     "Última revisión": "2026-12-12"
+  },
+  {
+    "Nº empresa": 224,
+    "Empresa": "Pikin Spa",
+    "Comuna/ciudad": "Buin",
+    "Región": "RM",
+    "Sector": "Reclutamiento y Recursos humanos",
+    "Tamaño": "No verificado",
+    "Empleador legal": "No verificado",
+    "Marca": "Pikin Spa",
+    "Correo": "reclutamiento@pikin.cl",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://duoclaboral.cl/trabajar-en-pikin-spa",
+    "Página empresa": "https://duoclaboral.cl/trabajar-en-pikin-spa",
+    "Página empleo": "https://duoclaboral.cl/trabajar-en-pikin-spa",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "Medio",
+    "Modalidad": "Remota",
+    "Roles TI probables": "Soporte TI / mesa de ayuda",
+    "Postulación espontánea": false,
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacante verificada; postular solo si calce real.",
+    "Notas": "Empresa vista en DuocLaboral. Correo de postulación publicado en aviso verificado.",
+    "Última revisión": "2026-12-12"
   }
 ];
