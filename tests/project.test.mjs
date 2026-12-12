@@ -156,6 +156,18 @@ test('Actions vigentes, Node 24 y plan de cierre 100% documentado', () => {
   assert.match(readme, /PLAN-DE-AVANCE\.md/);
 });
 
+test('README breve y documentación detallada separada', () => {
+  const readme = readFileSync(`${base}/README.md`, 'utf8');
+  assert.ok(readme.length < 8000, `README demasiado largo: ${readme.length}`);
+  const docs = ['INSTALACION.md', 'GUIA-DE-USO.md', 'REGLAS-DE-DATOS.md', 'DATOS-Y-RESPALDO.md'];
+  for (const doc of docs) {
+    assert.ok(existsSync(`${base}/docs/${doc}`), doc);
+    assert.match(readme, new RegExp(`docs/${doc.replace('.', '\\.')}`), doc);
+  }
+  assert.match(readme, /Documentación/);
+  assert.match(readme, /PLAN-DE-AVANCE\.md/);
+});
+
 test('Búsqueda reutilizable por carrera u oficio para cada persona', () => {
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const app = readFileSync(`${base}/app.js`, 'utf8');

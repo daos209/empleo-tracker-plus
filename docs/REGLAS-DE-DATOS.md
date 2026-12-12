@@ -1,0 +1,81 @@
+# Reglas de datos
+
+## Campos y valores
+
+- `Match con perfil`: `Alto`, `Medio`, `Bajo`, `No evaluado`.
+- `Ranking`: `A`, `B`, `C`, `D`, `E`.
+- `Familia de cargo`: `TI`, `Adyacente`, `No TI`, `No evaluado`.
+- `Porcentaje ingreso`: `0–100`, **heurístico, no probabilidad empírica**.
+- `Estado`: `Abierta`, `Por revisar`, `Postulada`, `En proceso`, `Cerrada`, `Expirada`, `Descartada`.
+- `Ley inclusión`: `Sí`, `No`, `No verificado`, `No aplica`.
+
+## Reglas de cierre
+
+- `Cerrada`, `Expirada` y `Descartada`: `Ranking=E`, `Porcentaje=0`, no borrar.
+- Conservar link, fuente, fecha e historial.
+- No borrar cerradas/expiradas para “limpiar” la tabla.
+- Un error, bloqueo, captcha, 403, 404 o resultado vacío **no es cierre ni expiración**.
+- La ausencia de una vacante en una fuente no prueba que esté cerrada.
+
+## `No verificado` no es `No`
+
+- `No verificado` significa que falta evidencia, no que la condición sea negativa.
+- La ausencia de etiqueta de inclusión no excluye una oferta.
+- No usar inclusión como filtro obligatorio para buscar.
+- No convertir un dato faltante en `No` para completar una tabla.
+
+## Inclusión y Ley N°21.015
+
+`Ley inclusión=Sí` solo con evidencia verificada de:
+
+- empleador legal identificado;
+- tamaño del empleador;
+- regla aplicable;
+- obligación legal;
+- **Credencial de Discapacidad vigente** cuando corresponda;
+- Ley N°21.015, artículo 157 bis;
+- empleador legal con 100+ trabajadores;
+- 1 % de personas con discapacidad o asignatarias de pensión de invalidez;
+- medidas alternativas verificadas.
+
+No sumar grupo, marca, franquicia o contratistas para alcanzar el tamaño. Un canal inclusivo no prueba `Ley inclusión=Sí` para un empleador.
+
+## No inventar
+
+No inventar salario, renta, contacto, match, ranking, porcentaje, cierre, expiración, seniority, tipo de contrato, licencia, salud, seguridad, traslado, alojamiento, viajes, movilidad, ajustes, empleador legal, marca, requisitos, fuente ni postulación.
+
+Si falta un dato: `No verificado`.
+
+## Integridad
+
+- `Nº fila` y `Nº empresa` contiguos; en el respaldo actual: `1–107` y `1–222`.
+- Conservar `Nº fila`, `Nº empresa`, `Cerrada`, `Expirada`, `Match`, `Ranking` y `Porcentaje`.
+- No duplicar `Link original`.
+- No renumerar para ocultar huecos.
+- No agregar registros de prueba.
+- No hacer auto re-ranking.
+- No modificar el tracker verificado para “hacer que pase” un test.
+
+## Contacto y postulación
+
+- No auto-postular.
+- No contacto automático.
+- No scraping de LinkedIn.
+- No editar el perfil de LinkedIn.
+- No `n8n`, `Make`, SMTP automático ni envío masivo.
+- No enviar correos, WhatsApp ni formularios desde la página.
+- La persona revisa y decide manualmente.
+- No incluir datos personales, CV, teléfono, correo personal, dirección, foto, documentos ni credenciales.
+
+## Candidatos diarios
+
+- `data/candidates.json` es una bandeja separada de `data/jobs.json`.
+- `Estado=Candidato sin verificar`.
+- `Ley inclusión=No verificado`.
+- `Match=No evaluado`.
+- `Ranking=No verificado`.
+- `Porcentaje ingreso=null`.
+- No se agregan automáticamente al tracker.
+- No se contacta ni postula desde un candidato.
+
+Ver también [`AUTOMATIZACION.md`](AUTOMATIZACION.md) y [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md).

@@ -1,0 +1,64 @@
+# Datos, fuentes y respaldo
+
+## Archivos
+
+| Archivo | Contenido |
+|---|---|
+| `data/jobs.json` | 107 vacantes verificadas. |
+| `data/companies.json` | 222 empresas. |
+| `data/contacts.json` | Contactos y 7 canales inclusivos verificados. |
+| `data/candidates.json` | Candidatos diarios **sin verificar**. |
+| `data/sources.json` | Fuentes del scan. |
+| `data/*.js` | Copias generadas para el navegador. |
+
+No incluir datos personales, CV, teléfono, correo personal, dirección, foto ni credenciales.
+
+## Fuentes
+
+El scan revisa, entre otras:
+
+- DuocLaboral: ofertas, prácticas y otros.
+- 3M Workday.
+- Remotive API.
+- Jobicy LATAM API.
+- Fuentes generales e inclusivas.
+- 7 canales inclusivos verificados.
+
+Una fuente bloqueada o sin coincidencias no se marca como cerrada. Ver [`AUTOMATIZACION.md`](AUTOMATIZACION.md) para el detalle y los bloqueos.
+
+## Incorporar una vacante verificada
+
+1. Abrir el original y confirmar vigencia.
+2. Verificar cargo, empresa, empleador legal, ubicación, modalidad, condiciones, salario/renta, requisitos, salud, seguridad, traslado, alojamiento y viajes.
+3. Revisar duplicado por `Link original`.
+4. Completar los campos con evidencia; lo faltante queda `No verificado`.
+5. Evaluar `Match`, `Ranking`, `Familia` y `Porcentaje` sin auto re-ranking.
+6. Revisar inclusión solo con evidencia completa.
+7. Ejecutar `npm run build` y `npm test`.
+8. Crear un PR revisado; no hacer merge automático.
+
+No inventar datos ni modificar el tracker para forzar un resultado.
+
+## Respaldo
+
+```sh
+npm run backup
+```
+
+Crea `backups/YYYY-MM-DD/` con:
+
+- `jobs.json`, `companies.json`, `contacts.json`, `candidates.json`;
+- `jobs.csv`, `companies.csv`, `contacts.csv`, `candidates.csv`;
+- `jobs.md`;
+- `Final_Table.md`, `Final_Table_Short.md`.
+
+No borrar cerradas/expiradas. No modificar originales. Notion es fuente principal si se usa; este proyecto es respaldo e interfaz estática. Ver [`NOTION.md`](NOTION.md).
+
+## Actualización diaria
+
+- Automática: `.github/workflows/daily-scan.yml`.
+- Manual: `workflow_dispatch` o botón **Ejecutar búsqueda completa en GitHub**.
+- Local: `npm run scan`.
+- Windows/OpenCode: ver [`AUTOMATIZACION.md`](AUTOMATIZACION.md).
+
+El scan guarda candidatos sin verificar; no modifica `jobs.json`, no asigna match/ranking/porcentaje, no contacta y no postula.
