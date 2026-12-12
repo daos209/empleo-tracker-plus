@@ -12,6 +12,8 @@ El avance se mide por **criterios P0 cumplidos**, no por tiempo ni por cantidad 
 
 La búsqueda diaria sigue funcionando como **operación automática** después del cierre; no es un loop de desarrollo eterno. Las ideas nuevas pasan al backlog v1.1.
 
+**Estado actual (2026-12-12):** 11/11 P0, **100 % del alcance v1.0**.
+
 Ver: [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md).
 
 ## Abrir

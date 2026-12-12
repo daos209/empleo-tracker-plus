@@ -61,7 +61,7 @@ Sirve para que aparezcan candidatos nuevos cada día. **No es un loop de desarro
 | 1. Datos | Tracker verificado, empresas, contactos y respaldos | 107 vacantes, 222 empresas, 7 canales, tests de datos | Hecho |
 | 2. Interfaz | Buscar, filtrar, revisar y exportar | Página estática funcional; `Nuevos` y `Mi búsqueda` | Hecho |
 | 3. Automatización | Scan diario + candidatos separados + Pages | Workflow diario, commit del bot y deploy | Hecho |
-| 4. Cierre 1.0 | Actions actualizadas, tests, plan y publicación | Tabla P0 completa + Pages + workflow verificados | En curso |
+| 4. Cierre 1.0 | Actions actualizadas, tests, plan y publicación | Tabla P0 completa + Pages + workflow verificados | Hecho |
 | 5. Mantenimiento | Operar, corregir incidentes y evaluar v1.1 | Revisión semanal; sin nuevos P0 | Continuo |
 
 **Regla de puerta:** no se avanza a la fase siguiente si queda un P0 de la fase actual abierto, salvo que se declare explícitamente `Bloqueado` y se saque del alcance 1.0.
@@ -89,10 +89,12 @@ No se usa el tiempo transcurrido ni la cantidad de archivos modificados.
 | P0-07 | Actions actualizadas | `checkout@v7`, `setup-node@v7`, Node 24 y actions de Pages vigentes | Hecho |
 | P0-08 | Tests completos | `npm test` pasa con los datos actuales | Hecho |
 | P0-09 | Plan y documentación | Este documento enlazado desde README y reglas de cierre visibles | Hecho |
-| P0-10 | Publicación | Cambios publicados en `main` y Pages desplegado | Pendiente |
-| P0-11 | Workflow verificado | Última ejecución del scan actualizado termina bien | Pendiente |
+| P0-10 | Publicación | Cambios publicados en `main` y Pages desplegado | Hecho |
+| P0-11 | Workflow verificado | Última ejecución del scan actualizado termina bien | Hecho |
 
-**Avance actual:** 9 / 11 P0 = **82 %** (faltan publicación y verificación del workflow).
+**Avance actual:** 11 / 11 P0 = **100 %** del alcance v1.0.
+
+**Cierre v1.0:** 2026-12-12. El proyecto queda en modo mantenimiento; la búsqueda diaria continúa como operación automática.
 
 ---
 
@@ -145,13 +147,13 @@ Un ítem está `Hecho` solo si cumple todo lo que corresponda:
 
 ### Cierre de la v1.0
 
-- [ ] P0-01 a P0-11 en `Hecho`.
-- [ ] `npm test` verde.
-- [ ] Pages responde con la versión nueva.
-- [ ] Último `daily-scan` verde.
-- [ ] Sin P0 bloqueados.
-- [ ] Tabla de avance en 100 %.
-- [ ] Tag/release `v1.0.0` si se decide publicar.
+- [x] P0-01 a P0-11 en `Hecho`.
+- [x] `npm test` verde (14/14).
+- [x] Pages responde con la versión nueva.
+- [x] Último `daily-scan` verde.
+- [x] Sin P0 bloqueados.
+- [x] Tabla de avance en 100 %.
+- [ ] Tag/release `v1.0.0` **opcional**; no bloquea el cierre y no se creó en este cierre.
 
 ---
 
@@ -205,7 +207,7 @@ gh run list --workflow=pages.yml --limit 5
 |---|---|---|---|
 | 2026-12-09 | Base estática, datos, filtros, respaldos y Pages | Tests y sitio publicado | Hecho |
 | 2026-12-10 | Búsqueda por carrera/oficio, sanitización y candidatos ampliados | Tests y prueba de UI | Hecho |
-| 2026-12-12 | Acciones actualizadas, plan de cierre y publicación | `npm test` 14/14; Actions y Pages en verificación | En curso |
+| 2026-12-12 | Acciones actualizadas, plan de cierre y publicación | `npm test` 14/14; Pages 200; daily-scan 49014728536 success | Hecho |
 
 ---
 
