@@ -174,6 +174,14 @@ El plan detallado está en [`PLAN-V1.1.md`](PLAN-V1.1.md). La v1.1 quedó cerrad
 
 El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos) es P1 y queda como backlog posterior; no reabre la v1.1.
 
+### Backlog siguiente (candidato v1.2)
+
+| Ítem | Objetivo | Criterio de salida |
+|---|---|---|
+| Notion sin discrepancias (asistido por chat/MCP) | Mantener local y Notion alineados sin sync automático GitHub→Notion | Dry-run diff por `Nº fila`/`Link original`; aplicar solo cambios confirmados en lotes; registro de fecha/resultado; sin duplicados |
+| Más fuentes LATAM | Aumentar cobertura | 2–3 fuentes nuevas con pruebas y sin romper scan |
+| Historial por vacante | Ver cambios | Registro de cambios verificables por vacante |
+
 ### Bloqueados o fuera de alcance
 
 | Ítem | Estado | Motivo |
