@@ -4,8 +4,12 @@ let contacts = window.EMPLEO_CONTACTS || [];
 let candidateData = window.EMPLEO_CANDIDATES || { candidates: [] };
 let scheduledCandidates = Array.isArray(candidateData) ? candidateData : (candidateData.candidates || []);
 let liveCandidates = [];
+const sourceReport = window.EMPLEO_SOURCE_REPORT || { sources: [] };
+const SOURCE_STATUS_LABELS = { ok: 'OK', error: 'Error/bloqueo', rendering: 'Requiere navegador', not_checked: 'No revisada' };
 
 const PROFILE_STORAGE_KEY = 'empleo-tracker-search-profile-v1';
+const FILTER_STORAGE_KEY = 'empleo-tracker-filters-v1';
+const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'estado', 'modalidad', 'inclusion', 'condition', 'sort'];
 const PROFILE_STOPWORDS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'en', 'y', 'o', 'u', 'para', 'con', 'por', 'a', 'al', 'un', 'una', 'unos', 'unas', 'the', 'and', 'of', 'for', 'with', 'to']);
 const CHILE_RE = /chile|santiago|providencia|rancagua|valparaiso|valparaíso|viña del mar|vina del mar|concepcion|concepción|antofagasta|iquique|temuco|puerto montt|la serena|coquimbo|talca|chillan|chillán|osorno|punta arenas|arica|calama|los andes|san antonio|quillota|curico|curicó|talca|ovalle|castro|valdivia/i;
 const CAREER_EXAMPLES = [
@@ -124,6 +128,52 @@ function getFilters() {
   return Object.fromEntries(['match', 'ranking', 'familia', 'estado', 'modalidad', 'ubicacion', 'inclusion', 'condition', 'sort'].map((id) => [id, $(id)?.value || '']));
 }
 
+function filterStateFromForm() {
+  const state = Object.fromEntries(FILTER_SELECT_IDS.map((id) => [id, $(id)?.value || '']));
+  state.hideClosed = Boolean($('hide-closed')?.checked);
+  return state;
+}
+
+function updateFilterStatus(message = '') {
+  if (!$('filters-status')) return;
+  let saved = false;
+  try { saved = Boolean(localStorage.getItem(FILTER_STORAGE_KEY)); } catch {}
+  $('filters-status').textContent = [message, saved ? 'Filtros guardados solo en este navegador.' : 'Sin filtros guardados.'].filter(Boolean).join(' ');
+}
+
+function saveFilterState(message = '') {
+  try { localStorage.setItem(FILTER_STORAGE_KEY, JSON.stringify(filterStateFromForm())); } catch {}
+  updateFilterStatus(message || 'Filtros guardados.');
+}
+
+function applyFilterState(state) {
+  if (!state || typeof state !== 'object') return;
+  for (const id of FILTER_SELECT_IDS) {
+    const el = $(id);
+    if (el && typeof state[id] === 'string') el.value = state[id];
+  }
+  if ($('hide-closed')) $('hide-closed').checked = state.hideClosed === true;
+}
+
+function loadFilterState() {
+  try {
+    const raw = localStorage.getItem(FILTER_STORAGE_KEY);
+    if (!raw) { updateFilterStatus(); return false; }
+    const parsed = JSON.parse(raw);
+    applyFilterState(parsed);
+    updateFilterStatus('Filtros restaurados.');
+    return true;
+  } catch {
+    updateFilterStatus();
+    return false;
+  }
+}
+
+function clearFilterState(message = '') {
+  try { localStorage.removeItem(FILTER_STORAGE_KEY); } catch {}
+  updateFilterStatus(message || 'Filtros guardados borrados.');
+}
+
 function filteredJobs() {
   const query = norm($('search')?.value);
   const f = getFilters();
@@ -162,12 +212,12 @@ function renderJobs() {
   $('empty').hidden = result.length > 0;
   $('jobs-body').innerHTML = result.map((job) => `
     <tr class="${isClosed(job) ? 'closed' : ''}">
-      <td class="num">${esc(job['Nº fila'])}</td>
-      <td><strong>${esc(job.Cargo)}</strong><small>${esc(safe(job['ID oferta']))}</small></td>
-      <td>${esc(job.Empresa)}<small>${esc(safe(job['Nº empresa']))}</small></td>
-      <td><span class="badge match-${norm(matchOf(job)).replace(/\s+/g, '-')}">${esc(matchOf(job))}</span></td>
-      <td><strong>${esc(rankingOf(job))}</strong></td><td>${esc(pct(job))}</td><td>${esc(familiaOf(job))}</td><td>${esc(job.Estado)}</td><td>${esc(job.Modalidad)}</td><td>${esc(job.Ubicación)}</td><td>${esc(job.Salario)}</td><td>${esc(safe(job['Ley inclusión'], 'No verificado'))}</td>
-      <td class="actions"><button type="button" data-detail="${esc(job['Nº fila'])}">Ver</button>${isKnown(job['Link original']) && String(job['Link original']).startsWith('http') ? `<a class="button-link" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Original</a>` : ''}</td>
+      <td class="num" data-label="Nº">${esc(job['Nº fila'])}</td>
+      <td data-label="Cargo"><strong>${esc(job.Cargo)}</strong><small>${esc(safe(job['ID oferta']))}</small></td>
+      <td data-label="Empresa">${esc(job.Empresa)}<small>${esc(safe(job['Nº empresa']))}</small></td>
+      <td data-label="Match"><span class="badge match-${norm(matchOf(job)).replace(/\s+/g, '-')}">${esc(matchOf(job))}</span></td>
+      <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Pct">${esc(pct(job))}</td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Estado">${esc(job.Estado)}</td><td data-label="Modalidad">${esc(job.Modalidad)}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Ley inclusión">${esc(safe(job['Ley inclusión'], 'No verificado'))}</td>
+      <td class="actions" data-label="Acciones"><button type="button" data-detail="${esc(job['Nº fila'])}">Ver</button>${isKnown(job['Link original']) && String(job['Link original']).startsWith('http') ? `<a class="button-link" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Original</a>` : ''}</td>
     </tr>`).join('');
 }
 
@@ -469,14 +519,38 @@ function candidateStatusText() {
   return 'Aún no hay una ejecución programada registrada. Puedes usar “Buscar ahora” o ejecutar el workflow completo en GitHub.';
 }
 
-function renderCandidates() {
-  if (!$('candidate-list')) return;
+function normalizedCandidateText(value) {
+  return norm(value).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function candidateDuplicateKey(candidate) {
+  const company = normalizedCandidateText(candidate.Empresa);
+  const title = normalizedCandidateText(candidate.Cargo);
+  if (!isKnown(candidate.Empresa) || !isKnown(candidate.Cargo) || !company || !title) return '';
+  return `${company}|${title}`;
+}
+
+function duplicateCounts(candidates = combinedCandidates()) {
+  const counts = new Map();
+  for (const candidate of candidates) {
+    const key = candidateDuplicateKey(candidate);
+    if (key) counts.set(key, (counts.get(key) || 0) + 1);
+  }
+  return counts;
+}
+
+function candidateDuplicateInfo(candidate, counts = duplicateCounts()) {
+  const key = candidateDuplicateKey(candidate);
+  const count = key ? counts.get(key) || 0 : 0;
+  return { key, count, possible: count > 1 };
+}
+
+function filteredCandidates() {
   const query = norm($('candidate-search')?.value);
   const onlyNew = $('candidate-only-new')?.checked;
   const today = new Date().toISOString().slice(0, 10);
   const combined = combinedCandidates();
   const terms = profileTerms();
-  const profileConfigured = Boolean(terms.length || profileState.location || profileState.modality);
   const list = combined.filter((candidate) => {
     if (onlyNew && candidate['Primera detección'] !== today) return false;
     if (!candidateMatchesProfile(candidate)) return false;
@@ -484,13 +558,23 @@ function renderCandidates() {
     return !query || haystack.includes(query);
   });
   if (profileState.apply && terms.length) list.sort((a, b) => candidateRelevance(b) - candidateRelevance(a));
+  return { list, combined, today, terms };
+}
+
+function renderCandidates() {
+  if (!$('candidate-list')) return;
+  const { list, combined, today, terms } = filteredCandidates();
+  const profileConfigured = Boolean(terms.length || profileState.location || profileState.modality);
+  const duplicateMap = duplicateCounts(combined);
   const newToday = combined.filter((candidate) => candidate['Primera detección'] === today).length;
   const profileMatches = profileConfigured ? combined.filter(candidateMatchesProfileValues).length : 'Sin perfil';
+  const duplicateVisible = list.filter((candidate) => candidateDuplicateInfo(candidate, duplicateMap).possible).length;
   const generated = candidateData?.generatedAt ? new Date(candidateData.generatedAt).toLocaleString('es-CL') : 'Sin ejecución';
   $('candidate-stats').innerHTML = [
     ['Candidatos visibles', list.length],
     ['Nuevos hoy', newToday],
     ['Coincidencias perfil', profileState.apply ? profileMatches : `${profileMatches} (sin aplicar)`],
+    ['Posibles duplicados', duplicateVisible],
     ['Programada', scheduledCandidates.length],
     ['En vivo', liveCandidates.length],
     ['Última ejecución', generated]
@@ -499,12 +583,46 @@ function renderCandidates() {
     const link = String(candidate['Link original'] || '');
     const isNew = candidate['Primera detección'] === today;
     const isProfileMatch = profileState.apply && terms.length > 0 && candidateMatchesProfileValues(candidate);
+    const duplicate = candidateDuplicateInfo(candidate, duplicateMap);
     const fields = ['Fuente', 'Categoría', 'Tags', 'Ubicación', 'Modalidad', 'Tipo', 'Salario', 'Publicado', 'Primera detección', 'Última detección', 'Ley inclusión', 'Match con perfil'];
-    return `<article class="card"><h3>${esc(candidate.Cargo)} ${isNew ? '<span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? '<span class="type-badge">Mi perfil</span>' : ''}</h3><p class="muted"><strong>${esc(candidate.Empresa)}</strong> · ${esc(safe(candidate['Estado'], 'Candidato sin verificar'))}</p><dl class="compact">${fields.map((name) => `<dt>${esc(name)}</dt><dd>${esc(safe(candidate[name]))}</dd>`).join('')}</dl><p class="muted">Candidato sin verificar. No es una vacante confirmada; no postular ni contactar automáticamente.</p>${link.startsWith('http') ? `<a class="button" href="${esc(link)}" target="_blank" rel="noopener">Abrir original</a>` : ''}</article>`;
+    return `<article class="card"><h3>${esc(candidate.Cargo)} ${isNew ? '<span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? '<span class="type-badge">Mi perfil</span>' : ''}${duplicate.possible ? `<span class="type-badge duplicate">Posible duplicado (${esc(duplicate.count)})</span>` : ''}</h3><p class="muted"><strong>${esc(candidate.Empresa)}</strong> · ${esc(safe(candidate['Estado'], 'Candidato sin verificar'))}</p><dl class="compact">${fields.map((name) => `<dt>${esc(name)}</dt><dd>${esc(safe(candidate[name]))}</dd>`).join('')}</dl>${duplicate.possible ? `<p class="muted"><strong>Posible duplicado:</strong> hay ${esc(duplicate.count)} candidatos con empresa y cargo equivalentes. No se borra ni fusiona; revisa los originales antes de decidir.</p>` : ''}<p class="muted">Candidato sin verificar. No es una vacante confirmada; no postular ni contactar automáticamente.</p>${link.startsWith('http') ? `<a class="button" href="${esc(link)}" target="_blank" rel="noopener">Abrir original</a>` : ''}</article>`;
   }).join('') || '<p class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa “Buscar ahora” o ejecuta la búsqueda completa; un bloqueo no es cierre.</p>';
   $('candidate-live-status').textContent = candidateStatusText();
   updateCandidateProfileNote();
   updateProfileStatus();
+}
+
+function exportCandidatesCsv() {
+  const { list } = filteredCandidates();
+  const duplicateMap = duplicateCounts(combinedCandidates());
+  const headers = ['Cargo','Empresa','Fuente','Fuente URL','Link original','Ubicación','Modalidad','Tipo','Categoría','Tags','Salario','Publicado','Primera detección','Última detección','Estado','Ley inclusión','Match con perfil','Ranking','Porcentaje ingreso','Posible duplicado','Notas'];
+  const rows = list.map((candidate) => {
+    const duplicate = candidateDuplicateInfo(candidate, duplicateMap);
+    return headers.map((field) => field === 'Posible duplicado' ? (duplicate.possible ? 'sí' : 'no') : (candidate[field] ?? UNKNOWN));
+  });
+  downloadText('empleo-tracker-candidatos.csv', '\ufeff' + csv(headers, rows), 'text/csv;charset=utf-8');
+  showToast(`${list.length} candidatos exportados. Son sin verificar; no se envió nada.`);
+}
+
+function renderSourceReport() {
+  if (!$('source-report')) return;
+  const rows = Array.isArray(sourceReport.sources) ? sourceReport.sources : [];
+  const summary = sourceReport.summary || {};
+  if ($('source-report-stats')) {
+    $('source-report-stats').innerHTML = [
+      ['Fuentes', summary.total ?? rows.length],
+      ['Con candidatos', summary.withCandidates ?? rows.filter((source) => Number(source.candidates) > 0).length],
+      ['Con error', summary.withErrors ?? rows.filter((source) => Number(source.errors) > 0).length],
+      ['Bloqueos', summary.blocked ?? rows.filter((source) => Number(source.blocked) > 0).length],
+      ['Requieren navegador', summary.rendering ?? rows.filter((source) => Number(source.rendering) > 0).length],
+      ['Última ejecución', sourceReport.date || 'Sin datos']
+    ].map(([label, value]) => `<div class="stat"><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('');
+  }
+  $('source-report').innerHTML = rows.length ? rows.map((source) => {
+    const status = SOURCE_STATUS_LABELS[source.status] || source.status || UNKNOWN;
+    const url = String(source.url || '');
+    return `<article class="card"><h3>${esc(source.name)}</h3><p class="muted"><span class="type-badge source-${esc(source.status || 'unknown')}">${esc(status)}</span> · ${esc(source.scan || 'http')}</p><dl class="compact"><dt>Candidatos</dt><dd>${esc(source.candidates ?? 0)}</dd><dt>Chequeos</dt><dd>${esc(source.checks ?? 0)}</dd><dt>Errores</dt><dd>${esc(source.errors ?? 0)}</dd><dt>Bloqueos</dt><dd>${esc(source.blocked ?? 0)}</dd><dt>Renderizado</dt><dd>${esc(source.rendering ?? 0)}</dd><dt>Última ejecución</dt><dd>${esc(source.lastRun || sourceReport.date || UNKNOWN)}</dd></dl>${url.startsWith('http') ? `<p><a href="${esc(url)}" target="_blank" rel="noopener">Abrir fuente</a></p>` : ''}<p class="muted">Un error o bloqueo no prueba cierre ni expiración.</p></article>`;
+  }).join('') : '<p class="empty">Sin reporte de fuentes. Ejecuta la búsqueda diaria o revisa el workflow; no se inventan resultados.</p>';
 }
 
 async function refreshCandidates() {
@@ -769,11 +887,12 @@ function setPreset(name) {
   if (name === 'inclusion-unverified') set('inclusion', 'No verificado');
   if (name === 'cerrada') set('estado', 'Cerrada');
   if (name === 'expirada') set('estado', 'Expirada');
+  saveFilterState('Filtro rápido aplicado.');
   renderJobs();
 }
 
 function showToast(message) { const toast = $('toast'); toast.textContent = message; toast.hidden = false; setTimeout(() => { toast.hidden = true; }, 2500); }
-function render() { renderJobs(); renderCandidates(); renderCompanies(); renderContacts(); }
+function render() { renderJobs(); renderCandidates(); renderCompanies(); renderContacts(); renderSourceReport(); }
 
 function renderReadiness() {
   const status = window.EMPLEO_STATUS;
@@ -785,13 +904,25 @@ function renderReadiness() {
   if ($('readiness-percent')) $('readiness-percent').textContent = `${percentage} %`;
   if (bar) { bar.value = percentage; bar.textContent = `${percentage} %`; }
   if ($('readiness-detail')) $('readiness-detail').textContent = `${status.version || ''} · ${status.p0 || ''} P0 · ${status.tests || ''} tests`;
-  if ($('readiness-next') && status.next) $('readiness-next').textContent = `${status.next.version || ''} ${String(status.next.label || 'planificada').toLowerCase()} · ${Number(status.next.percentage) || 0} %`;
+  if ($('readiness-next')) {
+    if (status.next) $('readiness-next').textContent = `${status.next.version || ''} ${String(status.next.label || 'planificada').toLowerCase()} · ${Number(status.next.percentage) || 0} %`;
+    else if (status.previous) $('readiness-next').textContent = `${status.previous.version || ''} anterior · ${Number(status.previous.percentage) || 0} %`;
+  }
+}
+
+function markActiveTab(tab) {
+  for (const item of document.querySelectorAll('.tab')) {
+    const active = item === tab;
+    item.classList.toggle('active', active);
+    if (active) item.setAttribute('aria-current', 'page');
+    else item.removeAttribute('aria-current');
+  }
 }
 
 function switchTab(name) {
   const tab = document.querySelector(`.tab[data-tab="${name}"]`);
   if (!tab) return;
-  document.querySelectorAll('.tab').forEach((item) => item.classList.toggle('active', item === tab));
+  markActiveTab(tab);
   document.querySelectorAll('.panel').forEach((panel) => panel.classList.toggle('active', panel.id === name));
   try { if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`); } catch {}
   const panel = document.getElementById(name);
@@ -799,6 +930,7 @@ function switchTab(name) {
   if (name === 'contactos') renderContacts();
   if (name === 'empresas') renderCompanies();
   if (name === 'nuevos') renderCandidates();
+  if (name === 'diario') renderSourceReport();
   if (name === 'perfil') updateProfileStatus();
 }
 
@@ -806,13 +938,30 @@ function switchTab(name) {
 for (const tab of document.querySelectorAll('.tab')) {
   tab.addEventListener('click', () => switchTab(tab.dataset.tab));
 }
+markActiveTab(document.querySelector('.tab.active'));
+const tabsNav = document.querySelector('nav[aria-label="Secciones"]');
+tabsNav?.addEventListener('keydown', (event) => {
+  if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+  const tabs = [...tabsNav.querySelectorAll('.tab')];
+  const index = tabs.indexOf(document.activeElement);
+  if (index < 0) return;
+  let next = index;
+  if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+  if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+  if (event.key === 'Home') next = 0;
+  if (event.key === 'End') next = tabs.length - 1;
+  event.preventDefault();
+  tabs[next].focus();
+  tabs[next].click();
+});
 
 // Filters
 const filters = $('filters');
 filters.addEventListener('input', renderJobs);
-filters.addEventListener('change', renderJobs);
-filters.addEventListener('reset', () => setTimeout(renderJobs, 0));
+filters.addEventListener('change', () => { saveFilterState(); renderJobs(); });
+filters.addEventListener('reset', () => { clearFilterState('Filtros limpiados.'); setTimeout(renderJobs, 0); });
 for (const button of document.querySelectorAll('[data-preset]')) button.addEventListener('click', () => setPreset(button.dataset.preset));
+$('save-filters').addEventListener('click', () => { saveFilterState('Filtros guardados.'); showToast('Filtros guardados en este navegador.'); });
 $('export-jobs').addEventListener('click', exportJobsCsv);
 $('close-dialog').addEventListener('click', () => $('dialog').close());
 $('dialog').addEventListener('click', (event) => { if (event.target === $('dialog')) $('dialog').close(); });
@@ -821,6 +970,7 @@ document.addEventListener('click', (event) => { const detail = event.target.clos
 $('candidate-search').addEventListener('input', renderCandidates);
 $('candidate-only-new').addEventListener('change', renderCandidates);
 $('refresh-candidates').addEventListener('click', refreshCandidates);
+$('export-candidates').addEventListener('click', exportCandidatesCsv);
 $('run-live-search').addEventListener('click', runLiveSearch);
 $('edit-profile').addEventListener('click', () => switchTab('perfil'));
 $('run-full-search').href = fullSearchUrl();
@@ -883,6 +1033,7 @@ $('make-csv-drafts').addEventListener('click', renderCsvDrafts);
 
 loadProfile();
 applyProfileToForm();
+loadFilterState();
 renderCareerExamples();
 renderReadiness();
 render();

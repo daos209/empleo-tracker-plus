@@ -16,7 +16,7 @@
     <div id="readiness" class="readiness" role="status" aria-live="polite">
       <div class="readiness-head"><strong id="readiness-label">Listo para uso</strong><span id="readiness-percent">100 %</span></div>
       <progress id="readiness-bar" value="100" max="100">100 %</progress>
-      <small><span id="readiness-detail">v1.0.0 · 11/11 P0 · 16/16 tests</span> · <span id="readiness-next">v1.1.0 planificada · 0 %</span> · <a href="docs/ESTADO.md" target="_blank" rel="noopener">Ver detalle</a></small>
+      <small><span id="readiness-detail">v1.1.0 · 6/6 P0 · 19/19 tests</span> · <span id="readiness-next">v1.0.0 anterior · 100 %</span> · <a href="docs/ESTADO.md" target="_blank" rel="noopener">Ver detalle</a></small>
     </div>
   </header>
 
@@ -30,7 +30,7 @@
     <button type="button" class="tab" data-tab="diario">Cada día</button>
   </nav>
 
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
     <section id="vacantes" class="panel active" aria-labelledby="vacantes-title">
       <h2 id="vacantes-title">Vacantes</h2>
       <p class="muted">La búsqueda incluye <strong>todas las ofertas y empresas</strong>, estén o no etiquetadas como inclusivas. <strong>Ley inclusión=No verificado</strong> no excluye ni significa que la empresa no contrate personas con discapacidad.</p>
@@ -70,8 +70,9 @@
           </select>
         </label>
         <label class="check"><input id="hide-closed" type="checkbox"> Ocultar cerrada/expirada/descartada</label>
-        <div class="filter-actions"><button type="reset">Limpiar</button><button id="export-jobs" type="button">Exportar CSV</button></div>
+        <div class="filter-actions wide"><button type="reset">Limpiar</button><button id="save-filters" type="button">Guardar filtros</button><button id="export-jobs" type="button">Exportar CSV</button></div>
       </form>
+      <p id="filters-status" class="muted" aria-live="polite"></p>
 
       <div class="quick" aria-label="Filtros rápidos">
         <button type="button" data-preset="all">Todas (incluye sin etiqueta)</button>
@@ -88,7 +89,7 @@
         <button type="button" data-preset="expirada">Expirada</button>
       </div>
 
-      <p id="result-count" class="muted"></p>
+      <p id="result-count" class="muted" aria-live="polite"></p>
       <div class="table-wrap" tabindex="0">
         <table>
           <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Pct</th><th>Familia</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Ley inclusión</th><th></th></tr></thead>
@@ -119,6 +120,7 @@
       <div id="candidate-stats" class="stats" aria-live="polite"></div>
       <div class="toolbar">
         <button id="refresh-candidates" type="button">Actualizar lista programada</button>
+        <button id="export-candidates" type="button">Exportar candidatos CSV</button>
         <button id="run-live-search" class="primary" type="button">Buscar ahora (en vivo)</button>
         <button id="edit-profile" type="button">Mi búsqueda / carrera</button>
         <a class="button" id="run-full-search" href="https://github.com/daos209/empleo-tracker-plus/actions/workflows/daily-scan.yml" target="_blank" rel="noopener">Ejecutar búsqueda completa en GitHub</a>
@@ -284,6 +286,11 @@ Saludos cordiales,
         <article class="card"><h3>GitHub Pages</h3><p><code>.github/workflows/pages.yml</code> publica cada cambio de <code>main</code>.</p></article>
         <article class="card"><h3>Verificación</h3><p><code>npm test</code></p></article>
       </div>
+      <h3>Estado por fuente</h3>
+      <p class="muted">Reporte de la última ejecución. Un bloqueo o error no es cierre ni expiración.</p>
+      <div id="source-report-stats" class="stats" aria-live="polite"></div>
+      <div id="source-report" class="cards"></div>
+      <p><a class="button" href="data/source-report.json" target="_blank" rel="noopener">Ver reporte JSON</a></p>
       <p><a class="button" href="docs/AUTOMATIZACION.md" target="_blank" rel="noopener">Instrucciones</a></p>
     </section>
   </main>
@@ -294,6 +301,7 @@ Saludos cordiales,
   <script src="data/companies.js"></script>
   <script src="data/contacts.js"></script>
   <script src="data/candidates.js"></script>
+  <script src="data/source-report.js"></script>
   <script src="data/status.js"></script>
   <script src="app.js"></script>
 </body>

@@ -2,35 +2,37 @@
 
 **Demo pública:** https://daos209.github.io/empleo-tracker-plus/
 
-**Estado:** `v1.0.0` · 100 % del alcance v1.0 · **107 vacantes** · **222 empresas** · candidatos diarios sin verificar.
+**Estado:** `v1.1.0` · 100 % del alcance v1.1 · **107 vacantes** · **222 empresas** · candidatos diarios sin verificar.
 
 Proyecto estático, reutilizable y sin información personal. Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM** para **cualquier carrera, oficio o cargo**. Familias **TI**, **Adyacente**, **No TI**. Incluye ofertas generales **aunque no declaren inclusión**. No auto-postular. No contacto automático. No inventar.
 
 ## Avance para uso
 
-**Listo para uso: 100 %** · `v1.0.0`
+**Listo para uso: 100 %** · `v1.1.0`
 
 ```text
 ████████████████████ 100 %
 ```
 
-- **11/11 P0** completados.
-- Tests **16/16** · Pages **OK** · Daily scan **OK**.
-- **107 vacantes** · **222 empresas** · **299 candidatos** sin verificar.
+- **6/6 P0** de la v1.1 completados.
+- Tests **19/19** · Pages **OK** · Daily scan **OK**.
+- **107 vacantes** · **222 empresas** · **299 candidatos** · **28 fuentes**.
 
-El 100 % corresponde al alcance v1.0. El backlog v1.1 y los extras bloqueados no impiden usar el proyecto.
+La v1.0.0 quedó cerrada al 100 % y se conserva como base. La v1.1 agrega mejoras de uso diario sin backend ni datos personales.
 
 Detalle y evidencias: [`docs/ESTADO.md`](docs/ESTADO.md).
 
-## Próxima versión: v1.1
+## Novedades v1.1
 
-**Estado: planificada · 0/6 P0 · 0 %**
+- **Filtros guardados:** Vacantes recuerda Match, Ranking, Familia, Estado, Modalidad, Inclusión, Condición, Orden y “ocultar cerradas” en el navegador. No guarda texto libre.
+- **Exportar candidatos CSV:** descarga los candidatos filtrados de **Nuevos** sin datos personales.
+- **Duplicados visibles:** marca “Posible duplicado” por empresa + cargo normalizados; no borra ni fusiona.
+- **Métricas de fuentes:** **Cada día** muestra candidatos, errores, bloqueos y última ejecución por fuente.
+- **Accesibilidad y móvil:** foco visible, navegación por teclado, `aria-current`, tabla convertida en tarjetas en móvil.
 
-Enfoque: filtros guardados, exportación de candidatos, deduplicación visible, métricas de fuentes y accesibilidad/móvil. Sin backend, sin datos personales y sin auto-contacto.
+No incluye Notion automático, LinkedIn, 3M, CV definitivo ni tarea local. Esos ítems no bloquean el uso.
 
-No incluye Notion automático, LinkedIn, 3M, CV definitivo ni tarea local. Esos ítems no bloquean la v1.0 ni la v1.1.
-
-Plan: [`docs/PLAN-V1.1.md`](docs/PLAN-V1.1.md).
+Plan y evidencia: [`docs/PLAN-V1.1.md`](docs/PLAN-V1.1.md).
 
 ## Inicio rápido
 
@@ -60,12 +62,12 @@ npm start
 
 ## Qué incluye
 
-- **Vacantes:** búsqueda y filtros por cargo, empresa, `Match`, `Ranking`, `Familia`, estado, modalidad, ubicación, inclusión y condiciones.
-- **Nuevos:** candidatos de la búsqueda diaria, actualización manual y búsqueda en vivo. Son **sin verificar**.
+- **Vacantes:** búsqueda y filtros por cargo, empresa, `Match`, `Ranking`, `Familia`, estado, modalidad, ubicación, inclusión y condiciones. Filtros guardados en el navegador.
+- **Nuevos:** candidatos de la búsqueda diaria, actualización manual, búsqueda en vivo, exportación CSV y marca de posibles duplicados. Son **sin verificar**.
 - **Mi búsqueda:** cada persona filtra por su carrera, oficio o cargo; el perfil queda solo en su navegador.
 - **Empresas y contactos:** fichas, fuentes, correos verificados y 7 canales inclusivos.
 - **CV y borradores:** plantilla vacía, `mailto`, `.eml` por empresa y CSV. Nada se envía automáticamente.
-- **Cada día:** estado de la actualización automática.
+- **Cada día:** estado de la actualización automática y métricas por fuente.
 - **Respaldo:** CSV y respaldo completo con `npm run backup`.
 
 Detalle: [`docs/GUIA-DE-USO.md`](docs/GUIA-DE-USO.md).
@@ -108,16 +110,17 @@ Detalle: [`docs/REGLAS-DE-DATOS.md`](docs/REGLAS-DE-DATOS.md).
 ## Comandos
 
 ```sh
-npm test        # build + tests
-npm run build   # genera data/*.js
-npm run scan    # búsqueda diaria local
-npm run backup  # respaldo en backups/YYYY-MM-DD/
-npm start       # servidor local
+npm test             # build + tests
+npm run build        # genera data/*.js
+npm run scan         # búsqueda diaria local
+npm run report:sources # regenera data/source-report.json
+npm run backup       # respaldo en backups/YYYY-MM-DD/
+npm start            # servidor local
 ```
 
 ## Estado del proyecto
 
-La versión **1.0.0** está cerrada al **100 % de su alcance**. La búsqueda diaria sigue como operación automática de mantenimiento. La **v1.1.0** está planificada con 6 P0 y todavía en 0 %.
+La versión **1.1.0** está cerrada al **100 % de su alcance** (6/6 P0). La búsqueda diaria sigue como operación automática de mantenimiento y los datos verificados no se modifican automáticamente. La v1.0.0 se conserva como base anterior.
 
 Ver [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md) y [`docs/PLAN-V1.1.md`](docs/PLAN-V1.1.md).
 

@@ -163,7 +163,7 @@ Estos ítems no impiden llegar al 100 % de la v1.0. Se trabajan después o queda
 
 ### Plan v1.1
 
-El plan detallado está en [`PLAN-V1.1.md`](PLAN-V1.1.md). La v1.1 se cierra con **6 P0**:
+El plan detallado está en [`PLAN-V1.1.md`](PLAN-V1.1.md). La v1.1 quedó cerrada al **100 %** con **6/6 P0**:
 
 1. Filtros guardados.
 2. Exportar candidatos filtrados.
@@ -172,7 +172,7 @@ El plan detallado está en [`PLAN-V1.1.md`](PLAN-V1.1.md). La v1.1 se cierra con
 5. Accesibilidad y móvil.
 6. Release v1.1.0.
 
-El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos) es P1 y no bloquea el 100 % de la v1.1.
+El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos) es P1 y queda como backlog posterior; no reabre la v1.1.
 
 ### Bloqueados o fuera de alcance
 
@@ -215,6 +215,7 @@ gh run list --workflow=pages.yml --limit 5
 | 2026-12-12 | README breve y detalles movidos a `docs/` | README 4,5 KB; 4 guías nuevas; `npm test` | Hecho |
 | 2026-12-12 | Panel de avance para uso | `docs/ESTADO.md`; banner en el sitio; 11/11 P0; tests 16/16 | Hecho |
 | 2026-12-12 | Plan v1.1 creado | `docs/PLAN-V1.1.md`; 0/6 P0; alcance y fases | Planificado |
+| 2026-12-12 | v1.1.0 cerrada | Filtros guardados, export CSV candidatos, duplicados, métricas de fuentes, accesibilidad/móvil; `npm test` 19/19; Pages/daily scan verdes; tag `v1.1.0` | Hecho |
 
 ---
 

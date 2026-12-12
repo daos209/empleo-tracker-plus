@@ -15,7 +15,7 @@ Registra `EmpleoTrackerPlusDaily`. Cancelar `schtasks /Delete /TN EmpleoTrackerP
 
 ## GitHub diario
 
-Workflow `daily-scan.yml`, `cron` diario 12:00 UTC + `workflow_dispatch`. Busca en DuocLaboral, 3M, Remotive, Jobicy y fuentes generales; guarda candidatos en `data/candidates.json`; ejecuta `npm test`; hace commit de `data/candidates.json` + `data/candidates.js` con `GITHUB_TOKEN`; despliega Pages en el mismo run (un push del bot no dispara otro workflow). Los candidatos son **sin verificar** y no modifican el tracker. Output artifact 30 días.
+Workflow `daily-scan.yml`, `cron` diario 12:00 UTC + `workflow_dispatch`. Busca en DuocLaboral, 3M, Remotive, Jobicy y fuentes generales; guarda candidatos en `data/candidates.json` y métricas por fuente en `data/source-report.json`; ejecuta `npm test`; hace commit de `data/candidates.json`, `data/candidates.js`, `data/source-report.json` y `data/source-report.js` con `GITHUB_TOKEN`; despliega Pages en el mismo run (un push del bot no dispara otro workflow). Los candidatos son **sin verificar** y no modifican el tracker. Output artifact 30 días.
 
 Manual desde la página: **Actualizar lista programada** relee el último JSON; **Buscar ahora** consulta Remotive/Jobicy desde el navegador (CORS, no guarda); **Ejecutar búsqueda completa en GitHub** abre el workflow (requiere sesión; una página estática no puede lanzar Actions sin token/backend). La CDN de Pages puede cachear hasta ~10 minutos. Para actualizar sitio verificado: rama + PR + revisión + `npm test`; no auto-merge. No commits/pushes/merges sin autorización. No contacto ni auto-postulación.
 
@@ -35,4 +35,4 @@ Manual desde la página: **Actualizar lista programada** relee el último JSON; 
 
 ## Cierre y no-loop
 
-El avance de la versión 1.0 se mide por criterios P0, no por tiempo. La búsqueda diaria es un loop operativo continuo, separado del loop de construcción finito. El criterio de 100 %, las fases y las reglas para declarar un bloqueo están en [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md).
+El avance de la versión se mide por criterios P0, no por tiempo. La búsqueda diaria es un loop operativo continuo, separado del loop de construcción finito. El cierre de v1.0 está en [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md) y el cierre de v1.1 en [`PLAN-V1.1.md`](PLAN-V1.1.md).

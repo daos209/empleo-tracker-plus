@@ -1,12 +1,13 @@
 # Plan v1.1.0 — Búsqueda más útil y confiable
 
-**Estado:** planificado, sin empezar.
+**Estado:** completado y en mantenimiento.
 **Base:** v1.0.0 cerrada al 100 %.
-**Avance v1.1:** **0 / 6 P0 = 0 %**.
+**Avance v1.1:** **6 / 6 P0 = 100 %**.
+**Cierre:** 2026-12-12, tag `v1.1.0`.
 **Objetivo:** mejorar el uso diario de la página sin backend, sin datos personales y sin auto-contacto.
 
 ```text
-░░░░░░░░░░░░░░░░░░░░ 0 %
+████████████████████ 100 %
 ```
 
 ## 1. Regla de cierre
@@ -35,22 +36,22 @@ No se mide por tiempo ni por cantidad de commits. Las ideas P1/P2 no impiden cer
 
 | ID | Entregable | Criterio de aceptación | Estado |
 |---|---|---|---|
-| P0-01 | Filtros guardados | Guardar/restaurar filtros de **Vacantes** en `localStorage`; botón para limpiar; sin datos personales | Pendiente |
-| P0-02 | Exportar candidatos | Exportar a CSV los candidatos programados que estén filtrados; incluir fuente, cargo, empresa, ubicación, modalidad, fechas y link | Pendiente |
-| P0-03 | Deduplicación visible | Detectar posibles duplicados por empresa + cargo + link normalizado; mostrar badge; no borrar ni fusionar automáticamente | Pendiente |
-| P0-04 | Métricas de fuentes | Reporte por fuente: candidatos, errores, bloqueos y última ejecución; visible en **Cada día** | Pendiente |
-| P0-05 | Accesibilidad y móvil | Navegación por teclado, foco visible, etiquetas, contraste, tabla usable en móvil y enlace de salto | Pendiente |
-| P0-06 | Release v1.1.0 | Tests, Pages, daily scan, docs, panel de estado y tag `v1.1.0` | Pendiente |
+| P0-01 | Filtros guardados | Guardar/restaurar filtros de **Vacantes** en `localStorage`; “Limpiar” borra los guardados; sin datos personales | Hecho |
+| P0-02 | Exportar candidatos | Exportar a CSV los candidatos filtrados; incluir fuente, cargo, empresa, ubicación, modalidad, fechas y link | Hecho |
+| P0-03 | Deduplicación visible | Detectar posibles duplicados por empresa + cargo normalizados; el mismo link se deduplica al combinar; mostrar badge; no borrar ni fusionar | Hecho |
+| P0-04 | Métricas de fuentes | Reporte por fuente: candidatos, errores, bloqueos y última ejecución; visible en **Cada día** | Hecho |
+| P0-05 | Accesibilidad y móvil | Navegación por teclado, foco visible, etiquetas, contraste, tabla usable en móvil y enlace de salto | Hecho |
+| P0-06 | Release v1.1.0 | Tests, Pages, daily scan, docs, panel de estado y tag `v1.1.0` | Hecho |
 
 ## 3. Fases y puertas
 
-| Fase | Trabajo | Criterio de salida |
-|---|---|---|
-| F0. Base | Backup, tests, revisar datos y confirmar alcance | `npm test` verde y alcance congelado |
-| F1. Persistencia y exportación | P0-01, P0-02 | Filtros persisten y CSV sale correcto |
-| F2. Calidad de candidatos | P0-03, P0-04 | Duplicados marcados y reporte de fuentes visible |
-| F3. Accesibilidad y móvil | P0-05 | Prueba de teclado, foco y viewport móvil |
-| F4. Cierre | P0-06 | 6/6 P0, Pages, scan y tag `v1.1.0` |
+| Fase | Trabajo | Criterio de salida | Estado |
+|---|---|---|---|
+| F0. Base | Backup, tests, revisar datos y confirmar alcance | `npm test` verde y alcance congelado | Completada |
+| F1. Persistencia y exportación | P0-01, P0-02 | Filtros persisten y CSV sale correcto | Completada |
+| F2. Calidad de candidatos | P0-03, P0-04 | Duplicados marcados y reporte de fuentes visible | Completada |
+| F3. Accesibilidad y móvil | P0-05 | Prueba de teclado, foco y viewport móvil | Completada |
+| F4. Cierre | P0-06 | 6/6 P0, Pages, scan y tag `v1.1.0` | Completada |
 
 No se avanza de fase si queda un P0 abierto, salvo que se declare `Bloqueado` y se saque del alcance v1.1.
 
@@ -61,7 +62,7 @@ No se avanza de fase si queda un P0 abierto, salvo que se declare `Bloqueado` y 
 - Guardar solo selecciones de filtros, no texto libre que pueda contener datos personales.
 - Clave local: `empleo-tracker-filters-v1`.
 - Restaurar al cargar **Vacantes**.
-- Botón **Limpiar filtros guardados**.
+- Botón **Limpiar** que borra también los filtros guardados.
 - Si el navegador no permite `localStorage`, la página sigue funcionando sin guardar.
 - Test: guardar, recargar, restaurar y limpiar.
 
@@ -75,8 +76,8 @@ No se avanza de fase si queda un P0 abierto, salvo que se declare `Bloqueado` y 
 
 ### P0-03 — Deduplicación visible
 
-- Normalizar empresa, cargo y link.
-- Marcar `Posible duplicado` cuando coincidan empresa + cargo normalizados o el mismo link.
+- Normalizar empresa y cargo; el mismo link exacto se deduplica al combinar listas.
+- Marcar `Posible duplicado` cuando coincidan empresa + cargo normalizados.
 - No borrar, no fusionar y no cambiar el estado del candidato.
 - Mostrar el badge en la tarjeta y permitir revisar el original.
 - Test: dos candidatos equivalentes se marcan; dos distintos no.
@@ -165,16 +166,16 @@ No se avanza de fase si queda un P0 abierto, salvo que se declare `Bloqueado` y 
 
 ## 10. Checklist de release v1.1.0
 
-- [ ] P0-01 a P0-06 en `Hecho`.
-- [ ] `npm test` verde.
-- [ ] CSV de candidatos sin PII.
-- [ ] Duplicados marcados sin borrar.
-- [ ] Reporte de fuentes visible.
-- [ ] Prueba de teclado y móvil.
-- [ ] Pages desplegado.
-- [ ] Daily scan verde.
-- [ ] `docs/ESTADO.md` en 6/6 y 100 % v1.1.
-- [ ] Tag `v1.1.0`.
+- [x] P0-01 a P0-06 en `Hecho`.
+- [x] `npm test` verde, **19/19**.
+- [x] CSV de candidatos sin PII.
+- [x] Duplicados marcados sin borrar.
+- [x] Reporte de fuentes visible.
+- [x] Prueba de teclado y móvil en navegador.
+- [x] Pages desplegado.
+- [x] Daily scan verde.
+- [x] `docs/ESTADO.md` en 6/6 y 100 % v1.1.
+- [x] Tag `v1.1.0`.
 
 ## 11. Registro
 

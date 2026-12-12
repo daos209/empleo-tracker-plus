@@ -176,15 +176,16 @@ test('Panel de estado y listo para uso consistente', () => {
   const app = readFileSync(`${base}/app.js`, 'utf8');
   assert.equal(readiness.ready, true);
   assert.equal(readiness.percentage, 100);
-  assert.equal(readiness.version, 'v1.0.0');
-  assert.equal(readiness.next.version, 'v1.1.0');
-  assert.equal(readiness.next.percentage, 0);
-  assert.equal(readiness.next.p0, '0/6');
+  assert.equal(readiness.version, 'v1.1.0');
+  assert.equal(readiness.p0, '6/6');
+  assert.equal(readiness.tests, '19/19');
+  assert.equal(readiness.previous.version, 'v1.0.0');
+  assert.equal(readiness.previous.percentage, 100);
   assert.match(statusDoc, /Listo para uso.*100 %/);
-  assert.match(statusDoc, /11 \/ 11 P0/);
-  assert.match(statusDoc, /16\/16/);
+  assert.match(statusDoc, /6 \/ 6 P0/);
+  assert.match(statusDoc, /19\/19/);
   assert.match(statusDoc, /299/);
-  assert.match(statusDoc, /0 \/ 6 P0/);
+  assert.match(statusDoc, /v1\.0\.0/);
   assert.match(statusDoc, /PLAN-V1\.1\.md/);
   assert.match(readme, /Listo para uso.*100 %/);
   assert.match(readme, /docs\/ESTADO\.md/);
@@ -193,9 +194,56 @@ test('Panel de estado y listo para uso consistente', () => {
   assert.match(html, /data\/status\.js/);
   assert.match(app, /renderReadiness/);
   assert.match(app, /EMPLEO_STATUS/);
-  assert.match(app, /status\.next/);
+  assert.match(app, /status\.previous/);
   assert.ok(existsSync(`${base}/data/status.js`));
   assert.ok(existsSync(`${base}/docs/PLAN-V1.1.md`));
+});
+
+test('Filtros de vacantes guardados sin datos personales', () => {
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  for (const id of ['save-filters', 'filters-status']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(app, /FILTER_STORAGE_KEY/);
+  assert.match(app, /FILTER_SELECT_IDS/);
+  assert.match(app, /saveFilterState/);
+  assert.match(app, /loadFilterState/);
+  assert.match(app, /clearFilterState/);
+  assert.doesNotMatch(app, /FILTER_SELECT_IDS\s*=\s*\[[^\]]*'search'/);
+  assert.doesNotMatch(app, /FILTER_SELECT_IDS\s*=\s*\[[^\]]*'ubicacion'/);
+});
+
+test('Candidatos: exportación CSV, duplicados y reporte de fuentes', () => {
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const report = readJson('data/source-report.json');
+  const sources = readJson('data/sources.json');
+  for (const id of ['export-candidates', 'source-report', 'source-report-stats']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(app, /exportCandidatesCsv/);
+  assert.match(app, /candidateDuplicateKey/);
+  assert.match(app, /candidateDuplicateInfo/);
+  assert.match(app, /Posible duplicado/);
+  assert.match(app, /EMPLEO_SOURCE_REPORT/);
+  assert.match(html, /data\/source-report\.js/);
+  assert.ok(Array.isArray(report.sources) && report.sources.length > 0);
+  assert.equal(report.sources.length, sources.length);
+  for (const field of ['name', 'url', 'scan', 'candidates', 'checks', 'errors', 'blocked', 'rendering', 'lastRun', 'status']) assert.ok(Object.hasOwn(report.sources[0], field), field);
+  assert.ok(report.summary && Number.isFinite(report.summary.total));
+  assert.doesNotMatch(app, /exportCandidatesCsv[\s\S]{0,600}(ContactoRRHH|Teléfono|Correo personal)/);
+});
+
+test('Accesibilidad y móvil: foco, teclado y tarjetas', () => {
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const css = readFileSync(`${base}/styles.css`, 'utf8');
+  assert.match(html, /id="contenido" tabindex="-1"/);
+  assert.match(html, /result-count[^>]*aria-live="polite"/);
+  assert.match(app, /aria-current/);
+  assert.match(app, /ArrowRight/);
+  assert.match(app, /data-label="Cargo"/);
+  assert.match(app, /data-label="Acciones"/);
+  assert.match(css, /:focus-visible/);
+  assert.match(css, /@media \(max-width:700px\)/);
+  assert.match(css, /td::before/);
 });
 
 test('Búsqueda reutilizable por carrera u oficio para cada persona', () => {
@@ -262,7 +310,7 @@ test('Todos los IDs usados por app.js existen en index.html', () => {
 });
 
 test('Generated JS data exists and no secrets', () => {
-  for (const file of ['data/jobs.js','data/companies.js','data/contacts.js','data/candidates.js','data/status.js']) assert.ok(existsSync(`${base}/${file}`));
+  for (const file of ['data/jobs.js','data/companies.js','data/contacts.js','data/candidates.js','data/source-report.js','data/status.js']) assert.ok(existsSync(`${base}/${file}`));
   const root = readdirSync(base);
   assert.ok(!root.includes('.env'));
   const source = readFileSync(`${base}/app.js`, 'utf8');

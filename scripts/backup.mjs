@@ -9,6 +9,7 @@ const jobs = await readJson('jobs');
 const companies = await readJson('companies');
 const contacts = await readJson('contacts');
 const candidateData = await readJson('candidates');
+const sourceReport = await readJson('source-report');
 const candidates = Array.isArray(candidateData) ? candidateData : (candidateData.candidates || []);
 const unknown = 'No verificado';
 const jobFields = ['Nº fila','Cargo','Empresa','Nº empresa','Empleador legal','Marca','Estado','Cerrada','Cerrada el','Motivo cierre','Modalidad','Ubicación','Turnos','Horas','Rotación','Seniority','Tipo','Salario','Renta','Fecha publicación','Fecha expira','Última revisión','Fuente','Fuente URL','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Movilidad propia','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Salud','Seguridad','Traslado','Alojamiento','Viajes'];
@@ -25,6 +26,7 @@ await Promise.all([
   writeFile(`${out}/companies.json`, JSON.stringify(companies, null, 2) + '\n'),
   writeFile(`${out}/contacts.json`, JSON.stringify(contacts, null, 2) + '\n'),
   writeFile(`${out}/candidates.json`, JSON.stringify(candidateData, null, 2) + '\n'),
+  writeFile(`${out}/source-report.json`, JSON.stringify(sourceReport, null, 2) + '\n'),
   writeFile(`${out}/jobs.csv`, '\ufeff' + csv(jobFields, jobs)),
   writeFile(`${out}/companies.csv`, '\ufeff' + csv(companyFields, companies)),
   writeFile(`${out}/contacts.csv`, '\ufeff' + csv(contactFields, contacts)),

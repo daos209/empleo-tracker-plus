@@ -1,18 +1,16 @@
 window.EMPLEO_STATUS = {
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "ready": true,
   "percentage": 100,
   "label": "Listo para uso",
-  "p0": "11/11",
-  "tests": "16/16",
+  "p0": "6/6",
+  "tests": "19/19",
   "updatedAt": "2026-12-12",
-  "note": "100 % del alcance v1.0; la v1.1 está planificada y no bloquea el uso.",
+  "note": "v1.1 completa: filtros guardados, exportación de candidatos, duplicados visibles, métricas de fuentes y accesibilidad.",
   "docs": "docs/ESTADO.md",
-  "next": {
-    "version": "v1.1.0",
-    "label": "Planificada",
-    "percentage": 0,
-    "p0": "0/6",
-    "plan": "docs/PLAN-V1.1.md"
+  "previous": {
+    "version": "v1.0.0",
+    "percentage": 100,
+    "p0": "11/11"
   }
 };

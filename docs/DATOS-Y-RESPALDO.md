@@ -8,6 +8,7 @@
 | `data/companies.json` | 222 empresas. |
 | `data/contacts.json` | Contactos y 7 canales inclusivos verificados. |
 | `data/candidates.json` | Candidatos diarios **sin verificar**. |
+| `data/source-report.json` | Métricas por fuente: candidatos, errores, bloqueos y última ejecución. |
 | `data/status.json` | Estado de avance y porcentaje listo para uso. |
 | `data/sources.json` | Fuentes del scan. |
 | `data/*.js` | Copias generadas para el navegador. |
@@ -48,7 +49,7 @@ npm run backup
 
 Crea `backups/YYYY-MM-DD/` con:
 
-- `jobs.json`, `companies.json`, `contacts.json`, `candidates.json`;
+- `jobs.json`, `companies.json`, `contacts.json`, `candidates.json`, `source-report.json`;
 - `jobs.csv`, `companies.csv`, `contacts.csv`, `candidates.csv`;
 - `jobs.md`;
 - `Final_Table.md`, `Final_Table_Short.md`.
@@ -60,6 +61,7 @@ No borrar cerradas/expiradas. No modificar originales. Notion es fuente principa
 - Automática: `.github/workflows/daily-scan.yml`.
 - Manual: `workflow_dispatch` o botón **Ejecutar búsqueda completa en GitHub**.
 - Local: `npm run scan`.
+- Reporte de fuentes: `npm run report:sources`.
 - Windows/OpenCode: ver [`AUTOMATIZACION.md`](AUTOMATIZACION.md).
 
-El scan guarda candidatos sin verificar; no modifica `jobs.json`, no asigna match/ranking/porcentaje, no contacta y no postula.
+El scan guarda candidatos sin verificar y métricas de fuentes; no modifica `jobs.json`, no asigna match/ranking/porcentaje, no contacta y no postula.

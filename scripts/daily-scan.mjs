@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { buildSourceReport } from './source-report.mjs';
 
 const base = process.cwd();
 const today = new Date().toISOString().slice(0, 10);
@@ -264,6 +265,16 @@ await writeFile(candidatesFile, JSON.stringify(candidateData, null, 2) + '\n');
 
 const report = { generatedAt: new Date().toISOString(), date: today, mode: 'daily_candidate_scan', searchScope: 'all_jobs_including_unlabeled', verifiedJobsCount: existingJobs.length, verifiedJobsAdded: 0, verifiedJobsChanged: 0, matchRankingChanged: 0, contactsSent: 0, applicationsSent: 0, closedOrExpiredChanged: 0, testRecordsChanged: 0, newCandidates: uniqueCandidates.length, candidateCount: storedList.length, candidates: uniqueCandidates, checks, renderingChecks, rejectedOrBlocked: errors, existingLinkCount: existingLinks.size, instructions: ['No auto-postular. No contacto. No LinkedIn. No contacto automático.', 'Search all jobs and companies, including those without an inclusion label or inclusive channel. Absence of a label is not exclusion and is not No; keep Ley inclusión=No verificado until evidence.', 'Candidates are saved in data/candidates.json, not data/jobs.json. Candidate != verified. Verify original link + active + no duplicate + all conditions before separate verified update.', 'Match, Ranking, Porcentaje not auto-assigned; no auto re-ranking.', 'No verificado != cerrada ni expirada. Blocked/rendering/captcha/403/404/DNS/TLS/no_matching/source_conflict/query_limit/mcp_missing not closure.', 'Preserve originals, closed/expired Ranking=E Porcentaje=0, Cerrada, Expirada, Nº fila, Nº empresa. No test.', 'Review verified inclusion channels only from their official sources if chosen by a person; no automatic CV sending.'] };
 await writeFile(`${outputDir}/${today}.json`, JSON.stringify(report, null, 2) + '\n');
+const sourceReport = buildSourceReport({
+  sources,
+  candidates: storedList,
+  checks,
+  errors,
+  renderingChecks,
+  date: today,
+  generatedAt: report.generatedAt
+});
+await writeFile(`${base}/data/source-report.json`, JSON.stringify(sourceReport, null, 2) + '\n');
 const md = [`# Actualización diaria verificada — ${today}`, '', `Generado: ${report.generatedAt}`, '', '## Alcance', '', '- Todas las ofertas y empresas, incluidas las que no declaran inclusión ni están en canales inclusivos.', '- La ausencia de etiqueta no excluye; `Ley inclusión=No verificado` hasta evidencia.', '- Candidatos guardados en `data/candidates.json`; no se agregan a `data/jobs.json` sin verificación individual.', '', '## Resultado', '', `- Vacantes verificadas actuales: ${report.verifiedJobsCount}`, `- Novedades verificadas agregadas por este scan: 0`, `- Candidatos nuevos detectados en esta ejecución: ${uniqueCandidates.length}`, `- Candidatos guardados para revisión: ${storedList.length}`, `- Match/Ranking/Porcentaje modificados: 0`, `- Contactos enviados: 0`, `- Postulaciones enviadas: 0`, `- Cerrada/Expirada modificadas: 0`, `- Test records modificados: 0`, '', '## Candidatos detectados en esta ejecución (NO verificados)', '', ...(uniqueCandidates.length ? uniqueCandidates.map((c) => `- ${c.Cargo} — ${c.Empresa} — ${c.Fuente} — ${c['Link original']}`) : ['Sin candidatos nuevos en esta ejecución. Sin novedades verificadas.']), '', '## Bloqueos / errores (no son cerrada ni expirada)', '', ...(errors.length ? errors.map((e) => `- ${e.name || e.source || 'Fuente'}: ${e.status || 'blocked'} — ${e.url || ''}`) : ['Sin errores registrados.']), '', '## Fuentes revisadas', '', ...sources.map((s) => `- ${s.name}: ${s.url}`), '', '## Reglas', '', 'No inventar. No auto-postular. No contacto. No LinkedIn. No auto re-ranking. No salario/renta/salud/seguridad/traslado/alojamiento/viajes/licencia/ajustes/empleador legal/marca inventados. No borrar cerrada/expirada. `Ley inclusión=Sí` solo con evidencia + empleador + tamaño + regla + obligación + credencial + medida alternativa. No spam.', ''];
 await writeFile(`${outputDir}/${today}.md`, md.join('\n'));
-console.log(JSON.stringify({ report: `${outputDir}/${today}.md`, json: `${outputDir}/${today}.json`, candidatesFile, checks: checks.length, newCandidates: uniqueCandidates.length, candidatesStored: storedList.length, errors: errors.length, verifiedJobsAdded: 0 }, null, 2));
+console.log(JSON.stringify({ report: `${outputDir}/${today}.md`, json: `${outputDir}/${today}.json`, candidatesFile, sourceReport: 'data/source-report.json', checks: checks.length, newCandidates: uniqueCandidates.length, candidatesStored: storedList.length, errors: errors.length, verifiedJobsAdded: 0 }, null, 2));

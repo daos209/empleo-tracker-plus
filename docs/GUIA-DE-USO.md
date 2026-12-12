@@ -10,13 +10,14 @@
 | **Empresas** | Revisar empresas, sector, región y datos verificados. |
 | **Contactos** | Ver canales, correos, requisitos y crear borradores. |
 | **CV** | Generar una plantilla vacía; el CV real no se sube. |
-| **Cada día** | Revisar el estado de la actualización automática. |
+| **Cada día** | Revisar la actualización automática y métricas por fuente. |
 
 ## Vacantes
 
 - Buscar por cargo, empresa, requisitos, palabra clave, ubicación o notas.
 - Filtrar por `Match`, `Ranking`, `Familia`, `Estado`, `Modalidad`, ubicación, inclusión y condiciones.
 - Filtros rápidos: abiertas, A/B, match alto, TI, adyacente, no TI, remoto/LATAM, inclusión verificada, inclusión no verificada, cerrada y expirada.
+- **Filtros guardados:** `Guardar filtros` recuerda selecciones en este navegador. `Limpiar` borra filtros y guardado. No se guarda texto libre.
 - La búsqueda es amplia: incluye ofertas generales **aunque no declaren inclusión**. `Ley inclusión=No verificado` no excluye ni equivale a `No`.
 - Exportar el resultado a CSV.
 - Ocultar cerradas/expiradas/descartadas solo en la vista; no se borran de los datos.
@@ -24,10 +25,12 @@
 ## Nuevos
 
 - **Actualizar lista programada:** relee el último `data/candidates.json` sin ejecutar el scan.
+- **Exportar candidatos CSV:** descarga los candidatos filtrados (sin datos personales).
 - **Buscar ahora (en vivo):** consulta Remotive y Jobicy desde el navegador. Los resultados no se guardan ni se envían.
 - **Mi búsqueda / carrera:** abre el perfil local.
 - **Ejecutar búsqueda completa en GitHub:** abre el workflow para lanzarlo con todas las fuentes. Requiere sesión de GitHub; una página estática no puede lanzar Actions sin token/backend.
 - **Solo primera detección hoy:** filtra los candidatos nuevos del día.
+- **Posible duplicado:** marca empresa + cargo equivalentes; no borra ni fusiona.
 
 Los candidatos son **sin verificar**: no se agregan a `data/jobs.json`, no reciben `Match`, `Ranking` ni `Porcentaje` automático, no se postula y no se contacta. Verifica siempre el original, la vigencia, los requisitos y las condiciones.
 

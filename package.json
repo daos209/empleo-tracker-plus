@@ -1,6 +1,6 @@
 {
   "name": "empleo-tracker-plus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Buscador verificado de empleo Chile + remoto/LATAM. TI, adyacente y no TI. Proyecto estático sin información personal.",
   "type": "module",
@@ -9,6 +9,7 @@
     "build": "node scripts/build-data.mjs",
     "test": "npm run build && node --test tests/*.test.mjs",
     "scan": "node scripts/daily-scan.mjs",
+    "report:sources": "node scripts/source-report.mjs",
     "backup": "node scripts/backup.mjs",
     "schedule:daily": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule-daily.ps1"
   },
