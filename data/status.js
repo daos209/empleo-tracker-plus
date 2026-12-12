@@ -15,8 +15,8 @@ window.EMPLEO_STATUS = {
   },
   "next": {
     "version": "v1.2.0",
-    "percentage": 0,
+    "percentage": 2,
     "p0": "0/7",
-    "label": "Planificado (no iniciado)"
+    "label": "En curso (verificación de candidatos)"
   }
 };

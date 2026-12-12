@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:40:32.638Z",
+  "generatedAt": "2026-12-12T21:47:11.691Z",
   "date": "2026-12-12",
   "searchScope": "all_jobs_including_unlabeled",
   "source": "GitHub Actions daily-scan",
@@ -532,7 +532,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular."
+      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa en DuocLaboral 2026-12-12. Agregada a vacantes verificadas (Nº108).",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Desarrollo Web, Integraciones y Automatización de Procesos - NoMall®",
@@ -555,7 +559,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular."
+      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada 2026-12-12: es práctica (no empleo), part-time, remota. No calza como vacante laboral.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Devops Engineer (AWS)",
@@ -1130,7 +1138,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a Brasil (no Chile/LATAM elegible para perfil).",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Junior Back-End Engineer - Management Solutions (Mexico)",
@@ -1153,7 +1165,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a México (no Chile/LATAM elegible para perfil).",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "LATAM Enterprise Account Executive - Spanish speaker",
@@ -2507,7 +2523,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: soporte remoto LATAM/AMER, pero requiere 3+ años y turno fin de semana 16:00-02:00 UTC. Calce bajo/medio; no agregada a vacantes por calce y restricciones.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Talent Sourcer (Design & Creative) - Technology & Creative Network",
@@ -5037,7 +5057,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: full-stack worldwide contract, requiere 3+ años. Calce bajo/medio.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Gasfitería a la plata y Carpintería de terminación",
@@ -6404,7 +6428,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-12",
-      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: IT support worldwide, pero requiere 6+ años MSP (senior). Calce bajo para perfil junior.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Trabajo Part - Time",
