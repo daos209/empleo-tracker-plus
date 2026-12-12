@@ -186,6 +186,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | Vista postulaciones | Seguimiento manual | Lista postuladas + fecha/próximo paso, sin auto-envío |
 | Alertas locales de perfil | Detectar calces | Aviso en navegador para nuevos candidatos que calzan; sin correo |
 | Exportación manual de cambios | Respaldo/Notion | CSV/paquete diario para copiar a Notion sin sync automático |
+| Cola de verificación de candidatos | Evitar que queden sin verificar | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist de verificación (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular |
 
 ### Bloqueados o fuera de alcance
 
