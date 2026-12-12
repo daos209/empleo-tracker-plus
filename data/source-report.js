@@ -1,10 +1,10 @@
 window.EMPLEO_SOURCE_REPORT = {
-  "generatedAt": "2026-12-12T21:27:13.315Z",
+  "generatedAt": "2026-12-12T21:40:32.645Z",
   "date": "2026-12-12",
-  "candidateCount": 299,
+  "candidateCount": 301,
   "summary": {
-    "total": 28,
-    "withCandidates": 5,
+    "total": 30,
+    "withCandidates": 6,
     "withErrors": 7,
     "blocked": 7,
     "rendering": 5
@@ -338,6 +338,30 @@ window.EMPLEO_SOURCE_REPORT = {
       "name": "HireLATAM",
       "url": "https://hirelatam.com/",
       "scan": "http",
+      "candidates": 0,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-12",
+      "status": "ok"
+    },
+    {
+      "name": "RemoteOK API",
+      "url": "https://remoteok.com/api",
+      "scan": "remoteok",
+      "candidates": 2,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-12",
+      "status": "ok"
+    },
+    {
+      "name": "Arbeitnow API",
+      "url": "https://www.arbeitnow.com/api/job-board-api",
+      "scan": "arbeitnow",
       "candidates": 0,
       "checks": 1,
       "errors": 0,

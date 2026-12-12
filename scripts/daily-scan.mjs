@@ -241,18 +241,88 @@ async function scanJobicy(source) {
   } catch (error) { errors.push({ name: source.name, url, status: 'blocked', error: String(error?.message || error) }); }
 }
 
+
+async function scanRemoteOK(source) {
+  const url = source.apiUrl || source.url;
+  try {
+    const response = await fetchWithTimeout(url);
+    const json = await response.json();
+    const jobs = Array.isArray(json) ? json.filter((x) => x && x.id) : [];
+    let matches = 0;
+    for (const job of jobs) {
+      const location = String(job.location || '');
+      const text = [job.position, job.company, location, ...(job.tags || [])].join(' ');
+      const latam = isLatamOrWorldwide(text) || /worldwide|anywhere|global/i.test(location);
+      if (!latam) continue;
+      matches++;
+      saveCandidate(makeCandidate({
+        Cargo: String(job.position || UNKNOWN).trim(),
+        Empresa: String(job.company || UNKNOWN).trim(),
+        Fuente: source.name,
+        'Fuente URL': source.url,
+        'Link original': job.url || job.apply_url || UNKNOWN,
+        Ubicación: location || 'Remote',
+        Modalidad: 'Remoto',
+        Tipo: UNKNOWN,
+        'Categoría': Array.isArray(job.tags) ? job.tags[0] || UNKNOWN : UNKNOWN,
+        Tags: Array.isArray(job.tags) ? job.tags.slice(0, 16).join(', ') : '',
+        'Resumen': safeSummary(job.description) || UNKNOWN,
+        'Salario': (job.salary_min || job.salary_max) ? [job.salary_min, job.salary_max].filter(Boolean).join('-') : UNKNOWN,
+        'Publicado': job.date ? String(job.date).slice(0, 10) : (job.epoch ? new Date(job.epoch * 1000).toISOString().slice(0, 10) : UNKNOWN),
+        Notas: 'Candidato de RemoteOK filtrado por ubicación/remoto global; no guardado como vacante verificada. Verificar original.'
+      }));
+    }
+    checks.push({ name: source.name, url, status: 'scanned', returned: jobs.length, matches });
+  } catch (error) { errors.push({ name: source.name, url, status: 'blocked', error: String(error?.message || error) }); }
+}
+
+async function scanArbeitnow(source) {
+  const url = source.apiUrl || source.url;
+  try {
+    const response = await fetchWithTimeout(url);
+    const json = await response.json();
+    const jobs = Array.isArray(json.data) ? json.data : Array.isArray(json.jobs) ? json.jobs : [];
+    let matches = 0;
+    for (const job of jobs) {
+      const location = String(job.location || '');
+      const text = [job.title, job.company_name, location, ...(job.tags || [])].join(' ');
+      const latam = isLatamOrWorldwide(text) || (job.remote && /worldwide|anywhere|global|americas|europe|latam/i.test(text));
+      if (!latam) continue;
+      matches++;
+      saveCandidate(makeCandidate({
+        Cargo: String(job.title || UNKNOWN).trim(),
+        Empresa: String(job.company_name || UNKNOWN).trim(),
+        Fuente: source.name,
+        'Fuente URL': source.url,
+        'Link original': job.url || UNKNOWN,
+        Ubicación: location || 'Remote',
+        Modalidad: job.remote ? 'Remoto' : normalizeModality(location),
+        Tipo: Array.isArray(job.job_types) ? job.job_types.join(', ') : UNKNOWN,
+        'Categoría': Array.isArray(job.tags) ? job.tags[0] || UNKNOWN : UNKNOWN,
+        Tags: Array.isArray(job.tags) ? job.tags.slice(0, 16).join(', ') : '',
+        'Resumen': safeSummary(job.description) || UNKNOWN,
+        'Salario': UNKNOWN,
+        'Publicado': job.created_at ? new Date(job.created_at * 1000).toISOString().slice(0, 10) : UNKNOWN,
+        Notas: 'Candidato de Arbeitnow filtrado por ubicación/remoto; no guardado como vacante verificada. Verificar original.'
+      }));
+    }
+    checks.push({ name: source.name, url, status: 'scanned', returned: jobs.length, matches });
+  } catch (error) { errors.push({ name: source.name, url, status: 'blocked', error: String(error?.message || error) }); }
+}
 for (const source of sources) {
   if (source.scan === 'duoc') await scanDuoc(source);
   else if (source.scan === 'workday3m') await scanWorkday3m(source);
   else if (source.scan === 'remotive') await scanRemotive(source);
   else if (source.scan === 'jobicy') await scanJobicy(source);
+  else if (source.scan === 'remoteok') await scanRemoteOK(source);
+  else if (source.scan === 'arbeitnow') await scanArbeitnow(source);
   else await checkUrl(source);
 }
 
 const uniqueCandidates = [...new Map(discovered.map((candidate) => [candidateKey(candidate), candidate])).values()];
 const storedList = [...storedCandidates.values()]
   .sort((a, b) => String(b['Primera detección'] || '').localeCompare(String(a['Primera detección'] || '')) || String(a.Cargo || '').localeCompare(String(b.Cargo || '')))
-  .slice(0, 300);
+  .slice(0, 450);
 const candidateData = {
   generatedAt: new Date().toISOString(),
   date: today,

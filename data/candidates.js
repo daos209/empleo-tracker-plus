@@ -1,9 +1,9 @@
 window.EMPLEO_CANDIDATES = {
-  "generatedAt": "2026-12-12T21:27:13.310Z",
+  "generatedAt": "2026-12-12T21:40:32.638Z",
   "date": "2026-12-12",
   "searchScope": "all_jobs_including_unlabeled",
   "source": "GitHub Actions daily-scan",
-  "candidateCount": 299,
+  "candidateCount": 301,
   "candidates": [
     {
       "Cargo": "¡Buscamos Practicante para nuestro equipo de Prevención de Riesgos!",
@@ -648,6 +648,29 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+    },
+    {
+      "Cargo": "Director, Customer Services",
+      "Empresa": "Elation Health",
+      "Fuente": "RemoteOK API",
+      "Fuente URL": "https://remoteok.com/api",
+      "Link original": "https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
+      "Ubicación": "Worldwide",
+      "Modalidad": "Remoto",
+      "Tipo": "No verificado",
+      "Categoría": "customer support",
+      "Tags": "customer support",
+      "Resumen": "Our team is committed to enhancing physician and patient quality of life through Elation Health, a SaaS cloud-based clinical platform. Since inception, weâve been focused on exceptional customer experience that delights our customers and enables physicians to deliver phenomenal care to patients. The Director, Customer Services is the accountable executive for Elationâs Onboarding and Professio",
+      "Salario": "No verificado",
+      "Publicado": "2026-12-11",
+      "Estado": "Candidato sin verificar",
+      "Ley inclusión": "No verificado",
+      "Match con perfil": "No evaluado",
+      "Ranking": "No verificado",
+      "Porcentaje ingreso": null,
+      "Primera detección": "2026-12-12",
+      "Última detección": "2026-12-12",
+      "Notas": "Candidato de RemoteOK filtrado por ubicación/remoto global; no guardado como vacante verificada. Verificar original."
     },
     {
       "Cargo": "Early Childhood Math Teacher (PT)",
@@ -2622,6 +2645,29 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular."
     },
     {
+      "Cargo": "Telugu Localization Translator (Localization)",
+      "Empresa": "Duolingo",
+      "Fuente": "RemoteOK API",
+      "Fuente URL": "https://remoteok.com/api",
+      "Link original": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
+      "Ubicación": "Worldwide",
+      "Modalidad": "Remoto",
+      "Tipo": "No verificado",
+      "Categoría": "other",
+      "Tags": "other",
+      "Resumen": "Our mission at Duolingo is to develop the best education in the world and make it universally available. But weâve got more left to do â and that's where you come in! Come join our Localization team and help us create the best possible user experience for Telugu learners through high-quality localization. We are looking for a tech-savvy, native Telugu translator/proofreader fluent in English t",
+      "Salario": "No verificado",
+      "Publicado": "2026-12-08",
+      "Estado": "Candidato sin verificar",
+      "Ley inclusión": "No verificado",
+      "Match con perfil": "No evaluado",
+      "Ranking": "No verificado",
+      "Porcentaje ingreso": null,
+      "Primera detección": "2026-12-12",
+      "Última detección": "2026-12-12",
+      "Notas": "Candidato de RemoteOK filtrado por ubicación/remoto global; no guardado como vacante verificada. Verificar original."
+    },
+    {
       "Cargo": "TENS",
       "Empresa": "Club Providencia",
       "Fuente": "DuocLaboral Ofertas laborales",
@@ -2735,6 +2781,29 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-12",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+    },
+    {
+      "Cargo": "WordPress Theme & Plugin Developer",
+      "Empresa": "Steward Web Development",
+      "Fuente": "Remotive API",
+      "Fuente URL": "https://remotive.com/api/remote-jobs?limit=100",
+      "Link original": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "Ubicación": "Americas, LATAM, Canada, USA timezones",
+      "Modalidad": "Remoto",
+      "Tipo": "contract",
+      "Categoría": "Software Development",
+      "Tags": "fullstack, wordpress, OOP, themes",
+      "Resumen": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity). This is a contract role for full-time work over a 5 month contract. However, you'll work as if yo",
+      "Salario": "$57K - $67K",
+      "Publicado": "2026-11-24",
+      "Estado": "Candidato sin verificar",
+      "Ley inclusión": "No verificado",
+      "Match con perfil": "No evaluado",
+      "Ranking": "No verificado",
+      "Porcentaje ingreso": null,
+      "Primera detección": "2026-12-12",
+      "Última detección": "2026-12-12",
+      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original."
     },
     {
       "Cargo": "Account Executive, HTS",
@@ -6462,29 +6531,6 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-10",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
-    },
-    {
-      "Cargo": "WordPress Theme & Plugin Developer",
-      "Empresa": "Steward Web Development",
-      "Fuente": "Remotive API",
-      "Fuente URL": "https://remotive.com/api/remote-jobs?limit=100",
-      "Link original": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "Ubicación": "Americas, LATAM, Canada, USA timezones",
-      "Modalidad": "Remoto",
-      "Tipo": "contract",
-      "Categoría": "Software Development",
-      "Tags": "fullstack, wordpress, OOP, themes",
-      "Resumen": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity). This is a contract role for full-time work over a 5 month contract. However, you'll work as if yo",
-      "Salario": "$57K - $67K",
-      "Publicado": "2026-11-24",
-      "Estado": "Candidato sin verificar",
-      "Ley inclusión": "No verificado",
-      "Match con perfil": "No evaluado",
-      "Ranking": "No verificado",
-      "Porcentaje ingreso": null,
-      "Primera detección": "2026-12-10",
-      "Última detección": "2026-12-12",
-      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original."
     }
   ]
 };
