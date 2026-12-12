@@ -2,7 +2,7 @@ name: Daily candidate search
 
 on:
   schedule:
-    - cron: "0 12 * * *" # diario 12:00 UTC ≈ 09:00 Chile en horario de verano; puede variar en invierno.
+    - cron: "0 * * * *" # cada hora (UTC). Revisa fuentes y solo commitea si hay cambios.
   workflow_dispatch:
 
 permissions:
