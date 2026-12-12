@@ -120,7 +120,7 @@ window.EMPLEO_JOBS = [
   {
     "id": 41,
     "Nº fila": 41,
-    "Cargo": "Técnico de Soporte en Terreno \\| Rancagua",
+    "Cargo": "Técnico de Soporte en Terreno | Rancagua",
     "Empresa": "Indra",
     "Nº empresa": 189,
     "Empleador legal": "No verificado",
@@ -5135,7 +5135,7 @@ window.EMPLEO_JOBS = [
   {
     "id": 39,
     "Nº fila": 39,
-    "Cargo": "Analista QA SAP Pruebas Funcionales \\| Rancagua \\| Proyecto Temporal",
+    "Cargo": "Analista QA SAP Pruebas Funcionales | Rancagua | Proyecto Temporal",
     "Empresa": "ME Elecmetal",
     "Nº empresa": "No verificado",
     "Empleador legal": "No verificado",
@@ -5784,7 +5784,7 @@ window.EMPLEO_JOBS = [
   {
     "id": 44,
     "Nº fila": 44,
-    "Cargo": "Ingeniero Soporte Técnico \\| Plataformas L1/L2",
+    "Cargo": "Ingeniero Soporte Técnico | Plataformas L1/L2",
     "Empresa": "TCIT",
     "Nº empresa": "No verificado",
     "Empleador legal": "No verificado",
