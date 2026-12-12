@@ -12,5 +12,11 @@ window.EMPLEO_STATUS = {
     "version": "v1.0.0",
     "percentage": 100,
     "p0": "11/11"
+  },
+  "next": {
+    "version": "v1.2.0",
+    "percentage": 0,
+    "p0": "0/7",
+    "label": "Planificado (no iniciado)"
   }
 };
