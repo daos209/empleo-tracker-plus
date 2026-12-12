@@ -1,5 +1,5 @@
 window.EMPLEO_SOURCE_REPORT = {
-  "generatedAt": "2026-12-12T19:13:40.713Z",
+  "generatedAt": "2026-12-12T21:27:13.315Z",
   "date": "2026-12-12",
   "candidateCount": 299,
   "summary": {

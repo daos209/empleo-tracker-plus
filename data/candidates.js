@@ -1,5 +1,5 @@
 window.EMPLEO_CANDIDATES = {
-  "generatedAt": "2026-12-12T19:13:40.713Z",
+  "generatedAt": "2026-12-12T21:27:13.310Z",
   "date": "2026-12-12",
   "searchScope": "all_jobs_including_unlabeled",
   "source": "GitHub Actions daily-scan",
