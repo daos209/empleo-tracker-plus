@@ -23,7 +23,7 @@ La versión 1.0 alcanza el 100 % cuando:
 Cuando eso ocurra:
 
 1. marcar la tabla como `100 %`;
-2. crear el tag `v1.0.0` si se decide publicar una versión;
+2. crear el tag `v1.0.0` como punto de cierre;
 3. pasar a **mantenimiento**: solo se abren incidentes o mejoras de una versión posterior.
 
 Las ideas nuevas **no reabren** la v1.0. Se anotan en el backlog v1.1.
@@ -94,7 +94,7 @@ No se usa el tiempo transcurrido ni la cantidad de archivos modificados.
 
 **Avance actual:** 11 / 11 P0 = **100 %** del alcance v1.0.
 
-**Cierre v1.0:** 2026-12-12. El proyecto queda en modo mantenimiento; la búsqueda diaria continúa como operación automática.
+**Cierre v1.0:** 2026-12-12. Tag de cierre: `v1.0.0`. El proyecto queda en modo mantenimiento; la búsqueda diaria continúa como operación automática.
 
 ---
 
@@ -153,7 +153,7 @@ Un ítem está `Hecho` solo si cumple todo lo que corresponda:
 - [x] Último `daily-scan` verde.
 - [x] Sin P0 bloqueados.
 - [x] Tabla de avance en 100 %.
-- [ ] Tag/release `v1.0.0` **opcional**; no bloquea el cierre y no se creó en este cierre.
+- [x] Tag `v1.0.0` creado como punto de cierre.
 
 ---
 
@@ -207,7 +207,7 @@ gh run list --workflow=pages.yml --limit 5
 |---|---|---|---|
 | 2026-12-09 | Base estática, datos, filtros, respaldos y Pages | Tests y sitio publicado | Hecho |
 | 2026-12-10 | Búsqueda por carrera/oficio, sanitización y candidatos ampliados | Tests y prueba de UI | Hecho |
-| 2026-12-12 | Acciones actualizadas, plan de cierre y publicación | `npm test` 14/14; Pages 200; daily-scan 49014728536 success | Hecho |
+| 2026-12-12 | Acciones actualizadas, plan de cierre y publicación | `npm test` 14/14; Pages 200; daily-scan 49014728536 success; tag `v1.0.0` | Hecho |
 
 ---
 
@@ -215,5 +215,5 @@ gh run list --workflow=pages.yml --limit 5
 
 - **Cada sesión:** actualizar la tabla P0 y el registro.
 - **Cada semana:** revisar backlog, workflows y bloqueos.
-- **Al llegar a 100 %:** declarar v1.0 cerrada, etiquetar y pasar a mantenimiento.
+- **Al llegar a 100 %:** declarar v1.0 cerrada, crear el tag `v1.0.0` y pasar a mantenimiento.
 - **Después del cierre:** solo incidentes P0 y mejoras v1.1; no reabrir la v1.0 por ideas nuevas.
