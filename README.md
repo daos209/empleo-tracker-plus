@@ -67,7 +67,7 @@ npm start
 - **Mi búsqueda:** cada persona filtra por su carrera, oficio o cargo; el perfil queda solo en su navegador.
 - **Empresas y contactos:** fichas, fuentes, correos verificados y 7 canales inclusivos.
 - **CV y borradores:** plantilla vacía, `mailto`, `.eml` por empresa y CSV. Nada se envía automáticamente.
-- **Cada hora/día:** estado de la actualización automática y métricas por fuente.
+- **2 veces al día:** estado de la actualización automática y métricas por fuente.
 - **Respaldo:** CSV y respaldo completo con `npm run backup`.
 
 Detalle: [`docs/GUIA-DE-USO.md`](docs/GUIA-DE-USO.md).
