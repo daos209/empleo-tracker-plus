@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Buscador verificado de empleo Chile + remoto/LATAM. TI, adyacente y no TI. Contactos y borradores para varias empresas. Sin información personal incluida.">
-  <title>Empleo Tracker</title>
+  <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
+  <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header>
     <h1>Empleo Tracker</h1>
-    <p>Vacantes verificadas · Chile + remoto/LATAM · TI, adyacente y no TI</p>
+    <p>Buscador reutilizable para cualquier carrera, oficio o cargo · Chile + remoto/LATAM · TI, adyacente y no TI</p>
     <p class="notice"><strong>No auto-postular. No contacto automático. No inventar datos.</strong> Revisar cada vacante, contacto y mensaje antes de actuar. No scraping LinkedIn.</p>
   </header>
 
   <nav aria-label="Secciones">
     <button type="button" class="tab active" data-tab="vacantes">Vacantes</button>
     <button type="button" class="tab" data-tab="nuevos">Nuevos</button>
+    <button type="button" class="tab" data-tab="perfil">Mi búsqueda</button>
     <button type="button" class="tab" data-tab="empresas">Empresas</button>
     <button type="button" class="tab" data-tab="contactos">Contactos</button>
     <button type="button" class="tab" data-tab="cv">CV</button>
@@ -109,26 +110,77 @@
     <section id="nuevos" class="panel" aria-labelledby="nuevos-title">
       <h2 id="nuevos-title">Nuevos hallazgos</h2>
       <p class="muted">La búsqueda programada corre sola en GitHub Actions y guarda candidatos nuevos para que los veas al día siguiente. Son <strong>candidatos sin verificar</strong>, no vacantes confirmadas: no se agregan a Vacantes, no reciben match/ranking automático y no se postula por ti.</p>
+      <p class="muted">¿Buscas otra carrera, oficio o cargo? Define tu búsqueda en <strong>Mi búsqueda</strong> para filtrar estos candidatos y buscar en vivo con tus propias palabras clave.</p>
       <div id="candidate-stats" class="stats" aria-live="polite"></div>
       <div class="toolbar">
         <button id="refresh-candidates" type="button">Actualizar lista programada</button>
         <button id="run-live-search" class="primary" type="button">Buscar ahora (en vivo)</button>
+        <button id="edit-profile" type="button">Mi búsqueda / carrera</button>
         <a class="button" id="run-full-search" href="https://github.com/daos209/empleo-tracker-plus/actions/workflows/daily-scan.yml" target="_blank" rel="noopener">Ejecutar búsqueda completa en GitHub</a>
       </div>
       <p id="candidate-live-status" class="muted" role="status">Cargando última ejecución...</p>
       <div class="toolbar">
-        <label>Buscar candidato <input id="candidate-search" type="search" placeholder="Cargo, empresa, fuente, ubicación, modalidad"></label>
+        <label>Buscar candidato <input id="candidate-search" type="search" placeholder="Cargo, empresa, fuente, categoría, ubicación, modalidad"></label>
         <label class="check"><input id="candidate-only-new" type="checkbox"> Solo primera detección hoy</label>
       </div>
+      <p id="candidate-profile-note" class="muted"></p>
       <div id="candidate-list" class="cards"></div>
       <details class="help" open>
         <summary>Cómo funciona la búsqueda automática y manual</summary>
         <ul>
           <li><strong>Automática:</strong> GitHub Actions ejecuta el scan a diario y publica los candidatos nuevos en esta pestaña. No necesitas escribir instrucciones cada día.</li>
+          <li><strong>Mi búsqueda / carrera:</strong> cada persona puede filtrar por su carrera, oficio o cargo y buscar en vivo con sus palabras clave. El perfil queda solo en su navegador.</li>
           <li><strong>Actualizar lista programada:</strong> vuelve a leer el último archivo publicado, sin ejecutar el scan.</li>
           <li><strong>Buscar ahora (en vivo):</strong> consulta ahora fuentes remotas compatibles desde tu navegador. Los resultados en vivo no se guardan ni se envían.</li>
           <li><strong>Búsqueda completa en GitHub:</strong> abre el workflow para ejecutarlo manualmente con todas las fuentes, incluido DuocLaboral. Requiere sesión de GitHub; el botón no envía tu CV ni postula.</li>
           <li>Un candidato no es una vacante verificada. Abre el original y revisa vigencia, requisitos, condiciones, duplicado e inclusión antes de postular.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="perfil" class="panel" aria-labelledby="perfil-title">
+      <h2 id="perfil-title">Mi búsqueda por carrera, oficio o cargo</h2>
+      <p class="muted">Cada persona puede buscar según lo que sabe hacer. Escribe solo carrera, oficio o palabras clave: no nombre, RUT, teléfono, correo, dirección, salud ni otros datos personales. La búsqueda se guarda únicamente en este navegador y no se envía ni se publica.</p>
+      <div class="filters">
+        <label class="wide">Carrera, oficio o área
+          <input id="profile-career" type="search" maxlength="160" placeholder="Ej: técnico en enfermería, administración, prevención de riesgos, analista programador">
+        </label>
+        <label class="wide">Cargos o palabras clave (separados por coma)
+          <textarea id="profile-keywords" rows="3" maxlength="800" placeholder="Ej: enfermería, nursing, técnico en enfermería, atención de pacientes"></textarea>
+        </label>
+        <label>Ubicación preferida
+          <select id="profile-location">
+            <option value="">Chile + remoto/LATAM</option>
+            <option value="chile">Chile / desde Chile</option>
+            <option value="remoto">Remoto / LATAM</option>
+          </select>
+        </label>
+        <label>Modalidad
+          <select id="profile-modality">
+            <option value="">Todas</option>
+            <option>Remoto</option><option>Híbrido</option><option>Presencial</option><option>No verificado</option>
+          </select>
+        </label>
+        <label class="check wide"><input id="profile-apply" type="checkbox" checked> Aplicar mi búsqueda a la lista de Nuevos</label>
+      </div>
+      <div class="toolbar">
+        <button id="profile-save" class="primary" type="button">Guardar y ver resultados</button>
+        <button id="profile-live" type="button">Buscar ahora con mi perfil</button>
+        <button id="profile-see-jobs" type="button">Buscar en vacantes verificadas</button>
+        <button id="profile-clear" type="button">Limpiar mi búsqueda</button>
+      </div>
+      <p id="profile-status" class="muted" role="status">Cargando...</p>
+      <h3>Ejemplos de carreras y oficios</h3>
+      <p class="muted">Elige un ejemplo y edítalo. No es una lista cerrada; puedes buscar cualquier carrera, oficio o cargo.</p>
+      <div id="career-examples" class="quick" aria-label="Ejemplos de carreras y oficios"></div>
+      <details class="help" open>
+        <summary>Cómo buscar según tu perfil</summary>
+        <ul>
+          <li><strong>Filtro local:</strong> “Guardar y ver resultados” aplica tus palabras a los candidatos de <strong>Nuevos</strong>. No modifica datos ni envía nada.</li>
+          <li><strong>Búsqueda en vivo:</strong> consulta Remotive y Jobicy, fuentes remotas internacionales, con tus palabras clave. Los resultados no se guardan ni se envían; son candidatos sin verificar. Para Chile, revisa <strong>Nuevos</strong> o ejecuta la búsqueda completa.</li>
+          <li><strong>Vacantes verificadas:</strong> busca tu cargo en la pestaña Vacantes. Es un respaldo revisado, no una búsqueda completa de todas las carreras.</li>
+          <li><strong>Automático:</strong> el scan diario sigue guardando candidatos de distintas áreas en <strong>Nuevos</strong>. Tu perfil se aplica al verlos; no se envía al servidor.</li>
+          <li><strong>Privacidad:</strong> el perfil queda en <code>localStorage</code> de tu navegador. No incluyas datos personales; usa solo carrera, oficio y palabras clave.</li>
         </ul>
       </details>
     </section>
@@ -222,6 +274,7 @@ Saludos cordiales,
       <div class="cards">
         <article class="card"><h3>Búsqueda automática</h3><p><code>.github/workflows/daily-scan.yml</code> · diaria · candidatos en <code>data/candidates.json</code></p></article>
         <article class="card"><h3>Nuevos</h3><p>Pestaña <strong>Nuevos</strong>: revisar candidatos, abrir el original y verificar antes de postular.</p></article>
+        <article class="card"><h3>Mi búsqueda</h3><p>Define carrera, oficio o cargo y palabras clave en <strong>Mi búsqueda</strong>; se guarda solo en tu navegador.</p></article>
         <article class="card"><h3>Búsqueda manual</h3><p>Botón <strong>Buscar ahora</strong> para consulta en vivo; botón <strong>Ejecutar búsqueda completa</strong> para el workflow con todas las fuentes.</p></article>
         <article class="card"><h3>GitHub Pages</h3><p><code>.github/workflows/pages.yml</code> publica cada cambio de <code>main</code>.</p></article>
         <article class="card"><h3>Verificación</h3><p><code>npm test</code></p></article>

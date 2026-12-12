@@ -5,6 +5,26 @@ let candidateData = window.EMPLEO_CANDIDATES || { candidates: [] };
 let scheduledCandidates = Array.isArray(candidateData) ? candidateData : (candidateData.candidates || []);
 let liveCandidates = [];
 
+const PROFILE_STORAGE_KEY = 'empleo-tracker-search-profile-v1';
+const PROFILE_STOPWORDS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'en', 'y', 'o', 'u', 'para', 'con', 'por', 'a', 'al', 'un', 'una', 'unos', 'unas', 'the', 'and', 'of', 'for', 'with', 'to']);
+const CHILE_RE = /chile|santiago|providencia|rancagua|valparaiso|valparaíso|viña del mar|vina del mar|concepcion|concepción|antofagasta|iquique|temuco|puerto montt|la serena|coquimbo|talca|chillan|chillán|osorno|punta arenas|arica|calama|los andes|san antonio|quillota|curico|curicó|talca|ovalle|castro|valdivia/i;
+const CAREER_EXAMPLES = [
+  { label: 'TI / Programación', career: 'Tecnología de la información', keywords: 'programador, desarrollador, developer, software, analista, analyst, soporte, support, help desk, redes, network, sistemas, systems, ciberseguridad, cybersecurity, datos, data, QA, DevOps' },
+  { label: 'Administración / Contabilidad', career: 'Administración y contabilidad', keywords: 'administración, administration, administrativo, administrative, oficina, office, contabilidad, accounting, contador, accountant, finanzas, finance, facturación, billing, remuneraciones, payroll, secretaria, secretary, recepcionista, receptionist, data entry' },
+  { label: 'Ventas / Atención al cliente', career: 'Ventas y atención al cliente', keywords: 'ventas, sales, vendedor, ejecutivo comercial, account executive, atención al cliente, customer service, call center, retail, cajero, cashier' },
+  { label: 'Salud / Enfermería', career: 'Salud y enfermería', keywords: 'enfermería, nursing, nurse, enfermero, técnico en enfermería, nursing assistant, clinical assistant, kinesiología, kinesiologist, dental assistant, farmacia, pharmacy technician, paramédico, paramedic, patient care' },
+  { label: 'Educación / Docencia', career: 'Educación y docencia', keywords: 'educación, education, profesor, teacher, docente, instructor, asistente de aula, teaching assistant, parvularia, early childhood, capacitación, training' },
+  { label: 'Construcción / Obras', career: 'Construcción y obras', keywords: 'construcción, construction, construction site, site supervisor, obra, maestro, albañil, masonry, carpintero, carpenter, eléctrico, electrician, soldador, welder, mecánico, mechanic, prevención de riesgos, seguridad laboral, occupational safety' },
+  { label: 'Logística / Bodega', career: 'Logística y bodega', keywords: 'logística, logistics, bodega, warehouse, bodeguero, inventory, inventario, despacho, dispatch, chofer, driver, conductor, reparto, delivery, supply chain' },
+  { label: 'Gastronomía / Turismo', career: 'Gastronomía y turismo', keywords: 'gastronomía, gastronomy, cocina, kitchen, cocinero, cook, chef, garzón, waiter, mesero, barista, hotel, hospitality, turismo, tourism, housekeeping' },
+  { label: 'RRHH / Reclutamiento', career: 'Recursos humanos y reclutamiento', keywords: 'recursos humanos, human resources, reclutamiento, recruiting, selección, talent acquisition, psicología, psychology, capacitación, training' },
+  { label: 'Marketing / Diseño', career: 'Marketing y diseño', keywords: 'marketing, publicidad, advertising, redes sociales, social media, diseño gráfico, graphic design, contenido, content, community manager, SEO' },
+  { label: 'Legal / Compliance', career: 'Legal y compliance', keywords: 'legal, abogado, lawyer, compliance, auditoría, audit, cumplimiento' },
+  { label: 'Laboratorio / Calidad', career: 'Laboratorio y calidad', keywords: 'laboratorio, laboratory, química, chemistry, biología, biology, calidad, quality, inocuidad, food safety, medio ambiente, environment' },
+  { label: 'Producción / Mantenimiento', career: 'Producción y mantenimiento', keywords: 'producción, production, operador, operator, mantenimiento, maintenance, planificación, planning, procesos, process' }
+];
+let profileState = { career: '', keywords: '', location: '', modality: '', apply: true };
+
 const UNKNOWN = 'No verificado';
 const MATCH_ORDER = { Alto: 4, Medio: 3, Bajo: 2, 'No evaluado': 1 };
 const RANKING_ORDER = { A: 1, B: 2, C: 3, D: 4, E: 5 };
@@ -13,6 +33,8 @@ const emailPattern = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi;
 const $ = (id) => document.getElementById(id);
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = (value) => String(value || '').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const plainText = (value) => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+const safeSummary = (value) => plainText(value).replace(emailPattern, '[correo omitido]').replace(/\+?\d[\d\s().-]{7,}\d/g, '[número omitido]').slice(0, 400);
 const safe = (value, fallback = UNKNOWN) => (value === undefined || value === null || value === '' ? fallback : value);
 const isKnown = (value) => !['', UNKNOWN, 'No publicado', 'No incluido en fila', 'No verificado.', 'No aplica'].includes(String(value || '').trim());
 const textOf = (job) => [job.Cargo, job.Empresa, job.Ubicación, job.Requisitos, job.Keywords, job.Notas, job['Próximo paso'], job.Salario, job.Renta, job['Licencia requerida'], job.Turnos, job.Rotación, job.Salud, job.Seguridad, job.Traslado, job.Alojamiento, job.Viajes, job.Fuente, job.Modalidad].join(' ');
@@ -182,6 +204,202 @@ function candidateDate(value) {
 
 function candidateLocationMatches(value) { return LATAM_RE.test(String(value || '')); }
 
+function cleanProfileText(value, max = 800) {
+  return String(value || '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, ' ').trim().slice(0, max);
+}
+
+function profileTerms() {
+  const raw = [profileState.keywords, profileState.career].join(',');
+  return [...new Set(raw.split(/[,;\n|]+/).map((term) => norm(term).replace(/\s+/g, ' ').trim()).filter((term) => term.length >= 2 && termWords(term).length > 0))].slice(0, 24);
+}
+
+function termWords(term) {
+  return String(term || '').split(' ').filter((word) => word.length > 1 && !PROFILE_STOPWORDS.has(word));
+}
+
+function escapeRegExp(value) {
+  return String(value || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function termPattern(term) {
+  const words = String(term || '').split(' ').filter(Boolean);
+  const parts = words.map((word) => {
+    if (PROFILE_STOPWORDS.has(word)) return `(?:${escapeRegExp(word)}\\s+)?`;
+    const plural = /^[a-z0-9]{3,}$/i.test(word) ? '(?:s|es)?' : '';
+    return `(?<![a-z0-9])${escapeRegExp(word)}${plural}(?![a-z0-9])`;
+  });
+  return parts.join('\\s+');
+}
+
+function termMatches(haystack, term) {
+  const pattern = termPattern(term);
+  if (!pattern) return false;
+  try {
+    return new RegExp(pattern, 'i').test(String(haystack || ''));
+  } catch {
+    return String(haystack || '').includes(String(term || ''));
+  }
+}
+
+function candidateProfileHaystack(candidate) {
+  return norm([candidate.Cargo, candidate.Empresa, candidate['Categoría'], candidate.Tags, candidate.Resumen, candidate.Tipo, candidate.Notas, candidate.Fuente].join(' '));
+}
+
+function candidateMatchesTerms(candidate, terms = profileTerms()) {
+  if (!terms.length) return true;
+  const haystack = candidateProfileHaystack(candidate);
+  return terms.some((term) => termMatches(haystack, term));
+}
+
+function candidateRoleHaystack(candidate) {
+  return norm([candidate.Cargo, candidate.Empresa, candidate['Categoría'], candidate.Tags].join(' '));
+}
+
+function candidateMatchesRoleTerms(candidate, terms = profileTerms()) {
+  if (!terms.length) return true;
+  const haystack = candidateRoleHaystack(candidate);
+  return terms.some((term) => termMatches(haystack, term));
+}
+
+function candidateMatchesProfileLocation(candidate) {
+  if (!profileState.location) return true;
+  const text = norm([candidate['Ubicación'], candidate.Fuente, candidate.Notas, candidate['Link original']].join(' '));
+  const modalityRemote = norm(candidate.Modalidad).includes('remoto');
+  const unknownLocation = !isKnown(candidate['Ubicación']);
+  const remoteEligible = LATAM_RE.test(text) || (modalityRemote && unknownLocation);
+  if (profileState.location === 'chile') {
+    const chile = CHILE_RE.test(text) || /duoc|chiletrabajos|laborum|computrabajo|bne|empleos publicos|trabaja en el estado/.test(text) || /\.cl(\/|$)/.test(text);
+    return chile || remoteEligible;
+  }
+  return remoteEligible;
+}
+
+function candidateMatchesProfileModality(candidate) {
+  if (!profileState.modality) return true;
+  const actual = norm(candidate.Modalidad);
+  if (!actual || actual === norm(UNKNOWN)) return true;
+  return actual.includes(norm(profileState.modality));
+}
+
+function candidateMatchesProfileValues(candidate) {
+  return candidateMatchesTerms(candidate) && candidateMatchesProfileLocation(candidate) && candidateMatchesProfileModality(candidate);
+}
+
+function candidateMatchesProfile(candidate) {
+  return profileState.apply ? candidateMatchesProfileValues(candidate) : true;
+}
+
+function candidateRelevance(candidate) {
+  const terms = profileTerms();
+  if (!terms.length) return 0;
+  const haystack = candidateProfileHaystack(candidate);
+  return terms.reduce((score, term) => score + (termMatches(haystack, term) ? 1 : 0), 0);
+}
+
+function combinedCandidates() {
+  const seen = new Set();
+  return [...liveCandidates, ...scheduledCandidates].filter((candidate) => {
+    const key = candidateKey(candidate);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+function profileSummary() {
+  const terms = profileTerms();
+  const parts = [];
+  if (profileState.career) parts.push(`Carrera: ${profileState.career}`);
+  if (terms.length) parts.push(`${terms.length} palabra${terms.length === 1 ? '' : 's'} clave`);
+  if (profileState.location) parts.push(`Ubicación: ${profileState.location === 'chile' ? 'Chile / desde Chile' : 'Remoto / LATAM'}`);
+  if (profileState.modality) parts.push(`Modalidad: ${profileState.modality}`);
+  if (!parts.length) return 'Sin perfil guardado.';
+  return `${parts.join(' · ')}. ${profileState.apply ? 'Aplicado a Nuevos.' : 'No aplicado a Nuevos.'}`;
+}
+
+function updateCandidateProfileNote() {
+  if (!$('candidate-profile-note')) return;
+  const terms = profileTerms();
+  if (!terms.length && !profileState.location && !profileState.modality) {
+    $('candidate-profile-note').textContent = 'Sin perfil de búsqueda. Define tu carrera, oficio o cargo en “Mi búsqueda”.';
+  } else if (!profileState.apply) {
+    $('candidate-profile-note').textContent = `Mi búsqueda está guardada (${terms.length} palabra(s) clave) pero no está aplicada a esta lista.`;
+  } else {
+    $('candidate-profile-note').textContent = `Filtrando Nuevos por mi búsqueda: ${terms.length} palabra(s) clave${profileState.location ? ` · ${profileState.location === 'chile' ? 'Chile / desde Chile' : 'Remoto / LATAM'}` : ''}${profileState.modality ? ` · ${profileState.modality}` : ''}.`;
+  }
+}
+
+function updateProfileStatus(message = '') {
+  if (!$('profile-status')) return;
+  const unique = combinedCandidates();
+  const matches = unique.filter(candidateMatchesProfileValues).length;
+  const scope = profileState.apply
+    ? `Coincidencias en la lista actual: ${matches} de ${unique.length}.`
+    : `El filtro está desactivado; coincidencias potenciales: ${matches} de ${unique.length}.`;
+  $('profile-status').textContent = [message, profileSummary(), scope, 'No incluyas datos personales.'].filter(Boolean).join(' ');
+}
+
+function applyProfileToForm() {
+  if ($('profile-career')) $('profile-career').value = profileState.career;
+  if ($('profile-keywords')) $('profile-keywords').value = profileState.keywords;
+  if ($('profile-location')) $('profile-location').value = profileState.location;
+  if ($('profile-modality')) $('profile-modality').value = profileState.modality;
+  if ($('profile-apply')) $('profile-apply').checked = profileState.apply;
+}
+
+function readProfileFromForm() {
+  profileState = {
+    career: cleanProfileText($('profile-career')?.value, 160),
+    keywords: cleanProfileText($('profile-keywords')?.value, 800),
+    location: $('profile-location')?.value || '',
+    modality: $('profile-modality')?.value || '',
+    apply: $('profile-apply')?.checked !== false
+  };
+  return profileState;
+}
+
+function saveProfile() {
+  readProfileFromForm();
+  try { localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(profileState)); } catch {}
+  return profileState;
+}
+
+function loadProfile() {
+  try {
+    const raw = localStorage.getItem(PROFILE_STORAGE_KEY);
+    if (!raw) return;
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object') return;
+    profileState = {
+      career: cleanProfileText(parsed.career, 160),
+      keywords: cleanProfileText(parsed.keywords, 800),
+      location: ['chile', 'remoto'].includes(parsed.location) ? parsed.location : '',
+      modality: ['Remoto', 'Híbrido', 'Presencial', 'No verificado'].includes(parsed.modality) ? parsed.modality : '',
+      apply: parsed.apply !== false
+    };
+  } catch {}
+}
+
+function renderCareerExamples() {
+  const container = $('career-examples');
+  if (!container) return;
+  container.innerHTML = CAREER_EXAMPLES.map((example, index) => `<button type="button" data-career-index="${index}">${esc(example.label)}</button>`).join('');
+  container.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-career-index]');
+    if (!button) return;
+    const example = CAREER_EXAMPLES[Number(button.dataset.careerIndex)];
+    if (!example) return;
+    if ($('profile-career')) $('profile-career').value = example.career;
+    if ($('profile-keywords')) $('profile-keywords').value = example.keywords;
+    if ($('profile-location')) $('profile-location').value = '';
+    if ($('profile-modality')) $('profile-modality').value = '';
+    if ($('profile-apply')) $('profile-apply').checked = true;
+    saveProfile();
+    renderCandidates();
+    updateProfileStatus(`Ejemplo cargado: ${example.label}. Puedes editarlo antes de buscar.`);
+  });
+}
+
 function makeLiveCandidate(values) {
   const today = new Date().toISOString().slice(0, 10);
   return {
@@ -190,6 +408,9 @@ function makeLiveCandidate(values) {
     'Match con perfil': 'No evaluado',
     'Ranking': 'No verificado',
     'Porcentaje ingreso': null,
+    'Categoría': UNKNOWN,
+    'Tags': UNKNOWN,
+    'Resumen': UNKNOWN,
     'Primera detección': today,
     'Última detección': today,
     'Notas': 'Búsqueda manual en vivo; no guardado; verificar original, vigencia, requisitos y condiciones. No auto-postular.',
@@ -207,6 +428,9 @@ function remotiveCandidate(job) {
     'Ubicación': job.candidate_required_location || UNKNOWN,
     'Modalidad': 'Remoto',
     'Tipo': job.job_type || UNKNOWN,
+    'Categoría': job.category || UNKNOWN,
+    'Tags': Array.isArray(job.tags) ? job.tags.slice(0, 16).join(', ') : UNKNOWN,
+    'Resumen': safeSummary(job.description) || UNKNOWN,
     'Salario': job.salary || UNKNOWN,
     'Publicado': job.publication_date ? String(job.publication_date).slice(0, 10) : UNKNOWN
   });
@@ -231,6 +455,9 @@ function jobicyCandidate(job) {
     'Ubicación': job.jobGeo || UNKNOWN,
     'Modalidad': 'Remoto',
     'Tipo': Array.isArray(job.jobType) ? job.jobType.join(', ') : (job.jobType || UNKNOWN),
+    'Categoría': Array.isArray(job.jobIndustry) ? job.jobIndustry.join(', ') : (job.jobIndustry || UNKNOWN),
+    'Tags': [...(Array.isArray(job.jobIndustry) ? job.jobIndustry : [job.jobIndustry]), job.jobLevel, ...(Array.isArray(job.jobType) ? job.jobType : [job.jobType])].filter(Boolean).join(', ') || UNKNOWN,
+    'Resumen': safeSummary(job.jobDescription || job.jobExcerpt) || UNKNOWN,
     'Salario': jobicySalary(job),
     'Publicado': job.pubDate ? String(job.pubDate).slice(0, 10) : UNKNOWN
   });
@@ -247,26 +474,37 @@ function renderCandidates() {
   const query = norm($('candidate-search')?.value);
   const onlyNew = $('candidate-only-new')?.checked;
   const today = new Date().toISOString().slice(0, 10);
-  const seen = new Set();
-  const combined = [...liveCandidates, ...scheduledCandidates];
+  const combined = combinedCandidates();
+  const terms = profileTerms();
+  const profileConfigured = Boolean(terms.length || profileState.location || profileState.modality);
   const list = combined.filter((candidate) => {
-    const key = candidateKey(candidate);
-    if (seen.has(key)) return false;
-    seen.add(key);
     if (onlyNew && candidate['Primera detección'] !== today) return false;
-    const haystack = norm([candidate.Cargo, candidate.Empresa, candidate.Fuente, candidate['Ubicación'], candidate.Modalidad, candidate.Tipo, candidate.Salario, candidate['Link original'], candidate.Notas].join(' '));
+    if (!candidateMatchesProfile(candidate)) return false;
+    const haystack = norm([candidate.Cargo, candidate.Empresa, candidate.Fuente, candidate['Categoría'], candidate.Tags, candidate['Ubicación'], candidate.Modalidad, candidate.Tipo, candidate.Salario, candidate['Link original'], candidate.Notas].join(' '));
     return !query || haystack.includes(query);
   });
+  if (profileState.apply && terms.length) list.sort((a, b) => candidateRelevance(b) - candidateRelevance(a));
   const newToday = combined.filter((candidate) => candidate['Primera detección'] === today).length;
+  const profileMatches = profileConfigured ? combined.filter(candidateMatchesProfileValues).length : 'Sin perfil';
   const generated = candidateData?.generatedAt ? new Date(candidateData.generatedAt).toLocaleString('es-CL') : 'Sin ejecución';
-  $('candidate-stats').innerHTML = [['Candidatos', list.length], ['Nuevos hoy', newToday], ['Programada', scheduledCandidates.length], ['En vivo', liveCandidates.length], ['Última ejecución', generated]].map(([label, value]) => `<div class="stat"><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('');
+  $('candidate-stats').innerHTML = [
+    ['Candidatos visibles', list.length],
+    ['Nuevos hoy', newToday],
+    ['Coincidencias perfil', profileState.apply ? profileMatches : `${profileMatches} (sin aplicar)`],
+    ['Programada', scheduledCandidates.length],
+    ['En vivo', liveCandidates.length],
+    ['Última ejecución', generated]
+  ].map(([label, value]) => `<div class="stat"><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('');
   $('candidate-list').innerHTML = list.map((candidate) => {
     const link = String(candidate['Link original'] || '');
     const isNew = candidate['Primera detección'] === today;
-    const fields = ['Fuente', 'Ubicación', 'Modalidad', 'Tipo', 'Salario', 'Publicado', 'Primera detección', 'Última detección', 'Ley inclusión', 'Match con perfil'];
-    return `<article class="card"><h3>${esc(candidate.Cargo)} ${isNew ? '<span class="type-badge">Nuevo</span>' : ''}</h3><p class="muted"><strong>${esc(candidate.Empresa)}</strong> · ${esc(safe(candidate['Estado'], 'Candidato sin verificar'))}</p><dl class="compact">${fields.map((name) => `<dt>${esc(name)}</dt><dd>${esc(safe(candidate[name]))}</dd>`).join('')}</dl><p class="muted">Candidato sin verificar. No es una vacante confirmada; no postular ni contactar automáticamente.</p>${link.startsWith('http') ? `<a class="button" href="${esc(link)}" target="_blank" rel="noopener">Abrir original</a>` : ''}</article>`;
-  }).join('') || '<p class="empty">Sin candidatos con estos filtros. No significa que no existan. Usa “Buscar ahora” o ejecuta la búsqueda completa; un bloqueo no es cierre.</p>';
+    const isProfileMatch = profileState.apply && terms.length > 0 && candidateMatchesProfileValues(candidate);
+    const fields = ['Fuente', 'Categoría', 'Tags', 'Ubicación', 'Modalidad', 'Tipo', 'Salario', 'Publicado', 'Primera detección', 'Última detección', 'Ley inclusión', 'Match con perfil'];
+    return `<article class="card"><h3>${esc(candidate.Cargo)} ${isNew ? '<span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? '<span class="type-badge">Mi perfil</span>' : ''}</h3><p class="muted"><strong>${esc(candidate.Empresa)}</strong> · ${esc(safe(candidate['Estado'], 'Candidato sin verificar'))}</p><dl class="compact">${fields.map((name) => `<dt>${esc(name)}</dt><dd>${esc(safe(candidate[name]))}</dd>`).join('')}</dl><p class="muted">Candidato sin verificar. No es una vacante confirmada; no postular ni contactar automáticamente.</p>${link.startsWith('http') ? `<a class="button" href="${esc(link)}" target="_blank" rel="noopener">Abrir original</a>` : ''}</article>`;
+  }).join('') || '<p class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa “Buscar ahora” o ejecuta la búsqueda completa; un bloqueo no es cierre.</p>';
   $('candidate-live-status').textContent = candidateStatusText();
+  updateCandidateProfileNote();
+  updateProfileStatus();
 }
 
 async function refreshCandidates() {
@@ -284,13 +522,38 @@ async function refreshCandidates() {
   }
 }
 
-async function runLiveSearch() {
-  const status = $('candidate-live-status');
-  status.textContent = 'Buscando ahora en Remotive y Jobicy...';
-  const sources = [
-    { name: 'Remotive', url: 'https://remotive.com/api/remote-jobs?limit=100', parse: (json) => (json.jobs || []).filter((job) => candidateLocationMatches(job.candidate_required_location)).map(remotiveCandidate) },
-    { name: 'Jobicy', url: 'https://jobicy.com/api/v2/remote-jobs?count=50&geo=latam', parse: (json) => (json.jobs || []).filter((job) => candidateLocationMatches(job.jobGeo)).map(jobicyCandidate) }
+function broadLiveSources(terms = []) {
+  const matches = (candidate) => candidateMatchesRoleTerms(candidate, terms);
+  return [
+    { name: 'Remotive (ampliada)', url: 'https://remotive.com/api/remote-jobs?limit=100', parse: (json) => (json.jobs || []).filter((job) => candidateLocationMatches(job.candidate_required_location)).map(remotiveCandidate).filter(matches) },
+    { name: 'Jobicy (ampliada)', url: 'https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam', parse: (json) => (json.jobs || []).filter((job) => candidateLocationMatches(job.jobGeo)).map(jobicyCandidate).filter(matches) }
   ];
+}
+
+function liveSourcesForTerms(terms) {
+  const apiTerms = terms.filter((term) => term.length >= 3).slice(0, 3);
+  if (!apiTerms.length) return broadLiveSources();
+  const sources = apiTerms.map((term) => ({
+    name: `Remotive · ${term}`,
+    url: `https://remotive.com/api/remote-jobs?limit=50&search=${encodeURIComponent(term)}`,
+    parse: (json) => (json.jobs || []).filter((job) => candidateLocationMatches(job.candidate_required_location)).map(remotiveCandidate).filter((candidate) => candidateMatchesRoleTerms(candidate, [term]))
+  }));
+  let jobicyTag = '';
+  for (const term of terms.slice(0, 6)) {
+    const next = jobicyTag ? `${jobicyTag},${term}` : term;
+    if (next.length > 140) break;
+    jobicyTag = next;
+  }
+  if (!jobicyTag) jobicyTag = apiTerms[0].slice(0, 140);
+  sources.push({
+    name: `Jobicy · ${apiTerms.join(' / ')}`,
+    url: `https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam&tag=${encodeURIComponent(jobicyTag)}`,
+    parse: (json) => (json.jobs || []).filter((job) => candidateLocationMatches(job.jobGeo)).map(jobicyCandidate).filter((candidate) => candidateMatchesRoleTerms(candidate, apiTerms))
+  });
+  return sources;
+}
+
+async function fetchLiveCandidates(sources) {
   const results = await Promise.allSettled(sources.map(async (source) => {
     const response = await fetch(source.url, { cache: 'no-store' });
     if (!response.ok) throw new Error(`${source.name}: HTTP ${response.status}`);
@@ -302,11 +565,31 @@ async function runLiveSearch() {
     if (result.status === 'fulfilled') found.push(...result.value);
     else failures.push(`${sources[index].name}: ${result.reason?.message || 'error'}`);
   });
+  return { found, failures };
+}
+
+async function runLiveSearch() {
+  const status = $('candidate-live-status');
+  const terms = profileState.apply ? profileTerms() : [];
+  const sources = liveSourcesForTerms(terms);
+  status.textContent = terms.length
+    ? `Buscando ahora con mi perfil (${Math.min(terms.length, 3)} palabra(s) clave priorizadas) en Remotive y Jobicy...`
+    : 'Buscando ahora en Remotive y Jobicy...';
+  let { found, failures } = await fetchLiveCandidates(sources);
+  let broadened = false;
+  if (!found.length && terms.length) {
+    broadened = true;
+    status.textContent = 'Sin resultados con las palabras priorizadas; ampliando la búsqueda y filtrando por mi perfil...';
+    const broad = await fetchLiveCandidates(broadLiveSources(terms));
+    found = broad.found;
+    failures = [...failures, ...broad.failures];
+  }
   liveCandidates = [...new Map(found.map((candidate) => [candidateKey(candidate), candidate])).values()];
   renderCandidates();
+  updateProfileStatus();
   status.textContent = liveCandidates.length
-    ? `Búsqueda manual: ${liveCandidates.length} resultados en vivo (no guardados). Revisar el original; no son vacantes verificadas.`
-    : `Búsqueda manual sin resultados nuevos${failures.length ? `; fuentes con error: ${failures.join('; ')}` : ''}. No es cierre ni expiración.`;
+    ? `Búsqueda manual${terms.length ? ' con mi perfil' : ''}${broadened ? ' (ampliada)' : ''}: ${liveCandidates.length} resultados en vivo (no guardados). Revisar el original; no son vacantes verificadas.`
+    : `Búsqueda manual sin resultados nuevos${failures.length ? `; fuentes con error: ${failures.join('; ')}` : ''}. Prueba con una palabra más general o en inglés, revisa Nuevos o ejecuta la búsqueda completa. No es cierre ni expiración.`;
 }
 
 function fullSearchUrl() {
@@ -492,15 +775,23 @@ function setPreset(name) {
 function showToast(message) { const toast = $('toast'); toast.textContent = message; toast.hidden = false; setTimeout(() => { toast.hidden = true; }, 2500); }
 function render() { renderJobs(); renderCandidates(); renderCompanies(); renderContacts(); }
 
+function switchTab(name) {
+  const tab = document.querySelector(`.tab[data-tab="${name}"]`);
+  if (!tab) return;
+  document.querySelectorAll('.tab').forEach((item) => item.classList.toggle('active', item === tab));
+  document.querySelectorAll('.panel').forEach((panel) => panel.classList.toggle('active', panel.id === name));
+  try { if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`); } catch {}
+  const panel = document.getElementById(name);
+  if (panel) panel.scrollIntoView({ block: 'start' });
+  if (name === 'contactos') renderContacts();
+  if (name === 'empresas') renderCompanies();
+  if (name === 'nuevos') renderCandidates();
+  if (name === 'perfil') updateProfileStatus();
+}
+
 // Tabs
 for (const tab of document.querySelectorAll('.tab')) {
-  tab.addEventListener('click', () => {
-    document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t === tab));
-    document.querySelectorAll('.panel').forEach((panel) => panel.classList.toggle('active', panel.id === tab.dataset.tab));
-    if (tab.dataset.tab === 'contactos') renderContacts();
-    if (tab.dataset.tab === 'empresas') renderCompanies();
-    if (tab.dataset.tab === 'nuevos') renderCandidates();
-  });
+  tab.addEventListener('click', () => switchTab(tab.dataset.tab));
 }
 
 // Filters
@@ -518,7 +809,53 @@ $('candidate-search').addEventListener('input', renderCandidates);
 $('candidate-only-new').addEventListener('change', renderCandidates);
 $('refresh-candidates').addEventListener('click', refreshCandidates);
 $('run-live-search').addEventListener('click', runLiveSearch);
+$('edit-profile').addEventListener('click', () => switchTab('perfil'));
 $('run-full-search').href = fullSearchUrl();
+
+$('profile-save').addEventListener('click', () => {
+  saveProfile();
+  renderCandidates();
+  updateProfileStatus('Perfil guardado.');
+  switchTab('nuevos');
+});
+$('profile-live').addEventListener('click', () => {
+  if ($('profile-apply')) $('profile-apply').checked = true;
+  saveProfile();
+  renderCandidates();
+  updateProfileStatus('Buscando en vivo con mi perfil...');
+  switchTab('nuevos');
+  runLiveSearch();
+});
+$('profile-clear').addEventListener('click', () => {
+  profileState = { career: '', keywords: '', location: '', modality: '', apply: true };
+  liveCandidates = [];
+  try { localStorage.removeItem(PROFILE_STORAGE_KEY); } catch {}
+  applyProfileToForm();
+  renderCandidates();
+  updateProfileStatus('Búsqueda borrada de este navegador.');
+});
+$('profile-see-jobs').addEventListener('click', () => {
+  saveProfile();
+  const term = profileTerms()[0] || '';
+  $('filters').reset();
+  if (term) $('search').value = term;
+  renderJobs();
+  switchTab('vacantes');
+  updateProfileStatus(term ? `Buscando “${term}” en vacantes verificadas.` : 'Define una carrera o cargo para buscar en vacantes verificadas.');
+  showToast(term ? `Buscando “${term}” en vacantes verificadas. No es una búsqueda completa de todas las carreras.` : 'Define una carrera o cargo primero.');
+});
+$('profile-apply').addEventListener('change', () => {
+  saveProfile();
+  renderCandidates();
+  updateProfileStatus($('profile-apply').checked ? 'Filtro aplicado a Nuevos.' : 'Filtro desactivado; se muestran todos los candidatos.');
+});
+for (const id of ['profile-location', 'profile-modality']) {
+  $(id).addEventListener('change', () => {
+    saveProfile();
+    renderCandidates();
+    updateProfileStatus('Preferencias actualizadas.');
+  });
+}
 
 $('company-search').addEventListener('input', renderCompanies);
 $('contact-search').addEventListener('input', renderContacts);
@@ -531,7 +868,13 @@ $('make-mailto').addEventListener('click', renderMailtoDrafts);
 $('make-eml').addEventListener('click', renderEmlDrafts);
 $('make-csv-drafts').addEventListener('click', renderCsvDrafts);
 
+loadProfile();
+applyProfileToForm();
+renderCareerExamples();
 render();
+updateProfileStatus();
+const initialTab = location.hash.replace('#', '');
+if (initialTab && document.querySelector(`.tab[data-tab="${initialTab}"]`)) switchTab(initialTab);
 
 // `contacts` includes verified employers and inclusion channels; keep source links available in rendered output.
 void contacts;

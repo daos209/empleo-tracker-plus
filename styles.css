@@ -15,7 +15,7 @@ h1 { margin:0 0 .35rem; font-size:1.8rem; }h2 { margin-top:0; }h3 { margin-botto
 nav { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:.55rem max(1rem,calc((100vw - 1400px)/2)); display:flex; gap:.4rem; overflow:auto; }
 nav button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
 main { max-width:1400px; margin:0 auto; padding:1rem; }
-.panel { display:none; }.panel.active { display:block; }
+.panel { display:none; scroll-margin-top:4.5rem; }.panel.active { display:block; }
 .section { margin:1rem 0; }
 .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(105px,1fr)); gap:.5rem; margin:.8rem 0; }
 .stat { background:#fff; border:1px solid var(--line); border-radius:.45rem; padding:.55rem; }.stat strong { display:block; font-size:1.2rem; }.stat span { color:var(--muted); font-size:.78rem; }
@@ -46,5 +46,5 @@ tr.closed { opacity:.62; }.actions { min-width:110px; display:flex; flex-directi
 #toast { position:fixed; right:1rem; bottom:1rem; background:var(--ink); color:#fff; padding:.7rem; border-radius:.4rem; }.toast { }
 footer { border-top:1px solid var(--line); background:#fff; padding:1rem; margin-top:1rem; text-align:center; color:var(--muted); }
 code { overflow-wrap:anywhere; }
-@media (max-width:700px) { header { padding:1rem; }.filters { grid-template-columns:1fr; }main { padding:.6rem; }.cards { grid-template-columns:1fr; } }
+@media (max-width:700px) { header { padding:1rem; }.filters { grid-template-columns:1fr; }main { padding:.6rem; }.cards { grid-template-columns:1fr; }.panel { scroll-margin-top:6rem; } }
 @media (prefers-color-scheme:dark) { :root { color-scheme:dark; --ink:#e8edf2; --muted:#a8b3bd; --line:#3b4651; --bg:#101418; --card:#171d23; } header,nav,.stat,.filters,.table-wrap,.empty,.help,.message-box,.checklist,footer,button,.button,.button-link,input,select,textarea { background:#171d23; color:var(--ink); } th { background:#222b34; }td.num { background:#171d23; }.notice { background:#172a38; }.match-alto { background:#173d2b; }.match-medio { background:#3a301b; }.match-bajo { background:#3b2525; }.type-badge { background:#172a38; } }

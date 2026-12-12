@@ -2,9 +2,17 @@
 
 **Demo pública:** https://daos209.github.io/empleo-tracker-plus/
 
-**Proyecto estático, objetivo, reutilizable y sin información personal.** Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM**. Familias **TI**, **Adyacente**, **No TI**. La búsqueda incluye ofertas generales, aunque no declaren inclusión. No auto-postular. No contacto automático. No inventar.
+**Proyecto estático, objetivo, reutilizable y sin información personal.** Busca, filtra, revisa y respalda vacantes verificadas **Chile + remoto/LATAM** para **cualquier carrera, oficio o cargo**. Familias **TI**, **Adyacente**, **No TI**. La búsqueda incluye ofertas generales, aunque no declaren inclusión. No auto-postular. No contacto automático. No inventar.
 
 Datos incluidos: **107 vacantes**, **222 empresas**, contactos verificados / no verificados, **candidatos diarios sin verificar** en `data/candidates.json`, condiciones, inclusión Ley N°21.015, match verificado sin auto re-ranking, cerrada/expirada sin borrar. No se incluye nombre, CV propio, teléfono, correo personal, dirección, foto, documentos ni claves.
+
+## Plan de avance y criterio de cierre
+
+El avance se mide por **criterios P0 cumplidos**, no por tiempo ni por cantidad de commits. La **versión 1.0** se considera **100 %** cuando todos los P0 están en `Hecho`, `npm test` pasa, Pages está desplegado, el último scan diario terminó bien y no quedan bloqueos P0.
+
+La búsqueda diaria sigue funcionando como **operación automática** después del cierre; no es un loop de desarrollo eterno. Las ideas nuevas pasan al backlog v1.1.
+
+Ver: [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md).
 
 ## Abrir
 
@@ -20,7 +28,7 @@ Datos incluidos: **107 vacantes**, **222 empresas**, contactos verificados / no 
 
 - **Publish directory:** `.`
 - **Build command:** `npm run build && npm test` (o simplemente `npm test`)
-- **Node:** `18+`; recomendado `20`.
+- **Node:** `18+`; recomendado `24`.
 
 ### Local
 
@@ -39,6 +47,7 @@ También se puede servir con `python -m http.server`. Los datos se cargan con `<
 - Filtros rápidos abiertas, A/B, match alto, TI, adyacente, no TI, remoto/LATAM, inclusión verificada, inclusión no verificada, cerrada, expirada.
 - Búsqueda amplia: incluye ofertas generales y empresas sin etiqueta de inclusión. `Ley inclusión=No verificado` no excluye ni equivale a `No`.
 - Pestaña **Nuevos**: búsqueda automática diaria + actualización manual + búsqueda en vivo.
+- Pestaña **Mi búsqueda**: cada persona define carrera, oficio o cargo y palabras clave para filtrar candidatos y buscar en vivo. El perfil queda solo en su navegador; no incluye datos personales.
 - Ver todos los campos verificados y `No verificado`.
 - Ver empresas; separar marca / empleador legal / concesionaria / contratista si está verificado.
 - Ver contactos verificados y no verificados; fuentes; contacto RRHH; correo; WhatsApp listado.
@@ -60,6 +69,27 @@ También se puede servir con `python -m http.server`. Los datos se cargan con `<
 - **Búsqueda completa en GitHub:** abre el workflow para ejecutarlo manualmente con todas las fuentes, incluido DuocLaboral. Requiere sesión de GitHub. Una página estática no puede lanzar Actions sin token/backend; por eso este botón abre el workflow.
 - **Candidato ≠ vacante verificada:** no se agrega a `data/jobs.json`, no recibe `Match`, `Ranking` ni `Porcentaje` automático, no se postula y no se contacta. Verifica original, vigencia, requisitos, condiciones, duplicado e inclusión antes de actuar.
 - **Sin secretos en el repo:** el workflow usa el `GITHUB_TOKEN` de Actions con permiso de escritura para publicar candidatos. No hay SMTP, LinkedIn, WhatsApp ni postulación automática.
+
+## Mi búsqueda por carrera u oficio
+
+La página sirve para **cualquier persona**, no solo para un perfil TI. En la pestaña **Mi búsqueda** cada persona puede escribir:
+
+- **Carrera, oficio o área**: por ejemplo, enfermería, administración, construcción, logística, ventas, educación, prevención de riesgos.
+- **Cargos o palabras clave**: separados por coma, en español y/o inglés, para encontrar títulos equivalentes.
+- **Ubicación y modalidad**: Chile/desde Chile, remoto/LATAM, híbrido o presencial.
+
+**Privacidad:** el perfil se guarda solo en `localStorage` del navegador. No se envía a GitHub, no se publica y no debe incluir nombre, RUT, teléfono, correo, dirección, salud, CV ni otros datos personales. Usa solo carrera, oficio y palabras clave.
+
+**Qué hace el botón:**
+
+- **Guardar y ver resultados:** aplica el filtro a los candidatos de **Nuevos** y ordena primero las coincidencias. Los campos `No verificado` no se descartan automáticamente; revísalos en el original.
+- **Buscar ahora con mi perfil:** consulta Remotive y Jobicy con las palabras clave priorizadas. Los resultados en vivo no se guardan ni se envían y siguen siendo candidatos sin verificar. Si devuelve 0, no significa que no exista trabajo: prueba una palabra más general o en inglés, revisa **Nuevos** o ejecuta la búsqueda completa; un bloqueo o 0 resultados no es cierre ni expiración.
+- **Buscar en vacantes verificadas:** lleva la primera palabra clave a la pestaña **Vacantes**. Es un respaldo revisado, no una búsqueda completa de todas las carreras.
+- **Limpiar mi búsqueda:** borra solo el perfil local y los resultados en vivo de la sesión.
+
+**Ejemplos incluidos:** TI/programación, administración/contabilidad, ventas/atención al cliente, salud/enfermería, educación/docencia, construcción/obras, logística/bodega, gastronomía/turismo, RRHH/reclutamiento, marketing/diseño, legal/compliance, laboratorio/calidad y producción/mantenimiento. Son ejemplos editables, no una lista cerrada.
+
+La búsqueda automática de GitHub sigue siendo amplia y guarda candidatos de distintas áreas. No puede conocer el perfil de cada visitante sin backend; por eso el filtro por carrera se aplica **en el navegador de cada persona**. Para cambiar las fuentes o los términos del scan automático hay que editar `data/sources.json` / `scripts/daily-scan.mjs` en el repositorio, sin agregar datos personales.
 
 ## “Más automático” sin contacto silencioso
 
@@ -106,7 +136,7 @@ Cada ficha muestra los requisitos publicados y el uso recomendado del correo. El
 
 ### GitHub Actions
 
-`.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes generales e inclusivas + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2` + **Remotive API** + **Jobicy LATAM API**, detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. El alcance es **todas las ofertas**, no solo las etiquetadas como inclusivas.
+`.github/workflows/daily-scan.yml`, diario + `workflow_dispatch`. Ejecuta `node scripts/daily-scan.mjs`. Revisa fuentes generales e inclusivas + **3M** + **DuocLaboral** `Search[jobOfferType]=0/1/2` + **Remotive API** + **Jobicy LATAM API (100)**; detecta candidatos + duplicados + bloqueos; **no verifica automáticamente**; **no añade** a `jobs.json`; **no modifica** match/ranking/porcentaje; **no contacto**. El alcance es **todas las ofertas y carreras**, no solo las etiquetadas como inclusivas ni solo TI.
 
 Los candidatos se guardan en `data/candidates.json` con `Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`. El workflow ejecuta `npm test`, hace commit de `data/candidates.json` + `data/candidates.js` con `GITHUB_TOKEN` y despliega Pages en el mismo run (los commits del bot no disparan otro workflow); no hay auto-merge de vacantes verificadas ni cambios al tracker. Artifacts 30 días. Para publicar novedades verificadas al tracker, crear un PR revisado; no merge automático.
 

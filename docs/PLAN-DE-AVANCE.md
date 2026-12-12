@@ -1,0 +1,217 @@
+# Plan de avance y cierre al 100 %
+
+**Última revisión:** 2026-12-12
+**Alcance que se mide:** versión 1.0 del proyecto estático + búsqueda diaria.
+**Regla central:** el avance se mide por criterios cumplidos, no por tiempo ni por cantidad de commits. Un ciclo termina cuando su criterio de aceptación está cumplido o cuando se declara bloqueado/diferido.
+
+---
+
+## 1. Qué significa “100 %”
+
+El 100 % **no** significa cubrir todas las vacantes del mercado: el mercado cambia todos los días. Significa que la **versión 1.0** cumple todo su alcance definido y queda en modo mantenimiento.
+
+La versión 1.0 alcanza el 100 % cuando:
+
+- todos los ítems **P0** de la tabla están en `Hecho`;
+- `npm test` pasa;
+- el último despliegue de GitHub Pages terminó bien;
+- la última ejecución del workflow diario terminó bien;
+- no hay datos personales, secretos ni auto-contacto;
+- la documentación y este plan están actualizados;
+- no queda ningún bloqueo P0 abierto.
+
+Cuando eso ocurra:
+
+1. marcar la tabla como `100 %`;
+2. crear el tag `v1.0.0` si se decide publicar una versión;
+3. pasar a **mantenimiento**: solo se abren incidentes o mejoras de una versión posterior.
+
+Las ideas nuevas **no reabren** la v1.0. Se anotan en el backlog v1.1.
+
+---
+
+## 2. Dos bucles separados
+
+### A. Bucle de construcción (finito)
+
+Sirve para construir y cerrar la v1.0. Tiene fases, criterios y un final claro.
+
+- Entrada: un ítem P0 con criterio de aceptación.
+- Trabajo: implementar, probar y dejar evidencia.
+- Salida: `Hecho`, `Bloqueado`, `Diferido` o `Descartado`.
+- Final: todos los P0 en `Hecho` → 100 % de la v1.0.
+
+### B. Bucle operativo diario (continuo, automático)
+
+Sirve para que aparezcan candidatos nuevos cada día. **No es un loop de desarrollo eterno** y no impide cerrar la v1.0.
+
+- Se ejecuta solo con GitHub Actions.
+- Éxito = scan + tests + commit + deploy completados.
+- Una ejecución fallida es un incidente de mantenimiento, no una razón para reabrir todo el proyecto.
+- Si fallan 3 ejecuciones seguidas, se abre un incidente, se pausa el trabajo de mejoras y se corrige el workflow.
+- Los candidatos siguen siendo `Candidato sin verificar`; el escaneo no verifica, no contacta y no postula.
+
+---
+
+## 3. Fases y puertas
+
+| Fase | Objetivo | Criterio de salida | Estado |
+|---|---|---|---|
+| 0. Inventario | Entender datos, fuentes, reglas y restricciones | Reglas de datos y alcance documentados | Hecho |
+| 1. Datos | Tracker verificado, empresas, contactos y respaldos | 107 vacantes, 222 empresas, 7 canales, tests de datos | Hecho |
+| 2. Interfaz | Buscar, filtrar, revisar y exportar | Página estática funcional; `Nuevos` y `Mi búsqueda` | Hecho |
+| 3. Automatización | Scan diario + candidatos separados + Pages | Workflow diario, commit del bot y deploy | Hecho |
+| 4. Cierre 1.0 | Actions actualizadas, tests, plan y publicación | Tabla P0 completa + Pages + workflow verificados | En curso |
+| 5. Mantenimiento | Operar, corregir incidentes y evaluar v1.1 | Revisión semanal; sin nuevos P0 | Continuo |
+
+**Regla de puerta:** no se avanza a la fase siguiente si queda un P0 de la fase actual abierto, salvo que se declare explícitamente `Bloqueado` y se saque del alcance 1.0.
+
+---
+
+## 4. Tablero P0 de la v1.0
+
+El porcentaje de avance se calcula así:
+
+```text
+avance = P0 en Hecho / P0 totales × 100
+```
+
+No se usa el tiempo transcurrido ni la cantidad de archivos modificados.
+
+| ID | Entregable | Criterio de aceptación | Estado |
+|---|---|---|---|
+| P0-01 | Datos verificados | 107 vacantes, 222 empresas y 7 canales con tests | Hecho |
+| P0-02 | Interfaz y filtros | Búsqueda, filtros, fichas, CSV y respaldos funcionando | Hecho |
+| P0-03 | Mi búsqueda | Cada persona puede filtrar por su carrera, oficio o cargo; perfil solo en `localStorage` | Hecho |
+| P0-04 | Scan diario | Workflow diario + manual, candidatos separados y sin verificar | Hecho |
+| P0-05 | Privacidad | Sin nombre, CV, teléfono, correo personal, dirección, foto ni secretos | Hecho |
+| P0-06 | Sin auto-contacto | No auto-postular, no enviar correo, no scraping de LinkedIn, no bulk | Hecho |
+| P0-07 | Actions actualizadas | `checkout@v7`, `setup-node@v7`, Node 24 y actions de Pages vigentes | Hecho |
+| P0-08 | Tests completos | `npm test` pasa con los datos actuales | Hecho |
+| P0-09 | Plan y documentación | Este documento enlazado desde README y reglas de cierre visibles | Hecho |
+| P0-10 | Publicación | Cambios publicados en `main` y Pages desplegado | Pendiente |
+| P0-11 | Workflow verificado | Última ejecución del scan actualizado termina bien | Pendiente |
+
+**Avance actual:** 9 / 11 P0 = **82 %** (faltan publicación y verificación del workflow).
+
+---
+
+## 5. Loop de trabajo con salida
+
+Cada ítem se trabaja así:
+
+1. **Entrada:** elegir un solo ítem P0/P1 con criterio de aceptación y evidencia esperada.
+2. **Timebox:** una sesión de 45–90 minutos o un día como máximo.
+3. **Ejecución:** cambio pequeño + prueba + evidencia (test, captura, link o log).
+4. **Salida:** marcar `Hecho`, `Bloqueado`, `Diferido` o `Descartado`.
+5. **Registro:** actualizar la tabla, el README o el backlog y hacer commit.
+
+### Reglas para no quedar en bucle
+
+- **Un objetivo principal por sesión.** No abrir tres frentes a la vez.
+- **Máximo 2 intentos idénticos.** Al tercero, cambiar de método o declarar bloqueo.
+- **Si no hay evidencia nueva, se cierra la sesión.** No repetir por inercia.
+- **Si depende de una credencial, permiso o API externa, se marca `Bloqueado`.** No se reintenta en cada vuelta.
+- **Si aparece una idea nueva, va al backlog.** No se implementa en medio del cierre.
+- **Si un test falla, se corrige antes de agregar otra función.**
+- **No se empuja un cambio sin `npm test`.**
+- **No se toca el tracker verificado para “hacer que pase” un test.**
+- **No se inventan datos para completar una tabla.**
+
+### Criterios de parada de una tarea
+
+| Situación | Acción |
+|---|---|
+| Criterio de aceptación cumplido | Cerrar y no seguir puliendo |
+| Dos intentos sin avance | Cambiar método o declarar bloqueo |
+| Dependencia externa no disponible | `Bloqueado` + responsable + próxima revisión |
+| Idea fuera del alcance 1.0 | Mover al backlog v1.1 |
+| Riesgo de dato personal o contacto automático | Detener y revisar antes de continuar |
+
+---
+
+## 6. Definición de terminado (Definition of Done)
+
+Un ítem está `Hecho` solo si cumple todo lo que corresponda:
+
+- [ ] El cambio está implementado.
+- [ ] `npm test` pasa.
+- [ ] No se agregaron datos personales ni secretos.
+- [ ] No se agregó auto-postulación, auto-contacto ni scraping prohibido.
+- [ ] Los datos nuevos siguen siendo `No verificado` cuando corresponde.
+- [ ] La documentación afectada está actualizada.
+- [ ] Hay evidencia verificable: test, link, log o captura.
+- [ ] El cambio está commiteado y, si corresponde, publicado.
+
+### Cierre de la v1.0
+
+- [ ] P0-01 a P0-11 en `Hecho`.
+- [ ] `npm test` verde.
+- [ ] Pages responde con la versión nueva.
+- [ ] Último `daily-scan` verde.
+- [ ] Sin P0 bloqueados.
+- [ ] Tabla de avance en 100 %.
+- [ ] Tag/release `v1.0.0` si se decide publicar.
+
+---
+
+## 7. Backlog fuera de la v1.0
+
+Estos ítems no impiden llegar al 100 % de la v1.0. Se trabajan después o quedan bloqueados.
+
+### Mejoras v1.1
+
+- Más fuentes de empleo y más países de LATAM.
+- Guardar filtros y perfiles de búsqueda en el navegador.
+- Mejorar accesibilidad y navegación móvil.
+- Exportar candidatos filtrados.
+- Historial de cambios por vacante.
+- Métricas de fuentes y calidad de candidatos.
+
+### Bloqueados o fuera de alcance
+
+| Ítem | Estado | Motivo |
+|---|---|---|
+| Sincronización automática con Notion | Bloqueado | Requiere integración/token separado; no se guardan secretos en el repo |
+| Actualización de perfil LinkedIn | Bloqueado | Sin API/connector; no se hace scraping ni edición automática |
+| CV definitivo | Bloqueado | Faltan datos verificables y renderizador; conservar DOCX corregido |
+| 3M Workday | Bloqueado | Errores de API/renderizado; un bloqueo no es cierre |
+| Tarea programada local de Windows | Pendiente | No registrada/verificada; GitHub Actions sí está activo |
+| `SkeletonAPP` CVE | Fuera de este repo | Rama/PR separada; no merge sin autorización |
+| Auto-postulación / contacto masivo | Prohibido | Regla del proyecto |
+
+---
+
+## 8. Operación diaria saludable
+
+No se revisa a mano cada día para “ver si funciona”. Se revisa el estado del workflow:
+
+```powershell
+gh run list --workflow=daily-scan.yml --limit 5
+gh run list --workflow=pages.yml --limit 5
+```
+
+- **Verde:** no hacer nada; seguir con el plan.
+- **Rojo 1 vez:** revisar el paso fallido; puede ser transitorio.
+- **Rojo 3 veces seguidas:** abrir incidente, pausar mejoras y corregir.
+- **Candidatos nuevos:** se revisan manualmente antes de cualquier contacto.
+- **Nunca:** auto-postular, enviar correos automáticos o hacer scraping de LinkedIn.
+
+---
+
+## 9. Registro de avance
+
+| Fecha | Cambio | Evidencia | Estado |
+|---|---|---|---|
+| 2026-12-09 | Base estática, datos, filtros, respaldos y Pages | Tests y sitio publicado | Hecho |
+| 2026-12-10 | Búsqueda por carrera/oficio, sanitización y candidatos ampliados | Tests y prueba de UI | Hecho |
+| 2026-12-12 | Acciones actualizadas, plan de cierre y publicación | `npm test` 14/14; Actions y Pages en verificación | En curso |
+
+---
+
+## 10. Revisión y cierre
+
+- **Cada sesión:** actualizar la tabla P0 y el registro.
+- **Cada semana:** revisar backlog, workflows y bloqueos.
+- **Al llegar a 100 %:** declarar v1.0 cerrada, etiquetar y pasar a mantenimiento.
+- **Después del cierre:** solo incidentes P0 y mejoras v1.1; no reabrir la v1.0 por ideas nuevas.

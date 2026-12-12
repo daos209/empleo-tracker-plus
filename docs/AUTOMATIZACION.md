@@ -32,3 +32,7 @@ Manual desde la página: **Actualizar lista programada** relee el último JSON; 
 - 7 canales inclusivos verificados (Descúbreme, Empleos Inclusivos, Neo Inclusión/Empleos Nexo, Wazú, Emplea, ExpoInclusión/Incluye Laboral y OMIL Ñuñoa); no auto enviar.
 - Bloqueos no closure; conflicto no expira; `No verificado`; `rendering`, `blocked`, `captcha`, `query_limit`, `mcp_missing`, `source_conflict`, `no_matching`, `not_found`.
 - Pendientes verificados y acciones manuales.
+
+## Cierre y no-loop
+
+El avance de la versión 1.0 se mide por criterios P0, no por tiempo. La búsqueda diaria es un loop operativo continuo, separado del loop de construcción finito. El criterio de 100 %, las fases y las reglas para declarar un bloqueo están en [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md).

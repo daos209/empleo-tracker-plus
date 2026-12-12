@@ -110,6 +110,8 @@ test('Candidatos diarios separados de vacantes y sin verificar', () => {
     assert.equal(candidate['Porcentaje ingreso'], null);
     assert.ok(!/^(test|prueba|dummy)(\s|$)/i.test(candidate.Cargo || ''));
     assert.doesNotMatch(JSON.stringify(candidate), /daniel\.ordenes\.v01@gmail\.com|\+56\s*9\s*2004\s*7210/i);
+    assert.doesNotMatch(JSON.stringify(candidate), /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
+    assert.doesNotMatch(JSON.stringify(candidate), /\+\d{1,3}[\s.-]?\(?\d{2,4}\)?[\s.-]?\d{3,4}[\s.-]?\d{3,4}/);
   }
 });
 
@@ -129,6 +131,47 @@ test('Búsqueda automática diaria + botón manual + candidatos no verificados',
   assert.match(workflow, /data\/candidates\.json/);
   assert.match(workflow, /git push/);
   assert.match(workflow, /deploy-pages/);
+});
+
+test('Actions vigentes, Node 24 y plan de cierre 100% documentado', () => {
+  const daily = readFileSync(`${base}/.github/workflows/daily-scan.yml`, 'utf8');
+  const pages = readFileSync(`${base}/.github/workflows/pages.yml`, 'utf8');
+  for (const workflow of [daily, pages]) {
+    assert.match(workflow, /actions\/checkout@v7/);
+    assert.match(workflow, /actions\/setup-node@v7/);
+    assert.match(workflow, /node-version:\s*24/);
+    assert.doesNotMatch(workflow, /actions\/checkout@v4|actions\/setup-node@v4|node-version:\s*20/);
+    assert.match(workflow, /actions\/configure-pages@v6/);
+    assert.match(workflow, /actions\/upload-pages-artifact@v5/);
+    assert.match(workflow, /actions\/deploy-pages@v5/);
+  }
+  assert.match(daily, /actions\/upload-artifact@v7/);
+  assert.ok(existsSync(`${base}/docs/PLAN-DE-AVANCE.md`));
+  const plan = readFileSync(`${base}/docs/PLAN-DE-AVANCE.md`, 'utf8');
+  const readme = readFileSync(`${base}/README.md`, 'utf8');
+  assert.match(plan, /100 %/);
+  assert.match(plan, /P0/);
+  assert.match(plan, /Definition of Done/i);
+  assert.match(plan, /bucle/i);
+  assert.match(readme, /PLAN-DE-AVANCE\.md/);
+});
+
+test('Búsqueda reutilizable por carrera u oficio para cada persona', () => {
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const readme = readFileSync(`${base}/README.md`, 'utf8');
+  for (const id of ['perfil', 'profile-career', 'profile-keywords', 'profile-location', 'profile-modality', 'profile-apply', 'profile-save', 'profile-live', 'profile-see-jobs', 'profile-clear', 'profile-status', 'career-examples', 'edit-profile', 'candidate-profile-note']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(html, /cualquier carrera, oficio o cargo/i);
+  assert.match(html, /no nombre, RUT, teléfono, correo/i);
+  assert.match(app, /CAREER_EXAMPLES/);
+  assert.match(app, /localStorage/);
+  assert.match(app, /candidateMatchesProfile/);
+  assert.match(app, /candidateMatchesRoleTerms/);
+  assert.match(app, /Resumen/);
+  assert.match(app, /liveSourcesForTerms/);
+  assert.match(app, /Mi perfil/);
+  assert.match(readme, /carrera, oficio o cargo/i);
+  assert.match(readme, /no se envía/i);
 });
 
 test('Sin información personal ni CV incluido; CV plantilla vacía', () => {

@@ -24,7 +24,7 @@
   {"name":"Corfo","url":"https://www.corfo.cl/","scan":"http"},
   {"name":"SENCE","url":"https://www.sence.cl/","scan":"http"},
   {"name":"Remotive API","url":"https://remotive.com/api/remote-jobs?limit=100","scan":"remotive"},
-  {"name":"Jobicy LATAM API","url":"https://jobicy.com/api/v2/remote-jobs?count=50&geo=latam","scan":"jobicy"},
+  {"name":"Jobicy LATAM API","url":"https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam","scan":"jobicy"},
   {"name":"WeWorkRemotely","url":"https://weworkremotely.com/","scan":"http"},
   {"name":"HireLATAM","url":"https://hirelatam.com/","scan":"http"}
 ]

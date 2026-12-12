@@ -29,8 +29,10 @@ Origen posible:
 
 - `data/candidates.json` guarda candidatos diarios detectados por GitHub Actions.
 - Son **sin verificar**: `Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`.
+- Pueden incluir `Categoría` y `Tags` para búsqueda por carrera/oficio; si faltan, se muestran como `No verificado`.
 - No se agregan automáticamente a `Empleo Tracker` ni a `data/jobs.json`; no reciben match/ranking/porcentaje; no se contacta ni postula.
 - Pestaña pública: `https://daos209.github.io/empleo-tracker-plus/` → **Nuevos**. La búsqueda automática corre a diario; la manual se hace con los botones de esa pestaña.
+- Pestaña **Mi búsqueda**: perfil local por carrera, oficio o cargo. Se guarda solo en `localStorage`; no se envía a Notion ni al repositorio. No incluye datos personales.
 - Notion no se sincroniza automáticamente sin una integración/token; no inventar sincronización. Para pasar un candidato al tracker, verificar original y actualizar de forma revisada.
 
 ## Exportar

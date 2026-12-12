@@ -15,6 +15,9 @@ const checks = [];
 const errors = [];
 const renderingChecks = [];
 const UNKNOWN = 'No verificado';
+const emailPattern = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi;
+const plainText = (value) => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+const safeSummary = (value) => plainText(value).replace(emailPattern, '[correo omitido]').replace(/\+?\d[\d\s().-]{7,}\d/g, '[número omitido]').slice(0, 400);
 const LATAM_RE = /worldwide|anywhere|latam|latinoam|south america|americas|chile|argentina|peru|colombia|mexico|uruguay|paraguay|bolivia|ecuador|venezuela|brasil|brazil|costa rica|panama|dominicana|guatemala|honduras|el salvador|nicaragua|cuba|puerto rico/i;
 
 let storedCandidateData = { generatedAt: null, date: null, searchScope: 'all_jobs_including_unlabeled', candidates: [] };
@@ -45,6 +48,9 @@ function makeCandidate(data) {
     'Ubicación': data['Ubicación'] || UNKNOWN,
     'Modalidad': data['Modalidad'] || UNKNOWN,
     'Tipo': data['Tipo'] || UNKNOWN,
+    'Categoría': data['Categoría'] || UNKNOWN,
+    'Tags': data.Tags || UNKNOWN,
+    'Resumen': data.Resumen || UNKNOWN,
     'Salario': data['Salario'] || UNKNOWN,
     'Publicado': data['Publicado'] || UNKNOWN,
     'Estado': 'Candidato sin verificar',
@@ -194,6 +200,9 @@ async function scanRemotive(source) {
         'Ubicación': job.candidate_required_location || UNKNOWN,
         'Modalidad': 'Remoto',
         'Tipo': job.job_type || UNKNOWN,
+        'Categoría': job.category || UNKNOWN,
+        'Tags': Array.isArray(job.tags) ? job.tags.slice(0, 16).join(', ') : UNKNOWN,
+        'Resumen': safeSummary(job.description) || UNKNOWN,
         'Salario': job.salary || UNKNOWN,
         'Publicado': job.publication_date ? String(job.publication_date).slice(0, 10) : UNKNOWN,
         Notas: 'Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.'
@@ -220,6 +229,9 @@ async function scanJobicy(source) {
         'Ubicación': job.jobGeo || UNKNOWN,
         'Modalidad': 'Remoto',
         'Tipo': Array.isArray(job.jobType) ? job.jobType.join(', ') : (job.jobType || UNKNOWN),
+        'Categoría': Array.isArray(job.jobIndustry) ? job.jobIndustry.join(', ') : (job.jobIndustry || UNKNOWN),
+        'Tags': [...(Array.isArray(job.jobIndustry) ? job.jobIndustry : [job.jobIndustry]), job.jobLevel, ...(Array.isArray(job.jobType) ? job.jobType : [job.jobType])].filter(Boolean).join(', ') || UNKNOWN,
+        'Resumen': safeSummary(job.jobDescription || job.jobExcerpt) || UNKNOWN,
         'Salario': jobicySalary(job),
         'Publicado': job.pubDate ? String(job.pubDate).slice(0, 10) : UNKNOWN,
         Notas: 'Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.'
