@@ -178,7 +178,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 | Ítem | Estado | Motivo |
 |---|---|---|
-| Sincronización automática con Notion | Bloqueado | Requiere integración/token separado; no se guardan secretos en el repo |
+| Sincronización automática GitHub→Notion | Bloqueado | Requiere integración/token separado; no se guardan secretos en el repo. Actualización asistida por chat/MCP sí es posible con confirmación, sin conectar GitHub a Notion |
 | Actualización de perfil LinkedIn | Bloqueado | Sin API/connector; no se hace scraping ni edición automática |
 | CV definitivo | Bloqueado | Faltan datos verificables y renderizador; conservar DOCX corregido |
 | 3M Workday | Bloqueado | Errores de API/renderizado; un bloqueo no es cierre |

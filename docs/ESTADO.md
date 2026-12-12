@@ -63,7 +63,7 @@ El porcentaje mide el **alcance v1.1** definido en [`PLAN-V1.1.md`](PLAN-V1.1.md
 
 | Ítem | Estado | Efecto en el porcentaje |
 |---|---|---|
-| Notion automático | Bloqueado | No cuenta para v1.1 |
+| Notion automático GitHub→Notion | Bloqueado | No cuenta para v1.1. Actualización asistida por chat/MCP posible con confirmación |
 | Perfil LinkedIn | Bloqueado | No cuenta para v1.1 |
 | CV definitivo | Bloqueado | No cuenta para v1.1 |
 | 3M Workday | Bloqueado | No cuenta para v1.1 |
