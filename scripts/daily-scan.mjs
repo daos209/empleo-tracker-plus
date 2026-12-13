@@ -11,7 +11,36 @@ const outputDir = `${base}/reports/daily`;
 const candidatesFile = `${base}/data/candidates.json`;
 await mkdir(outputDir, { recursive: true });
 
+
+// Intake manual (sin login): usuario pega links en data/intake-links.json
+try {
+  const intake = JSON.parse(await readFile(path.join(dataDir,'intake-links.json'),'utf8'));
+  for (const it of (intake.links||[])) {
+    const link = String(it.url||it.link||'').trim();
+    if(!link || !/^https?:/i.test(link)) continue;
+    if (existingLinks.has(normalizeLink(link))) continue;
+    saveCandidate(makeCandidate({
+      Cargo: String(it.cargo||it.Cargo||'No verificado').trim(),
+      Empresa: String(it.empresa||it.Empresa||'No verificado').trim(),
+      Fuente: String(it.fuente||it.Fuente||'Intake manual'),
+      'Fuente URL': link,
+      'Link original': link,
+      'Ubicación': String(it.ubicacion||it['Ubicación']||'No verificado'),
+      Modalidad: String(it.modalidad||it.Modalidad||'No verificado'),
+      Tipo: UNKNOWN,
+      'Categoría': String(it.categoria||it['Categoría']||UNKNOWN),
+      Tags: 'intake-manual',
+      'Resumen': safeSummary(it.resumen||it.Notas||''),
+      'Salario': UNKNOWN,
+      'Fecha publicación': UNKNOWN,
+      Seniority: UNKNOWN,
+      'ID oferta': (link.match(/(\d{5,})/)||[])[1] || ''
+    }, {name:String(it.fuente||'Intake manual'), url: link}));
+  }
+} catch {}
+
 const discovered = [];
+
 const checks = [];
 const errors = [];
 const renderingChecks = [];
