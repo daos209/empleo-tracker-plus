@@ -774,7 +774,11 @@ window.EMPLEO_CANDIDATES = {
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical, remoto EMEA/APAC/LATAM/Canada/USA). Rol Python/container images/CI; no marcado junior. Calce medio/bajo para perfil actual; no agregada.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "¡Buscamos Practicante para nuestro equipo de Prevención de Riesgos!",
@@ -3118,7 +3122,11 @@ window.EMPLEO_CANDIDATES = {
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical, remoto LATAM/Canada/USA). Backend SaaS Python/Flask/Django/PostgreSQL. Calce medio/bajo; no agregada.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Software Engineer",
@@ -3141,7 +3149,11 @@ window.EMPLEO_CANDIDATES = {
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (Carrot, Anywhere). Perfil senior/alta autonomía, stack C#/.NET/React/SQL/Azure-AWS. No calza perfil junior.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Software Engineer - Console",

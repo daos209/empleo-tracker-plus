@@ -4,8 +4,8 @@ Fecha: 2026-12-13
 
 Total candidatos: 332
 
-Revisados: 12
-Pendientes: 320
+Revisados: 15
+Pendientes: 317
 
 ## Revisados
 | Estado | Cargo | Empresa | Ubicación | Nota | Link |
@@ -13,12 +13,15 @@ Pendientes: 320
 | Descartado | FinOps Data Engineer | Supabase | Anywhere | Verificada activa 2026-12-13 (Supabase, Anywhere). Descartada por calce: requiere AWS/GCP/FinOps/dbt/BigQuery senior-especializado; no calza perfil junior TI/soporte. | https://jobicy.com/jobs/161693-finops-data-engineer |
 | Verificado | Junior Ubuntu Software Engineer | Canonical | EMEA,  LATAM,  Canada,  USA | Verificada activa 2026-12-13 (Canonical, remoto LATAM/EMEA/USA/Canada, junior/entry). Agregada a vacantes verificadas. | https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer |
 | Descartado | Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU | Canonical | APAC,  LATAM,  Canada,  China,  USA | Verificada activa 2026-12-13 (Canonical). Descartada por calce: rol especializado networking ASIC/ToR/SmartNIC, no junior TI/soporte. | https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu |
+| Verificado | Software Engineer - Python - Container Images | Canonical | APAC,  EMEA,  LATAM,  Canada,  USA | Verificada activa 2026-12-13 (Canonical, remoto EMEA/APAC/LATAM/Canada/USA). Rol Python/container images/CI; no marcado junior. Calce medio/bajo para perfil actual; no agregada. | https://jobicy.com/jobs/150364-software-engineer-python-container-images |
 | Descartado | Data Engineer (Tableau) | Particle41 | Argentina | Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile. | https://jobicy.com/jobs/161424-data-engineer-tableau |
 | Descartado | Desarrollo Web, Integraciones y Automatización de Procesos - NoMall® | NOMALL ® Tienda & Cultura | No verificado | Verificada 2026-12-12: es práctica (no empleo), part-time, remota. No calza como vacante laboral. | https://duoclaboral.cl/trabajar-en-nomall/trabajos/desarrollo-web-integraciones-y-automatizacion-de-procesos-nomall/1009902 |
 | Descartado | Devops Engineer (AWS) | Particle41 | Argentina | Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile. | https://jobicy.com/jobs/161429-devops-engineer-aws |
 | Descartado | Devops Engineer (Azure) | Particle41 | Mexico | Verificada activa 2026-12-12: remota pero restringida a México. No calza ubicación/perfil Chile. | https://jobicy.com/jobs/161433-devops-engineer-azure |
 | Descartado | Junior Back-End Engineer - Management Solutions (Brazil) | Truelogic | Brazil | Verificada 2026-12-12: activa, pero ubicación restringida a Brasil (no Chile/LATAM elegible para perfil). | https://jobicy.com/jobs/168602-junior-back-end-engineer-management-solutions-brazil |
 | Descartado | Junior Back-End Engineer - Management Solutions (Mexico) | Truelogic | Mexico | Verificada 2026-12-12: activa, pero ubicación restringida a México (no Chile/LATAM elegible para perfil). | https://jobicy.com/jobs/168603-junior-back-end-engineer-management-solutions-mexico |
+| Verificado | Software Developer (Backend SaaS) | Canonical | LATAM,  Canada,  USA | Verificada activa 2026-12-13 (Canonical, remoto LATAM/Canada/USA). Backend SaaS Python/Flask/Django/PostgreSQL. Calce medio/bajo; no agregada. | https://jobicy.com/jobs/161191-software-developer-backend-saas |
+| Descartado | Software Engineer | Carrot | Anywhere | Verificada activa 2026-12-13 (Carrot, Anywhere). Perfil senior/alta autonomía, stack C#/.NET/React/SQL/Azure-AWS. No calza perfil junior. | https://jobicy.com/jobs/168504-software-engineer-19 |
 | Verificado | Support Engineer (AMER - Weekends) | Supabase | LATAM,  Canada,  USA | Verificada activa 2026-12-12: soporte remoto LATAM/AMER, pero requiere 3+ años y turno fin de semana 16:00-02:00 UTC. Calce bajo/medio; no agregada a vacantes por calce y restricciones. | https://jobicy.com/jobs/152807-support-engineer-amer-weekends |
 | Verificado | Full-Stack Developer | Fluence International, Inc. | Worldwide | Verificada activa 2026-12-12: full-stack worldwide contract, requiere 3+ años. Calce bajo/medio. | https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165 |
 | Verificado | Tier III Service Desk Engineer | Unio Digital | Worldwide | Verificada activa 2026-12-12: IT support worldwide, pero requiere 6+ años MSP (senior). Calce bajo para perfil junior. | https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045 |
