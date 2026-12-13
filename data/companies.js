@@ -5623,5 +5623,30 @@ window.EMPLEO_COMPANIES = [
     "Próximo paso": "Revisar vacantes junior remotas y postular manualmente si calza.",
     "Notas": "Empresa verificada por vacantes públicas en Jobicy/Canonical.",
     "Última revisión": "2026-12-13"
+  },
+  {
+    "Nº empresa": 226,
+    "Empresa": "ICONSTRUYE",
+    "Comuna/ciudad": "Santiago",
+    "Región": "Región Metropolitana",
+    "Sector": "Construcción / Tecnología / SaaS",
+    "Tamaño": "No verificado",
+    "Empleador legal": "ICONSTRUYE",
+    "Marca": "ICONSTRUYE",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://www.getonbrd.com/companies/iconstruye",
+    "Página empresa": "https://www.iconstruye.com/",
+    "Página empleo": "https://www.getonbrd.com/companies/iconstruye/jobs",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "Medio",
+    "Modalidad": "Híbrido",
+    "Roles TI probables": "Data, Automatización, Customer Success técnico, BI",
+    "Postulación espontánea": false,
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacante trainee y confirmar elegibilidad (egresado/estudiante último año) antes de postular manualmente.",
+    "Notas": "Empresa agregada por vacante GetOnBoard verificada.",
+    "Última revisión": "2026-12-13"
   }
 ];
