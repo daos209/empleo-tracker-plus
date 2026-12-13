@@ -41,7 +41,7 @@ El porcentaje mide el **alcance v1.1** definido en [`PLAN-V1.1.md`](PLAN-V1.1.md
 - Tag de cierre: **`v1.1.0`**.
 - Issues abiertos: **0**.
 - Pull requests abiertos: **0**.
-- Datos: **107 vacantes**, **222 empresas**, **299 candidatos** sin verificar y **28 fuentes**.
+- Datos: **116 vacantes**, **231 empresas**, **450 candidatos** sin verificar (433 pendientes en pool) y **30 fuentes**.
 - README breve; detalles en `docs/`.
 
 ## Criterios de “listo para uso” v1.1

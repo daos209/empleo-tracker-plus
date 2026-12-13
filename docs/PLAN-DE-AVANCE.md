@@ -188,20 +188,22 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | Exportación manual de cambios | Respaldo/Notion | CSV/paquete diario para copiar a Notion sin sync automático |
 | Cola de verificación de candidatos | Evitar que queden sin verificar | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist de verificación (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular |
 
-## v1.2 (planificado, no iniciado)
+## v1.2 (en curso)
 
-**Progreso v1.2:** 10% (0/15 completadas, 3 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
+**Progreso v1.2:** 12% (0/15 completadas, 4 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
-| V2-1 | P0 | Cola de verificación de candidatos | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular | En curso (19 revisados de 332; 4 agregados a vacantes, 3 verificados bajo calce, 12 descartados) | 7% |
+| V2-1 | P0 | Cola de verificación de candidatos | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular | En curso (22 revisados: 17 pool + 5 manuales; 9 agregados a vacantes verificadas, 4 verificados bajo calce/no agregados, 9 descartados; 433 pendientes en pool) | 8% |
 | V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto Chile/LATAM; evita resultados worldwide no deseados | No iniciado | 0% |
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | No iniciado | 0% |
-| V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | No iniciado | 0% |
-| V2-5 | P1 | Más fuentes Chile con extracción real | Agregar extractores permitidos (Laborum/Computrabajo/Trabajando/BNE/GetOnBrd) con evidencia y pruebas | No iniciado | 0% |
-| V2-8 | P0 | Scraping/APIs por fuente para actualizar datos | Definir por fuente método permitido (API/RSS/JSON/HTML público), rate limit, reintentos y normalización; actualizar candidatos/vacantes solo con evidencia; sin LinkedIn scraping, sin datos personales, sin auto-postular | No iniciado | 0% |
+| V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | No iniciado (bloqueado hasta confirmación/credencial MCP operativa para escritura) | 0% |
+| V2-5 | P1 | Más fuentes Chile con extracción real | Agregar extractores permitidos (Laborum/Computrabajo/Trabajando/BNE/GetOnBoard) con evidencia y pruebas | Parcial (GetOnBoard/ChileTrabajos integrados; Laborum/Computrabajo siguen manuales por JS/403) | 40% |
 | V2-6 | P1 | Vista postulaciones/seguimiento manual | Lista postuladas + fecha/próximo paso/recordatorio local; sin auto-envío | No iniciado | 0% |
 | V2-7 | P1 | Historial y exportación manual | Historial por vacante (cambios verificables) + exportación CSV/paquete diario para Notion manual | No iniciado | 0% |
+| V2-8 | P0 | Scraping/APIs por fuente para actualizar datos | Definir por fuente método permitido (API/RSS/JSON/HTML público), rate limit, reintentos y normalización; actualizar candidatos/vacantes solo con evidencia; sin LinkedIn scraping, sin datos personales, sin auto-postular | En curso (GetOnBoard API + ChileTrabajos HTML + Duoc paginado; intake-links.json para links manuales) | 50% |
+| V2-9 | P1 | CVs y flujo de envío por borradores | Plantillas/checklists CV por tipo de rol + flujo local de borradores (correo/GitHub/manual) sin PII ni auto-envío | Parcial (docs base creadas: `PLANTILLAS-CV.md`, `ENVIO-BORRADORES.md`) | 30% |
+| V2-10 | P1 | Verificar postulantes en vacantes verificadas | Registrar número de postulantes cuando la fuente lo publica; si no, “No verificado/no publicado por fuente” con evidencia | En curso (53/116 con dato; 63 pendientes) | 46% |
 
 ### Regla de seguimiento
 - No marcar tarea como completa sin evidencia (commit/test/registro).

@@ -6,7 +6,7 @@
   "p0": "6/6",
   "tests": "19/19",
   "updatedAt": "2026-12-13",
-  "note": "v1.1 completa: filtros guardados, exportación de candidatos, duplicados visibles, métricas de fuentes y accesibilidad.",
+  "note": "v1.1 completa y estable. v1.2 en curso: verificación manual de candidatos/fuentes y postulantes (sin auto-postulación).",
   "docs": "docs/ESTADO.md",
   "previous": {
     "version": "v1.0.0",
@@ -15,8 +15,8 @@
   },
   "next": {
     "version": "v1.2.0",
-    "percentage": 10,
-    "p0": "0/8",
-    "label": "En curso (verificación candidatos/fuentes/postulantes)"
+    "percentage": 12,
+    "p0": "0/10",
+    "label": "En curso (verificación candidatos/fuentes/postulantes/CV)"
   }
 }
