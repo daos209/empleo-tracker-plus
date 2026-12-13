@@ -120,30 +120,40 @@ async function scanDuoc(source) {
     const rendering = await fetchWithTimeout(source.url);
     const html = await rendering.text();
     const renderingDetected = /Cargando\.\.\.|Cargando/i.test(html);
-    renderingChecks.push({ name, url: source.url, status: renderingDetected ? 'rendering' : 'checked_initial_html', note: 'Listado DuocLaboral puede requerir navegador; /jobs/search revisado separado. No closure inference.' });
+    renderingChecks.push({ name, url: source.url, status: renderingDetected ? 'rendering' : 'checked_initial_html', note: 'Listado DuocLaboral puede requerir navegador; /jobs/search revisado por API paginada. No closure inference.' });
   } catch (error) { errors.push({ name, url: source.url, status: 'blocked', error: String(error?.message || error) }); }
 
   let type = '0';
   try { type = new URL(source.url).searchParams.get('Search[jobOfferType]') || '0'; } catch {}
-  const apiUrl = `https://duoclaboral.cl/jobs/search?Search%5BjobOfferType%5D=${encodeURIComponent(type)}`;
+  let total = 0;
+  let pagesScanned = 0;
   try {
-    const response = await fetchWithTimeout(apiUrl);
-    const jobs = await response.json();
-    checks.push({ name: `${name} /jobs/search`, url: apiUrl, status: response.ok ? 'reachable' : 'blocked', returned: Array.isArray(jobs) ? jobs.length : 0 });
-    if (Array.isArray(jobs)) {
-      for (const item of jobs) {
+    for (let page=1; page<=10; page++) {
+      const apiUrl = `https://duoclaboral.cl/jobs/search?Search%5BjobOfferType%5D=${encodeURIComponent(type)}&page=${page}`;
+      const response = await fetchWithTimeout(apiUrl);
+      if (!response.ok) { checks.push({ name: `${name} /jobs/search p${page}`, url: apiUrl, status: 'blocked', returned: 0 }); break; }
+      const jobs = await response.json();
+      const list = Array.isArray(jobs) ? jobs : [];
+      pagesScanned++;
+      total += list.length;
+      for (const item of list) {
         const link = item.showUrl ? new URL(item.showUrl, 'https://duoclaboral.cl').toString() : source.url;
         saveCandidate(makeCandidate({
-          Cargo: item.name || UNKNOWN,
-          Empresa: item.company || UNKNOWN,
-          Fuente: name,
-          'Fuente URL': source.url,
+          Cargo: String(item.title || 'No verificado').trim(),
+          Empresa: String(item.company?.name || 'No verificado').trim(),
           'Link original': link,
-          Notas: 'Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.'
-        }));
+          Ubicación: [item.commune?.name, item.region?.name].filter(Boolean).join(', ') || UNKNOWN,
+          Modalidad: item.modality?.name || UNKNOWN,
+          Tipo: item.jobSchedule?.name || UNKNOWN,
+          'Categoría': item.jobCategory?.name || UNKNOWN,
+          'Fecha publicación': item.publicationDate || UNKNOWN,
+          Notas: 'Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.'
+        }, source));
       }
+      if (list.length < 20) break;
     }
-  } catch (error) { errors.push({ name, url: apiUrl, status: 'blocked', error: String(error?.message || error) }); }
+    checks.push({ name: `${name} /jobs/search`, url: `https://duoclaboral.cl/jobs/search?Search%5BjobOfferType%5D=${encodeURIComponent(type)}`, status: 'scanned', returned: total, pages: pagesScanned });
+  } catch (error) { errors.push({ name: `${name} /jobs/search`, url: source.url, status: 'blocked', error: String(error?.message || error) }); }
 }
 
 async function scanWorkday3m(source) {
