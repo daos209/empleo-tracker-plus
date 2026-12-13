@@ -190,7 +190,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 ## v1.2 (planificado, no iniciado)
 
-**Progreso v1.2:** 4% (0/7 completadas, 1 en curso). v1.0 y v1.1 permanecen cerradas al 100%.
+**Progreso v1.2:** 4% (0/8 completadas, 1 en curso). v1.0 y v1.1 permanecen cerradas al 100%.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
@@ -199,6 +199,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | No iniciado | 0% |
 | V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | No iniciado | 0% |
 | V2-5 | P1 | Más fuentes Chile con extracción real | Agregar extractores permitidos (Laborum/Computrabajo/Trabajando/BNE/GetOnBrd) con evidencia y pruebas | No iniciado | 0% |
+| V2-8 | P0 | Scraping/APIs por fuente para actualizar datos | Definir por fuente método permitido (API/RSS/JSON/HTML público), rate limit, reintentos y normalización; actualizar candidatos/vacantes solo con evidencia; sin LinkedIn scraping, sin datos personales, sin auto-postular | No iniciado | 0% |
 | V2-6 | P1 | Vista postulaciones/seguimiento manual | Lista postuladas + fecha/próximo paso/recordatorio local; sin auto-envío | No iniciado | 0% |
 | V2-7 | P1 | Historial y exportación manual | Historial por vacante (cambios verificables) + exportación CSV/paquete diario para Notion manual | No iniciado | 0% |
 

@@ -16,7 +16,7 @@ window.EMPLEO_STATUS = {
   "next": {
     "version": "v1.2.0",
     "percentage": 4,
-    "p0": "0/7",
+    "p0": "0/8",
     "label": "En curso (verificación de candidatos)"
   }
 };
