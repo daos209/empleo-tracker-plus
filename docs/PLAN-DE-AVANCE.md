@@ -190,7 +190,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 ## v1.2 (en curso)
 
-**Progreso v1.2:** 12% (0/15 completadas, 4 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
+**Progreso v1.2:** 16% (1/10 completadas, 3 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
@@ -203,7 +203,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | V2-7 | P1 | Historial y exportación manual | Historial por vacante (cambios verificables) + exportación CSV/paquete diario para Notion manual | No iniciado | 0% |
 | V2-8 | P0 | Scraping/APIs por fuente para actualizar datos | Definir por fuente método permitido (API/RSS/JSON/HTML público), rate limit, reintentos y normalización; actualizar candidatos/vacantes solo con evidencia; sin LinkedIn scraping, sin datos personales, sin auto-postular | En curso (GetOnBoard API + ChileTrabajos HTML + Duoc paginado; intake-links.json para links manuales) | 50% |
 | V2-9 | P1 | CVs y flujo de envío por borradores | Plantillas/checklists CV por tipo de rol + flujo local de borradores (correo/GitHub/manual) sin PII ni auto-envío | Parcial (docs base creadas: `PLANTILLAS-CV.md`, `ENVIO-BORRADORES.md`) | 30% |
-| V2-10 | P1 | Verificar postulantes en vacantes verificadas | Registrar número de postulantes cuando la fuente lo publica; si no, “No verificado/no publicado por fuente” con evidencia | En curso (53/116 con dato; 63 pendientes) | 46% |
+| V2-10 | P1 | Verificar postulantes en vacantes verificadas | Registrar número de postulantes cuando la fuente lo publica; si no, “No publicado por fuente” con evidencia | Hecho (116/116 revisadas: 53 con número publicado, 63 sin número publicado por fuente; evidencia 2026-12-13) | 100% |
 
 ### Regla de seguimiento
 - No marcar tarea como completa sin evidencia (commit/test/registro).
