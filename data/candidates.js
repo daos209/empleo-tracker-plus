@@ -1645,7 +1645,11 @@ window.EMPLEO_CANDIDATES = {
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (3Y Health). Remoto pero restringida a Argentina; senior 5+ años + AI/LLM. No calza.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Full Stack Engineer",
@@ -1668,7 +1672,11 @@ window.EMPLEO_CANDIDATES = {
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (3Y Health). Remoto pero restringida a Argentina; además senior 5+ años + AI harness/LLM. No calza.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Graduate HR Generalist - Americas",
@@ -3176,7 +3184,11 @@ window.EMPLEO_CANDIDATES = {
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (XBOW). Remoto USA/Europe/Argentina (no incluye Chile/LATAM amplio); perfil senior. No calza.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Software Engineering Manager (Backend SaaS)",
