@@ -61,6 +61,9 @@ function makeCandidate(data) {
     'Porcentaje ingreso': null,
     'Primera detección': today,
     'Última detección': today,
+    VerificacionEstado: previous?.VerificacionEstado || item.VerificacionEstado || null,
+    VerificacionFecha: previous?.VerificacionFecha || item.VerificacionFecha || null,
+    VerificacionNota: previous?.VerificacionNota || item.VerificacionNota || null,
     'Notas': data.Notas || 'Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.'
   };
 }

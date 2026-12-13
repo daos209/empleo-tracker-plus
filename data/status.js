@@ -5,7 +5,7 @@ window.EMPLEO_STATUS = {
   "label": "Listo para uso",
   "p0": "6/6",
   "tests": "19/19",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "note": "v1.1 completa: filtros guardados, exportación de candidatos, duplicados visibles, métricas de fuentes y accesibilidad.",
   "docs": "docs/ESTADO.md",
   "previous": {
@@ -15,7 +15,7 @@ window.EMPLEO_STATUS = {
   },
   "next": {
     "version": "v1.2.0",
-    "percentage": 4,
+    "percentage": 5,
     "p0": "0/8",
     "label": "En curso (verificación de candidatos)"
   }

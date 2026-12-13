@@ -190,11 +190,11 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 ## v1.2 (planificado, no iniciado)
 
-**Progreso v1.2:** 4% (0/8 completadas, 1 en curso). v1.0 y v1.1 permanecen cerradas al 100%.
+**Progreso v1.2:** 5% (0/8 completadas, 1 en curso). v1.0 y v1.1 permanecen cerradas al 100%.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
-| V2-1 | P0 | Cola de verificación de candidatos | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular | En curso (11 revisados de 301; 2 verificados agregados, 3 verificados bajo calce, 4 descartados, 2 bloqueados por ubicación) | 4% |
+| V2-1 | P0 | Cola de verificación de candidatos | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular | En curso (14 revisados de 332; 3 agregados a vacantes, 3 verificados bajo calce, 8 descartados) | 5% |
 | V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto Chile/LATAM; evita resultados worldwide no deseados | No iniciado | 0% |
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | No iniciado | 0% |
 | V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | No iniciado | 0% |

@@ -5598,5 +5598,30 @@
     "Próximo paso": "Revisar vacante verificada; postular solo si calce real.",
     "Notas": "Empresa vista en DuocLaboral. Correo de postulación publicado en aviso verificado.",
     "Última revisión": "2026-12-12"
+  },
+  {
+    "Nº empresa": 225,
+    "Empresa": "Canonical",
+    "Comuna/ciudad": "Remoto",
+    "Región": "Global (incluye LATAM)",
+    "Sector": "Software / Open Source",
+    "Tamaño": "Grande",
+    "Empleador legal": "Canonical",
+    "Marca": "Canonical / Ubuntu",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://jobicy.com/company/canonical-ltd",
+    "Página empresa": "https://canonical.com/",
+    "Página empleo": "https://canonical.com/careers",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "Medio",
+    "Modalidad": "Remoto",
+    "Roles TI probables": "Software Engineer, Ubuntu, Linux, open source",
+    "Postulación espontánea": false,
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacantes junior remotas y postular manualmente si calza.",
+    "Notas": "Empresa verificada por vacantes públicas en Jobicy/Canonical.",
+    "Última revisión": "2026-12-13"
   }
 ]

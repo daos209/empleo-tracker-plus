@@ -233,7 +233,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (Supabase, Anywhere). Descartada por calce: requiere AWS/GCP/FinOps/dbt/BigQuery senior-especializado; no calza perfil junior TI/soporte.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Head of Ecosystem",
@@ -348,7 +352,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical, remoto LATAM/EMEA/USA/Canada, junior/entry). Agregada a vacantes verificadas.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Linux Cryptography and Security Engineer",
@@ -440,7 +448,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical). Descartada por calce: rol especializado networking ASIC/ToR/SmartNIC, no junior TI/soporte.",
+      "Última revisión": "2026-12-13"
     },
     {
       "Cargo": "Partner Sales Director - IHV Alliances",
@@ -1268,7 +1280,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Desarrollo Web, Integraciones y Automatización de Procesos - NoMall®",
@@ -1291,7 +1307,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular."
+      "Notas": "Candidato detectado desde DuocLaboral; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada 2026-12-12: es práctica (no empleo), part-time, remota. No calza como vacante laboral.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Devops Engineer (AWS)",
@@ -1314,7 +1334,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Devops Engineer (Azure)",
@@ -1337,7 +1361,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a México. No calza ubicación/perfil Chile.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Director of Sales",
@@ -1866,7 +1894,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a Brasil (no Chile/LATAM elegible para perfil).",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Junior Back-End Engineer - Management Solutions (Mexico)",
@@ -1889,7 +1921,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Descartado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a México (no Chile/LATAM elegible para perfil).",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "LATAM Enterprise Account Executive - Spanish speaker",
@@ -5754,7 +5790,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: full-stack worldwide contract, requiere 3+ años. Calce bajo/medio.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Gasfitería a la plata y Carpintería de terminación",
@@ -7124,7 +7164,11 @@
       "Porcentaje ingreso": null,
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-13",
-      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original."
+      "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-12",
+      "VerificacionNota": "Verificada activa 2026-12-12: IT support worldwide, pero requiere 6+ años MSP (senior). Calce bajo para perfil junior.",
+      "Última revisión": "2026-12-12"
     },
     {
       "Cargo": "Trabajo Part - Time",
