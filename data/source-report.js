@@ -1,12 +1,12 @@
 window.EMPLEO_SOURCE_REPORT = {
-  "generatedAt": "2026-12-12T21:40:32.645Z",
-  "date": "2026-12-12",
-  "candidateCount": 301,
+  "generatedAt": "2026-12-13T11:51:54.374Z",
+  "date": "2026-12-13",
+  "candidateCount": 332,
   "summary": {
     "total": 30,
     "withCandidates": 6,
-    "withErrors": 7,
-    "blocked": 7,
+    "withErrors": 8,
+    "blocked": 8,
     "rendering": 5
   },
   "sources": [
@@ -14,12 +14,12 @@ window.EMPLEO_SOURCE_REPORT = {
       "name": "DuocLaboral Ofertas laborales",
       "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
       "scan": "duoc",
-      "candidates": 62,
+      "candidates": 61,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "rendering"
     },
     {
@@ -31,7 +31,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "rendering"
     },
     {
@@ -43,7 +43,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "rendering"
     },
     {
@@ -55,7 +55,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "error"
     },
     {
@@ -67,7 +67,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "error"
     },
     {
@@ -79,7 +79,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -91,7 +91,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -100,11 +100,11 @@ window.EMPLEO_SOURCE_REPORT = {
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 0,
-      "blocked": 0,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
-      "status": "ok"
+      "lastRun": "2026-12-13",
+      "status": "error"
     },
     {
       "name": "Computrabajo",
@@ -115,7 +115,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "error"
     },
     {
@@ -127,7 +127,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -139,7 +139,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "rendering"
     },
     {
@@ -151,7 +151,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -163,7 +163,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -175,7 +175,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -187,7 +187,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -199,7 +199,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -211,7 +211,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "error"
     },
     {
@@ -223,7 +223,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -235,7 +235,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -247,7 +247,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "rendering"
     },
     {
@@ -259,7 +259,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "error"
     },
     {
@@ -271,7 +271,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "error"
     },
     {
@@ -283,7 +283,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -295,7 +295,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -307,19 +307,19 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
       "name": "Jobicy LATAM API",
       "url": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam",
       "scan": "jobicy",
-      "candidates": 142,
+      "candidates": 174,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -331,7 +331,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "error"
     },
     {
@@ -343,7 +343,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -355,7 +355,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     },
     {
@@ -367,7 +367,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-12",
+      "lastRun": "2026-12-13",
       "status": "ok"
     }
   ]
