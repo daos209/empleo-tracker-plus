@@ -190,7 +190,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 ## v1.2 (planificado, no iniciado)
 
-**Progreso v1.2:** 9% (0/14 completadas, 2 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
+**Progreso v1.2:** 10% (0/15 completadas, 3 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|

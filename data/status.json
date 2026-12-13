@@ -15,8 +15,8 @@
   },
   "next": {
     "version": "v1.2.0",
-    "percentage": 9,
+    "percentage": 10,
     "p0": "0/8",
-    "label": "En curso (verificación + fuentes públicas)"
+    "label": "En curso (verificación candidatos/fuentes/postulantes)"
   }
 }
