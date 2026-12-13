@@ -34,22 +34,27 @@
   {
     "name": "ChileTrabajos",
     "url": "https://www.chiletrabajos.cl/",
-    "scan": "http"
+    "scan": "chiletrabajos",
+    "note": "HTML público (sin login). Se extraen links de listados de informática/programación."
   },
   {
     "name": "Laborum",
     "url": "https://www.laborum.cl/",
-    "scan": "http"
+    "scan": "http",
+    "note": "Listado JS-rendered; sin extracción automática confiable. Usar intake manual/redirección de alerta (LNK-4/LNK-1)."
   },
   {
     "name": "Computrabajo",
     "url": "https://cl.computrabajo.com/",
-    "scan": "http"
+    "scan": "http",
+    "note": "Listado JS-rendered/403 fetch; sin extracción automática confiable. Usar link manual compartido por usuario (LNK-1)."
   },
   {
     "name": "GetOnBoard",
     "url": "https://www.getonbrd.com/",
-    "scan": "http"
+    "scan": "getonboard",
+    "apiUrl": "https://www.getonbrd.com/api/v0/categories/{category}/jobs?per_page=50&page=1&country_code=CL",
+    "note": "API pública GetOnBoard CL (sin login). Categorías: programming,data-science-analytics,sysadmin-devops-qa,design-ux,mobile,innovation-agile."
   },
   {
     "name": "Empleos Inclusivos",

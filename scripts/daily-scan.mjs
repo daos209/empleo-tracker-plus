@@ -61,9 +61,6 @@ function makeCandidate(data) {
     'Porcentaje ingreso': null,
     'Primera detección': today,
     'Última detección': today,
-    VerificacionEstado: previous?.VerificacionEstado || item.VerificacionEstado || null,
-    VerificacionFecha: previous?.VerificacionFecha || item.VerificacionFecha || null,
-    VerificacionNota: previous?.VerificacionNota || item.VerificacionNota || null,
     'Notas': data.Notas || 'Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.'
   };
 }
@@ -77,7 +74,10 @@ function saveCandidate(item) {
   const record = {
     ...item,
     'Primera detección': previous?.['Primera detección'] || item['Primera detección'] || today,
-    'Última detección': today
+    'Última detección': today,
+    VerificacionEstado: previous?.VerificacionEstado || item.VerificacionEstado || null,
+    VerificacionFecha: previous?.VerificacionFecha || item.VerificacionFecha || null,
+    VerificacionNota: previous?.VerificacionNota || item.VerificacionNota || null
   };
   storedCandidates.set(key, record);
   if (!discovered.some((candidate) => candidateKey(candidate) === key)) discovered.push(record);
@@ -245,6 +245,110 @@ async function scanJobicy(source) {
 }
 
 
+async function scanGetOnBoard(source) {
+  const categories = source.categories || ['programming','data-science-analytics','sysadmin-devops-qa','design-ux','mobile','innovation-agile'];
+  const country = source.country || 'CL';
+  let matches = 0;
+  try {
+    for (const cat of categories) {
+      const url = `https://www.getonbrd.com/api/v0/categories/${cat}/jobs?per_page=50&page=1&country_code=${country}`;
+      const response = await fetchWithTimeout(url, { headers: { 'accept': 'application/json' } });
+      if (!response.ok) { checks.push({ name: source.name + ' ['+cat+']', url, status: 'http-' + response.status, matches: 0, note: 'HTTP no OK' }); continue; }
+      const json = await response.json();
+      const jobs = Array.isArray(json.data) ? json.data : [];
+      for (const job of jobs) {
+        const a = job.attributes || {};
+        const title = String(a.title || UNKNOWN).trim();
+        const company = String(a.company?.data?.attributes?.name || a.company_name || UNKNOWN).trim();
+        const city = String(a.city?.data?.attributes?.name || a.city_name || '');
+        const countryName = String(a.country?.data?.attributes?.name || country);
+        const seniority = String(a.seniority?.data?.attributes?.name || UNKNOWN);
+        const remote = a.remote === true ? 'Remoto' : (a.remote_modality ? String(a.remote_modality) : (city ? 'Presencial/Híbrido' : UNKNOWN));
+        const modality = a.remote === true ? 'Remoto' : (String(remote).toLowerCase().includes('híbr') ? 'Híbrido' : (city ? 'Presencial' : UNKNOWN));
+        const loc = [city, countryName].filter(Boolean).join(', ') || countryName || 'Chile';
+        const tags = Array.isArray(a.tags) ? a.tags : (Array.isArray(a.tags?.data) ? a.tags.data.map(t=>t.attributes?.name||t.name||'').filter(Boolean) : []);
+        const text = [title, company, loc, seniority, a.description || '', ...tags].join(' ');
+        // for CL country query we keep all; also keep if mentions Chile/LATAM/remote
+        const keep = country === 'CL' || isLatamOrWorldwide(text) || /chile/i.test(loc);
+        if (!keep) continue;
+        matches++;
+        saveCandidate(makeCandidate({
+          Cargo: title,
+          Empresa: company,
+          Fuente: source.name,
+          'Fuente URL': source.url,
+          'Link original': 'https://www.getonbrd.com/jobs/' + String(job.id || a.slug || ''),
+          Ubicación: loc,
+          Modalidad: modality,
+          Tipo: String(a.employment_type || a.type || UNKNOWN),
+          'Categoría': cat,
+          Tags: Array.isArray(a.tags) ? a.tags.slice(0, 16).join(', ') : '',
+          'Resumen': safeSummary(a.description_headline || a.description || a.functions || ''),
+          'Salario': (a.min_salary || a.max_salary) ? [a.min_salary, a.max_salary].filter(Boolean).join('-') + ' ' + (a.salary_currency || '') : UNKNOWN,
+          'Fecha publicación': a.published_at ? String(a.published_at).slice(0,10) : UNKNOWN,
+          Seniority: seniority,
+          'ID oferta': String(job.id || '')
+        }));
+      }
+    }
+    checks.push({ name: source.name, url: source.url, status: 'scanned', matches, note: 'API GetOnBoard CL categorías (sin login)' });
+  } catch (error) {
+    checks.push({ name: source.name, url: source.url, status: 'error', matches, note: String(error.message || error).slice(0, 120) }); errors.push({ name: source.name, url: source.url, status: 'error', error: String(error?.message || error) });
+  }
+}
+
+async function scanChileTrabajos(source) {
+  const pages = source.pages || [
+    'https://www.chiletrabajos.cl/trabajos/informatica',
+    'https://www.chiletrabajos.cl/trabajos/programacion',
+    'https://www.chiletrabajos.cl/trabajos/desarrollo'
+  ];
+  let matches = 0;
+  try {
+    for (const page of pages) {
+      const response = await fetchWithTimeout(page, { headers: { 'user-agent': 'Mozilla/5.0', 'accept-language': 'es-CL,es;q=0.9' } });
+      if (!response.ok) { checks.push({ name: source.name + ' ['+page+']', url: page, status: 'http-' + response.status, matches: 0, note: 'HTTP no OK' }); continue; }
+      const html = await response.text();
+      const re = /href="((?:https?:\/\/www\.chiletrabajos\.cl)?\/trabajo\/[^"#?]+)"/g;
+      const seen = new Set();
+      let m;
+      while ((m = re.exec(html))) {
+        const href = m[1].replace('https://www.chiletrabajos.cl','');
+        if (seen.has(href)) continue;
+        seen.add(href);
+        const slug = href.split('/').pop() || '';
+        const idm = slug.match(/-(\d{5,})$/);
+        const title = slug.replace(/-\d{5,}$/,'').replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase()).trim();
+        if (!title || title.length < 6) continue;
+        const link = 'https://www.chiletrabajos.cl' + href;
+        if (existingLinks.has(normalizeLink(link))) continue;
+        matches++;
+        saveCandidate(makeCandidate({
+          Cargo: title,
+          Empresa: UNKNOWN,
+          Fuente: source.name,
+          'Fuente URL': page,
+          'Link original': link,
+          Ubicación: 'Chile',
+          Modalidad: UNKNOWN,
+          Tipo: UNKNOWN,
+          'Categoría': 'Informática/TI',
+          Tags: 'chiletrabajos, chile, ti',
+          'Resumen': '',
+          'Salario': UNKNOWN,
+          'Fecha publicación': UNKNOWN,
+          Seniority: UNKNOWN,
+          'ID oferta': (idm||[])[1] || ''
+        }));
+      }
+    }
+    checks.push({ name: source.name, url: source.url, status: 'scanned', matches, note: 'HTML público ChileTrabajos (sin login)' });
+  } catch (error) {
+    checks.push({ name: source.name, url: source.url, status: 'error', matches, note: String(error.message || error).slice(0, 120) });
+    errors.push({ name: source.name, url: source.url, status: 'error', error: String(error?.message || error) });
+  }
+}
+
 async function scanRemoteOK(source) {
   const url = source.apiUrl || source.url;
   try {
@@ -319,13 +423,17 @@ for (const source of sources) {
   else if (source.scan === 'jobicy') await scanJobicy(source);
   else if (source.scan === 'remoteok') await scanRemoteOK(source);
   else if (source.scan === 'arbeitnow') await scanArbeitnow(source);
+  else if (source.scan === 'getonboard') await scanGetOnBoard(source);
+  else if (source.scan === 'chiletrabajos') await scanChileTrabajos(source);
   else await checkUrl(source);
 }
 
 const uniqueCandidates = [...new Map(discovered.map((candidate) => [candidateKey(candidate), candidate])).values()];
-const storedList = [...storedCandidates.values()]
-  .sort((a, b) => String(b['Primera detección'] || '').localeCompare(String(a['Primera detección'] || '')) || String(a.Cargo || '').localeCompare(String(b.Cargo || '')))
-  .slice(0, 450);
+const _all = [...storedCandidates.values()]
+  .sort((a, b) => String(b['Última detección'] || b['Última detección'] || '').localeCompare(String(a['Última detección'] || a['Última detección'] || '')) || String(b['Primera detección'] || b['Primera detección'] || '').localeCompare(String(a['Primera detección'] || a['Primera detección'] || '')));
+const _verified = _all.filter(c => c.VerificacionEstado);
+const _pending = _all.filter(c => !c.VerificacionEstado).slice(0, Math.max(0, 450 - _verified.length));
+const storedList = [..._verified, ..._pending];
 const candidateData = {
   generatedAt: new Date().toISOString(),
   date: today,
