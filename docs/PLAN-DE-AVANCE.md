@@ -190,11 +190,11 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 ## v1.2 (en curso)
 
-**Progreso v1.2:** 16% (1/10 completadas, 3 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
+**Progreso v1.2:** 18% (1/10 completadas, 3 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
-| V2-1 | P0 | Cola de verificación de candidatos | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular | En curso (22 revisados: 17 pool + 5 manuales; 9 agregados a vacantes verificadas, 4 verificados bajo calce/no agregados, 9 descartados; 433 pendientes en pool) | 8% |
+| V2-1 | P0 | Cola de ofertas por verificar (leads, no personas) | Priorizar vacantes activas TI/soporte/dev/remoto Chile; checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; solo agregar a jobs.json si calza. El pool es intake, no objetivo. | En curso (22 revisados: 17 pool + 5 manuales; 9 agregados a vacantes verificadas, 4 verificados bajo calce/no agregados, 9 descartados; 433 pendientes en pool) | 8% |
 | V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto Chile/LATAM; evita resultados worldwide no deseados | No iniciado | 0% |
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | No iniciado | 0% |
 | V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | No iniciado (bloqueado hasta confirmación/credencial MCP operativa para escritura) | 0% |

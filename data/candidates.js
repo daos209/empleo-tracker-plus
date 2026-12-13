@@ -1016,9 +1016,9 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Activa 2026-12-13 ChileTrabajos. Analista Gobierno TI Junior (Santiago híbrido, 1 año exp, Power BI/Scrum). Agregada a vacantes verificadas."
     },
     {
       "Cargo": "Analista QA",
@@ -2056,9 +2056,9 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Activa 2026-12-13 ChileTrabajos. Coordinador Soporte Aplicaciones LEXEL (Santiago remoto/híbrido, 2+ años). Agregada a vacantes verificadas."
     },
     {
       "Cargo": "Customer Success Advisor",
@@ -2732,9 +2732,9 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Activa 2026-12-13 GetOnBoard. DBA Junior ProntoPaga Santiago híbrido. Agregada a vacantes verificadas."
     },
     {
       "Cargo": "DBA Microsoft SQL Server Senior",
@@ -5150,9 +5150,9 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-13",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-13",
+      "VerificacionNota": "Activa 2026-12-13 Jobicy. IT Associate Softgic (Anywhere, midweight 2-5 años). Calce bajo por ubicación/alcance; no agregada a vacantes principales aún."
     },
     {
       "Cargo": "IT Service Manager",

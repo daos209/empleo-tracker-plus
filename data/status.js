@@ -6,7 +6,7 @@ window.EMPLEO_STATUS = {
   "p0": "6/6",
   "tests": "19/19",
   "updatedAt": "2026-12-13",
-  "note": "v1.1 completa y estable. v1.2 en curso: V2-10 postulantes 116/116; sigue verificación de candidatos/fuentes.",
+  "note": "v1.1 completa y estable. v1.2 en curso: V2-10 100%; V2-1 verificación candidatos en curso (26 revisados).",
   "docs": "docs/ESTADO.md",
   "previous": {
     "version": "v1.0.0",
@@ -15,7 +15,7 @@ window.EMPLEO_STATUS = {
   },
   "next": {
     "version": "v1.2.0",
-    "percentage": 16,
+    "percentage": 18,
     "p0": "1/10",
     "label": "En curso (verificación candidatos/fuentes; postulantes completado)"
   }

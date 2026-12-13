@@ -3,10 +3,10 @@
 Fecha: 2026-12-13
 
 Total candidatos (pool): 450
-Revisados en pool (flag): 17
-Pendientes en pool: 433
+Revisados en pool (flag): 21
+Pendientes en pool: 429
 Revisiones manuales adicionales (fuera de pool, esta sesión): 5
-Total revisados registrados: 22
+Total revisados registrados: 26
 
 ## Revisados
 
@@ -35,6 +35,10 @@ Total revisados registrados: 22
 | Verificado (manual, agregado) | Ejecutivo de Soporte Servicio al Cliente - remoto | Value Site | Remoto Chile + 1 día/semana Providencia | Verificada activa 2026-12-13 en DuocLaboral (publicada 2026-10-06, 384 postulantes según listado). Soporte TI/servicio al cliente, turnos rotativos. Agregada a vacantes verificadas. | https://duoclaboral.cl/trabajar-en-value-site/trabajos/ejecutivo-de-soporte-servicio-al-cliente-remoto/963718 |
 | Verificado (manual, agregado) | FACILITADOR/A DE INTELIGENCIA ARTIFICIAL \| PÚBLICO EJECUTIVO | Latamnova | Remoto (Chile) | Verificada activa 2026-12-13 en DuocLaboral (publicada 2026-11-25, 5 postulantes según listado). Rol adyacente formación IA, part-time; calce bajo para perfil TI soporte/dev. Agregada como vacante verificada (calce bajo). | https://duoclaboral.cl/trabajar-en-latamnova/trabajos/facilitador-a-de-inteligencia-artificial-publico-ejecutivo/1000044 |
 | Verificado (manual, agregado) | Expert Contributor AI – Entrenamiento de modelos de IA (100% remoto) | Latam AI Experts | Remoto LATAM/Chile | Verificada activa 2026-12-13 en DuocLaboral (publicada 2026-10-05, 180 postulantes según listado). Freelance/independiente con plataformas externas; aviso menciona "Oferta inclusiva Ley 21.015" pero se mantiene Ley inclusión=No verificado por falta de evidencia formal. Agregada como vacante verificada (calce bajo/adyacente). | https://duoclaboral.cl/trabajar-en-datamate/trabajos/expert-contributor-en-ia-ingenieria/962552 |
+| Verificado (manual, agregado) | Analista Gobierno TI Junior Scrum/Kanban Modalidad Híbrida | Valor Único | Santiago/Las Condes, RM (híbrido) | Verificada activa 2026-12-13 en ChileTrabajos (publicada 2026-12-01, 126 interesados). Junior gobierno TI/procesos, Power BI/Scrum. Agregada a vacantes verificadas. | https://www.chiletrabajos.cl/trabajo/analista-gobierno-ti-junior-scrum-kanban-modalidad-hibrida-3941784 |
+| Verificado (manual, agregado) | Database Administrator (Junior) | ProntoPaga | Santiago, RM (híbrido) | Verificada activa 2026-12-13 en GetOnBoard (336 aplicaciones). DBA junior SQL/MariaDB/PostgreSQL/MongoDB/AWS. Agregada a vacantes verificadas. | https://www.getonbrd.com/jobs/database-administrator-junior-prontopaga-santiago |
+| Verificado (manual, agregado) | Coordinador/a de Soporte de Aplicaciones de Software — Productos Digitales | LEXEL Group SpA | Santiago, RM (remoto/híbrido) | Verificada activa 2026-12-13 en ChileTrabajos (publicada 2026-12-10, 60 interesados). Soporte aplicaciones N2/N3, 2+ años, Jira/AWS/SLA. Agregada a vacantes verificadas. | https://www.chiletrabajos.cl/trabajo/coordinador-a-de-soporte-de-aplicaciones-de-software-productos-digitales-3946528 |
+| Verificado | IT Associate | Softgic | Anywhere | Verificada activa 2026-12-13 en Jobicy (midweight 2-5 años, remoto anywhere). Calce bajo por ubicación/alcance no Chile-específico; no agregada. | https://jobicy.com/jobs/145745-it-associate |
 
 ## Regla
 
