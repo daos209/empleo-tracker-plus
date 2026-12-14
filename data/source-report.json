@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T17:56:30.307Z",
-  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T03:21:41.246Z",
+  "date": "2026-12-14",
   "candidateCount": 450,
   "summary": {
     "total": 30,
     "withCandidates": 4,
-    "withErrors": 7,
+    "withErrors": 8,
     "blocked": 7,
     "rendering": 5
   },
@@ -19,7 +19,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "rendering"
     },
     {
@@ -31,7 +31,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "rendering"
     },
     {
@@ -43,7 +43,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "rendering"
     },
     {
@@ -55,7 +55,7 @@
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "error"
     },
     {
@@ -67,7 +67,7 @@
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "error"
     },
     {
@@ -79,20 +79,20 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
       "name": "ChileTrabajos",
       "url": "https://www.chiletrabajos.cl/",
       "scan": "chiletrabajos",
-      "candidates": 37,
+      "candidates": 0,
       "checks": 1,
-      "errors": 0,
+      "errors": 1,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
-      "status": "ok"
+      "lastRun": "2026-12-14",
+      "status": "error"
     },
     {
       "name": "Laborum",
@@ -103,7 +103,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -115,19 +115,19 @@
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "error"
     },
     {
       "name": "GetOnBoard",
       "url": "https://www.getonbrd.com/",
       "scan": "getonboard",
-      "candidates": 216,
+      "candidates": 20,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -139,7 +139,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "rendering"
     },
     {
@@ -151,7 +151,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -163,7 +163,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -175,7 +175,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -187,7 +187,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -199,7 +199,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -211,7 +211,7 @@
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "error"
     },
     {
@@ -223,7 +223,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -235,7 +235,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -247,7 +247,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "rendering"
     },
     {
@@ -259,7 +259,7 @@
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "error"
     },
     {
@@ -271,7 +271,7 @@
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "error"
     },
     {
@@ -283,7 +283,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -295,31 +295,31 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
       "name": "Remotive API",
       "url": "https://remotive.com/api/remote-jobs?limit=100",
       "scan": "remotive",
-      "candidates": 2,
+      "candidates": 7,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
       "name": "Jobicy LATAM API",
       "url": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam",
       "scan": "jobicy",
-      "candidates": 45,
+      "candidates": 70,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -331,7 +331,7 @@
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "error"
     },
     {
@@ -343,19 +343,19 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
       "name": "RemoteOK API",
       "url": "https://remoteok.com/api",
       "scan": "remoteok",
-      "candidates": 0,
+      "candidates": 1,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     },
     {
@@ -367,7 +367,7 @@
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-13",
+      "lastRun": "2026-12-14",
       "status": "ok"
     }
   ]
