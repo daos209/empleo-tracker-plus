@@ -6015,5 +6015,22 @@ window.EMPLEO_COMPANIES = [
     "Fuente URL": "https://empleaxchile.cl/trabajar-en-datamate",
     "Notas": "Empresa/plataforma en Emplea X Chile (Datamate). Trabajo freelance remoto para proyectos de entrenamiento/evaluación IA. Postulación por formulario/plataforma. Usuario no ha postulado (2026-12-15).",
     "Ley inclusión": "No verificado"
+  },
+  {
+    "id": 242,
+    "Nº empresa": 242,
+    "Empresa": "MM Asesorías (MM ASESORIAS EST)",
+    "Empleador legal": "MM Asesorías EST",
+    "Marca": "MM Asesorías",
+    "Rubro": "RRHH / servicios TI / outsourcing",
+    "Ciudad base": "Santiago",
+    "Estado postulación": "Pendiente",
+    "Contacto": "No verificado",
+    "Correo": "No verificado",
+    "Teléfono": "No verificado",
+    "Contacto 2": "No verificado",
+    "Fuente URL": "https://www.mmasesorias.cl/",
+    "Notas": "Empresa de RRHH/outsourcing TI. Oferta para cliente bancario (no identificado).",
+    "Ley inclusión": "No verificado"
   }
 ];
