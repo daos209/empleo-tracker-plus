@@ -657,6 +657,66 @@
       "rendering": 0,
       "lastRun": "2026-12-15",
       "status": "reference"
+    },
+    {
+      "name": "Indeed Chile",
+      "url": "https://cl.indeed.com/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
+    },
+    {
+      "name": "Opcionempleo Chile",
+      "url": "https://www.opcionempleo.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
+    },
+    {
+      "name": "Torre.ai Jobs",
+      "url": "https://torre.ai/search/jobs",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
+    },
+    {
+      "name": "OMIL Rancagua (Infolicencia)",
+      "url": "https://omilempleos.infolicencia.cl/rancagua",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
+    },
+    {
+      "name": "Municipalidad de Rancagua Ofertas Laborales",
+      "url": "https://munirancagua.gob.cl/ofertas-laborales",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
     }
   ]
 }
