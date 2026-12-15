@@ -9,7 +9,7 @@ const SOURCE_STATUS_LABELS = { ok: 'OK', error: 'Error/bloqueo', rendering: 'Req
 
 const PROFILE_STORAGE_KEY = 'empleo-tracker-search-profile-v1';
 const FILTER_STORAGE_KEY = 'empleo-tracker-filters-v1';
-const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'estado', 'modalidad', 'inclusion', 'condition', 'sort'];
+const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'inclusion', 'condition', 'sort'];
 const PROFILE_STOPWORDS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'en', 'y', 'o', 'u', 'para', 'con', 'por', 'a', 'al', 'un', 'una', 'unos', 'unas', 'the', 'and', 'of', 'for', 'with', 'to']);
 const CHILE_RE = /chile|santiago|providencia|rancagua|valparaiso|valparaíso|viña del mar|vina del mar|concepcion|concepción|antofagasta|iquique|temuco|puerto montt|la serena|coquimbo|talca|chillan|chillán|osorno|punta arenas|arica|calama|los andes|san antonio|quillota|curico|curicó|talca|ovalle|castro|valdivia/i;
 const CAREER_EXAMPLES = [
@@ -47,6 +47,15 @@ const pct = (job) => (isClosed(job) ? 0 : Math.max(0, Math.min(100, Number(job['
 const matchOf = (job) => safe(job['Match con perfil'], 'No evaluado');
 const rankingOf = (job) => (isClosed(job) ? 'E' : safe(job.Ranking, UNKNOWN));
 const familiaOf = (job) => safe(job['Familia de cargo'], 'No evaluado');
+const areaOf = (job) => {
+  const hay = norm([job.Cargo, job.Keywords, job.Requisitos, job.Notas, familiaOf(job)].join(' '));
+  if (/(disen|diseñ|ux|ui|figma|grafico|gráfico|branding)/.test(hay)) return 'Diseño';
+  if (/(program|desarroll|developer|software|frontend|front end|backend|back end|full stack|fullstack|react|python|java|node|.net|php|laravel|angular|vue|qa automation|qa automat|automatizaci)/.test(hay)) return 'Programación';
+  if (/(soporte|mesa de ayuda|helpdesk|service desk|infraestructura|redes|sistemas|devops|sre|ciberseguridad|seguridad de la informacion)/.test(hay)) return 'Soporte TI';
+  if (/(datos|data|analista de datos|bi|power bi|ia|machine learning|ml|inteligencia artificial)/.test(hay)) return 'Datos';
+  if (/(administra|inventario|logistica|logística|compras|contab|rrhh|recursos humanos|operacion|operación|bodega)/.test(hay)) return 'Administración';
+  return 'Otro';
+};
 const validEmail = (email) => /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(String(email || '').trim());
 
 function emailsFrom(value) {
@@ -125,7 +134,7 @@ function conditionMatch(job, condition) {
 }
 
 function getFilters() {
-  return Object.fromEntries(['match', 'ranking', 'familia', 'estado', 'modalidad', 'ubicacion', 'inclusion', 'condition', 'sort'].map((id) => [id, $(id)?.value || '']));
+  return Object.fromEntries(['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'ubicacion', 'inclusion', 'condition', 'sort'].map((id) => [id, $(id)?.value || '']));
 }
 
 function filterStateFromForm() {
@@ -183,6 +192,7 @@ function filteredJobs() {
     if (f.match && matchOf(job) !== f.match) return false;
     if (f.ranking && rankingOf(job) !== f.ranking) return false;
     if (f.familia && familiaOf(job) !== f.familia) return false;
+    if (f.area && areaOf(job) !== f.area) return false;
     const estado = job.Postulada ? 'Postulada' : job.Estado;
     if (f.estado && estado !== f.estado) return false;
     if (f.modalidad && job.Modalidad !== f.modalidad) return false;
@@ -217,7 +227,7 @@ function renderJobs() {
       <td data-label="Cargo"><strong>${esc(job.Cargo)}</strong><small>${esc(safe(job['ID oferta']))}</small></td>
       <td data-label="Empresa">${esc(job.Empresa)}<small>${esc(safe(job['Nº empresa']))}</small></td>
       <td data-label="Match"><span class="badge match-${norm(matchOf(job)).replace(/\s+/g, '-')}">${esc(matchOf(job))}</span></td>
-      <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Pct">${esc(pct(job))}</td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Estado">${esc(job.Postulada ? 'Postulada' : job.Estado)}${job.Postulada && job['Postulada el'] ? `<small>${esc(job['Postulada el'])}</small>` : ''}</td><td data-label="Modalidad">${esc(job.Modalidad)}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Ley inclusión">${esc(safe(job['Ley inclusión'], 'No verificado'))}</td>
+      <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Pct">${esc(pct(job))}</td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Área">${esc(areaOf(job))}</td><td data-label="Estado">${esc(job.Postulada ? 'Postulada' : job.Estado)}${job.Postulada && job['Postulada el'] ? `<small>${esc(job['Postulada el'])}</small>` : ''}</td><td data-label="Modalidad">${esc(job.Modalidad)}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Ley inclusión">${esc(safe(job['Ley inclusión'], 'No verificado'))}</td>
       <td class="actions" data-label="Acciones"><button type="button" data-detail="${esc(job['Nº fila'])}">Ver</button>${isKnown(job['Link original']) && String(job['Link original']).startsWith('http') ? `<a class="button-link" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Original</a>` : ''}</td>
     </tr>`).join('');
 }
@@ -230,7 +240,7 @@ function renderDetail(id) {
   $('dialog-content').innerHTML = `
     <h2>${esc(job.Cargo)}</h2><p><strong>${esc(job.Empresa)}</strong> · ${esc(job.Postulada ? 'Postulada' : job.Estado)} · ${esc(job.Modalidad)}</p>
     <div class="detail-grid">
-      ${field('Nº fila', job['Nº fila'])}${field('Nº empresa', job['Nº empresa'])}${field('Match', matchOf(job))}${field('Ranking', rankingOf(job))}${field('Porcentaje', pct(job))}${field('Familia', familiaOf(job))}${field('Seniority', job.Seniority)}${field('Tipo', job.Tipo)}${field('Ubicación', job.Ubicación)}${field('Salario', job.Salario)}${field('Renta', job.Renta)}${field('Turnos', job.Turnos)}${field('Horas', job.Horas)}${field('Rotación', job.Rotación)}${field('Fecha publicación', job['Fecha publicación'])}${field('Fecha expira', job['Fecha expira'])}${field('Última revisión', job['Última revisión'])}${field('Fuente', job.Fuente)}${field('Fuente URL', job['Fuente URL'])}${field('Link original', job['Link original'])}${field('Postulantes', job.Postulantes)}${field('CV versión', job['CV versión'])}
+      ${field('Nº fila', job['Nº fila'])}${field('Nº empresa', job['Nº empresa'])}${field('Match', matchOf(job))}${field('Ranking', rankingOf(job))}${field('Porcentaje', pct(job))}${field('Familia', familiaOf(job))}${field('Área', areaOf(job))}${field('Seniority', job.Seniority)}${field('Tipo', job.Tipo)}${field('Ubicación', job.Ubicación)}${field('Salario', job.Salario)}${field('Renta', job.Renta)}${field('Turnos', job.Turnos)}${field('Horas', job.Horas)}${field('Rotación', job.Rotación)}${field('Fecha publicación', job['Fecha publicación'])}${field('Fecha expira', job['Fecha expira'])}${field('Última revisión', job['Última revisión'])}${field('Fuente', job.Fuente)}${field('Fuente URL', job['Fuente URL'])}${field('Link original', job['Link original'])}${field('Postulantes', job.Postulantes)}${field('CV versión', job['CV versión'])}
     </div>
     <h3>Requisitos</h3><p>${esc(safe(job.Requisitos))}</p><h3>Palabras clave</h3><p>${esc(safe(job.Keywords))}</p>
     <h3>Condiciones</h3><ul>${[...['Salud', 'Seguridad', 'Traslado', 'Alojamiento', 'Viajes'], ...unknownConditions.filter((x) => !['Empleador legal', 'Marca', 'Horas'].includes(x))].map((name) => `<li><strong>${esc(name)}:</strong> ${esc(safe(job[name]))}</li>`).join('')}</ul>
