@@ -549,6 +549,42 @@
       "rendering": 0,
       "lastRun": "2026-12-15",
       "status": "reference"
+    },
+    {
+      "name": "ChileAtiende - Comunicación electrónica Ley 21.015",
+      "url": "https://portal.chileatiende.gob.cl/fichas/75317/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "BNE (gob) Ley de Inclusión Laboral",
+      "url": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "DT guía Ley 21.015 (PDF)",
+      "url": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
     }
   ]
 }

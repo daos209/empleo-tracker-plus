@@ -249,5 +249,23 @@
     "url": "https://suac.dt.gob.cl/",
     "scan": false,
     "query": "Canal atención DT (referencia)"
+  },
+  {
+    "name": "ChileAtiende - Comunicación electrónica Ley 21.015",
+    "url": "https://portal.chileatiende.gob.cl/fichas/75317/",
+    "scan": false,
+    "query": "Trámite/guía comunicación electrónica Ley 21.015 (referencia)"
+  },
+  {
+    "name": "BNE (gob) Ley de Inclusión Laboral",
+    "url": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
+    "scan": false,
+    "query": "Portal BNE inclusión laboral (referencia)"
+  },
+  {
+    "name": "DT guía Ley 21.015 (PDF)",
+    "url": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
+    "scan": false,
+    "query": "Guía DT inclusión laboral (referencia)"
   }
 ]
