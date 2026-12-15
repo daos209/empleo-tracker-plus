@@ -266,7 +266,7 @@ function renderDetail(id) {
   const field = (name, value) => `<dt>${esc(name)}</dt><dd>${esc(safe(value))}</dd>`;
   const unknownConditions = ['Renta', 'Salud', 'Seguridad', 'Traslado', 'Alojamiento', 'Viajes', 'Empleador legal', 'Marca', 'Horas', 'Ajustes razonables', 'Licencia requerida', 'Movilidad propia'];
   $('dialog-content').innerHTML = `
-    <h2>${esc(job.Cargo)}</h2><p><strong>${esc(job.Empresa)}</strong> · ${esc(job.Postulada ? 'Postulada' : job.Estado)} · ${esc(job.Modalidad)}</p>
+    <h2>${esc(job.Cargo)}</h2><p><strong>${esc(job.Empresa)}</strong> · ${esc(job.Postulada ? 'Postulada' : job.Estado)} · ${esc(job.Modalidad)}${isKnown(job.Tipo) ? ` · <span class="badge ${contratoBadgeClass(job.Tipo)}">${esc(job.Tipo)}</span>` : ''}${expiryLabel(job) ? ` · <span class="badge ${daysUntil(job['Fecha expira']) !== null && daysUntil(job['Fecha expira']) <= 7 ? 'badge-warn' : 'badge-neutral'}">${esc(expiryLabel(job))}</span>` : ''}</p>
     <div class="detail-grid">
       ${field('Nº fila', job['Nº fila'])}${field('Nº empresa', job['Nº empresa'])}${field('Match', matchOf(job))}${field('Ranking', rankingOf(job))}${field('Porcentaje', pct(job))}${field('Familia', familiaOf(job))}${field('Área', areaOf(job))}${field('Seniority', job.Seniority)}${field('Tipo', job.Tipo)}${field('Ubicación', job.Ubicación)}${field('Salario', job.Salario)}${field('Renta', job.Renta)}${field('Turnos', job.Turnos)}${field('Horas', job.Horas)}${field('Rotación', job.Rotación)}${field('Fecha publicación', job['Fecha publicación'])}${field('Fecha expira', job['Fecha expira'])}${field('Última revisión', job['Última revisión'])}${field('Fuente', job.Fuente)}${field('Fuente URL', job['Fuente URL'])}${field('Link original', job['Link original'])}${field('Postulantes', job.Postulantes)}${field('CV versión', job['CV versión'])}
     </div>
@@ -920,6 +920,7 @@ function setPreset(name) {
   if (name === 'ab') { set('ranking', 'A'); $('hide-closed').checked = true; }
   if (name === 'remoto') set('modalidad', 'Remoto');
   if (name === 'contrato') set('contrato', 'sin-honorarios');
+  if (name === 'prioridad') { $('hide-closed').checked = true; set('contrato', 'sin-honorarios'); set('estado', 'Abierta'); set('sort', 'porcentaje-desc'); }
   if (name === 'ti') set('familia', 'TI');
   if (name === 'adyacente') set('familia', 'Adyacente');
   if (name === 'no-ti') set('familia', 'No TI');

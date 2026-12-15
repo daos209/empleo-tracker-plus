@@ -266,3 +266,35 @@ gh run list --workflow=pages.yml --limit 5
 - 2026-12-13: Protección anti-bot/scraping para el sitio público: **no prioritaria por ahora**. En GitHub Pages no hay bloqueo real (robots.txt/ToS solo disuaden). Si se requiere protección efectiva, usar Cloudflare (o equivalente) delante con dominio propio + rate limit/WAF. No implementar evasión de anti-bot en fuentes externas.
 - 2026-12-13: Referencias oficiales inclusión laboral (para verificación, no prueba por vacante): trabajoydiscapacidad.gob.cl (normativa/gestores/datos), BNE sección inclusiva (https://www.bne.cl, https://ms.bne.cl/ley-de-inclusion-laboral), Senadis (Ley 21.015/guías), Dirección del Trabajo (registro contratos), Incluyeme/Incluye Laboral/fundaciones como canales de intermediación. Regla tracker: no marcar Ley inclusión=Sí sin evidencia de vacante/empleador + tamaño/obligación + credencial válida.
 - 2026-12-15: Fuentes de inclusión laboral/empleo agregadas y visibles en GitHub (`data/sources.json` + `data/source-report.*`, `scan:false` cuando corresponde) y documentadas en `docs/FUENTES-INCLUSION-LABORAL.md`. Incluye BNE (filtro discapacidad), SENCE Discapacidad, Emplea X Chile, Fundación Emplea/Linktree, TACAL, AVANZA Inclusión, OMIL Rancagua/Muni Rancagua, Indeed/Opcionempleo/Torre, etc. No guardar datos personales.
+
+
+---
+
+## 6. v1.2 (en curso) - planificación operativa
+
+**Objetivo:** mejorar búsqueda/verificación sin romper reglas (sin auto-postulación, sin PII, sin bypass anti-bot).
+
+### Prioridades
+| Prioridad | Tarea | Criterio de salida | Estado |
+|---|---|---|---|
+| P0 | Verificar candidatos pendientes (soporte TI/junior remoto Chile, O'Higgins admin/inventario) | Solo agregar vacantes con URL pública y evidencia; excluir prácticas | En curso |
+| P0 | Mantener tracker actualizado (cerradas/expiradas/postuladas) | Estado/fechas/notas verificadas; sin borrar historial | En curso |
+| P1 | Mejorar filtros UI (contrato, remoto, vencimiento) | Filtro usable + tests/build OK | Hecho (parcial) |
+| P1 | Normalizar sueldo/contrato para priorizar | Orden/filtro consistente; preferir contrato sobre honorarios | Pendiente |
+| P1 | Dedupe y calidad de datos | Sin duplicados por URL/ID; campos obligatorios completos | Pendiente |
+| P2 | Adaptadores de fuentes (BNE/OMIL/Computrabajo) | Extracción más robusta sin bypass anti-bot | Pendiente |
+| Bloqueado | Sync automático Notion GitHub→Notion | Requiere integración/token/configuración fuera del repo | Bloqueado |
+
+### Decisiones vigentes
+- Priorizar empleos **con contrato** (indefinido/plazo fijo/dependiente) y sueldo sobre mínimo; honorarios solo si el usuario lo decide.
+- Priorizar **O'Higgins admin/inventario** y **remoto Chile soporte TI/junior** (sin prácticas).
+- Agregar solo ofertas con **URL pública verificada**. Jooble/alertas no son evidencia de vacante.
+- Notion: solo por chat MCP, con confirmación y dry-run antes de aplicar.
+- Anti-bot: no bypass; usar fuentes públicas/manual intake.
+
+### Rutina recomendada (manual)
+1. Revisar candidatos nuevos (remoto/O'Higgins/soporte TI).
+2. Verificar URL pública y evidencia.
+3. Agregar/actualizar tracker (build + tests + push).
+4. Marcar cerradas/expiradas/postuladas con fecha.
+5. Actualizar plan/README solo si cambian números o reglas.

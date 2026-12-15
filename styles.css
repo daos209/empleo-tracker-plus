@@ -93,3 +93,9 @@ nav button { border-radius:999px; }
   td.actions::before { content:none; }
   td.num { position:static; text-align:left; }
 }
+
+.badge-good { background:#d9f3e5; color:var(--good); }
+.badge-warn { background:#fff0cf; color:var(--warn); }
+.badge-neutral { background:#edf1f5; color:var(--muted); }
+small.warn { color:var(--warn); font-weight:600; }
+@media (prefers-color-scheme:dark){ .badge-good{background:#173d2b;} .badge-warn{background:#3a301b;} .badge-neutral{background:#222b34;color:var(--muted);} }
