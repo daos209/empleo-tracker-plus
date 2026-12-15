@@ -357,5 +357,11 @@
     "url": "https://avanzainclusion.cl/",
     "scan": false,
     "query": "Programa inclusión laboral PcD (referencia, verificar acceso)"
+  },
+  {
+    "name": "Fundación Emplea",
+    "url": "https://fundacionemplea.cl/",
+    "scan": false,
+    "query": "Intermediación/capacitación inclusión laboral (referencia)"
   }
 ]
