@@ -381,5 +381,11 @@
     "url": "https://remotejobs.lat/es",
     "scan": false,
     "query": "Bolsa empleo remoto LATAM (referencia/manual)"
+  },
+  {
+    "name": "Adecco Chile (busco trabajo)",
+    "url": "https://www.adecco.com/es-cl/busco-trabajo",
+    "scan": false,
+    "query": "Agencia/portal empleo Chile (referencia/manual)"
   }
 ]

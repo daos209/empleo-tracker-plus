@@ -813,6 +813,18 @@
       "rendering": "reference",
       "lastRun": null,
       "status": "reference"
+    },
+    {
+      "name": "Adecco Chile (busco trabajo)",
+      "url": "https://www.adecco.com/es-cl/busco-trabajo",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
     }
   ]
 }
