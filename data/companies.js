@@ -6083,5 +6083,39 @@ window.EMPLEO_COMPANIES = [
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Consistor+Chile",
     "Notas": "Empresa de desarrollo de software. Ofertas remotas verificadas en ChileTrabajos (3888886, 1774911).",
     "Ley inclusión": "No verificado"
+  },
+  {
+    "id": 246,
+    "Nº empresa": 246,
+    "Empresa": "YouPass",
+    "Empleador legal": "No verificado",
+    "Marca": "YouPass",
+    "Rubro": "App/tecnología (producto digital)",
+    "Ciudad base": "Santiago",
+    "Estado postulación": "Pendiente",
+    "Contacto": "contacto@youpass.cl (según aviso)",
+    "Correo": "contacto@youpass.cl (según aviso)",
+    "Teléfono": "No verificado",
+    "Contacto 2": "No verificado",
+    "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=YouPass",
+    "Notas": "App en crecimiento. Oferta soporte/capacitación remota en ChileTrabajos 3942697 (2026-12-15).",
+    "Ley inclusión": "No verificado"
+  },
+  {
+    "id": 247,
+    "Nº empresa": 247,
+    "Empresa": "Easy Control",
+    "Empleador legal": "No verificado",
+    "Marca": "Control Fácil / Easy Control",
+    "Rubro": "Software/equipamiento retail (POS)",
+    "Ciudad base": "Los Ángeles / Concepción",
+    "Estado postulación": "Pendiente",
+    "Contacto": "No verificado",
+    "Correo": "No verificado",
+    "Teléfono": "No verificado",
+    "Contacto 2": "No verificado",
+    "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Easy+Control",
+    "Notas": "Empresa de software/equipamiento para retail. Ofertas soporte técnico en ChileTrabajos.",
+    "Ley inclusión": "No verificado"
   }
 ];
