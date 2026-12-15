@@ -267,5 +267,23 @@
     "url": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
     "scan": false,
     "query": "Guía DT inclusión laboral (referencia)"
+  },
+  {
+    "name": "ChileValora - Catálogo público de perfiles laborales",
+    "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesList.html?limpiarFiltros",
+    "scan": false,
+    "query": "Catálogo perfiles laborales/certificación (referencia)"
+  },
+  {
+    "name": "ChileValora - Centros de evaluación acreditados (público)",
+    "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/centrosList.html?limpiarFiltros",
+    "scan": false,
+    "query": "Centros acreditados (referencia)"
+  },
+  {
+    "name": "ChileValora - Evaluadores habilitados (público)",
+    "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros",
+    "scan": false,
+    "query": "Evaluadores habilitados (referencia)"
   }
 ]
