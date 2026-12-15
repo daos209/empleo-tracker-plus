@@ -837,6 +837,18 @@ window.EMPLEO_SOURCE_REPORT = {
       "rendering": "reference",
       "lastRun": null,
       "status": "reference"
+    },
+    {
+      "name": "Jooble Chile",
+      "url": "https://cl.jooble.org/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
     }
   ]
 };

@@ -393,5 +393,11 @@
     "url": "https://muevete.falabella.com/",
     "scan": false,
     "query": "Portal empleos Grupo Falabella (referencia/manual)"
+  },
+  {
+    "name": "Jooble Chile",
+    "url": "https://cl.jooble.org/",
+    "scan": false,
+    "query": "Meta-buscador de empleo Chile (referencia/manual)"
   }
 ]
