@@ -202,11 +202,26 @@ function filteredJobs() {
     if ($('hide-closed')?.checked && isClosed(job)) return false;
     return true;
   });
+  const salaryNum = (job) => {
+    const raw = String(job.Salario || job.Renta || '');
+    if (!raw || /no verificado/i.test(raw)) return -1;
+    const usd = /usd/i.test(raw);
+    const nums = (raw.replace(/\./g,'').match(/\d+/g) || []).map(Number).filter(n=>n>0);
+    if (!nums.length) return -1;
+    const n = Math.max(...nums); // range -> take upper bound
+    return usd ? n * 950 : n;
+  };
+  const pubDate = (job) => {
+    const m = String(job['Fecha publicación'] || '').match(/(20\d{2}-\d{2}-\d{2})/);
+    return m ? m[1] : '';
+  };
   const sort = f.sort || 'porcentaje-desc';
   result = [...result].sort((a, b) => {
     if (sort === 'porcentaje-desc') return pct(b) - pct(a) || a['Nº fila'] - b['Nº fila'];
     if (sort === 'porcentaje-asc') return pct(a) - pct(b) || a['Nº fila'] - b['Nº fila'];
     if (sort === 'ranking-asc') return (RANKING_ORDER[rankingOf(a)] || 9) - (RANKING_ORDER[rankingOf(b)] || 9) || pct(b) - pct(a);
+    if (sort === 'salario-desc') return salaryNum(b) - salaryNum(a) || pct(b) - pct(a);
+    if (sort === 'fecha-publicacion-desc') return pubDate(b).localeCompare(pubDate(a)) || String(b['Última revisión']||'').localeCompare(String(a['Última revisión']||''));
     if (sort === 'numero-asc') return Number(a['Nº fila']) - Number(b['Nº fila']);
     if (sort === 'empresa-asc') return String(a.Empresa).localeCompare(String(b.Empresa), 'es');
     if (sort === 'fecha-desc') return String(b['Última revisión'] || '').localeCompare(String(a['Última revisión'] || ''));
