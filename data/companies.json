@@ -5923,5 +5923,30 @@
     "Próximo paso": "Revisar vacantes activas y verificar empleador real antes de etiquetar Ley inclusión.",
     "Notas": "Fundación/intermediación inclusión. Avisos mencionan programa inclusión/Ley 21.015; empleador real por oferta debe verificarse.",
     "Última revisión": "2026-12-15"
+  },
+  {
+    "Nº empresa": 238,
+    "Empresa": "Importante empresa del sector (confidencial, Computrabajo)",
+    "Comuna/ciudad": "Providencia, Santiago",
+    "Región": "RM",
+    "Sector": "No verificado",
+    "Tamaño": "No verificado",
+    "Empleador legal": "No verificado",
+    "Marca": "Confidencial",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://cl.computrabajo.com/",
+    "Página empresa": "No verificado",
+    "Página empleo": "https://cl.computrabajo.com/",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "No verificado",
+    "Modalidad": "Híbrido",
+    "Roles TI probables": "Soporte TI",
+    "Postulación espontánea": "No verificado",
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar aviso verificado; empresa confidencial.",
+    "Notas": "Empresa confidencial en Computrabajo. Verificar identidad al avanzar.",
+    "Última revisión": "2026-12-15"
   }
 ]
