@@ -1,4 +1,4 @@
-window.EMPLEO_SOURCE_REPORT = {
+window.__SOURCE_REPORT__ = {
   "generatedAt": "2026-12-14T03:21:41.246Z",
   "date": "2026-12-14",
   "candidateCount": 450,
@@ -369,6 +369,30 @@ window.EMPLEO_SOURCE_REPORT = {
       "rendering": 0,
       "lastRun": "2026-12-14",
       "status": "ok"
+    },
+    {
+      "name": "Trabajo y Discapacidad (MinTrabajo)",
+      "url": "https://www.trabajoydiscapacidad.gob.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-13",
+      "status": "reference"
+    },
+    {
+      "name": "Radar Laboral O'Higgins",
+      "url": "https://radarlaboralohiggins.netlify.app/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-13",
+      "status": "reference"
     }
   ]
 };

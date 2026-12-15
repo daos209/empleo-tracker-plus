@@ -159,5 +159,17 @@
     "scan": "arbeitnow",
     "apiUrl": "https://www.arbeitnow.com/api/job-board-api",
     "note": "Jobs remotos/globales; filtrado por ubicación/remoto"
+  },
+  {
+    "name": "Trabajo y Discapacidad (MinTrabajo)",
+    "url": "https://www.trabajoydiscapacidad.gob.cl/",
+    "scan": false,
+    "query": "Referencia oficial Ley 21.015/inclusion laboral (no scraping)"
+  },
+  {
+    "name": "Radar Laboral O'Higgins",
+    "url": "https://radarlaboralohiggins.netlify.app/",
+    "scan": false,
+    "query": "Demanda laboral O'Higgins (referencia)"
   }
 ]
