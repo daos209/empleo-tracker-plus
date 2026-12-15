@@ -373,7 +373,7 @@
     {
       "name": "Trabajo y Discapacidad (MinTrabajo)",
       "url": "https://www.trabajoydiscapacidad.gob.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -385,7 +385,7 @@
     {
       "name": "Radar Laboral O'Higgins",
       "url": "https://radarlaboralohiggins.netlify.app/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -397,7 +397,7 @@
     {
       "name": "Radar Laboral (Subsecretaría del Trabajo)",
       "url": "https://www.subtrab.gob.cl/radarlaboral/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -409,7 +409,7 @@
     {
       "name": "Empleo 360 (Subsecretaría del Trabajo)",
       "url": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -421,7 +421,7 @@
     {
       "name": "BNE Ley de Inclusión Laboral",
       "url": "https://ms.bne.cl/ley-de-inclusion-laboral",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -433,7 +433,7 @@
     {
       "name": "Dirección del Trabajo (registro Ley 21.015)",
       "url": "https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -445,7 +445,7 @@
     {
       "name": "Incluye Laboral",
       "url": "https://incluyelaboral.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -457,7 +457,7 @@
     {
       "name": "Fundación ConTrabajo",
       "url": "https://fundacioncontrabajo.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -469,7 +469,7 @@
     {
       "name": "Incluyeme Chile",
       "url": "https://www.incluyemechile.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -481,7 +481,7 @@
     {
       "name": "ChileValora Registro Público (perfiles/certificación)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesEdit.html?id=66&paramRequest=1890",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -493,7 +493,7 @@
     {
       "name": "ChileValora noticia Ley 21.275 (gestores)",
       "url": "https://chilevalora.gob.cl/archivo/noticias/ley-21-275-chilevalora-reitera-llamado-a-certificar-competencias-de-gestores-as-de-inclusion-laboral",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -505,7 +505,7 @@
     {
       "name": "SENADIS descarga listado (gestión inclusión laboral)",
       "url": "https://senadis.gob.cl/descarga/i/6973/documento",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -517,7 +517,7 @@
     {
       "name": "BCN Ley Fácil inclusión laboral discapacidad",
       "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -529,7 +529,7 @@
     {
       "name": "Trabajo y Discapacidad - Comunicación Electrónica Ley 21.015",
       "url": "https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -541,7 +541,7 @@
     {
       "name": "SUAC Dirección del Trabajo",
       "url": "https://suac.dt.gob.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -553,7 +553,7 @@
     {
       "name": "ChileAtiende - Comunicación electrónica Ley 21.015",
       "url": "https://portal.chileatiende.gob.cl/fichas/75317/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -565,7 +565,7 @@
     {
       "name": "BNE (gob) Ley de Inclusión Laboral",
       "url": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -577,7 +577,7 @@
     {
       "name": "DT guía Ley 21.015 (PDF)",
       "url": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -589,7 +589,7 @@
     {
       "name": "ChileValora - Catálogo público de perfiles laborales",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesList.html?limpiarFiltros",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -601,7 +601,7 @@
     {
       "name": "ChileValora - Centros de evaluación acreditados (público)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/centrosList.html?limpiarFiltros",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -613,7 +613,7 @@
     {
       "name": "ChileValora - Evaluadores habilitados (público)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -625,7 +625,7 @@
     {
       "name": "Trabajando.cl",
       "url": "https://www.trabajando.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -637,7 +637,7 @@
     {
       "name": "TrabajoPublico.cl (Servicio Civil)",
       "url": "https://trabajopublico.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -649,7 +649,7 @@
     {
       "name": "BNE búsqueda remoto + discapacidad",
       "url": "https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -661,7 +661,7 @@
     {
       "name": "Indeed Chile",
       "url": "https://cl.indeed.com/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -673,7 +673,7 @@
     {
       "name": "Opcionempleo Chile",
       "url": "https://www.opcionempleo.cl/",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -685,7 +685,7 @@
     {
       "name": "Torre.ai Jobs",
       "url": "https://torre.ai/search/jobs",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -697,7 +697,7 @@
     {
       "name": "OMIL Rancagua (Infolicencia)",
       "url": "https://omilempleos.infolicencia.cl/rancagua",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -709,7 +709,7 @@
     {
       "name": "Municipalidad de Rancagua Ofertas Laborales",
       "url": "https://munirancagua.gob.cl/ofertas-laborales",
-      "scan": "http",
+      "scan": false,
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -717,6 +717,18 @@
       "rendering": 0,
       "lastRun": "2026-12-15",
       "status": "ok"
+    },
+    {
+      "name": "SENCE Discapacidad - Fórmate para el Trabajo",
+      "url": "https://sence.gob.cl/personas/discapacidad",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
     }
   ]
 }

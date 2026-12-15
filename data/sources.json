@@ -333,5 +333,11 @@
     "url": "https://munirancagua.gob.cl/ofertas-laborales",
     "scan": false,
     "query": "Ofertas laborales municipales O'Higgins (referencia/manual)"
+  },
+  {
+    "name": "SENCE Discapacidad - Fórmate para el Trabajo",
+    "url": "https://sence.gob.cl/personas/discapacidad",
+    "scan": false,
+    "query": "Capacitación/inclusión laboral PcD (referencia)"
   }
 ]
