@@ -285,5 +285,17 @@
     "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros",
     "scan": false,
     "query": "Evaluadores habilitados (referencia)"
+  },
+  {
+    "name": "Trabajando.cl",
+    "url": "https://www.trabajando.cl/",
+    "scan": false,
+    "query": "Portal empleo Chile (referencia/manual)"
+  },
+  {
+    "name": "TrabajoPublico.cl (Servicio Civil)",
+    "url": "https://trabajopublico.cl/",
+    "scan": false,
+    "query": "Empleos públicos (referencia/manual)"
   }
 ]
