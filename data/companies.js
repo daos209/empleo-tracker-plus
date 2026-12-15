@@ -5948,5 +5948,30 @@ window.EMPLEO_COMPANIES = [
     "Próximo paso": "Revisar aviso verificado; empresa confidencial.",
     "Notas": "Empresa confidencial en Computrabajo. Verificar identidad al avanzar.",
     "Última revisión": "2026-12-15"
+  },
+  {
+    "Nº empresa": 239,
+    "Empresa": "Kibernum S.A.",
+    "Comuna/ciudad": "Santiago",
+    "Región": "RM",
+    "Sector": "Tecnología / Servicios TI",
+    "Tamaño": "No verificado",
+    "Empleador legal": "Kibernum S.A.",
+    "Marca": "Kibernum",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Kibernum",
+    "Página empresa": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Kibernum",
+    "Página empleo": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Kibernum",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "No verificado",
+    "Modalidad": "Remoto/Presencial",
+    "Roles TI probables": "Soporte TI, desarrollo, servicios TI",
+    "Postulación espontánea": "No verificado",
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacantes activas en ChileTrabajos/GetOnBoard.",
+    "Notas": "Empresa TI. Vacante soporte N2 verificada 2026-12-15.",
+    "Última revisión": "2026-12-15"
   }
 ];
