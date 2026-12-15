@@ -363,5 +363,11 @@
     "url": "https://fundacionemplea.cl/",
     "scan": false,
     "query": "Intermediación/capacitación inclusión laboral (referencia)"
+  },
+  {
+    "name": "Fundación Emplea (Linktree programas)",
+    "url": "https://linktr.ee/empleafundacion",
+    "scan": false,
+    "query": "Programas/capacitación/inclusión laboral (referencia)"
   }
 ]
