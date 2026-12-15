@@ -99,6 +99,7 @@ Detalle: [`docs/REGLAS-DE-DATOS.md`](docs/REGLAS-DE-DATOS.md).
 | [`docs/ESTADO.md`](docs/ESTADO.md) | Avance para uso, porcentaje por área, evidencias y qué no bloquea el cierre. |
 | [`docs/PLAN-V1.1.md`](docs/PLAN-V1.1.md) | Plan de la próxima versión: 6 P0, fases, criterios y P1. |
 | [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md) | Plan, fases, P0, criterio de 100 % y reglas para no quedar en bucle. |
+| [`docs/ANALISIS-RADAR-LABORAL.md`](docs/ANALISIS-RADAR-LABORAL.md) | Analisis Radar Laboral/Empleo 360 para priorizar busqueda (O'Higgins + remoto TI/admin). |
 | [`docs/INSTALACION.md`](docs/INSTALACION.md) | GitHub Pages, Netlify, Cloudflare, Vercel y uso local. |
 | [`docs/GUIA-DE-USO.md`](docs/GUIA-DE-USO.md) | Pestañas, filtros, Mi búsqueda, contactos y borradores. |
 | [`docs/AUTOMATIZACION.md`](docs/AUTOMATIZACION.md) | Scan diario, ejecución manual, Windows/OpenCode y bloqueos. |
