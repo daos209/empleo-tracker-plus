@@ -30,6 +30,7 @@
 - Indeed Chile: https://cl.indeed.com/
 - Opcionempleo Chile: https://www.opcionempleo.cl/
 - Emplea X Chile (INACAP): https://empleaxchile.cl/
+- Adecco Chile: https://www.adecco.com/es-cl/busco-trabajo
 - DuocLaboral: https://duoclaboral.cl/
 - Empleos Públicos: https://www.empleospublicos.cl/
 - Trabaja en el Gobierno: https://www.trabajaenelgobierno.cl/
