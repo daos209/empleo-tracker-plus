@@ -37,6 +37,9 @@
 - TrabajoPublico.cl: https://trabajopublico.cl/
 
 
+## Portales empresas (referencia/manual)
+- Grupo Falabella (Muévete): https://muevete.falabella.com/
+
 ## Remoto LATAM (adicional)
 - Remotos LATAM: https://remotoslatam.com/
 - RemoteJobs.lat: https://remotejobs.lat/es

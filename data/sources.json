@@ -387,5 +387,11 @@
     "url": "https://www.adecco.com/es-cl/busco-trabajo",
     "scan": false,
     "query": "Agencia/portal empleo Chile (referencia/manual)"
+  },
+  {
+    "name": "Muevete Falabella (trabaja con nosotros)",
+    "url": "https://muevete.falabella.com/",
+    "scan": false,
+    "query": "Portal empleos Grupo Falabella (referencia/manual)"
   }
 ]

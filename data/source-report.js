@@ -825,6 +825,18 @@ window.EMPLEO_SOURCE_REPORT = {
       "rendering": "reference",
       "lastRun": null,
       "status": "reference"
+    },
+    {
+      "name": "Muevete Falabella (trabaja con nosotros)",
+      "url": "https://muevete.falabella.com/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
     }
   ]
 };
