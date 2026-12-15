@@ -417,6 +417,66 @@
       "rendering": 0,
       "lastRun": "2026-12-15",
       "status": "reference"
+    },
+    {
+      "name": "BNE Ley de Inclusión Laboral",
+      "url": "https://ms.bne.cl/ley-de-inclusion-laboral",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "Dirección del Trabajo (registro Ley 21.015)",
+      "url": "https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "Incluye Laboral",
+      "url": "https://incluyelaboral.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "Fundación ConTrabajo",
+      "url": "https://fundacioncontrabajo.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "Incluyeme Chile",
+      "url": "https://www.incluyemechile.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
     }
   ]
 }

@@ -183,5 +183,35 @@
     "url": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
     "scan": false,
     "query": "Ecosistema empleo/subtrab (referencia)"
+  },
+  {
+    "name": "BNE Ley de Inclusión Laboral",
+    "url": "https://ms.bne.cl/ley-de-inclusion-laboral",
+    "scan": false,
+    "query": "Referencia inclusión laboral BNE (no scraping)"
+  },
+  {
+    "name": "Dirección del Trabajo (registro Ley 21.015)",
+    "url": "https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html",
+    "scan": false,
+    "query": "Registro contratos Ley 21.015 (referencia)"
+  },
+  {
+    "name": "Incluye Laboral",
+    "url": "https://incluyelaboral.cl/",
+    "scan": false,
+    "query": "Intermediación laboral inclusiva (referencia)"
+  },
+  {
+    "name": "Fundación ConTrabajo",
+    "url": "https://fundacioncontrabajo.cl/",
+    "scan": false,
+    "query": "Intermediación/asesoría inclusión laboral (referencia)"
+  },
+  {
+    "name": "Incluyeme Chile",
+    "url": "https://www.incluyemechile.cl/",
+    "scan": false,
+    "query": "Bolsa empleo inclusiva (referencia)"
   }
 ]
