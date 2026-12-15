@@ -7795,7 +7795,7 @@ window.EMPLEO_JOBS = [
     "Nº empresa": 245,
     "Empleador legal": "No verificado",
     "Marca": "Consistor Chile",
-    "Estado": "Activa",
+    "Estado": "Abierta",
     "Cerrada": false,
     "Cerrada el": null,
     "Motivo cierre": null,
@@ -7829,7 +7829,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "qa tester junior, remoto, selenium, pruebas, indefinido, santiago",
     "CV versión": "CV QA/testing (solo si se refuerza experiencia QA/Selenium).",
     "Próximo paso": "Evaluar calce real en QA/Selenium; postular manualmente solo si puedes evidenciar experiencia/práctica en testing.",
-    "Notas": "Verificada activa en ChileTrabajos 2026-12-15 (expira 2026-12-20). 100% remoto, indefinido. Calce bajo: pide 1 año QA y Selenium; perfil Daniel es soporte TI/dev, sin experiencia QA formal evidenciada.",
+    "Notas": "Verificada activa en ChileTrabajos 2026-12-15 (expira 2026-12-20). 100% remoto, indefinido. Calce bajo: pide 1 año QA y Selenium; perfil Daniel es soporte TI/dev, sin experiencia QA formal evidenciada. Postulación registrada por usuario 2026-12-15 (ChileTrabajos).",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7841,8 +7841,8 @@ window.EMPLEO_JOBS = [
     "Familia de cargo": "TI",
     "Porcentaje ingreso": 30,
     "Carta personalizada": "No verificado",
-    "Postulada": false,
-    "Postulada el": null,
+    "Postulada": true,
+    "Postulada el": "2026-12-15",
     "En proceso": false,
     "Notion URL": "No verificado"
   }
