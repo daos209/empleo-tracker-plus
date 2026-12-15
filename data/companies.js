@@ -5998,5 +5998,22 @@ window.EMPLEO_COMPANIES = [
     "Próximo paso": "Revisar vacantes remotas/admin y verificar calce.",
     "Notas": "Empresa retail/seguros (SB). Aviso menciona Ley 21.015.",
     "Última revisión": "2026-12-15"
+  },
+  {
+    "id": 241,
+    "Nº empresa": 241,
+    "Empresa": "Latam AI Experts",
+    "Empleador legal": "No verificado",
+    "Marca": "Latam AI Experts",
+    "Rubro": "IA / capacitación de modelos (plataforma)",
+    "Ciudad base": "Providencia, RM (remoto)",
+    "Estado postulación": "Postulada",
+    "Contacto": "No verificado",
+    "Correo": "No verificado",
+    "Teléfono": "No verificado",
+    "Contacto 2": "No verificado",
+    "Fuente URL": "https://empleaxchile.cl/trabajar-en-datamate",
+    "Notas": "Empresa/plataforma en Emplea X Chile (Datamate). Trabajo freelance remoto para proyectos de entrenamiento/evaluación IA. Postulación por formulario/plataforma.",
+    "Ley inclusión": "No verificado"
   }
 ];
