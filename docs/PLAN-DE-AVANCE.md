@@ -264,3 +264,4 @@ gh run list --workflow=pages.yml --limit 5
 
 ## Registro de decisiones (operación)
 - 2026-12-13: Protección anti-bot/scraping para el sitio público: **no prioritaria por ahora**. En GitHub Pages no hay bloqueo real (robots.txt/ToS solo disuaden). Si se requiere protección efectiva, usar Cloudflare (o equivalente) delante con dominio propio + rate limit/WAF. No implementar evasión de anti-bot en fuentes externas.
+- 2026-12-13: Referencias oficiales inclusión laboral (para verificación, no prueba por vacante): trabajoydiscapacidad.gob.cl (normativa/gestores/datos), BNE sección inclusiva (https://www.bne.cl, https://ms.bne.cl/ley-de-inclusion-laboral), Senadis (Ley 21.015/guías), Dirección del Trabajo (registro contratos), Incluyeme/Incluye Laboral/fundaciones como canales de intermediación. Regla tracker: no marcar Ley inclusión=Sí sin evidencia de vacante/empleador + tamaño/obligación + credencial válida.
