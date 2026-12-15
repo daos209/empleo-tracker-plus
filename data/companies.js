@@ -5973,5 +5973,30 @@ window.EMPLEO_COMPANIES = [
     "Próximo paso": "Revisar vacantes activas en ChileTrabajos/GetOnBoard.",
     "Notas": "Empresa TI. Vacante soporte N2 verificada 2026-12-15.",
     "Última revisión": "2026-12-15"
+  },
+  {
+    "Nº empresa": 240,
+    "Empresa": "Empresas SB",
+    "Comuna/ciudad": "Santiago",
+    "Región": "RM",
+    "Sector": "Retail / Seguros",
+    "Tamaño": "No verificado",
+    "Empleador legal": "No verificado",
+    "Marca": "Empresas SB",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://empleaxchile.cl/trabajar-en-empresas-sb-salcobrand",
+    "Página empresa": "https://empleaxchile.cl/trabajar-en-empresas-sb-salcobrand",
+    "Página empleo": "https://empleaxchile.cl/trabajar-en-empresas-sb-salcobrand",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "Bajo",
+    "Modalidad": "Remoto",
+    "Roles TI probables": "No TI (operaciones/seguros)",
+    "Postulación espontánea": "No verificado",
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacantes remotas/admin y verificar calce.",
+    "Notas": "Empresa retail/seguros (SB). Aviso menciona Ley 21.015.",
+    "Última revisión": "2026-12-15"
   }
 ];
