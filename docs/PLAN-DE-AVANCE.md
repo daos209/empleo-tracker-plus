@@ -261,3 +261,6 @@ gh run list --workflow=pages.yml --limit 5
 - **Cada semana:** revisar backlog, workflows y bloqueos.
 - **Al llegar a 100 %:** declarar v1.0 cerrada, crear el tag `v1.0.0` y pasar a mantenimiento.
 - **Después del cierre:** solo incidentes P0 y mejoras v1.1; no reabrir la v1.0 por ideas nuevas.
+
+## Registro de decisiones (operación)
+- 2026-12-13: Protección anti-bot/scraping para el sitio público: **no prioritaria por ahora**. En GitHub Pages no hay bloqueo real (robots.txt/ToS solo disuaden). Si se requiere protección efectiva, usar Cloudflare (o equivalente) delante con dominio propio + rate limit/WAF. No implementar evasión de anti-bot en fuentes externas.
