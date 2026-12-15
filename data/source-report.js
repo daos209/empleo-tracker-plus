@@ -645,6 +645,18 @@ window.__SOURCE_REPORT__ = {
       "rendering": 0,
       "lastRun": "2026-12-15",
       "status": "reference"
+    },
+    {
+      "name": "BNE búsqueda remoto + discapacidad",
+      "url": "https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
     }
   ]
 };

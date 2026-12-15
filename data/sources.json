@@ -297,5 +297,11 @@
     "url": "https://trabajopublico.cl/",
     "scan": false,
     "query": "Empleos públicos (referencia/manual)"
+  },
+  {
+    "name": "BNE búsqueda remoto + discapacidad",
+    "url": "https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true",
+    "scan": false,
+    "query": "Filtro BNE remoto con aceptación discapacidad (manual)"
   }
 ]
