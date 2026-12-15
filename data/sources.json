@@ -171,5 +171,17 @@
     "url": "https://radarlaboralohiggins.netlify.app/",
     "scan": false,
     "query": "Demanda laboral O'Higgins (referencia)"
+  },
+  {
+    "name": "Radar Laboral (Subsecretaría del Trabajo)",
+    "url": "https://www.subtrab.gob.cl/radarlaboral/",
+    "scan": false,
+    "query": "Portales regionales demanda laboral (referencia)"
+  },
+  {
+    "name": "Empleo 360 (Subsecretaría del Trabajo)",
+    "url": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
+    "scan": false,
+    "query": "Ecosistema empleo/subtrab (referencia)"
   }
 ]

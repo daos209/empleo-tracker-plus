@@ -393,6 +393,30 @@ window.__SOURCE_REPORT__ = {
       "rendering": 0,
       "lastRun": "2026-12-13",
       "status": "reference"
+    },
+    {
+      "name": "Radar Laboral (Subsecretaría del Trabajo)",
+      "url": "https://www.subtrab.gob.cl/radarlaboral/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "Empleo 360 (Subsecretaría del Trabajo)",
+      "url": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
     }
   ]
 };
