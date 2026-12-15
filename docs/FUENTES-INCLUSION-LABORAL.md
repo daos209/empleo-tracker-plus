@@ -35,6 +35,10 @@
 - Trabaja en el Gobierno: https://www.trabajaenelgobierno.cl/
 - TrabajoPublico.cl: https://trabajopublico.cl/
 
+
+## Remoto LATAM (adicional)
+- Remotos LATAM: https://remotoslatam.com/
+- RemoteJobs.lat: https://remotejobs.lat/es
 ## Canales locales (O'Higgins / Chimbarongo / San Fernando)
 - OMIL Rancagua (Infolicencia): https://omilempleos.infolicencia.cl/rancagua
 - Municipalidad de Rancagua ofertas: https://munirancagua.gob.cl/ofertas-laborales

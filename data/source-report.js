@@ -789,6 +789,30 @@ window.EMPLEO_SOURCE_REPORT = {
       "rendering": "reference",
       "lastRun": null,
       "status": "reference"
+    },
+    {
+      "name": "Remotos LATAM",
+      "url": "https://remotoslatam.com/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
+    },
+    {
+      "name": "RemoteJobs.lat",
+      "url": "https://remotejobs.lat/es",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
     }
   ]
 };

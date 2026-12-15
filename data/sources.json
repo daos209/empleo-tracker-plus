@@ -369,5 +369,17 @@
     "url": "https://linktr.ee/empleafundacion",
     "scan": false,
     "query": "Programas/capacitación/inclusión laboral (referencia)"
+  },
+  {
+    "name": "Remotos LATAM",
+    "url": "https://remotoslatam.com/",
+    "scan": false,
+    "query": "Bolsa empleo remoto LATAM (referencia/manual)"
+  },
+  {
+    "name": "RemoteJobs.lat",
+    "url": "https://remotejobs.lat/es",
+    "scan": false,
+    "query": "Bolsa empleo remoto LATAM (referencia/manual)"
   }
 ]
