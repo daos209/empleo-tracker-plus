@@ -339,5 +339,23 @@
     "url": "https://sence.gob.cl/personas/discapacidad",
     "scan": false,
     "query": "Capacitación/inclusión laboral PcD (referencia)"
+  },
+  {
+    "name": "Emplea X Chile (INACAP)",
+    "url": "https://empleaxchile.cl/",
+    "scan": false,
+    "query": "Portal empleo/prácticas Chile (referencia/manual)"
+  },
+  {
+    "name": "Fundación TACAL",
+    "url": "https://fundaciontacal.cl/",
+    "scan": false,
+    "query": "Intermediación laboral PcD (referencia, verificar acceso)"
+  },
+  {
+    "name": "AVANZA Inclusión",
+    "url": "https://avanzainclusion.cl/",
+    "scan": false,
+    "query": "Programa inclusión laboral PcD (referencia, verificar acceso)"
   }
 ]

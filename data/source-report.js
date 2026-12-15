@@ -729,6 +729,42 @@ window.EMPLEO_SOURCE_REPORT = {
       "rendering": "reference",
       "lastRun": null,
       "status": "reference"
+    },
+    {
+      "name": "Emplea X Chile (INACAP)",
+      "url": "https://empleaxchile.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
+    },
+    {
+      "name": "Fundación TACAL",
+      "url": "https://fundaciontacal.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
+    },
+    {
+      "name": "AVANZA Inclusión",
+      "url": "https://avanzainclusion.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": [],
+      "blocked": false,
+      "rendering": "reference",
+      "lastRun": null,
+      "status": "reference"
     }
   ]
 };
