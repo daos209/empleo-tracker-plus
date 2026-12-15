@@ -237,5 +237,17 @@
     "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral",
     "scan": false,
     "query": "Guía legal accesible Ley 21.015 (referencia)"
+  },
+  {
+    "name": "Trabajo y Discapacidad - Comunicación Electrónica Ley 21.015",
+    "url": "https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/",
+    "scan": false,
+    "query": "Guía/obligación comunicación electrónica Ley 21.015 (referencia)"
+  },
+  {
+    "name": "SUAC Dirección del Trabajo",
+    "url": "https://suac.dt.gob.cl/",
+    "scan": false,
+    "query": "Canal atención DT (referencia)"
   }
 ]

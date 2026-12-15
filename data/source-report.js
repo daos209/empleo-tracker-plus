@@ -525,6 +525,30 @@ window.__SOURCE_REPORT__ = {
       "rendering": 0,
       "lastRun": "2026-12-15",
       "status": "reference"
+    },
+    {
+      "name": "Trabajo y Discapacidad - Comunicación Electrónica Ley 21.015",
+      "url": "https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "SUAC Dirección del Trabajo",
+      "url": "https://suac.dt.gob.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
     }
   ]
 };
