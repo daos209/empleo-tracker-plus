@@ -6117,5 +6117,22 @@ window.EMPLEO_COMPANIES = [
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Easy+Control",
     "Notas": "Empresa de software/equipamiento para retail. Ofertas soporte técnico en ChileTrabajos.",
     "Ley inclusión": "No verificado"
+  },
+  {
+    "id": 248,
+    "Nº empresa": 248,
+    "Empresa": "DATCO CHILE S.A.",
+    "Empleador legal": "No verificado",
+    "Marca": "DATCO CHILE S.A.",
+    "Rubro": "Servicios TI / soporte",
+    "Ciudad base": "Santiago",
+    "Estado postulación": "Pendiente",
+    "Contacto": "No verificado",
+    "Correo": "No verificado",
+    "Teléfono": "No verificado",
+    "Contacto 2": "No verificado",
+    "Fuente URL": "https://www.laborum.cl/perfiles/empresa_datco-chile-s-a_13331957.html",
+    "Notas": "Empresa TI. Oferta mesa de ayuda remota en Laborum (1118515943).",
+    "Ley inclusión": "No verificado"
   }
 ];
