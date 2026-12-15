@@ -1,4 +1,4 @@
-window.__SOURCE_REPORT__ = {
+window.EMPLEO_SOURCE_REPORT = {
   "generatedAt": "2026-12-14T03:21:41.246Z",
   "date": "2026-12-14",
   "candidateCount": 450,
