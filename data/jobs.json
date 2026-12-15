@@ -7533,8 +7533,8 @@
     "Requisitos": "Conocimiento comprobable en área (estudios/experiencia/certificaciones). Excelente redacción/comprensión en español. Inglés intermedio para leer instrucciones/guías. Computador e internet estable. LinkedIn actualizado y CV PDF. No requiere experiencia previa en IA.",
     "Keywords": "ia, remoto, freelance, entrenamiento modelos, evaluacion ia, ingles intermedio, latam",
     "CV versión": "CV general/tecnología; destacar inglés intermedio y dominio área.",
-    "Próximo paso": "Seguimiento de postulación/evaluación en plataforma (manual).",
-    "Notas": "Verificada activa en Emplea X Chile 2026-12-15. 190 postulaciones. Usuario indicó que ya postuló. Freelance independiente (no relación laboral directa con Latam AI Experts según aviso). Aviso menciona Ley 21.015/inclusiva; Ley inclusión no verificada con evidencia completa.",
+    "Próximo paso": "Postular manualmente solo si calza (freelance/inglés intermedio). Confirmar antes de postular.",
+    "Notas": "Verificada activa en Emplea X Chile 2026-12-15. 190 postulaciones. Usuario aclaró que NO ha postulado. Freelance independiente (no relación laboral directa con Latam AI Experts según aviso). Aviso menciona Ley 21.015/inclusiva; Ley inclusión no verificada con evidencia completa.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7546,8 +7546,8 @@
     "Familia de cargo": "Adyacente",
     "Porcentaje ingreso": 30,
     "Carta personalizada": "No verificado",
-    "Postulada": true,
-    "Postulada el": "2026-12-15",
+    "Postulada": false,
+    "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado"
   }
