@@ -477,6 +477,54 @@ window.__SOURCE_REPORT__ = {
       "rendering": 0,
       "lastRun": "2026-12-15",
       "status": "reference"
+    },
+    {
+      "name": "ChileValora Registro Público (perfiles/certificación)",
+      "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesEdit.html?id=66&paramRequest=1890",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "ChileValora noticia Ley 21.275 (gestores)",
+      "url": "https://chilevalora.gob.cl/archivo/noticias/ley-21-275-chilevalora-reitera-llamado-a-certificar-competencias-de-gestores-as-de-inclusion-laboral",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "SENADIS descarga listado (gestión inclusión laboral)",
+      "url": "https://senadis.gob.cl/descarga/i/6973/documento",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
+    },
+    {
+      "name": "BCN Ley Fácil inclusión laboral discapacidad",
+      "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-15",
+      "status": "reference"
     }
   ]
 };
