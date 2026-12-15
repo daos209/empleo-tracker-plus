@@ -6049,5 +6049,22 @@ window.EMPLEO_COMPANIES = [
     "Fuente URL": "https://adischile.cl/",
     "Notas": "Empresa tecnológica (Providencia). Oferta vista en Duoclaboral.",
     "Ley inclusión": "No verificado"
+  },
+  {
+    "id": 244,
+    "Nº empresa": 244,
+    "Empresa": "Ingeniería R&G SpA",
+    "Empleador legal": "Ingeniería R&G SpA",
+    "Marca": "Ingeniería R&G SpA",
+    "Rubro": "Ingeniería / servicios informáticos",
+    "Ciudad base": "Santiago",
+    "Estado postulación": "Pendiente",
+    "Contacto": "No verificado",
+    "Correo": "No verificado",
+    "Teléfono": "No verificado",
+    "Contacto 2": "No verificado",
+    "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Ingeniería+R%26G+SpA",
+    "Notas": "Oferta por proyecto web remoto en ChileTrabajos.",
+    "Ley inclusión": "No verificado"
   }
 ];
