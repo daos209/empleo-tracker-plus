@@ -9,7 +9,7 @@ const SOURCE_STATUS_LABELS = { ok: 'OK', error: 'Error/bloqueo', rendering: 'Req
 
 const PROFILE_STORAGE_KEY = 'empleo-tracker-search-profile-v1';
 const FILTER_STORAGE_KEY = 'empleo-tracker-filters-v1';
-const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'inclusion', 'condition', 'sort'];
+const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'inclusion', 'condition', 'sort'];
 const PROFILE_STOPWORDS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'en', 'y', 'o', 'u', 'para', 'con', 'por', 'a', 'al', 'un', 'una', 'unos', 'unas', 'the', 'and', 'of', 'for', 'with', 'to']);
 const CHILE_RE = /chile|santiago|providencia|rancagua|valparaiso|valparaíso|viña del mar|vina del mar|concepcion|concepción|antofagasta|iquique|temuco|puerto montt|la serena|coquimbo|talca|chillan|chillán|osorno|punta arenas|arica|calama|los andes|san antonio|quillota|curico|curicó|talca|ovalle|castro|valdivia/i;
 const CAREER_EXAMPLES = [
@@ -133,8 +133,20 @@ function conditionMatch(job, condition) {
   return true;
 }
 
+function contratoMatch(job, value) {
+  if (!value) return true;
+  const t = norm(job.Tipo || '');
+  if (value === 'indefinido') return t.includes('indefinido');
+  if (value === 'plazo-fijo') return t.includes('plazo fijo');
+  if (value === 'proyecto') return t.includes('proyecto') || t.includes('freelance') || t.includes('temporal');
+  if (value === 'honorarios') return t.includes('honorario') || t.includes('boleta') || t.includes('fee');
+  if (value === 'sin-honorarios') return !t.includes('honorario') && !t.includes('boleta') && !t.includes('fee') && t && t !== norm(UNKNOWN);
+  if (value === 'no-verificado') return !t || t === norm(UNKNOWN);
+  return true;
+}
+
 function getFilters() {
-  return Object.fromEntries(['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'ubicacion', 'inclusion', 'condition', 'sort'].map((id) => [id, $(id)?.value || '']));
+  return Object.fromEntries(['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'ubicacion', 'inclusion', 'condition', 'sort'].map((id) => [id, $(id)?.value || '']));
 }
 
 function filterStateFromForm() {
@@ -196,6 +208,7 @@ function filteredJobs() {
     const estado = job.Postulada ? 'Postulada' : job.Estado;
     if (f.estado && estado !== f.estado) return false;
     if (f.modalidad && job.Modalidad !== f.modalidad) return false;
+    if (!contratoMatch(job, f.contrato)) return false;
     if (location && !norm(job.Ubicación + ' ' + job.Notas).includes(location)) return false;
     if (f.inclusion && safe(job['Ley inclusión'], 'No verificado') !== f.inclusion) return false;
     if (!conditionMatch(job, f.condition)) return false;
@@ -242,7 +255,7 @@ function renderJobs() {
       <td data-label="Cargo"><strong>${esc(job.Cargo)}</strong><small>${esc(safe(job['ID oferta']))}</small></td>
       <td data-label="Empresa">${esc(job.Empresa)}<small>${esc(safe(job['Nº empresa']))}</small></td>
       <td data-label="Match"><span class="badge match-${norm(matchOf(job)).replace(/\s+/g, '-')}">${esc(matchOf(job))}</span></td>
-      <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Pct">${esc(pct(job))}</td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Área">${esc(areaOf(job))}</td><td data-label="Estado">${esc(job.Postulada ? 'Postulada' : job.Estado)}${job.Postulada && job['Postulada el'] ? `<small>${esc(job['Postulada el'])}</small>` : ''}</td><td data-label="Modalidad">${esc(job.Modalidad)}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Ley inclusión">${esc(safe(job['Ley inclusión'], 'No verificado'))}</td>
+      <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Pct">${esc(pct(job))}</td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Área">${esc(areaOf(job))}</td><td data-label="Estado">${esc(job.Postulada ? 'Postulada' : job.Estado)}${job.Postulada && job['Postulada el'] ? `<small>${esc(job['Postulada el'])}</small>` : ''}</td><td data-label="Modalidad">${esc(job.Modalidad)}${isKnown(job.Tipo) ? `<small>${esc(job.Tipo)}</small>` : ''}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Ley inclusión">${esc(safe(job['Ley inclusión'], 'No verificado'))}</td>
       <td class="actions" data-label="Acciones"><button type="button" data-detail="${esc(job['Nº fila'])}">Ver</button>${isKnown(job['Link original']) && String(job['Link original']).startsWith('http') ? `<a class="button-link" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Original</a>` : ''}</td>
     </tr>`).join('');
 }
@@ -906,6 +919,7 @@ function setPreset(name) {
   if (name === 'alto') set('match', 'Alto');
   if (name === 'ab') { set('ranking', 'A'); $('hide-closed').checked = true; }
   if (name === 'remoto') set('modalidad', 'Remoto');
+  if (name === 'contrato') set('contrato', 'sin-honorarios');
   if (name === 'ti') set('familia', 'TI');
   if (name === 'adyacente') set('familia', 'Adyacente');
   if (name === 'no-ti') set('familia', 'No TI');

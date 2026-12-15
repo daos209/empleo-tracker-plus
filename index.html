@@ -58,6 +58,9 @@
         <label>Modalidad
           <select id="modalidad"><option value="">Todas</option><option>Remoto</option><option>Híbrido</option><option>Presencial</option><option value="Remoto + residencia">Remoto + residencia</option><option value="No verificado">No verificado</option></select>
         </label>
+        <label>Contrato
+          <select id="contrato"><option value="">Todos</option><option value="indefinido">Indefinido</option><option value="plazo-fijo">Plazo fijo</option><option value="proyecto">Proyecto/Temporal</option><option value="honorarios">Honorarios/Boleta</option><option value="sin-honorarios">Sin honorarios (contrato)</option><option value="no-verificado">No verificado</option></select>
+        </label>
         <label>Ubicación <input id="ubicacion" type="search" placeholder="Santiago, Rancagua, Chile, LATAM"></label>
         <label>Inclusión
           <select id="inclusion"><option value="">Todas</option><option value="Sí">Sí verificado</option><option value="No verificado">No verificado</option><option value="No">No</option><option value="No aplica">No aplica</option></select>
@@ -83,6 +86,7 @@
         <button type="button" data-preset="alto">Match=Alto</button>
         <button type="button" data-preset="ab">A/B verificados</button>
         <button type="button" data-preset="remoto">Remoto / LATAM</button>
+        <button type="button" data-preset="contrato">Contrato (sin honorarios)</button>
         <button type="button" data-preset="ti">TI</button>
         <button type="button" data-preset="adyacente">Adyacente</button>
         <button type="button" data-preset="no-ti">No TI</button>
