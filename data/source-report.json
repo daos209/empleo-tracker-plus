@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T05:37:33.780Z",
+  "generatedAt": "2026-12-16T20:49:33.047Z",
   "date": "2026-12-16",
   "candidateCount": 450,
   "summary": {
-    "total": 70,
+    "total": 82,
     "withCandidates": 4,
-    "withErrors": 18,
-    "blocked": 18,
-    "rendering": 8
+    "withErrors": 23,
+    "blocked": 23,
+    "rendering": 9
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
       "status": "rendering"
     },
     {
-      "name": "DuocLaboral Prácticas",
+      "name": "DuocLaboral PrÃ¡cticas",
       "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1",
       "scan": "duoc",
       "candidates": 0,
@@ -71,7 +71,7 @@
       "status": "error"
     },
     {
-      "name": "Fundación Descúbreme",
+      "name": "FundaciÃ³n DescÃºbreme",
       "url": "https://www.descubreme.cl/quiero-trabajar/",
       "scan": "http",
       "candidates": 0,
@@ -251,7 +251,7 @@
       "status": "error"
     },
     {
-      "name": "Empleos Públicos",
+      "name": "Empleos PÃºblicos",
       "url": "https://www.empleospublicos.cl/",
       "scan": "http",
       "candidates": 0,
@@ -395,7 +395,7 @@
       "status": "ok"
     },
     {
-      "name": "Radar Laboral (Subsecretaría del Trabajo)",
+      "name": "Radar Laboral (SubsecretarÃ­a del Trabajo)",
       "url": "https://www.subtrab.gob.cl/radarlaboral/",
       "scan": "http",
       "candidates": 0,
@@ -407,7 +407,7 @@
       "status": "error"
     },
     {
-      "name": "Empleo 360 (Subsecretaría del Trabajo)",
+      "name": "Empleo 360 (SubsecretarÃ­a del Trabajo)",
       "url": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
       "scan": "http",
       "candidates": 0,
@@ -419,7 +419,7 @@
       "status": "error"
     },
     {
-      "name": "BNE Ley de Inclusión Laboral",
+      "name": "BNE Ley de InclusiÃ³n Laboral",
       "url": "https://ms.bne.cl/ley-de-inclusion-laboral",
       "scan": "http",
       "candidates": 0,
@@ -431,7 +431,7 @@
       "status": "rendering"
     },
     {
-      "name": "Dirección del Trabajo (registro Ley 21.015)",
+      "name": "DirecciÃ³n del Trabajo (registro Ley 21.015)",
       "url": "https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html",
       "scan": "http",
       "candidates": 0,
@@ -455,7 +455,7 @@
       "status": "ok"
     },
     {
-      "name": "Fundación ConTrabajo",
+      "name": "FundaciÃ³n ConTrabajo",
       "url": "https://fundacioncontrabajo.cl/",
       "scan": "http",
       "candidates": 0,
@@ -479,7 +479,7 @@
       "status": "ok"
     },
     {
-      "name": "ChileValora Registro Público (perfiles/certificación)",
+      "name": "ChileValora Registro PÃºblico (perfiles/certificaciÃ³n)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesEdit.html?id=66&paramRequest=1890",
       "scan": "http",
       "candidates": 0,
@@ -503,7 +503,7 @@
       "status": "error"
     },
     {
-      "name": "SENADIS descarga listado (gestión inclusión laboral)",
+      "name": "SENADIS descarga listado (gestiÃ³n inclusiÃ³n laboral)",
       "url": "https://senadis.gob.cl/descarga/i/6973/documento",
       "scan": "http",
       "candidates": 0,
@@ -515,7 +515,7 @@
       "status": "ok"
     },
     {
-      "name": "BCN Ley Fácil inclusión laboral discapacidad",
+      "name": "BCN Ley FÃ¡cil inclusiÃ³n laboral discapacidad",
       "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral",
       "scan": "http",
       "candidates": 0,
@@ -527,7 +527,7 @@
       "status": "ok"
     },
     {
-      "name": "Trabajo y Discapacidad - Comunicación Electrónica Ley 21.015",
+      "name": "Trabajo y Discapacidad - ComunicaciÃ³n ElectrÃ³nica Ley 21.015",
       "url": "https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/",
       "scan": "http",
       "candidates": 0,
@@ -539,7 +539,7 @@
       "status": "error"
     },
     {
-      "name": "SUAC Dirección del Trabajo",
+      "name": "SUAC DirecciÃ³n del Trabajo",
       "url": "https://suac.dt.gob.cl/",
       "scan": "http",
       "candidates": 0,
@@ -551,7 +551,7 @@
       "status": "ok"
     },
     {
-      "name": "ChileAtiende - Comunicación electrónica Ley 21.015",
+      "name": "ChileAtiende - ComunicaciÃ³n electrÃ³nica Ley 21.015",
       "url": "https://portal.chileatiende.gob.cl/fichas/75317/",
       "scan": "http",
       "candidates": 0,
@@ -563,7 +563,7 @@
       "status": "error"
     },
     {
-      "name": "BNE (gob) Ley de Inclusión Laboral",
+      "name": "BNE (gob) Ley de InclusiÃ³n Laboral",
       "url": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
       "scan": "http",
       "candidates": 0,
@@ -575,7 +575,7 @@
       "status": "error"
     },
     {
-      "name": "DT guía Ley 21.015 (PDF)",
+      "name": "DT guÃ­a Ley 21.015 (PDF)",
       "url": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
       "scan": "http",
       "candidates": 0,
@@ -587,7 +587,7 @@
       "status": "ok"
     },
     {
-      "name": "ChileValora - Catálogo público de perfiles laborales",
+      "name": "ChileValora - CatÃ¡logo pÃºblico de perfiles laborales",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesList.html?limpiarFiltros",
       "scan": "http",
       "candidates": 0,
@@ -599,7 +599,7 @@
       "status": "ok"
     },
     {
-      "name": "ChileValora - Centros de evaluación acreditados (público)",
+      "name": "ChileValora - Centros de evaluaciÃ³n acreditados (pÃºblico)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/centrosList.html?limpiarFiltros",
       "scan": "http",
       "candidates": 0,
@@ -611,7 +611,7 @@
       "status": "ok"
     },
     {
-      "name": "ChileValora - Evaluadores habilitados (público)",
+      "name": "ChileValora - Evaluadores habilitados (pÃºblico)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros",
       "scan": "http",
       "candidates": 0,
@@ -647,7 +647,7 @@
       "status": "ok"
     },
     {
-      "name": "BNE búsqueda remoto + discapacidad",
+      "name": "BNE bÃºsqueda remoto + discapacidad",
       "url": "https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true",
       "scan": "http",
       "candidates": 0,
@@ -719,7 +719,7 @@
       "status": "ok"
     },
     {
-      "name": "SENCE Discapacidad - Fórmate para el Trabajo",
+      "name": "SENCE Discapacidad - FÃ³rmate para el Trabajo",
       "url": "https://sence.gob.cl/personas/discapacidad",
       "scan": "http",
       "candidates": 0,
@@ -743,7 +743,7 @@
       "status": "rendering"
     },
     {
-      "name": "Fundación TACAL",
+      "name": "FundaciÃ³n TACAL",
       "url": "https://fundaciontacal.cl/",
       "scan": "http",
       "candidates": 0,
@@ -755,7 +755,7 @@
       "status": "ok"
     },
     {
-      "name": "AVANZA Inclusión",
+      "name": "AVANZA InclusiÃ³n",
       "url": "https://avanzainclusion.cl/",
       "scan": "http",
       "candidates": 0,
@@ -767,7 +767,7 @@
       "status": "ok"
     },
     {
-      "name": "Fundación Emplea",
+      "name": "FundaciÃ³n Emplea",
       "url": "https://fundacionemplea.cl/",
       "scan": "http",
       "candidates": 0,
@@ -779,7 +779,7 @@
       "status": "ok"
     },
     {
-      "name": "Fundación Emplea (Linktree programas)",
+      "name": "FundaciÃ³n Emplea (Linktree programas)",
       "url": "https://linktr.ee/empleafundacion",
       "scan": "http",
       "candidates": 0,
@@ -853,146 +853,146 @@
     {
       "name": "ENADI (Subsecretaría del Trabajo)",
       "url": "https://www.subtrab.gob.cl/enadi/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": 0,
-      "blocked": 0,
+      "checks": 1,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "error"
     },
     {
       "name": "Wellfound",
       "url": "https://wellfound.com/jobs",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
+      "checks": 1,
       "errors": 0,
       "blocked": 0,
-      "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "rendering": 1,
+      "lastRun": "2026-12-16",
+      "status": "rendering"
     },
     {
       "name": "WeRemoto",
       "url": "https://www.weremoto.com/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
+      "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "TrabajoRemotoChile",
       "url": "https://trabajoremotochile.com/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": 0,
-      "blocked": 0,
+      "checks": 1,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "error"
     },
     {
       "name": "Glassdoor Chile",
       "url": "https://www.glassdoor.cl/Empleo/index.htm",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": 0,
-      "blocked": 0,
+      "checks": 1,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "error"
     },
     {
       "name": "Workana",
       "url": "https://www.workana.com/jobs",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": 0,
-      "blocked": 0,
+      "checks": 1,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "error"
     },
     {
       "name": "Upwork",
       "url": "https://www.upwork.com/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": 0,
-      "blocked": 0,
+      "checks": 1,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "error"
     },
     {
       "name": "Manfred",
       "url": "https://www.getmanfred.com/ofertas-empleo",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
+      "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Arc.dev",
       "url": "https://arc.dev/remote-jobs",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
+      "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "FirstJob",
       "url": "https://www.firstjob.me/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
+      "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "OMIL Rancagua",
       "url": "https://munirancagua.gob.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
+      "checks": 2,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "OMIL Rancagua Instagram",
       "url": "https://www.instagram.com/omilrancagua/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
+      "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": null,
-      "status": "not_scanned"
+      "lastRun": "2026-12-16",
+      "status": "ok"
     }
   ]
 }
