@@ -312,7 +312,7 @@ test('Todos los IDs usados por app.js existen en index.html', () => {
 test('Generated JS data exists and no secrets', () => {
   for (const file of ['data/jobs.js','data/companies.js','data/contacts.js','data/candidates.js','data/source-report.js','data/status.js']) assert.ok(existsSync(`${base}/${file}`));
   const root = readdirSync(base);
-  assert.ok(!root.includes('.env'));
+  assert.ok(!root.some((f) => f === '.env' || (f.startsWith('.env.') && f !== '.env.example')));
   const source = readFileSync(`${base}/app.js`, 'utf8');
   assert.doesNotMatch(source, /Bearer\s+[A-Za-z0-9_-]+|ghp_[A-Za-z0-9]+|ntn_[A-Za-z0-9]+/);
 });
