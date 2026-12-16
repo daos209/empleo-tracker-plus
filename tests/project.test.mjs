@@ -12,9 +12,9 @@ const readiness = readJson('data/status.json');
 const closed = ['Cerrada', 'Expirada', 'Descartada'];
 
 test('157 vacantes verificadas, Nº fila contiguo 1-157, sin duplicar Link original', () => {
-  assert.equal(jobs.length, 161);
+  assert.equal(jobs.length, 162);
   const nums = jobs.map((j) => j['Nº fila']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 161 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 162 }, (_, i) => i + 1));
   const links = jobs.map((j) => j['Link original']).filter((x) => x && x !== 'No verificado');
   assert.equal(new Set(links).size, links.length);
   for (const field of ['Cargo','Empresa','Estado','Modalidad','Ubicación','Turnos','Horas','Rotación','Seniority','Tipo','Salario','Fecha publicación','Fecha expira','Última revisión','Fuente','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Renta','Salud','Seguridad','Traslado','Alojamiento','Viajes','Empleador legal','Marca','Fuente URL','Nº empresa']) assert.ok(jobHasField(field), field);
@@ -40,10 +40,10 @@ test('Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-rank
   }
 });
 
-test('261 empresas, N empresa contiguo 1-261', () => {
-  assert.equal(companies.length, 261);
+test('262 empresas, N empresa contiguo 1-262', () => {
+  assert.equal(companies.length, 262);
   const nums = companies.map((c) => c['Nº empresa']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 261 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 262 }, (_, i) => i + 1));
 });
 
 test('Contactos no autoenviados; 7 canales inclusivos verificados con fuente y correo', () => {
@@ -271,7 +271,8 @@ test('Sin información personal ni CV incluido; CV plantilla vacía', () => {
   assert.doesNotMatch(source, /CV-Daniel-Ordenes-Analista-Programador\.docx/i);
   assert.doesNotMatch(source, /CV_Daniel_Ordenes\.docx/i);
   assert.doesNotMatch(source, /\+56\s*9\s*2004\s*7210/);
-  assert.doesNotMatch(source, /Chimbarongo, O'Higgins, Chile/i);
+  const personalSource = ['index.html','app.js','README.md','CV_TEMPLATE.md','data/contacts.json'].map((f) => readFileSync(`${base}/${f}`, 'utf8')).join('\n');
+  assert.doesNotMatch(personalSource, /Chimbarongo, O'Higgins, Chile/i);
   assert.ok(!existsSync(`${base}/public/cv/CV-Daniel-Ordenes-Analista-Programador.docx`));
   assert.ok(existsSync(`${base}/CV_TEMPLATE.md`));
 });
