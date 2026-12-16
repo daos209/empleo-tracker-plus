@@ -405,5 +405,41 @@
     "url": "https://www.subtrab.gob.cl/enadi/",
     "scan": false,
     "query": "Anticipacion demanda laboral/inversiones (referencia)"
+  },
+  {
+    "name": "Wellfound",
+    "url": "https://wellfound.com/jobs",
+    "scan": false,
+    "query": "Startups tech/remote (referencia/manual)"
+  },
+  {
+    "name": "WeRemoto",
+    "url": "https://www.weremoto.com/",
+    "scan": false,
+    "query": "Remoto LATAM/Chile (referencia/manual)"
+  },
+  {
+    "name": "TrabajoRemotoChile",
+    "url": "https://trabajoremotochile.com/",
+    "scan": false,
+    "query": "Remoto Chile (referencia/manual)"
+  },
+  {
+    "name": "Glassdoor Chile",
+    "url": "https://www.glassdoor.cl/Empleo/index.htm",
+    "scan": false,
+    "query": "Empleos + salarios/reseñas (referencia/manual)"
+  },
+  {
+    "name": "Workana",
+    "url": "https://www.workana.com/jobs",
+    "scan": false,
+    "query": "Freelance/proyectos (referencia/manual)"
+  },
+  {
+    "name": "Upwork",
+    "url": "https://www.upwork.com/",
+    "scan": false,
+    "query": "Freelance global (referencia/manual)"
   }
 ]
