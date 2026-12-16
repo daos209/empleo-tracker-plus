@@ -927,8 +927,14 @@ function renderContacts() {
     if (checkbox) checkbox.checked = true;
     renderContactStatsOnly();
     renderMailtoDrafts();
+    const link = document.querySelector('#draft-output a.button[href^="mailto:"]');
+    if (link) {
+      link.click();
+      showToast('Se abrió el borrador en tu cliente de correo (si tienes uno configurado).');
+    } else {
+      showToast('No se pudo preparar el mailto. Revisa que el contacto tenga correo.');
+    }
     document.getElementById('draft-output')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    showToast('Borrador listo abajo. Revisa antes de enviar.');
   }));
   $('make-eml').disabled = !$('reviewed')?.checked;
 }
@@ -1213,7 +1219,7 @@ $('clear-selected').addEventListener('click', () => { document.querySelectorAll(
 $('cv-version')?.addEventListener('input', (e) => { saveCvVersion(e.target.value); renderCvVersion(); });
 $('export-contacts').addEventListener('click', () => exportContactsCsv(false));
 $('reviewed').addEventListener('change', () => { $('make-eml').disabled = !$('reviewed').checked; });
-$('make-mailto').addEventListener('click', renderMailtoDrafts);
+$('make-mailto').addEventListener('click', () => { renderMailtoDrafts(); const n = currentRecipients().length; showToast(n ? `Borrador mailto listo (${n}). Revisa abajo.` : 'Selecciona al menos un contacto con correo.'); document.getElementById('draft-output')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 $('make-eml').addEventListener('click', renderEmlDrafts);
 $('make-csv-drafts').addEventListener('click', renderCsvDrafts);
 
