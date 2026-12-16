@@ -52,8 +52,8 @@ window.EMPLEO_COMPANIES = [
   {
     "Nº empresa": 3,
     "Empresa": "Carozzi",
-    "Comuna/ciudad": "San Bernardo",
-    "Región": "Región Metropolitana",
+    "Comuna/ciudad": "San Bernardo (aviso revisado)",
+    "Región": "Región Metropolitana (aviso revisado); alcance nacional no verificado",
     "Sector": "Alimentos / consumo masivo",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -70,8 +70,8 @@ window.EMPLEO_COMPANIES = [
     "Roles TI probables": "No TI: Administrativo Expedición; otros roles administrativos y logísticos",
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
-    "Próximo paso": "Solo si el usuario acepta rol administrativo y turno lunes a sábado.",
-    "Notas": "Aviso Administrativo Expedición, presencial San Bernardo, 1+ año, Office intermedio, lunes a sábado mañana. No es TI.",
+    "Próximo paso": "Si calza un rol administrativo/no TI, verificar vacante vigente, turno, modalidad y requisitos en fuente oficial antes de postular.",
+    "Notas": "Aviso revisado: Administrativo Expedición, presencial San Bernardo, 1+ año, Office intermedio, lunes a sábado mañana. No es TI. Fuente corresponde a aviso específico, no portal general de empleos.",
     "Última revisión": "2026-12-07"
   },
   {
