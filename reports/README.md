@@ -17,6 +17,9 @@ Reportes y registros operativos. No son la fuente de verdad de vacantes (la fuen
 ### Diarios
 - `daily/YYYY-MM-DD.md` — reportes diarios de escaneo/estado.
 
+### Notas preservadas
+- `notes/` — análisis/notas puntuales rescatadas (contexto histórico). Ver `notes/README.md`.
+
 ## Reglas
 
 - Nuevas verificaciones manuales: agregar línea/entrada en `verification-log.md` (no crear un MD nuevo por cada chequeo menor).
