@@ -783,9 +783,23 @@ function renderContacts() {
       isKnown(c.Requisitos) ? `<p><strong>Requisitos:</strong> ${esc(c.Requisitos)}</p>` : '',
       isKnown(c.UsoCorreo) ? `<p><strong>Uso del correo:</strong> ${esc(c.UsoCorreo)}</p>` : ''
     ].join('');
-    return `<article class="card contact-card"><label class="check contact-select"><input type="checkbox" data-contact-select value="${esc(c.Nº_empresa || index)}"> Seleccionar</label><h3>${esc(contactName(c))}</h3><p class="muted"><span class="type-badge">${esc(type)}</span> ${esc(safe(c.Sector))} · ${esc(safe(c.Región))}</p><p><strong>Correo:</strong> ${emails.length ? emails.map((email) => `<a href="mailto:${esc(email)}">${esc(email)}</a>`).join(', ') : `<span class="unknown">${esc(safe(c.Correo, UNKNOWN))}</span>`}</p>${isKnown(c.ContactoRRHH) ? `<p><strong>Contacto RRHH:</strong> ${esc(c.ContactoRRHH)}</p>` : ''}${isKnown(c.WhatsApp) ? `<p><strong>WhatsApp listado:</strong> ${esc(c.WhatsApp)}</p>` : ''}${details}<p><strong>Fuente:</strong> ${sourceOf(c).startsWith('http') ? `<a href="${esc(sourceOf(c))}" target="_blank" rel="noopener">Verificar</a>` : esc(sourceOf(c))}</p>${isKnown(c.Nota) ? `<p class="muted">${esc(c.Nota)}</p>` : ''}<input type="hidden" data-contact-key="${esc(id)}"></article>`;
+    return `<article class="card contact-card"><label class="check contact-select"><input type="checkbox" data-contact-select value="${esc(c.Nº_empresa || index)}"> Seleccionar</label><h3>${esc(contactName(c))}</h3><p class="muted"><span class="type-badge">${esc(type)}</span> ${esc(safe(c.Sector))} · ${esc(safe(c.Región))}</p><p><strong>Correo:</strong> ${emails.length ? emails.map((email) => `<a href="mailto:${esc(email)}">${esc(email)}</a>`).join(', ') : `<span class="unknown">${esc(safe(c.Correo, UNKNOWN))}</span>`}</p>${isKnown(c.ContactoRRHH) ? `<p><strong>Contacto RRHH:</strong> ${esc(c.ContactoRRHH)}</p>` : ''}${isKnown(c.WhatsApp) ? `<p><strong>WhatsApp listado:</strong> ${esc(c.WhatsApp)}</p>` : ''}${details}<p><strong>Fuente:</strong> ${sourceOf(c).startsWith('http') ? `<a href="${esc(sourceOf(c))}" target="_blank" rel="noopener">Verificar</a>` : esc(sourceOf(c))}</p>${isKnown(c.Nota) ? `<p class="muted">${esc(c.Nota)}</p>` : ''}<div class="actions-row">${emails.length ? `<button type="button" class="button secondary" data-copy-email="${esc(emails[0])}">Copiar correo</button><button type="button" class="button" data-mailto-one="1">Preparar mailto</button>` : '<span class="muted">Sin correo para borrador.</span>'}</div><input type="hidden" data-contact-key="${esc(id)}"></article>`;
   }).join('') || '<p class="empty">Sin resultados. No inventar contacto.</p>';
   document.querySelectorAll('[data-contact-select]').forEach((checkbox) => checkbox.addEventListener('change', renderContactStatsOnly));
+  document.querySelectorAll('[data-copy-email]').forEach((btn) => btn.addEventListener('click', async () => {
+    const email = btn.getAttribute('data-copy-email') || '';
+    try { await navigator.clipboard.writeText(email); btn.textContent = 'Correo copiado'; setTimeout(() => { btn.textContent = 'Copiar correo'; }, 1500); }
+    catch { window.prompt('Copia el correo:', email); }
+  }));
+  document.querySelectorAll('[data-mailto-one]').forEach((btn) => btn.addEventListener('click', () => {
+    const card = btn.closest('.contact-card');
+    const checkbox = card?.querySelector('[data-contact-select]');
+    document.querySelectorAll('[data-contact-select]').forEach((x) => { x.checked = false; });
+    if (checkbox) checkbox.checked = true;
+    renderContactStatsOnly();
+    renderMailtoDrafts();
+    document.getElementById('draft-output')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
   $('make-eml').disabled = !$('reviewed')?.checked;
 }
 
