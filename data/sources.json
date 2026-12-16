@@ -441,5 +441,23 @@
     "url": "https://www.upwork.com/",
     "scan": false,
     "query": "Freelance global (referencia/manual)"
+  },
+  {
+    "name": "Manfred",
+    "url": "https://www.getmanfred.com/ofertas-empleo",
+    "scan": false,
+    "query": "Tech ES (transparencia salarial, junior/remoto) referencia/manual"
+  },
+  {
+    "name": "Arc.dev",
+    "url": "https://arc.dev/remote-jobs",
+    "scan": false,
+    "query": "Remote dev jobs global/LATAM (referencia/manual)"
+  },
+  {
+    "name": "FirstJob",
+    "url": "https://www.firstjob.me/",
+    "scan": false,
+    "query": "Primer empleo 0-2 años Chile/LATAM (filtrar Trabajo, no práctica)"
   }
 ]

@@ -933,6 +933,42 @@
       "rendering": 0,
       "lastRun": null,
       "status": "not_scanned"
+    },
+    {
+      "name": "Manfred",
+      "url": "https://www.getmanfred.com/ofertas-empleo",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "Arc.dev",
+      "url": "https://arc.dev/remote-jobs",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "FirstJob",
+      "url": "https://www.firstjob.me/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
     }
   ]
 }
