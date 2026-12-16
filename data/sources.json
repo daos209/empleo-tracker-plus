@@ -459,5 +459,17 @@
     "url": "https://www.firstjob.me/",
     "scan": false,
     "query": "Primer empleo 0-2 años Chile/LATAM (filtrar Trabajo, no práctica)"
+  },
+  {
+    "name": "OMIL Rancagua",
+    "url": "https://munirancagua.gob.cl/",
+    "scan": false,
+    "query": "Bolsa trabajo municipal Rancagua/OHiggins (manual)"
+  },
+  {
+    "name": "OMIL Rancagua Instagram",
+    "url": "https://www.instagram.com/omilrancagua/",
+    "scan": false,
+    "query": "Ofertas OMIL Rancagua (manual/red social)"
   }
 ]

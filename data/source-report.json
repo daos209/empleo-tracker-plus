@@ -969,6 +969,30 @@
       "rendering": 0,
       "lastRun": null,
       "status": "not_scanned"
+    },
+    {
+      "name": "OMIL Rancagua",
+      "url": "https://munirancagua.gob.cl/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "OMIL Rancagua Instagram",
+      "url": "https://www.instagram.com/omilrancagua/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
     }
   ]
 }
