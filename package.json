@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node scripts/serve.mjs",
     "build": "node scripts/build-data.mjs",
-    "test": "npm run build && node --test tests/*.test.mjs",
+    "test": "npm run build && node --check app.js && node --test tests/*.test.mjs",
     "scan": "node scripts/daily-scan.mjs",
     "report:sources": "node scripts/source-report.mjs",
     "backup": "node scripts/backup.mjs",
