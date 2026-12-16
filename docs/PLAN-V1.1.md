@@ -1,4 +1,4 @@
-# Plan v1.1.0 — Búsqueda más útil y confiable
+# Plan v1.1.0 - Búsqueda más útil y confiable (histórico)
 
 **Estado:** completado y en mantenimiento.
 **Base:** v1.0.0 cerrada al 100 %.

@@ -34,6 +34,12 @@ npm start
 
 Publicación: GitHub Pages con `.github/workflows/pages.yml` (Settings → Pages → Source: GitHub Actions).
 
+## Documentación
+
+- Índice de docs: `docs/README.md`
+- Índice de reportes: `reports/README.md`
+- Reglas de registros/coordinación (agentes): `docs/REGISTROS-Y-COORDINACION.md`
+
 ## Actualización diaria
 
 - `.github/workflows/daily-scan.yml` corre 2 veces al día (`0 12,0 * * *` UTC) y por `workflow_dispatch`.
