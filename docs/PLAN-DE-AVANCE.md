@@ -315,6 +315,7 @@ gh run list --workflow=pages.yml --limit 5
 - **Límite:** RADAR/ENADI orientan qué buscar; no reemplazan una vacante real verificada.
 
 ## Alcance / planificación de datos
+- [ ] Ampliar cobertura geográfica de búsqueda: incluir corredor Chimbarongo–Rancagua–Curicó/Teno (O'Higgins/Maule norte) además de O'Higgins y remoto Chile, priorizando soporte TI/junior y también No TI verificables.
 - [ ] Revisar/normalizar alcance geográfico de empresas (no asumir una sola sede). Prioridad: grandes empleadores con múltiples plantas/sucursales (Carozzi corregido con portal oficial; revisar similares con evidencia).
 - [ ] Cuando una empresa tenga varias ubicaciones, registrar "Ubicación/alcance" con evidencia (portal oficial/fuente) y no una sola comuna por defecto.
 
