@@ -78,3 +78,25 @@ Agregar una función de análisis IA para ofertas (resumen, requisitos, calce y 
 5. [Pendiente] Lote local (`tmp/`) para analizar varias URLs/textos y guardar resultados.
 6. [Futuro] Opción A web: endpoint serverless con secret, CORS y rate limit.
 
+
+## Configuración .env (definida)
+- **Ubicación recomendada (local, fuera del repo):** `C:\Users\daos3\AppData\Local\Temp\opencode\empleo-tracker-plus.env`
+- **Plantilla en repo (sin secretos):** `.env.example`
+- **No commitear nunca:** `.env`, `.env.local`, ni llaves reales.
+
+### Variables
+- `AI_API_KEY` (obligatoria, secreta)
+- `AI_MODEL` = `gemini-3.5-flash-lite` (o el modelo disponible en la key)
+- `AI_API_MODE` = `interactions` (`generateContent` o `interactions`)
+
+### Uso
+```powershell
+node scripts/ai-job-analyzer.mjs --env-file "C:\Users\daos3\AppData\Local\Temp\opencode\empleo-tracker-plus.env" --url "https://..." --json
+```
+
+### Reglas de seguridad
+- No pegar la key en chat/repos/issues.
+- Rotar key si se expuso.
+- Usar `node scripts/security-check.mjs --staged` antes de commit.
+- `.gitignore` y `security-check` deben bloquear `.env*` reales.
+
