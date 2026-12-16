@@ -6253,5 +6253,30 @@ window.EMPLEO_COMPANIES = [
     "Fuente URL": "https://www.xtrememining.cl/trabaja-con-nosotros",
     "Notas": "Oferta TI soporte en Incluye Laboral (detalle proporcionado por usuario).",
     "Ley inclusión": "No verificado"
+  },
+  {
+    "Nº empresa": 256,
+    "Empresa": "Netaxion",
+    "Comuna/ciudad": "Santiago (operación en clientes/minería)",
+    "Región": "Región Metropolitana y faenas según proyecto",
+    "Sector": "Servicios TI / infraestructura / telecomunicaciones",
+    "Tamaño": "No verificado",
+    "Empleador legal": "No verificado",
+    "Marca": "Netaxion",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-onsite-horario-administrativo-faena-minera-los-bronces-3948984",
+    "Página empresa": "No verificado",
+    "Página empleo": "No verificado",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "Medio",
+    "Modalidad": "Presencial",
+    "Roles TI probables": "Soporte TI onsite, redes, infraestructura, telecomunicaciones",
+    "Postulación espontánea": false,
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacantes vigentes y confirmar requisitos/ubicación antes de postular.",
+    "Notas": "Empresa de servicios TI/OT/redes para minería. Fuente vacante ChileTrabajos 2026-12-16.",
+    "Última revisión": "2026-12-16"
   }
 ];
