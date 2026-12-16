@@ -23,7 +23,7 @@ Registro de errores/incidencias para evitar repetición y dejar evidencia.
 ## 2026-12-16 - Cambio no detectado en tabla de vacantes (reporte usuario)
 
 - **Tipo:** regresión/UX no documentada en momento
-- **Síntoma reportado:** la tabla de vacantes "se modificó no se en qué momento" (usuario lo notó al revisar vacantes No TI).
+- **Síntoma reportado:** la tabla de vacantes "se modificó no se en qué momento" (usuario lo notó al revisar vacantes No TI). Luego aclaró: se ve más larga/compacta y con barra deslizante horizontal.
 - **Impacto:** confusión; pérdida de confianza en estabilidad de UI/datos.
 - **Contexto conocido:** hubo cambios previos de columnas/labels en tabla (ej. commits 3ce23fd/be31a7a/b2b078d eliminaron "% ajuste" de la tabla y lo dejaron en detalle/filtros). No se confirmó cuál cambio específico vio el usuario esta vez.
 - **Datos afectados:** no se detectó pérdida de datos en `data/jobs.json` por este reporte; pendiente confirmar si fue solo cambio visual.
