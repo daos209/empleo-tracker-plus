@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=20261216.3">
+  <link rel="stylesheet" href="styles.css?v=20261216.4">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -234,7 +234,8 @@ Quedo atento/a.
 
 Saludos cordiales,
 [Tu nombre]</textarea></label>
-        <label>Adjuntar CV o documento (opcional; queda en tu navegador; no se sube)<input id="attachment" type="file"></label>
+        <p class="muted">CV/versión sugerida (local): <strong id="contact-cv-version">No definida</strong> <a href="#cv" data-tab-link="cv">(editar en CV)</a></p>
+          <label>Adjuntar CV o documento (opcional; queda en tu navegador; no se sube)<input id="attachment" type="file"></label>
         <label class="check"><input id="reviewed" type="checkbox"> Confirmo que revisé destinatarios, mensaje, adjuntos y condiciones; esto no enviará nada.</label>
       </fieldset>
 
@@ -268,19 +269,31 @@ Saludos cordiales,
     </section>
 
     <section id="cv" class="panel" aria-labelledby="cv-title">
-      <h2 id="cv-title">CV honesto</h2>
-      <p class="muted">Este proyecto no incluye información personal, CV propio, teléfono, correo personal, dirección, documentos ni credenciales. Usa un CV verificado y adjúntalo localmente. No se sube ni se guarda.</p>
-      <a class="button" href="CV_TEMPLATE.md" download>Plantilla CV Markdown</a>
+      <h2 id="cv-title">CV y preparación</h2>
+      <p class="muted">No se guarda CV ni datos personales en el repo. Aquí solo guardas notas locales en tu navegador (nombre de versión/recordatorios) para preparar el contacto.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>CV para esta postulación (solo local)</h3>
+          <label>Versión/archivo local a usar
+            <input id="cv-version" type="text" placeholder="Ej: CV Soporte TI v3 (local)">
+          </label>
+          <p class="muted">Se guarda solo en este navegador. No se sube.</p>
+          <a class="button" href="CV_TEMPLATE.md" download>Plantilla CV Markdown</a>
+        </article>
+        <article class="card">
+          <h3>Vacante seleccionada para borrador</h3>
+          <div id="cv-job-target" class="muted">Ninguna. Abre una vacante y usa “Usar en borrador de contacto”.</div>
+          <p class="actions-row"><button id="cv-go-contacts" type="button" class="button">Ir a Contactos</button></p>
+        </article>
+      </div>
       <div class="checklist">
         <h3>Revisión antes de enviar</h3>
-        <label><input type="checkbox"> Datos personales mínimos necesarios.</label>
-        <label><input type="checkbox"> Experiencia, estudios, certificados y resultados verificados.</label>
-        <label><input type="checkbox"> No inventar conocimientos ni tecnologías.</label>
-        <label><input type="checkbox"> Corrección de nombres, fechas, empresas, cargos y contactos.</label>
-        <label><input type="checkbox"> Versiones separadas por tipo de vacante, sin borrar el original.</label>
-        <label><input type="checkbox"> Lenguaje claro, conciso y accesible; sin datos innecesarios.</label>
+        <label><input type="checkbox"> Revisé que el cargo y la empresa coinciden con la vacante.</label>
+        <label><input type="checkbox"> Experiencia, estudios y certificados mencionados son verificables.</label>
+        <label><input type="checkbox"> No inventé conocimientos, match, salario ni resultados.</label>
+        <label><input type="checkbox"> Revisé destinatarios, asunto, mensaje y adjunto correcto.</label>
+        <label><input type="checkbox"> Confirmé modalidad/condiciones/fecha de cierre en la fuente original.</label>
       </div>
-      <article class="card"><h3>Carta por vacante</h3><p>Abre una vacante y revisa sus requisitos. Crea una carta con evidencia verificada; no inventar match, salario, contacto, fecha, resultados, certificados ni experiencia.</p></article>
     </section>
 
     <section id="diario" class="panel" aria-labelledby="diario-title">
@@ -305,12 +318,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=20261216.3"></script>
-  <script src="data/companies.js?v=20261216.3"></script>
-  <script src="data/contacts.js?v=20261216.3"></script>
-  <script src="data/candidates.js?v=20261216.3"></script>
-  <script src="data/source-report.js?v=20261216.3"></script>
-  <script src="data/status.js?v=20261216.3"></script>
-  <script src="app.js?v=20261216.3"></script>
+  <script src="data/jobs.js?v=20261216.4"></script>
+  <script src="data/companies.js?v=20261216.4"></script>
+  <script src="data/contacts.js?v=20261216.4"></script>
+  <script src="data/candidates.js?v=20261216.4"></script>
+  <script src="data/source-report.js?v=20261216.4"></script>
+  <script src="data/status.js?v=20261216.4"></script>
+  <script src="app.js?v=20261216.4"></script>
 </body>
 </html>

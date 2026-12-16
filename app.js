@@ -260,7 +260,39 @@ function renderJobs() {
     </tr>`).join('');
 }
 
+const CV_VERSION_KEY = 'empleo-tracker-cv-version-v1';
+let selectedDraftJob = null;
+
+function loadCvVersion() {
+  try { return localStorage.getItem(CV_VERSION_KEY) || ''; } catch { return ''; }
+}
+function saveCvVersion(value) {
+  try { localStorage.setItem(CV_VERSION_KEY, String(value || '')); } catch {}
+}
+function renderCvVersion() {
+  const value = loadCvVersion().trim();
+  const input = $('cv-version');
+  const out = $('contact-cv-version');
+  if (input && input.value !== value) input.value = value;
+  if (out) out.textContent = value || 'No definida';
+}
+function renderCvTarget() {
+  const el = $('cv-job-target');
+  if (!el) return;
+  if (!selectedDraftJob) {
+    el.innerHTML = 'Ninguna. Abre una vacante y usa “Usar en borrador de contacto”.';
+    return;
+  }
+  const j = selectedDraftJob;
+  const link = String(j['Link original'] || '').trim();
+  el.innerHTML = `<p><strong>${esc(safe(j.Cargo))}</strong> — ${esc(safe(j.Empresa))}</p>
+    <p class="muted">${esc(safe(j.Modalidad, UNKNOWN))} · ${esc(safe(j.Tipo, UNKNOWN))} · ${esc(safe(j.Estado, UNKNOWN))}</p>
+    ${link.startsWith('http') ? `<p><a href="${esc(link)}" target="_blank" rel="noopener">Abrir vacante original</a></p>` : ''}`;
+}
+
 function prefillDraftForJob(job) {
+  selectedDraftJob = job;
+  renderCvTarget();
   const subject = $('subject');
   const message = $('message');
   const empresa = safe(job.Empresa, '').trim();
@@ -1146,6 +1178,8 @@ applyProfileToForm();
 loadFilterState();
 renderCareerExamples();
 renderReadiness();
+renderCvVersion();
+renderCvTarget();
 render();
 updateProfileStatus();
 const initialTab = location.hash.replace('#', '');
