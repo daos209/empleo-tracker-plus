@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=20261216.17">
+  <link rel="stylesheet" href="styles.css?v=20261216.18">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -100,7 +100,7 @@
       <p id="result-count" class="muted" aria-live="polite"></p>
       <div class="table-wrap" tabindex="0">
         <table>
-          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Pct</th><th>Familia</th><th>Área</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Ley inclusión</th><th></th></tr></thead>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th title="Ajuste heurístico 0–100 (no probabilidad real)">% ajuste</th><th>Familia</th><th>Área</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Ley inclusión</th><th></th></tr></thead>
           <tbody id="jobs-body"></tbody>
         </table>
       </div>
@@ -111,7 +111,7 @@
         <ul>
           <li><strong>Match con perfil:</strong> Alto / Medio / Bajo / No evaluado; no promesa de contratación.</li>
           <li><strong>Ranking:</strong> A/B/C/D/E. Cerrada, expirada o descartada ⇒ E. No auto re-ranking.</li>
-          <li><strong>Porcentaje ingreso:</strong> 0–100 heurístico, no probabilidad empírica. Cerrada/expirada/descartada ⇒ 0.</li>
+          <li><strong>% ajuste (Porcentaje ingreso):</strong> 0–100 heurístico interno (no probabilidad real de contratación). Sirve para ordenar/priorizar; no es garantía. Cerrada/expirada/descartada ⇒ 0.</li>
           <li><strong>Familia:</strong> TI / Adyacente / No TI / No evaluado.</li>
           <li><strong>No verificado:</strong> no inventar salario, renta, contacto, salud, seguridad, traslado, alojamiento, viajes, licencia, ajustes, empleador legal, marca, requisitos, fuente, fecha, match ni cierre.</li>
           <li><strong>Búsqueda amplia:</strong> se incluyen ofertas generales y empresas sin etiqueta de inclusión; la ausencia de etiqueta no excluye. <code>Ley inclusión=No verificado</code> es un dato pendiente, no un “No”.</li>
@@ -295,12 +295,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=20261216.17"></script>
-  <script src="data/companies.js?v=20261216.17"></script>
-  <script src="data/contacts.js?v=20261216.17"></script>
-  <script src="data/candidates.js?v=20261216.17"></script>
-  <script src="data/source-report.js?v=20261216.17"></script>
-  <script src="data/status.js?v=20261216.17"></script>
-  <script src="app.js?v=20261216.17"></script>
+  <script src="data/jobs.js?v=20261216.18"></script>
+  <script src="data/companies.js?v=20261216.18"></script>
+  <script src="data/contacts.js?v=20261216.18"></script>
+  <script src="data/candidates.js?v=20261216.18"></script>
+  <script src="data/source-report.js?v=20261216.18"></script>
+  <script src="data/status.js?v=20261216.18"></script>
+  <script src="app.js?v=20261216.18"></script>
 </body>
 </html>
