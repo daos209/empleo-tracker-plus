@@ -41,7 +41,7 @@ const plainText = (value) => String(value || '').replace(/<[^>]*>/g, ' ').replac
 const safeSummary = (value) => plainText(value).replace(emailPattern, '[correo omitido]').replace(/\+?\d[\d\s().-]{7,}\d/g, '[número omitido]').slice(0, 400);
 const safe = (value, fallback = UNKNOWN) => (value === undefined || value === null || value === '' ? fallback : value);
 const isKnown = (value) => !['', UNKNOWN, 'No publicado', 'No incluido en fila', 'No verificado.', 'No aplica'].includes(String(value || '').trim());
-const textOf = (job) => [job.Cargo, job.Empresa, job.Ubicación, job.Requisitos, job.Keywords, job.Notas, job['Próximo paso'], job.Salario, job.Renta, job['Licencia requerida'], job.Turnos, job.Rotación, job.Salud, job.Seguridad, job.Traslado, job.Alojamiento, job.Viajes, job.Fuente, job.Modalidad].join(' ');
+const textOf = (job) => [job['Nº fila'], job['Nº empresa'], job.Cargo, job.Empresa, job['ID oferta'], job.Ubicación, job.Requisitos, job.Keywords, job.Notas, job['Próximo paso'], job.Salario, job.Renta, job['Licencia requerida'], job.Turnos, job.Rotación, job.Salud, job.Seguridad, job.Traslado, job.Alojamiento, job.Viajes, job['Fuente URL'], job['Link original']].join(' ');
 const isClosed = (job) => job.Cerrada || CLOSED.includes(job.Estado);
 const pct = (job) => (isClosed(job) ? 0 : Math.max(0, Math.min(100, Number(job['Porcentaje ingreso'] || 0))));
 const matchOf = (job) => safe(job['Match con perfil'], 'No evaluado');

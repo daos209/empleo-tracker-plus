@@ -242,7 +242,7 @@ test('Accesibilidad y móvil: foco, teclado y tarjetas', () => {
   assert.match(app, /data-label="Cargo"/);
   assert.match(app, /data-label="Acciones"/);
   assert.match(css, /:focus-visible/);
-  assert.match(css, /@media \(max-width:700px\)/);
+  assert.match(css, /@media \(max-width:980px\)/);
   assert.match(css, /td::before/);
 });
 
