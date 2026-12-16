@@ -53,7 +53,7 @@ window.EMPLEO_COMPANIES = [
     "Nº empresa": 3,
     "Empresa": "Carozzi",
     "Comuna/ciudad": "Múltiples plantas/sedes (según vacante)",
-    "Región": "Chile (múltiples ubicaciones; ejemplos en portal: Nos/San Bernardo, Teno, Lontué, Parral)",
+    "Región": "Chile (múltiples ubicaciones). Ejemplos verificados: Nos/San Bernardo (RM), Teno (Maule), Lontué/Sagrada Familia (Maule), Parral, Victoria; puede haber otras sedes.",
     "Sector": "Alimentos / consumo masivo",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -71,7 +71,7 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar portal oficial por ubicación/rol; verificar vacante vigente, turno, modalidad y requisitos antes de postular.",
-    "Notas": "Portal oficial muestra vacantes en múltiples ubicaciones (ej. Nos/San Bernardo, Planta Teno, Planta Lontué, Planta Parral). No asumir una sola sede. Aviso previo revisado: Administrativo Expedición, San Bernardo (no TI).",
+    "Notas": "Fuentes oficiales (portal empleos y reportes Carozzi) muestran múltiples ubicaciones: Nos/San Bernardo, Planta Teno, Planta Lontué, Planta Parral, entre otras. No asumir una sola sede ni una sola región. Revisar comuna/región en cada vacante.",
     "Última revisión": "2026-12-16"
   },
   {
