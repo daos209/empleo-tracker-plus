@@ -313,3 +313,7 @@ gh run list --workflow=pages.yml --limit 5
 3. Buscar vacantes reales en portales y verificar URL/fecha antes de agregar.
 4. Registrar evidencia en reports/verification-log.md; solo agregar a data/jobs.json si está verificada.
 - **Límite:** RADAR/ENADI orientan qué buscar; no reemplazan una vacante real verificada.
+
+## Pendiente técnico (cache/web)
+- [ ] Automatizar versión cache-busting (`?v=`) en `index.html` al ejecutar `scripts/build-data.mjs` (o hash por archivo) para evitar que GitHub Pages/navegador sirvan JS/CSS/data viejos.
+- [ ] Antes de push UI: `node --check app.js` + `node --test` (regla obligatoria).
