@@ -190,7 +190,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 ## v1.2 (en curso)
 
-**Progreso v1.2:** en curso (v1.0 y v1.1 cerradas al 100%). Datos actuales: 153 vacantes, 256 empresas, 16 contactos, 450 candidatos, 86 fuentes.
+**Progreso v1.2:** en curso (v1.0 y v1.1 cerradas al 100%). Datos actuales: 154 vacantes, 256 empresas, 16 contactos, 450 candidatos, 86 fuentes.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
