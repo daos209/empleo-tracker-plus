@@ -1,13 +1,13 @@
 window.EMPLEO_SOURCE_REPORT = {
-  "generatedAt": "2026-12-15T09:34:03.863Z",
-  "date": "2026-12-15",
+  "generatedAt": "2026-12-16T05:37:33.780Z",
+  "date": "2026-12-16",
   "candidateCount": 450,
   "summary": {
-    "total": 59,
+    "total": 70,
     "withCandidates": 4,
-    "withErrors": 17,
-    "blocked": 17,
-    "rendering": 7
+    "withErrors": 18,
+    "blocked": 18,
+    "rendering": 8
   },
   "sources": [
     {
@@ -19,7 +19,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "rendering"
     },
     {
@@ -31,7 +31,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "rendering"
     },
     {
@@ -43,7 +43,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "rendering"
     },
     {
@@ -55,7 +55,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
@@ -67,7 +67,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
@@ -79,19 +79,19 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "ChileTrabajos",
       "url": "https://www.chiletrabajos.cl/",
       "scan": "chiletrabajos",
-      "candidates": 35,
+      "candidates": 10,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -103,7 +103,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -115,19 +115,19 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "GetOnBoard",
       "url": "https://www.getonbrd.com/",
       "scan": "getonboard",
-      "candidates": 173,
+      "candidates": 54,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -139,7 +139,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "rendering"
     },
     {
@@ -151,7 +151,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -163,7 +163,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -175,7 +175,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -187,7 +187,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -199,7 +199,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -211,7 +211,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
@@ -223,7 +223,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -235,7 +235,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -247,7 +247,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 1,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
@@ -259,7 +259,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
@@ -271,7 +271,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
@@ -283,7 +283,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -295,31 +295,31 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Remotive API",
       "url": "https://remotive.com/api/remote-jobs?limit=100",
       "scan": "remotive",
-      "candidates": 2,
+      "candidates": 7,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Jobicy LATAM API",
       "url": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam",
       "scan": "jobicy",
-      "candidates": 15,
+      "candidates": 75,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -331,7 +331,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
@@ -343,7 +343,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -355,7 +355,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
@@ -363,492 +363,492 @@ window.EMPLEO_SOURCE_REPORT = {
       "url": "https://www.arbeitnow.com/api/job-board-api",
       "scan": "arbeitnow",
       "candidates": 0,
-      "checks": 0,
-      "errors": 1,
-      "blocked": 1,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
-      "status": "error"
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Trabajo y Discapacidad (MinTrabajo)",
       "url": "https://www.trabajoydiscapacidad.gob.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "Radar Laboral O'Higgins",
       "url": "https://radarlaboralohiggins.netlify.app/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Radar Laboral (Subsecretaría del Trabajo)",
       "url": "https://www.subtrab.gob.cl/radarlaboral/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "Empleo 360 (Subsecretaría del Trabajo)",
       "url": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "BNE Ley de Inclusión Laboral",
       "url": "https://ms.bne.cl/ley-de-inclusion-laboral",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "rendering"
     },
     {
       "name": "Dirección del Trabajo (registro Ley 21.015)",
       "url": "https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Incluye Laboral",
       "url": "https://incluyelaboral.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Fundación ConTrabajo",
       "url": "https://fundacioncontrabajo.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Incluyeme Chile",
       "url": "https://www.incluyemechile.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "ChileValora Registro Público (perfiles/certificación)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesEdit.html?id=66&paramRequest=1890",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "ChileValora noticia Ley 21.275 (gestores)",
       "url": "https://chilevalora.gob.cl/archivo/noticias/ley-21-275-chilevalora-reitera-llamado-a-certificar-competencias-de-gestores-as-de-inclusion-laboral",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "SENADIS descarga listado (gestión inclusión laboral)",
       "url": "https://senadis.gob.cl/descarga/i/6973/documento",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "BCN Ley Fácil inclusión laboral discapacidad",
       "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Trabajo y Discapacidad - Comunicación Electrónica Ley 21.015",
       "url": "https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "SUAC Dirección del Trabajo",
       "url": "https://suac.dt.gob.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "ChileAtiende - Comunicación electrónica Ley 21.015",
       "url": "https://portal.chileatiende.gob.cl/fichas/75317/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "BNE (gob) Ley de Inclusión Laboral",
       "url": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "DT guía Ley 21.015 (PDF)",
       "url": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "ChileValora - Catálogo público de perfiles laborales",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesList.html?limpiarFiltros",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "ChileValora - Centros de evaluación acreditados (público)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/centrosList.html?limpiarFiltros",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "ChileValora - Evaluadores habilitados (público)",
       "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Trabajando.cl",
       "url": "https://www.trabajando.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "TrabajoPublico.cl (Servicio Civil)",
       "url": "https://trabajopublico.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "BNE búsqueda remoto + discapacidad",
       "url": "https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "rendering"
     },
     {
       "name": "Indeed Chile",
       "url": "https://cl.indeed.com/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "error"
     },
     {
       "name": "Opcionempleo Chile",
       "url": "https://www.opcionempleo.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Torre.ai Jobs",
       "url": "https://torre.ai/search/jobs",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "OMIL Rancagua (Infolicencia)",
       "url": "https://omilempleos.infolicencia.cl/rancagua",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "Municipalidad de Rancagua Ofertas Laborales",
       "url": "https://munirancagua.gob.cl/ofertas-laborales",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-15",
+      "lastRun": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "SENCE Discapacidad - Fórmate para el Trabajo",
       "url": "https://sence.gob.cl/personas/discapacidad",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Emplea X Chile (INACAP)",
       "url": "https://empleaxchile.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 1,
+      "lastRun": "2026-12-16",
+      "status": "rendering"
     },
     {
       "name": "Fundación TACAL",
       "url": "https://fundaciontacal.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "AVANZA Inclusión",
       "url": "https://avanzainclusion.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Fundación Emplea",
       "url": "https://fundacionemplea.cl/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 2,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Fundación Emplea (Linktree programas)",
       "url": "https://linktr.ee/empleafundacion",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Remotos LATAM",
       "url": "https://remotoslatam.com/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "RemoteJobs.lat",
       "url": "https://remotejobs.lat/es",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Adecco Chile (busco trabajo)",
       "url": "https://www.adecco.com/es-cl/busco-trabajo",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "ok"
     },
     {
       "name": "Muevete Falabella (trabaja con nosotros)",
       "url": "https://muevete.falabella.com/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 1,
+      "blocked": 1,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "error"
     },
     {
       "name": "Jooble Chile",
       "url": "https://cl.jooble.org/",
-      "scan": false,
+      "scan": "http",
       "candidates": 0,
-      "checks": 0,
-      "errors": [],
-      "blocked": false,
-      "rendering": "reference",
-      "lastRun": null,
-      "status": "reference"
+      "checks": 1,
+      "errors": 1,
+      "blocked": 1,
+      "rendering": 0,
+      "lastRun": "2026-12-16",
+      "status": "error"
     }
   ]
 };
