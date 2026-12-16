@@ -260,6 +260,47 @@ function renderJobs() {
     </tr>`).join('');
 }
 
+function prefillDraftForJob(job) {
+  const subject = $('subject');
+  const message = $('message');
+  const empresa = safe(job.Empresa, '').trim();
+  const cargo = safe(job.Cargo, '').trim();
+  const link = String(job['Link original'] || '').trim();
+  if (subject) subject.value = `Postulación / consulta - ${cargo || 'Vacante'}${empresa ? ' - ' + empresa : ''}`;
+  if (message) {
+    message.value = [
+      'Estimados/as:',
+      '',
+      `Junto con saludar, me interesa postular al cargo ${cargo || '[cargo]'}${empresa ? ' en ' + empresa : ''}.`,
+      '',
+      'Soy Técnico en Computación e Informática titulado, con experiencia en soporte TI, mantenimiento de equipos, redes y atención a usuarios. Tengo disponibilidad para trabajar en la VI Región o en modalidad remota/híbrida, según corresponda.',
+      '',
+      link ? `Link de la vacante: ${link}` : '',
+      link ? '' : null,
+      'Agradezco su tiempo y quedo atento/a a cualquier información adicional.',
+      '',
+      'Saludos cordiales,',
+      '[Tu nombre]'
+    ].filter((v) => v !== null).join('\n');
+  }
+  // Preselect matching contacts by company name where possible.
+  const q = norm(empresa);
+  const checks = [...document.querySelectorAll('[data-contact-select]')];
+  let matched = false;
+  if (q) {
+    checks.forEach((cb) => {
+      const row = cb.closest('.contact-card');
+      const text = norm(row ? row.textContent : '');
+      const ok = text.includes(q);
+      cb.checked = ok;
+      if (ok) matched = true;
+    });
+  }
+  if (!matched) checks.forEach((cb) => { cb.checked = false; });
+  const out = $('draft-output');
+  if (out) out.innerHTML = `<article class="card"><p class="muted">Borrador preparado con la vacante ${esc(cargo || 'seleccionada')}${empresa ? ' de ' + esc(empresa) : ''}. Revisa el texto antes de enviar/copy. No se envía nada automáticamente.</p></article>`;
+}
+
 function renderDetail(id) {
   const job = jobs.find((item) => String(item['Nº fila']) === String(id));
   if (!job) return;
@@ -275,6 +316,20 @@ function renderDetail(id) {
     <h3>Inclusión</h3><p><strong>${esc(safe(job['Ley inclusión'], 'No verificado'))}</strong>. ${esc(safe(job['Ajustes razonables']))}. No inferir.</p>
     <h3>Próximo paso</h3><p>${esc(safe(job['Próximo paso']))}</p><h3>Notas verificadas / respaldo</h3><p>${esc(safe(job.Notas))}</p>
     <p>${String(job['Link original'] || '').startsWith('http') ? `<a class="button" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Abrir original</a>` : ''}</p>`;
+  const actions = document.createElement('div');
+  actions.className = 'actions-row';
+  const draftBtn = document.createElement('button');
+  draftBtn.type = 'button';
+  draftBtn.className = 'button';
+  draftBtn.textContent = 'Usar en borrador de contacto';
+  draftBtn.addEventListener('click', () => {
+    prefillDraftForJob(job);
+    $('dialog').close();
+    document.querySelector('[data-tab="contactos"]')?.click();
+    setTimeout(() => document.getElementById('subject')?.scrollIntoView({behavior:'smooth', block:'start'}), 50);
+  });
+  actions.appendChild(draftBtn);
+  $('dialog-content').appendChild(actions);
   $('dialog').showModal();
 }
 
