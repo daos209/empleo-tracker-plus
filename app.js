@@ -260,6 +260,62 @@ function renderJobs() {
     </tr>`).join('');
 }
 
+
+function cvTemplateText() {
+  return [
+    '# CV verificado',
+    '',
+    '> Plantilla vacía. Completa solo información verdadera y revisa cada afirmación.',
+    '',
+    '## Datos de contacto',
+    '- Nombre:',
+    '- Correo:',
+    '- Teléfono:',
+    '- Ciudad / disponibilidad:',
+    '- Portfolio o repositorio verificado:',
+    '',
+    '## Objetivo profesional',
+    '- Cargo o familia de trabajo:',
+    '- Condiciones relevantes verificadas:',
+    '',
+    '## Experiencia verificada',
+    '### Empresa - Cargo - Fecha inicio - Fecha fin',
+    '- Resultado o responsabilidad verificada:',
+    '- Herramientas realmente usadas:',
+    '',
+    '## Formación verificada',
+    '### Institución - Título / curso - Fecha',
+    '- Detalle verificado:',
+    '',
+    '## Conocimientos verificados',
+    '- Conocimiento:',
+    '- Evidencia verificada:',
+    '',
+    '## Certificados verificados',
+    '- Nombre - Emisor - Fecha - Vigencia si corresponde:',
+    '',
+    '## Idiomas verificados',
+    '- Idioma - Nivel verificado:',
+    '',
+    '## Referencias (solo si ya fueron confirmadas)',
+    '- Nombre / rol - contacto verificado:'
+  ].join('\n');
+}
+function downloadCvTemplateTxt() {
+  const blob = new Blob([cvTemplateText()], { type: 'text/plain;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'CV_TEMPLATE.txt';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+async function copyCvTemplate() {
+  const text = cvTemplateText();
+  try { await navigator.clipboard.writeText(text); showToast('Plantilla copiada.'); }
+  catch {
+    const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); showToast('Plantilla copiada.');
+  }
+}
 const CV_VERSION_KEY = 'empleo-tracker-cv-version-v1';
 let selectedDraftJob = null;
 
@@ -1167,6 +1223,11 @@ $('contact-search').addEventListener('input', renderContacts);
 $('contact-filter').addEventListener('change', renderContacts);
 $('select-visible').addEventListener('click', () => { document.querySelectorAll('.contact-card').forEach((card) => { if (contactEmails(contacts.find((c) => contactName(c) === card.querySelector('h3')?.textContent) || {}).length || [...card.querySelectorAll('a[href^="mailto:"]')].length) card.querySelector('[data-contact-select]').checked = true; }); renderContactStatsOnly(); });
 $('clear-selected').addEventListener('click', () => { document.querySelectorAll('[data-contact-select]').forEach((x) => { x.checked = false; }); renderContactStatsOnly(); });
+$('download-cv-txt')?.addEventListener('click', downloadCvTemplateTxt);
+$('copy-cv-template')?.addEventListener('click', copyCvTemplate);
+$('cv-version')?.addEventListener('input', (e) => { saveCvVersion(e.target.value); renderCvVersion(); });
+$('cv-go-contacts')?.addEventListener('click', () => { document.querySelector('[data-tab="contactos"]')?.click(); document.getElementById('subject')?.scrollIntoView({behavior:'smooth', block:'start'}); });
+document.querySelectorAll('[data-tab-link]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); const tab = a.getAttribute('data-tab-link'); if (tab) document.querySelector(`[data-tab="${tab}"]`)?.click(); }));
 $('export-contacts').addEventListener('click', () => exportContactsCsv(false));
 $('reviewed').addEventListener('change', () => { $('make-eml').disabled = !$('reviewed').checked; });
 $('make-mailto').addEventListener('click', renderMailtoDrafts);

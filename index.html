@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=20261216.5">
+  <link rel="stylesheet" href="styles.css?v=20261216.6">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -278,7 +278,12 @@ Saludos cordiales,
             <input id="cv-version" type="text" placeholder="Ej: CV Soporte TI v3 (local)">
           </label>
           <p class="muted">Se guarda solo en este navegador. No se sube.</p>
-          <a class="button" href="CV_TEMPLATE.md" download>Plantilla CV Markdown</a>
+          <div class="actions-row">
+            <a class="button" href="CV_TEMPLATE.md" download>Descargar plantilla (.md)</a>
+            <button id="download-cv-txt" type="button" class="button">Descargar plantilla (.txt)</button>
+            <button id="copy-cv-template" type="button" class="button">Copiar plantilla</button>
+          </div>
+          <p class="muted">Puedes usarla en Word, Google Docs, PDF o texto: copia la plantilla o descarga el TXT y edítala en el formato que te pidan.</p>
         </article>
         <article class="card">
           <h3>Vacante seleccionada para borrador</h3>
@@ -318,12 +323,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=20261216.5"></script>
-  <script src="data/companies.js?v=20261216.5"></script>
-  <script src="data/contacts.js?v=20261216.5"></script>
-  <script src="data/candidates.js?v=20261216.5"></script>
-  <script src="data/source-report.js?v=20261216.5"></script>
-  <script src="data/status.js?v=20261216.5"></script>
-  <script src="app.js?v=20261216.5"></script>
+  <script src="data/jobs.js?v=20261216.6"></script>
+  <script src="data/companies.js?v=20261216.6"></script>
+  <script src="data/contacts.js?v=20261216.6"></script>
+  <script src="data/candidates.js?v=20261216.6"></script>
+  <script src="data/source-report.js?v=20261216.6"></script>
+  <script src="data/status.js?v=20261216.6"></script>
+  <script src="app.js?v=20261216.6"></script>
 </body>
 </html>
