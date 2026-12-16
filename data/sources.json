@@ -471,5 +471,33 @@
     "url": "https://www.instagram.com/omilrancagua/",
     "scan": false,
     "query": "Ofertas OMIL Rancagua (manual/red social)"
+  },
+  {
+    "name": "Fundación Wazú - Bolsa laboral inclusiva (Buk)",
+    "url": "https://wazu.buk.cl/trabaja-con-nosotros",
+    "type": "portal",
+    "category": "inclusion",
+    "notes": "Bolsa laboral inclusiva (personas con discapacidad). Publica ofertas y redirige a postulaciones Buk."
+  },
+  {
+    "name": "EmpleoInclusivo.cl",
+    "url": "https://empleoinclusivo.cl/PublicacionEmpleo",
+    "type": "portal",
+    "category": "inclusion",
+    "notes": "Portal de empleo inclusivo (+50 y discapacidad, Ley 21.015). Revisado 2026-12-16; 7 ofertas vigentes, ninguna TI/soporte al momento."
+  },
+  {
+    "name": "Reqlut Inclusivo",
+    "url": "https://trabajosinclusivos.reqlut.com/trabajo/trabajos-en-chile",
+    "type": "portal",
+    "category": "inclusion",
+    "notes": "Bolsa inclusiva Reqlut. Revisada 2026-12-16; 0 trabajos disponibles al momento."
+  },
+  {
+    "name": "Talento Inclusivo (Kosmo Inclusión)",
+    "url": "https://talento-inclusivo.kosmoinclusion.cl/",
+    "type": "portal",
+    "category": "inclusion",
+    "notes": "Portal de talento inclusivo. Revisado 2026-12-16; bloqueado por verificación anti-bot (no se pudo listar)."
   }
 ]

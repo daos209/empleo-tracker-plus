@@ -993,6 +993,46 @@
       "rendering": 0,
       "lastRun": "2026-12-16",
       "status": "ok"
+    },
+    {
+      "name": "Fundación Wazú - Bolsa laboral inclusiva (Buk)",
+      "url": "https://wazu.buk.cl/trabaja-con-nosotros",
+      "type": "portal",
+      "category": "inclusion",
+      "status": "checked",
+      "notes": "Bolsa laboral inclusiva (personas con discapacidad). Revisada 2026-12-16; 1 vacante TI soporte agregada (iG5H2TacUaFjiHZu).",
+      "jobsFound": 1,
+      "jobsAdded": 1
+    },
+    {
+      "name": "EmpleoInclusivo.cl",
+      "url": "https://empleoinclusivo.cl/PublicacionEmpleo",
+      "type": "portal",
+      "category": "inclusion",
+      "status": "checked",
+      "notes": "Revisado 2026-12-16; 7 ofertas vigentes, ninguna TI/soporte.",
+      "jobsFound": 0,
+      "jobsAdded": 0
+    },
+    {
+      "name": "Reqlut Inclusivo",
+      "url": "https://trabajosinclusivos.reqlut.com/trabajo/trabajos-en-chile",
+      "type": "portal",
+      "category": "inclusion",
+      "status": "checked",
+      "notes": "Revisado 2026-12-16; 0 trabajos disponibles.",
+      "jobsFound": 0,
+      "jobsAdded": 0
+    },
+    {
+      "name": "Talento Inclusivo (Kosmo Inclusión)",
+      "url": "https://talento-inclusivo.kosmoinclusion.cl/",
+      "type": "portal",
+      "category": "inclusion",
+      "status": "blocked",
+      "notes": "Revisado 2026-12-16; bloqueado por verificación anti-bot.",
+      "jobsFound": 0,
+      "jobsAdded": 0
     }
   ]
 }
