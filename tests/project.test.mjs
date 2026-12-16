@@ -11,10 +11,10 @@ const candidateData = readJson('data/candidates.json');
 const readiness = readJson('data/status.json');
 const closed = ['Cerrada', 'Expirada', 'Descartada'];
 
-test('138 vacantes verificadas, Nº fila contiguo 1-138, sin duplicar Link original', () => {
-  assert.equal(jobs.length, 138);
+test('139 vacantes verificadas, Nº fila contiguo 1-139, sin duplicar Link original', () => {
+  assert.equal(jobs.length, 139);
   const nums = jobs.map((j) => j['Nº fila']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 138 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 139 }, (_, i) => i + 1));
   const links = jobs.map((j) => j['Link original']).filter((x) => x && x !== 'No verificado');
   assert.equal(new Set(links).size, links.length);
   for (const field of ['Cargo','Empresa','Estado','Modalidad','Ubicación','Turnos','Horas','Rotación','Seniority','Tipo','Salario','Fecha publicación','Fecha expira','Última revisión','Fuente','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Renta','Salud','Seguridad','Traslado','Alojamiento','Viajes','Empleador legal','Marca','Fuente URL','Nº empresa']) assert.ok(jobHasField(field), field);
@@ -40,10 +40,10 @@ test('Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-rank
   }
 });
 
-test('248 empresas, Nº empresa contiguo 1–248', () => {
-  assert.equal(companies.length, 248);
+test('249 empresas, Nº empresa contiguo 1–249', () => {
+  assert.equal(companies.length, 249);
   const nums = companies.map((c) => c['Nº empresa']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 248 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 249 }, (_, i) => i + 1));
 });
 
 test('Contactos no autoenviados; 7 canales inclusivos verificados con fuente y correo', () => {
