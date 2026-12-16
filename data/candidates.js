@@ -29,7 +29,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (Supabase, Anywhere). Descartada por calce: requiere AWS/GCP/FinOps/dbt/BigQuery senior-especializado; no calza perfil junior TI/soporte."
+      "VerificacionNota": "Verificada activa 2026-12-13 (Supabase, Anywhere). Descartada por calce: requiere AWS/GCP/FinOps/dbt/BigQuery senior-especializado; no calza perfil junior TI/soporte.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
@@ -55,7 +58,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical). Descartada por calce: rol especializado networking ASIC/ToR/SmartNIC, no junior TI/soporte."
+      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical). Descartada por calce: rol especializado networking ASIC/ToR/SmartNIC, no junior TI/soporte.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Software Engineer - Python - Container Images",
@@ -81,7 +87,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical, remoto EMEA/APAC/LATAM/Canada/USA). Rol Python/container images/CI; no marcado junior. Calce medio/bajo para perfil actual; no agregada."
+      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical, remoto EMEA/APAC/LATAM/Canada/USA). Rol Python/container images/CI; no marcado junior. Calce medio/bajo para perfil actual; no agregada.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "IT Associate",
@@ -107,7 +116,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Activa 2026-12-13 Jobicy. IT Associate Softgic (Anywhere, midweight 2-5 años). Calce bajo por ubicación/alcance; no agregada a vacantes principales aún."
+      "VerificacionNota": "Activa 2026-12-13 Jobicy. IT Associate Softgic (Anywhere, midweight 2-5 años). Calce bajo por ubicación/alcance; no agregada a vacantes principales aún.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Data Engineer (Tableau)",
@@ -133,7 +145,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile."
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -159,7 +174,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada 2026-12-12: es práctica (no empleo), part-time, remota. No calza como vacante laboral."
+      "VerificacionNota": "Verificada 2026-12-12: es práctica (no empleo), part-time, remota. No calza como vacante laboral.",
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Devops Engineer (AWS)",
@@ -185,7 +203,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile."
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a Argentina. No calza ubicación/perfil Chile.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Devops Engineer (Azure)",
@@ -211,7 +232,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a México. No calza ubicación/perfil Chile."
+      "VerificacionNota": "Verificada activa 2026-12-12: remota pero restringida a México. No calza ubicación/perfil Chile.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Full Stack AI Engineer",
@@ -237,7 +261,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (3Y Health). Remoto pero restringida a Argentina; senior 5+ años + AI/LLM. No calza."
+      "VerificacionNota": "Verificada activa 2026-12-13 (3Y Health). Remoto pero restringida a Argentina; senior 5+ años + AI/LLM. No calza.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Full Stack Engineer",
@@ -263,7 +290,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (3Y Health). Remoto pero restringida a Argentina; además senior 5+ años + AI harness/LLM. No calza."
+      "VerificacionNota": "Verificada activa 2026-12-13 (3Y Health). Remoto pero restringida a Argentina; además senior 5+ años + AI harness/LLM. No calza.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Full-Stack Developer",
@@ -289,7 +319,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada activa 2026-12-12: full-stack worldwide contract, requiere 3+ años. Calce bajo/medio."
+      "VerificacionNota": "Verificada activa 2026-12-12: full-stack worldwide contract, requiere 3+ años. Calce bajo/medio.",
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Tier III Service Desk Engineer",
@@ -315,7 +348,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada activa 2026-12-12: IT support worldwide, pero requiere 6+ años MSP (senior). Calce bajo para perfil junior."
+      "VerificacionNota": "Verificada activa 2026-12-12: IT support worldwide, pero requiere 6+ años MSP (senior). Calce bajo para perfil junior.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Junior Back-End Engineer - Management Solutions (Brazil)",
@@ -341,7 +377,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a Brasil (no Chile/LATAM elegible para perfil)."
+      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a Brasil (no Chile/LATAM elegible para perfil).",
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Junior Back-End Engineer - Management Solutions (Mexico)",
@@ -367,7 +406,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a México (no Chile/LATAM elegible para perfil)."
+      "VerificacionNota": "Verificada 2026-12-12: activa, pero ubicación restringida a México (no Chile/LATAM elegible para perfil).",
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Software Developer (Backend SaaS)",
@@ -393,7 +435,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical, remoto LATAM/Canada/USA). Backend SaaS Python/Flask/Django/PostgreSQL. Calce medio/bajo; no agregada."
+      "VerificacionNota": "Verificada activa 2026-12-13 (Canonical, remoto LATAM/Canada/USA). Backend SaaS Python/Flask/Django/PostgreSQL. Calce medio/bajo; no agregada.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Software Engineer",
@@ -419,7 +464,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (Carrot, Anywhere). Perfil senior/alta autonomía, stack C#/.NET/React/SQL/Azure-AWS. No calza perfil junior."
+      "VerificacionNota": "Verificada activa 2026-12-13 (Carrot, Anywhere). Perfil senior/alta autonomía, stack C#/.NET/React/SQL/Azure-AWS. No calza perfil junior.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Software Engineer - Console",
@@ -445,7 +493,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Descartado",
       "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (XBOW). Remoto USA/Europe/Argentina (no incluye Chile/LATAM amplio); perfil senior. No calza."
+      "VerificacionNota": "Verificada activa 2026-12-13 (XBOW). Remoto USA/Europe/Argentina (no incluye Chile/LATAM amplio); perfil senior. No calza.",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Support Engineer (AMER - Weekends)",
@@ -472,7 +523,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-12",
       "VerificacionNota": "Verificada activa 2026-12-12: soporte remoto LATAM/AMER, pero requiere 3+ años y turno fin de semana 16:00-02:00 UTC. Calce bajo/medio; no agregada a vacantes por calce y restricciones.",
-      "Última revisión": "2026-12-12"
+      "Última revisión": "2026-12-12",
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -498,7 +552,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -524,7 +581,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -550,7 +610,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -576,7 +639,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -602,7 +668,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -628,7 +697,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -654,7 +726,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -680,7 +755,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -706,7 +784,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -732,7 +813,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -758,7 +842,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -784,7 +871,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -810,7 +900,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -836,7 +929,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -862,7 +958,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -888,7 +987,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -914,7 +1016,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -940,7 +1045,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -966,7 +1074,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -992,7 +1103,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1018,7 +1132,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1044,7 +1161,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1070,7 +1190,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1096,7 +1219,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1122,7 +1248,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1148,7 +1277,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1174,7 +1306,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1200,7 +1335,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1226,7 +1364,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1252,7 +1393,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1278,7 +1422,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1304,7 +1451,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1330,7 +1480,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1356,7 +1509,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1382,7 +1538,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1408,7 +1567,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1434,7 +1596,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1460,7 +1625,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1486,7 +1654,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1512,7 +1683,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1538,7 +1712,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1564,7 +1741,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1590,7 +1770,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1616,7 +1799,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1642,7 +1828,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1668,7 +1857,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1694,7 +1886,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1720,7 +1915,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1746,7 +1944,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1772,7 +1973,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1798,7 +2002,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1824,7 +2031,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1850,7 +2060,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1876,7 +2089,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1902,7 +2118,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1928,7 +2147,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1954,7 +2176,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -1980,7 +2205,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2006,7 +2234,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2032,7 +2263,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2058,7 +2292,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2084,7 +2321,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2110,7 +2350,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2136,7 +2379,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2162,7 +2408,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2188,7 +2437,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2214,7 +2466,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2240,7 +2495,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2266,7 +2524,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2292,7 +2553,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2318,7 +2582,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2344,7 +2611,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2370,7 +2640,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2396,7 +2669,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2422,7 +2698,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2448,7 +2727,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2474,7 +2756,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2500,7 +2785,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2526,7 +2814,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2552,7 +2843,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2578,7 +2872,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2604,7 +2901,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2630,7 +2930,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2656,7 +2959,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2682,7 +2988,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2708,7 +3017,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2734,7 +3046,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2760,7 +3075,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2786,7 +3104,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2812,7 +3133,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2838,7 +3162,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2864,7 +3191,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2890,7 +3220,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2916,7 +3249,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2942,7 +3278,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2968,7 +3307,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -2994,7 +3336,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3020,7 +3365,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3046,7 +3394,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3072,7 +3423,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3098,7 +3452,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3124,7 +3481,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3150,7 +3510,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3176,7 +3539,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3202,7 +3568,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3228,7 +3597,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3254,7 +3626,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3280,7 +3655,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3306,7 +3684,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3332,7 +3713,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3358,7 +3742,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3384,7 +3771,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3410,7 +3800,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3436,7 +3829,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3462,7 +3858,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3488,7 +3887,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3514,7 +3916,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3540,7 +3945,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3566,7 +3974,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3592,7 +4003,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3618,7 +4032,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3644,7 +4061,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3670,7 +4090,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3696,7 +4119,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3722,7 +4148,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3748,7 +4177,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3774,7 +4206,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3800,7 +4235,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3826,7 +4264,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3852,7 +4293,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3878,7 +4322,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3904,7 +4351,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3930,7 +4380,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3956,7 +4409,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -3982,7 +4438,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4008,7 +4467,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4034,7 +4496,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4060,7 +4525,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4086,7 +4554,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4112,7 +4583,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4138,7 +4612,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4164,7 +4641,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4190,7 +4670,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4216,7 +4699,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4242,7 +4728,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4268,7 +4757,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4294,7 +4786,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4320,7 +4815,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4346,7 +4844,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4372,7 +4873,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4398,7 +4902,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4424,7 +4931,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4450,7 +4960,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4476,7 +4989,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4502,7 +5018,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4528,7 +5047,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4554,7 +5076,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4580,7 +5105,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4606,7 +5134,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4632,7 +5163,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4658,7 +5192,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4684,7 +5221,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4710,7 +5250,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4736,7 +5279,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4762,7 +5308,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4788,7 +5337,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4814,7 +5366,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4840,7 +5395,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4866,7 +5424,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4892,7 +5453,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4918,7 +5482,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4944,7 +5511,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4970,7 +5540,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -4996,7 +5569,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5022,7 +5598,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5048,7 +5627,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5074,7 +5656,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5100,7 +5685,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5126,7 +5714,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5152,7 +5743,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5178,7 +5772,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5204,7 +5801,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5230,7 +5830,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5256,7 +5859,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5282,7 +5888,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5308,7 +5917,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5334,7 +5946,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5360,7 +5975,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5386,7 +6004,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5412,7 +6033,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5438,7 +6062,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5464,7 +6091,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5490,7 +6120,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5516,7 +6149,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5542,7 +6178,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5568,7 +6207,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5594,7 +6236,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5620,7 +6265,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5646,7 +6294,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5672,7 +6323,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5698,7 +6352,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5724,7 +6381,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5750,7 +6410,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5776,7 +6439,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5802,7 +6468,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5828,7 +6497,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5854,7 +6526,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5880,7 +6555,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5906,7 +6584,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5932,7 +6613,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5958,7 +6642,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -5984,7 +6671,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6010,7 +6700,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6036,7 +6729,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6062,7 +6758,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6088,7 +6787,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6114,7 +6816,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6140,7 +6845,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6166,7 +6874,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6192,7 +6903,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6218,7 +6932,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6244,7 +6961,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6270,7 +6990,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6296,7 +7019,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6322,7 +7048,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6348,7 +7077,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6374,7 +7106,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6400,7 +7135,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6426,7 +7164,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6452,7 +7193,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6478,7 +7222,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6504,7 +7251,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6530,7 +7280,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6556,7 +7309,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6582,7 +7338,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6608,7 +7367,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6634,7 +7396,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6660,7 +7425,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6686,7 +7454,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6712,7 +7483,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6738,7 +7512,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6764,7 +7541,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6790,7 +7570,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6816,7 +7599,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6842,7 +7628,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6868,7 +7657,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6894,7 +7686,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6920,7 +7715,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6946,7 +7744,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6972,7 +7773,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -6998,7 +7802,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7024,7 +7831,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7050,7 +7860,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7076,7 +7889,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7102,7 +7918,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7128,7 +7947,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7154,7 +7976,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7180,7 +8005,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7206,7 +8034,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7232,7 +8063,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7258,7 +8092,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7284,7 +8121,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7310,7 +8150,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7336,7 +8179,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7362,7 +8208,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7388,7 +8237,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7414,7 +8266,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7440,7 +8295,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7466,7 +8324,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7492,7 +8353,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7518,7 +8382,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7544,7 +8411,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7570,7 +8440,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7596,7 +8469,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7622,7 +8498,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7648,7 +8527,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7674,7 +8556,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7700,7 +8585,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7726,7 +8614,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7752,7 +8643,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7778,7 +8672,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7804,7 +8701,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7830,7 +8730,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7856,7 +8759,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7882,7 +8788,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7908,7 +8817,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7934,7 +8846,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7960,7 +8875,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -7986,7 +8904,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8012,7 +8933,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8038,7 +8962,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8064,7 +8991,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8090,7 +9020,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8116,7 +9049,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8142,7 +9078,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8168,7 +9107,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8194,7 +9136,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8220,7 +9165,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8246,7 +9194,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8272,7 +9223,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8298,7 +9252,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8324,7 +9281,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "No verificado",
@@ -8350,7 +9310,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_ubicacion",
+      "NotaRevision": "Sin señal Chile/remoto-LATAM en metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Tecnico De Soporte Onsite Horario Administrativo Faena Minera Los Bronces",
@@ -8376,7 +9339,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "agregado_a_vacantes",
+      "NotaRevision": "URL ya existe en data/jobs.json.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Especialista De Sistemas",
@@ -8402,7 +9368,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Asistente Logistica",
@@ -8428,7 +9397,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Asistente Veterinario",
@@ -8454,7 +9426,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Asesora Comercial Centro De Pilates Concon",
@@ -8480,7 +9455,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Recepcionista Salon De Belleza",
@@ -8506,7 +9484,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Practica De Verano Area Comercial Marketing",
@@ -8532,7 +9513,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_practica",
+      "NotaRevision": "Práctica/pasantía (excluida por regla del perfil).",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "En Korfu Buscamos A Nuestra Proxima Content Creator Disenadora Grafica",
@@ -8558,7 +9542,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Se Busca Cocinero Para Restaurant Japones En Vitacura",
@@ -8584,7 +9571,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Asistente Administrativo A Recursos Humanos",
@@ -8610,7 +9600,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Full-Stack Engineer",
@@ -8636,7 +9629,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Desarrollador Java y React",
@@ -8662,7 +9658,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Developer AWS & Python",
@@ -8688,7 +9687,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Development Engineer",
@@ -8714,7 +9716,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Lead Front-end Engineer (React/.NET)",
@@ -8740,7 +9745,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Lead .NET Back-end Engineer (Platform Migration)",
@@ -8766,7 +9774,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Líder de Data Governance",
@@ -8792,7 +9803,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista de Performance & Business Analytics (E-commerce)",
@@ -8818,7 +9832,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista de Performance & Business Analytics (E-commerce)",
@@ -8844,7 +9861,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Actuario Sr",
@@ -8870,7 +9890,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Actuario Senior",
@@ -8896,7 +9919,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista de Datos / Data Analyst",
@@ -8922,7 +9948,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista QA Automatizador",
@@ -8948,7 +9977,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "agregado_a_vacantes",
+      "NotaRevision": "URL ya existe en data/jobs.json.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
@@ -8974,7 +10006,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Network Engineer (Level 2)",
@@ -9000,7 +10035,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior AI Engineer (Product & Quality)",
@@ -9026,7 +10064,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Administrador Azure Semi Sr",
@@ -9052,7 +10093,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista QA Funcional",
@@ -9078,7 +10122,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "IT Specialist (Oracle/Unix)",
@@ -9104,7 +10151,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista Calidad Faenadora San Vicente",
@@ -9130,7 +10180,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Administrador de Respaldo",
@@ -9156,7 +10209,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista QA",
@@ -9182,7 +10238,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "agregado_a_vacantes",
+      "NotaRevision": "URL ya existe en data/jobs.json.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Administrador de Sistemas Nutanix Ahv y Openshif",
@@ -9208,7 +10267,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Jefe de Proyectos de Implementación",
@@ -9234,7 +10296,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista Gestión Tecnológica y Datos",
@@ -9260,7 +10325,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista Funcional Tecnológico",
@@ -9286,7 +10354,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Head of Product",
@@ -9312,7 +10383,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner (Productos Bancarios e Hipotecarios)",
@@ -9338,7 +10412,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Practicante Agentes IA",
@@ -9364,7 +10441,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_practica",
+      "NotaRevision": "Práctica/pasantía (excluida por regla del perfil).",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner – Producto Digital",
@@ -9390,7 +10470,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Ingeniero Trainee Tecnologías y Datos",
@@ -9416,7 +10499,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "agregado_a_vacantes",
+      "NotaRevision": "URL ya existe en data/jobs.json.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Business Analyst (E-commerce & Digital)",
@@ -9442,7 +10528,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner (E-commerce & Mobile)",
@@ -9468,7 +10557,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Jefe de Proyectos TI – Modernización de Aplicaciones Legacy",
@@ -9494,7 +10586,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Analista Funcional Senior",
@@ -9520,7 +10615,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Business Analyst Senior (Mi Local)",
@@ -9546,7 +10644,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Consultor SAP Funcional Senior SD / MM",
@@ -9572,7 +10673,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner",
@@ -9598,7 +10702,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Delivery Manager",
@@ -9624,7 +10731,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner Salud",
@@ -9650,7 +10760,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner Junior",
@@ -9676,7 +10789,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Business Analyst",
@@ -9702,7 +10818,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Jefe(a) de Producto y Proyectos",
@@ -9728,7 +10847,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Business Analyst Senior ( Chile Uruguay)",
@@ -9754,7 +10876,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "PMO / Vmo Senior",
@@ -9780,7 +10905,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner (PO) | Tech Management – Banca Transaccional",
@@ -9806,7 +10934,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "PMO Senior",
@@ -9832,7 +10963,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner Retail",
@@ -9858,7 +10992,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner",
@@ -9884,7 +11021,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Consultor de Operaciones",
@@ -9910,7 +11050,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Business Analyst Senior – Retail",
@@ -9936,7 +11079,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Project Manager Operations",
@@ -9962,7 +11108,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Gestor de Proyectos / Facilitador",
@@ -9988,7 +11137,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Owner (PO) Agile",
@@ -10014,7 +11166,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Remote Office Assistant",
@@ -10040,7 +11195,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Inside Sales Contractor",
@@ -10066,7 +11224,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Freelance Writer",
@@ -10092,7 +11253,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Freelance Copywriter",
@@ -10118,7 +11282,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "WordPress Theme & Plugin Developer",
@@ -10144,7 +11311,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Fuse - AI Engineer, People Operations",
@@ -10170,7 +11340,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Fuse - Forward Deployed Engineer, Business Optimization",
@@ -10196,7 +11369,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Sr. Enterprise Account Executive",
@@ -10222,7 +11398,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "The Mobile First Company - Senior/Staff Mobile Engineer",
@@ -10248,7 +11427,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Customer Service Operations Analyst",
@@ -10274,7 +11456,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Customer Success – Ecommerce Performance Marketing",
@@ -10300,7 +11485,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior IBM Business Automation Workflow (BAW) Developer",
@@ -10326,7 +11514,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Accountant I - Mexico remote",
@@ -10352,7 +11543,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Director of Partnerships - Brazil",
@@ -10378,7 +11572,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Applied Data Scientist, Fleet Intelligence",
@@ -10404,7 +11601,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Sr. Technical Account Manager",
@@ -10430,7 +11630,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Product Manager, Ad Tech",
@@ -10456,7 +11659,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Finance & Billing Support Specialist",
@@ -10482,7 +11688,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Niva - Software Engineer",
@@ -10508,7 +11717,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Magazine Designer",
@@ -10534,7 +11746,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Customer Success Account Manager",
@@ -10560,7 +11775,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Frontend Software Engineer",
@@ -10586,7 +11804,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Project Manager - Zscaler Academy",
@@ -10612,7 +11833,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Accounts Payable Specialist",
@@ -10638,7 +11862,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Account Manager",
@@ -10664,7 +11891,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Stardex - Full Stack Engineer",
@@ -10690,7 +11920,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Wallet Operations Specialist (LATAM Remote)",
@@ -10716,7 +11949,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Backend (Java) Engineer - 1 Year Contract (Fully Remote)",
@@ -10742,7 +11978,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Principal Cloud Software Architect",
@@ -10768,7 +12007,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Procurement Specialist",
@@ -10794,7 +12036,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Human Resources Generalist",
@@ -10820,7 +12065,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Technical Program Manager",
@@ -10846,7 +12094,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Software Engineer, Product/AI",
@@ -10872,7 +12123,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Software Engineer, Backend",
@@ -10898,7 +12152,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior IBM Business Automation Workflow (BAW) Developer",
@@ -10924,7 +12181,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Manager - Administration & Governance",
@@ -10950,7 +12210,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Software Engineer - AI Tooling Infrastructure",
@@ -10976,7 +12239,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Software Engineer - Turso",
@@ -11002,7 +12268,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Head of New Media",
@@ -11028,7 +12297,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Mid-Enterprise Account Executive, Sao Paolo",
@@ -11054,7 +12326,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "English to Portuguese (Brazil) Linguist for Patent",
@@ -11080,7 +12355,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Mid-Enterprise Account Executive, Mexico City",
@@ -11106,7 +12384,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)",
@@ -11132,7 +12413,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior IBM BPM Developer",
@@ -11158,7 +12442,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "AI Scientist (LATAM)",
@@ -11184,7 +12471,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Junior Expansion Account Executive",
@@ -11210,7 +12500,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Enterprise Sales Executive, AI Solutions",
@@ -11236,7 +12529,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Digital Project Manager - LATAM",
@@ -11262,7 +12558,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus)",
@@ -11288,7 +12587,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Full Stack Web Engineer",
@@ -11314,7 +12616,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Content Designer | LATAM",
@@ -11340,7 +12645,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Software Engineer, Canvas Core",
@@ -11366,7 +12674,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Software Engineer, Admin & IAM",
@@ -11392,7 +12703,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Solutions Architect, LATAM",
@@ -11418,7 +12732,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "pendiente_revision_manual",
+      "NotaRevision": "Revisado por metadatos; requiere verificación manual de URL/calce.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Manager, Solutions Architects LATAM",
@@ -11444,7 +12761,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Lead Strategic Engagement Manager, Mexico",
@@ -11470,7 +12790,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Regional BDR Team Manager",
@@ -11496,7 +12819,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Partner Sales Manager - IHV Alliances",
@@ -11522,7 +12848,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Product Manager - Auth",
@@ -11548,7 +12877,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Partner Sales Director - IHV Alliances",
@@ -11574,7 +12906,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Accountant",
@@ -11600,7 +12935,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Senior Engineering Manager, Consumer / New Verticals",
@@ -11626,7 +12964,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Manager of Enterprise Open Source Sales Team",
@@ -11652,7 +12993,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Head of Ecosystem",
@@ -11678,7 +13022,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     },
     {
       "Cargo": "Engineering Manager - MLOps & Analytics",
@@ -11704,7 +13051,18 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoRevision": "descartado_seniority",
+      "NotaRevision": "Senior/lead/experiencia alta según metadatos.",
+      "FechaRevision": "2026-12-16"
     }
-  ]
+  ],
+  "reviewedAt": "2026-12-16",
+  "reviewSummary": {
+    "pendiente_revision_manual": 80,
+    "descartado_ubicacion": 304,
+    "descartado_seniority": 60,
+    "agregado_a_vacantes": 4,
+    "descartado_practica": 2
+  }
 };
