@@ -1,9 +1,10 @@
 # Estado y avance para uso
 
-**Última verificación:** 2026-12-12
-**Versión actual:** `v1.1.0`
-**Listo para uso:** **100 %**
-**Corte:** **6 / 6 P0 de la v1.1** completados.
+**Última verificación:** 2026-12-16
+**Versión actual (base estable):** `v1.1.0` (cerrada)
+**Versión en curso:** `v1.2` (verificación/orden/mejoras)
+**Listo para uso (v1.1):** **100 %**
+**Corte v1.1:** **6 / 6 P0** completados.
 **Base anterior:** `v1.0.0`, 11 / 11 P0, 100 %.
 
 ```text
@@ -41,7 +42,7 @@ El porcentaje mide el **alcance v1.1** definido en [`PLAN-V1.1.md`](PLAN-V1.1.md
 - Tag de cierre: **`v1.1.0`**.
 - Issues abiertos: **0**.
 - Pull requests abiertos: **0**.
-- Datos: **116 vacantes**, **231 empresas**, **450 candidatos** sin verificar (433 pendientes en pool) y **30 fuentes**.
+- Datos: **152 vacantes**, **255 empresas**, **16 contactos**, **450 candidatos** sin verificar y **86 fuentes**.
 - README breve; detalles en `docs/`.
 
 ## Criterios de “listo para uso” v1.1

@@ -1,6 +1,6 @@
 # Plan de avance y cierre al 100 %
 
-**Última revisión:** 2026-12-12
+**Última revisión:** 2026-12-16
 **Alcance que se mide:** versión 1.0 del proyecto estático + búsqueda diaria.
 **Regla central:** el avance se mide por criterios cumplidos, no por tiempo ni por cantidad de commits. Un ciclo termina cuando su criterio de aceptación está cumplido o cuando se declara bloqueado/diferido.
 
@@ -190,11 +190,11 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 ## v1.2 (en curso)
 
-**Progreso v1.2:** 18% (1/10 completadas, 3 en curso, 1 parcial). v1.0 y v1.1 permanecen cerradas al 100%.
+**Progreso v1.2:** en curso (v1.0 y v1.1 cerradas al 100%). Datos actuales: 152 vacantes, 255 empresas, 16 contactos, 450 candidatos, 86 fuentes.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
-| V2-1 | P0 | Cola de ofertas por verificar (leads, no personas) | Priorizar vacantes activas TI/soporte/dev/remoto Chile; checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; solo agregar a jobs.json si calza. El pool es intake, no objetivo. | En curso (22 revisados: 17 pool + 5 manuales; 9 agregados a vacantes verificadas, 4 verificados bajo calce/no agregados, 9 descartados; 433 pendientes en pool) | 8% |
+| V2-1 | P0 | Cola de ofertas por verificar (leads, no personas) | Priorizar vacantes activas TI/soporte/dev/remoto Chile; checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; solo agregar a jobs.json si calza. El pool es intake, no objetivo. | En curso (pool 450 candidatos sin verificar; verificación manual por lotes con evidencia en `reports/verification-log.md`) | En curso |
 | V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto Chile/LATAM; evita resultados worldwide no deseados | No iniciado | 0% |
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | No iniciado | 0% |
 | V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | No iniciado (bloqueado hasta confirmación/credencial MCP operativa para escritura) | 0% |
@@ -277,7 +277,7 @@ gh run list --workflow=pages.yml --limit 5
 ### Prioridades
 | Prioridad | Tarea | Criterio de salida | Estado |
 |---|---|---|---|
-| P0 | Verificar candidatos pendientes (soporte TI/junior remoto Chile, O'Higgins admin/inventario) | Solo agregar vacantes con URL pública y evidencia; excluir prácticas | En curso |
+| P0 | Verificar candidatos pendientes (soporte TI/junior remoto Chile, corredor Chimbarongo–Rancagua–Curicó) | Solo agregar vacantes con URL pública y evidencia; excluir prácticas | En curso |
 | P0 | Mantener tracker actualizado (cerradas/expiradas/postuladas) | Estado/fechas/notas verificadas; sin borrar historial | En curso |
 | P1 | Mejorar filtros UI (contrato, remoto, vencimiento) | Filtro usable + tests/build OK | Hecho (parcial) |
 | P1 | Normalizar sueldo/contrato para priorizar | Orden/filtro consistente; preferir contrato sobre honorarios | Pendiente |
