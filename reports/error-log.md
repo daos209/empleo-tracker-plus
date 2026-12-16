@@ -19,3 +19,13 @@ Registro de errores/incidencias para evitar repetición y dejar evidencia.
 | 2026-12-16 | ui_runtime_error | app.js contactos | app.js | SyntaxError por parche de template string; la web no renderizaba trabajos. | Corregido en `1237e4c`; regla: `node --check app.js` + `node --test` antes de push. |
 | 2026-12-16 | process_error | cache navegador | index.html/assets | En incógnito cargaba, en normal no por JS viejo cacheado. | Mitigado con cache-busting `?v=` en index; pendiente automatizar en build. |
 | TEMPLATE | 404_not_found | fuente/oferta | https://ejemplo | HTTP 404 / página no encontrada | Registrar URL real, fecha y evidencia; no asumir cierre/expiración sin confirmación. |
+
+## 2026-12-16 - Cambio no detectado en tabla de vacantes (reporte usuario)
+
+- **Tipo:** regresión/UX no documentada en momento
+- **Síntoma reportado:** la tabla de vacantes "se modificó no se en qué momento" (usuario lo notó al revisar vacantes No TI).
+- **Impacto:** confusión; pérdida de confianza en estabilidad de UI/datos.
+- **Contexto conocido:** hubo cambios previos de columnas/labels en tabla (ej. commits 3ce23fd/be31a7a/b2b078d eliminaron "% ajuste" de la tabla y lo dejaron en detalle/filtros). No se confirmó cuál cambio específico vio el usuario esta vez.
+- **Datos afectados:** no se detectó pérdida de datos en `data/jobs.json` por este reporte; pendiente confirmar si fue solo cambio visual.
+- **Acción inmediata:** registrar incidente; antes de cambios UI futuros documentar columna/objetivo en commit y en docs; pedir captura/comparación si reaparece.
+- **Prevención:** no cambiar columnas de tabla sin nota en `docs/GUIA-DE-USO.md`/changelog; agregar checklist de UI en PR/commit (qué cambió, por qué, impacto).
