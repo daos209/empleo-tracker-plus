@@ -6278,5 +6278,30 @@ window.EMPLEO_COMPANIES = [
     "Próximo paso": "Revisar vacantes vigentes y confirmar requisitos/ubicación antes de postular.",
     "Notas": "Empresa de servicios TI/OT/redes para minería. Fuente vacante ChileTrabajos 2026-12-16.",
     "Última revisión": "2026-12-16"
+  },
+  {
+    "Nº empresa": 257,
+    "Empresa": "TCIT",
+    "Comuna/ciudad": "Santiago",
+    "Región": "Región Metropolitana (híbrido según vacantes)",
+    "Sector": "Software / cloud",
+    "Tamaño": "No verificado",
+    "Empleador legal": "No verificado",
+    "Marca": "TCIT",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://www.getonbrd.com/companies/tcit",
+    "Página empresa": "https://www.getonbrd.com/companies/tcit",
+    "Página empleo": "https://www.getonbrd.com/companies/tcit",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "Medio",
+    "Modalidad": "Híbrido",
+    "Roles TI probables": "QA, desarrollo software, cloud",
+    "Postulación espontánea": false,
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacantes QA/dev y confirmar vigencia/requisitos.",
+    "Notas": "Empresa software cloud con vacantes QA en GetOnBoard. Revisado 2026-12-16.",
+    "Última revisión": "2026-12-16"
   }
 ];
