@@ -314,6 +314,10 @@ gh run list --workflow=pages.yml --limit 5
 4. Registrar evidencia en reports/verification-log.md; solo agregar a data/jobs.json si está verificada.
 - **Límite:** RADAR/ENADI orientan qué buscar; no reemplazan una vacante real verificada.
 
+## Alcance / planificación de datos
+- [ ] Revisar/normalizar alcance geográfico de empresas (no asumir una sola sede). Prioridad: grandes empleadores con múltiples plantas/sucursales (Carozzi corregido con portal oficial; revisar similares con evidencia).
+- [ ] Cuando una empresa tenga varias ubicaciones, registrar "Ubicación/alcance" con evidencia (portal oficial/fuente) y no una sola comuna por defecto.
+
 ## Pendiente técnico (cache/web)
 - [ ] Automatizar versión cache-busting (`?v=`) en `index.html` al ejecutar `scripts/build-data.mjs` (o hash por archivo) para evitar que GitHub Pages/navegador sirvan JS/CSS/data viejos.
 - [ ] Antes de push UI: `node --check app.js` + `node --test` (regla obligatoria).
