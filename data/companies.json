@@ -77,8 +77,8 @@
   {
     "Nº empresa": 4,
     "Empresa": "Ripley (retail)",
-    "Comuna/ciudad": "La Calera",
-    "Región": "Región de Valparaíso",
+    "Comuna/ciudad": "Múltiples sucursales (según vacante)",
+    "Región": "Chile (cobertura nacional, múltiples regiones/tiendas). Vacante observada: La Calera, Valparaíso.",
     "Sector": "Retail / tiendas por departamento",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -88,7 +88,7 @@
     "WhatsApp": "No verificado",
     "Fuente URL": "https://hiringcafe.com/job/operador-de-informatica-ripley-la-calera-valparaiso-2pm5mtejywc45gx4",
     "Página empresa": "https://www.ripley.cl/",
-    "Página empleo": "No verificado",
+    "Página empleo": "https://people.ripley.com/",
     "Ley inclusión": "No verificado",
     "Match con perfil": "Bajo",
     "Modalidad": "Presencial",
@@ -96,8 +96,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Solo si el usuario acepta La Calera y horario retail; confirmar empleador legal.",
-    "Notas": "Aviso Operador de Informática en La Calera, presencial y horario retail. Requiere título de ingeniero o técnico en informática. No confundir con Banco Ripley; verificar empleador legal (Ripley Chile/Retail).",
-    "Última revisión": "2026-12-07"
+    "Notas": "Retail nacional con múltiples tiendas/sucursales en Chile. No asumir una sola sede; revisar comuna/región de cada vacante. Evidencia de vacante observada en La Calera (HiringCafe 2026-12).",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 5,
@@ -177,8 +177,8 @@
   {
     "Nº empresa": 8,
     "Empresa": "Cencosud Media",
-    "Comuna/ciudad": "Santiago",
-    "Región": "Región Metropolitana",
+    "Comuna/ciudad": "Santiago (HQ/reportado) y operación asociada a Cencosud",
+    "Región": "Región Metropolitana (base reportada) / operación ligada a Cencosud (multinacional)",
     "Sector": "Retail media / publicidad",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -196,8 +196,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar SQL/Power BI/BigQuery e inglés avanzado; confirmar empleador legal.",
-    "Notas": "Unidad de retail media de Cencosud. Aviso Business Analyst Producto, híbrido Santiago, 1+ año, SQL/Power BI/BigQuery e inglés avanzado. Verificar empleador legal; no confundir con Cencosud S.A. ni Banco Cencosud.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Unidad de retail media de Cencosud. Aviso revisado indicaba base/híbrido Santiago; Cencosud opera en varios países/formatos, pero no asumir sede de Cencosud Media sin evidencia por vacante.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 9,
@@ -252,8 +252,8 @@
   {
     "Nº empresa": 11,
     "Empresa": "Chilquinta Distribución S.A.",
-    "Comuna/ciudad": "Valparaíso",
-    "Región": "Región de Valparaíso",
+    "Comuna/ciudad": "Valparaíso (sede/referencia) y operación en Región de Valparaíso",
+    "Región": "Región de Valparaíso (múltiples comunas; alcance regional)",
     "Sector": "Distribución eléctrica",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -261,9 +261,9 @@
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://app.notion.com/p/43034b851e3e81218c32d36d308b3df7",
-    "Página empresa": "No verificado",
-    "Página empleo": "No verificado",
+    "Fuente URL": "https://www.chilquinta.cl/",
+    "Página empresa": "https://www.chilquinta.cl/",
+    "Página empleo": "https://www.chilquinta.cl/trabaja-con-nosotros",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
     "Modalidad": "No verificado",
@@ -271,8 +271,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "RUT 96.813.520-1. 355 trabajadores propios + 1.002 contratistas (2024); cuota 1% con los propios. Controlada por State Grid Chile Electricity SpA. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Distribuidora eléctrica con operación en Región de Valparaíso (alcance regional, múltiples comunas). No asumir una sola comuna sin revisar la vacante. Revisado 2026-12-16 (clasificación por tipo de operación; confirmar sedes por fuente oficial).",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 12,
@@ -602,8 +602,8 @@
   {
     "Nº empresa": 25,
     "Empresa": "Topsort",
-    "Comuna/ciudad": "Santiago",
-    "Región": "Región Metropolitana",
+    "Comuna/ciudad": "Santiago (referencia vacante)",
+    "Región": "Chile/Remoto LATAM según vacante (verificar)",
     "Sector": "Retail media",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -612,8 +612,8 @@
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
     "Fuente URL": "https://hiringcafe.com/ai-search/c/01m99d885ybbx9kxh40eh5ehts",
-    "Página empresa": "No verificado",
-    "Página empleo": "No verificado",
+    "Página empresa": "https://www.topsort.com/",
+    "Página empleo": "https://www.topsort.com/careers",
     "Ley inclusión": "No verificado",
     "Match con perfil": "Bajo",
     "Modalidad": "Presencial",
@@ -621,8 +621,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 1+ año; REST APIs, OAuth, JSON/XML; client-facing. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Empresa tech (retail media). Fuente HiringCafe indicaba Santiago; alcance real (remoto/países) debe confirmarse por vacante oficial.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 26,
@@ -852,8 +852,8 @@
   {
     "Nº empresa": 35,
     "Empresa": "Universidad San Sebastián",
-    "Comuna/ciudad": "Huechuraba",
-    "Región": "Región Metropolitana",
+    "Comuna/ciudad": "Múltiples sedes (según campus/vacante)",
+    "Región": "Chile (sedes: Santiago, Concepción, Valdivia, Puerto Montt/De la Patagonia)",
     "Sector": "Educación superior",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -861,9 +861,9 @@
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/ai-search/c/01m99d885ybbx9kxh40eh5ehts",
-    "Página empresa": "No verificado",
-    "Página empleo": "No verificado",
+    "Fuente URL": "https://www.uss.cl/sedes/",
+    "Página empresa": "https://www.uss.cl/",
+    "Página empleo": "https://trabajaenuss.uss.cl/",
     "Ley inclusión": "No verificado",
     "Match con perfil": "Medio",
     "Modalidad": "Presencial",
@@ -871,8 +871,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 1+ año DBA; Oracle/SQL/MySQL/Linux; redes y cloud básico. Solo si hay experiencia real de administración de BD. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "USS tiene sedes en Santiago, Concepción, Valdivia y Puerto Montt (De la Patagonia). Fuente oficial: https://www.uss.cl/sedes/ (revisado 2026-12-16). No asumir una sola sede; revisar campus/sede de cada vacante.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 36,
@@ -1027,8 +1027,8 @@
   {
     "Nº empresa": 42,
     "Empresa": "ACHS",
-    "Comuna/ciudad": "Providencia",
-    "Región": "Región Metropolitana",
+    "Comuna/ciudad": "Múltiples sedes/centros (según vacante)",
+    "Región": "Chile (cobertura nacional; centros en múltiples regiones)",
     "Sector": "Salud ocupacional / mutual",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -1036,9 +1036,9 @@
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/ai-search/c/01m99d885ybbx9kxh40eh5ehts",
-    "Página empresa": "No verificado",
-    "Página empleo": "No verificado",
+    "Fuente URL": "https://achs.cl/nosotros/ubicacion",
+    "Página empresa": "https://www.achs.cl/",
+    "Página empleo": "https://trabajaen.achs.cl/",
     "Ley inclusión": "No verificado",
     "Match con perfil": "Medio",
     "Modalidad": "Híbrido",
@@ -1046,8 +1046,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 0-2 años; SQL/Python; ETL/ELT; Databricks/PySpark/Azure Data Factory/Power BI deseable. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "ACHS declara cobertura nacional y red de centros/sucursales en múltiples regiones (ej. Talca, Curicó, Punta Arenas, etc.). Fuentes oficiales ACHS: https://achs.cl/nosotros/ubicacion y https://achs.cl/centro-de-noticias/noticia/2023/aumentamos-nuestra-capacidad-en-talca-curico-y-punta-arenas (revisado 2026-12-16). No asumir sede única.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 43,
@@ -1602,8 +1602,8 @@
   {
     "Nº empresa": 65,
     "Empresa": "Gobierno Regional de O'Higgins",
-    "Comuna/ciudad": "Rancagua",
-    "Región": "O'Higgins",
+    "Comuna/ciudad": "Rancagua (sede principal)",
+    "Región": "O'Higgins (alcance regional)",
     "Sector": "Gobierno regional / sector público",
     "Tamaño": "Sector público",
     "Empleador legal": "No verificado",
@@ -1621,8 +1621,8 @@
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar Empleos Públicos y transparencia del GORE; si no hay TI, consultar por postulación espontánea.",
-    "Notas": "Agregada 3-dic-2026. Sitio oficial sin portal propio de empleo verificado; revisar Empleos Públicos y concursos. No inventar vacante. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gobierno Regional: sede principal en Rancagua, pero alcance institucional es regional (Región de O'Higgins). No confundir sede con cobertura.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 66,
@@ -1853,7 +1853,7 @@
     "Nº empresa": 75,
     "Empresa": "Municipalidad de Rancagua",
     "Comuna/ciudad": "Rancagua",
-    "Región": "O'Higgins",
+    "Región": "O'Higgins (alcance comunal/municipal)",
     "Sector": "Municipalidad / sector público",
     "Tamaño": "Sector público",
     "Empleador legal": "No verificado",
@@ -1871,8 +1871,8 @@
     "Postulación espontánea": true,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Revisar periódicamente ofertas laborales y concursos municipales; si no hay TI, consultar por postulación espontánea.",
-    "Notas": "Agregada 3-dic-2026. Página de ofertas laborales sin ofertas disponibles al 3-dic-2026. No confundir con cierre definitivo. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Municipalidad local de Rancagua. Alcance comunal; no multi-sede nacional. Revisado 2026-12-16 (clasificación por tipo de institución).",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 76,
@@ -2052,8 +2052,8 @@
   {
     "Nº empresa": 83,
     "Empresa": "Pontificia Universidad Católica de Chile",
-    "Comuna/ciudad": "Santiago / Macul / Providencia",
-    "Región": "Región Metropolitana",
+    "Comuna/ciudad": "Múltiples campus (Santiago y Villarrica)",
+    "Región": "Región Metropolitana y Región de La Araucanía (Campus Villarrica)",
     "Sector": "Educación; investigación; salud; sector público; Santiago",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -2061,8 +2061,8 @@
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://uccatolica.trabajando.cl/",
-    "Página empresa": "https://www.uc.cl",
+    "Fuente URL": "https://www.uc.cl/universidad/nuestros-campus/",
+    "Página empresa": "https://www.uc.cl/",
     "Página empleo": "https://uccatolica.trabajando.cl/",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -2071,8 +2071,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar el portal UC y el cargo de Analista de Gestión de Servicios TI; verificar si sigue vigente y si acepta postulación externa.",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Trabaja en la UC + Laborum + Cargos académicos; no scrape LinkedIn; no inferir TI. \\|\\| Auditoría 2026-12-03: portal [uccatolica.trabajando.cl](http://uccatolica.trabajando.cl) verificado; se observaron cargos como Analista de Gestión de Servicios TI y Experiencia de Usuarios; la política de inclusión UC no equivale a cuota Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "UC tiene campus Casa Central, Lo Contador, Oriente y San Joaquín (Santiago) y Campus Villarrica (sur de Chile). Fuente oficial: https://www.uc.cl/universidad/nuestros-campus/ (revisado 2026-12-16). No asumir una sola sede/campus.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 84,
@@ -3977,8 +3977,8 @@
   {
     "Nº empresa": 160,
     "Empresa": "Banco Central de Chile",
-    "Comuna/ciudad": "Santiago",
-    "Región": "Región Metropolitana",
+    "Comuna/ciudad": "Santiago (sede principal)",
+    "Región": "Región Metropolitana (sede principal; confirmar si hay oficinas regionales por vacante)",
     "Sector": "Banco central / sector público",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -3996,8 +3996,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [empleos.bcentral.cl](http://empleos.bcentral.cl) y la página de oportunidades; el concurso TI 3455 estaba en preselección, no asumir vacante abierta.",
-    "Notas": "Banco Central de Chile; no concurso TI confirmado; separado de BancoEstado; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia. \\|\\| Auditoría 2026-12-03: portal [empleos.bcentral.cl](http://empleos.bcentral.cl) y página de oportunidades verificados; dominio correcto [bcentral.cl](http://bcentral.cl), no [bancocentral.cl](http://bancocentral.cl); concurso 3455 de Ingeniero(a) Servicios TI Usuarios estaba en preselección al 2026-12-03.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sede principal en Santiago. No se evidenció en revisión rápida red multi-sede equivalente a retail; confirmar ubicación por vacante/concurso.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 161,
@@ -4677,8 +4677,8 @@
   {
     "Nº empresa": 188,
     "Empresa": "Universidad de O'Higgins (UOH)",
-    "Comuna/ciudad": "Rancagua + Campus Colchagua San Fernando",
-    "Región": "O'Higgins",
+    "Comuna/ciudad": "Rancagua y San Fernando (Campus Colchagua)",
+    "Región": "O'Higgins (múltiples sedes/campus)",
     "Sector": "Educación superior",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -4696,8 +4696,8 @@
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar convocatorias + Asistente Técnico de Soporte Computacional; verificar título y Ley inclusión.",
-    "Notas": "Original Notion 2d/2e; página oficial Trabaja en la UOH verificada 2026-12-03; no confirmar vacante actual.",
-    "Última revisión": "2026-12-03"
+    "Notas": "UOH declara campus/sedes en Rancagua y Campus Colchagua (San Fernando). Fuente oficial: https://www.uoh.cl/ (revisado 2026-12-16). Revisar sede/campus por vacante.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 189,
@@ -5178,7 +5178,7 @@
     "Nº empresa": 208,
     "Empresa": "Municipalidad de Chimbarongo",
     "Comuna/ciudad": "Chimbarongo",
-    "Región": "O'Higgins",
+    "Región": "O'Higgins (alcance comunal/municipal)",
     "Sector": "Municipio",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -5196,8 +5196,8 @@
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar Concurso Público, PDF de bases y Oficina de Inclusión; no asumir vacante TI ni Ley 21.015.",
-    "Notas": "Original: PDF bases en municipalidad + oficina partes; revisar semanal. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque no se localizó publicación oficial que declare Ley 21.015 o ajustes; no hay vacante TI abierta verificada.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Municipalidad local de Chimbarongo. Alcance comunal; no multi-sede. Revisado 2026-12-16 (clasificación por tipo de institución).",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 209,
@@ -5452,8 +5452,8 @@
   {
     "Nº empresa": 219,
     "Empresa": "XR3 (Reclutamiento XR3 / Claro / VTR)",
-    "Comuna/ciudad": "San Fernando",
-    "Región": "O'Higgins",
+    "Comuna/ciudad": "Múltiples ubicaciones según proyecto (referencia vacante: San Fernando)",
+    "Región": "O'Higgins y otras regiones según proyecto/cliente (verificar)",
     "Sector": "Telecomunicaciones, fibra, instalación domiciliaria",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -5471,8 +5471,8 @@
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revalidar la publicación 3929127 y la página de XR3; no asumir Ley 21.015 ni vehículo propio.",
-    "Notas": "Revalidado en página completa; contratista Claro/VTR; también postulación espontánea. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque la nota no enlaza una declaración oficial de Ley 21.015; publicación específica y vigencia deben revalidarse.",
-    "Última revisión": "2026-12-03"
+    "Notas": "XR3 recluta para proyectos de telecomunicaciones (Claro/VTR). Ubicación depende del proyecto/vacante; no asumir sede única. Vacante observada en San Fernando.",
+    "Última revisión": "2026-12-16"
   },
   {
     "Nº empresa": 220,
@@ -5977,8 +5977,8 @@
   {
     "Nº empresa": 240,
     "Empresa": "Empresas SB",
-    "Comuna/ciudad": "Santiago",
-    "Región": "RM",
+    "Comuna/ciudad": "Santiago (referencia) / múltiples locales según operación",
+    "Región": "Chile (operación retail nacional probable; verificar por vacante)",
     "Sector": "Retail / Seguros",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
@@ -5996,8 +5996,8 @@
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes remotas/admin y verificar calce.",
-    "Notas": "Empresa retail/seguros (SB). Aviso menciona Ley 21.015.",
-    "Última revisión": "2026-12-15"
+    "Notas": "Empresas SB (holding/retail). Aviso observado en Santiago; operación puede ser multi-sede. Confirmar ubicación por vacante oficial.",
+    "Última revisión": "2026-12-16"
   },
   {
     "id": 241,
