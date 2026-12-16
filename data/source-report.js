@@ -861,6 +861,78 @@ window.EMPLEO_SOURCE_REPORT = {
       "rendering": 0,
       "lastRun": null,
       "status": "not_scanned"
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "WeRemoto",
+      "url": "https://www.weremoto.com/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "TrabajoRemotoChile",
+      "url": "https://trabajoremotochile.com/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "Glassdoor Chile",
+      "url": "https://www.glassdoor.cl/Empleo/index.htm",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "Workana",
+      "url": "https://www.workana.com/jobs",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
+    },
+    {
+      "name": "Upwork",
+      "url": "https://www.upwork.com/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
     }
   ]
 };
