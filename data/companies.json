@@ -6315,5 +6315,41 @@
     "Fuente": "beBee",
     "Fuente URL": "https://bebee.com/cl/jobs/analista-qa-junior-akzio-santiago--ss-cl-13eb4i9",
     "Notas": "Empresa vista en aviso Analista QA Junior (beBee). Verificar nombre legal/sitio oficial antes de contacto."
+  },
+  {
+    "Nº empresa": 259,
+    "Rubro": "Retail / supermercados",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "San Fernando, O’Higgins (alcance multi-sucursal no verificado)",
+    "Relación": "N/A",
+    "Fuente": "ChileTrabajos",
+    "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Supermercados+Cugat",
+    "Notas": "Aviso técnico de mantención San Fernando. Verificar empleador legal/sucursales.",
+    "Empresa": "Supermercados Cugat"
+  },
+  {
+    "Nº empresa": 260,
+    "Rubro": "Seguridad electrónica / GPS / cámaras",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "Curicó, Maule (alcance no verificado)",
+    "Relación": "N/A",
+    "Fuente": "ChileTrabajos",
+    "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=TECNOLOGIA+Y+SEGURIDAD+SBS+LATAM+SPA",
+    "Notas": "Aviso técnico instalador cámaras/GPS Curicó. Verificar empleador legal/sitio.",
+    "Empresa": "Tecnología y Seguridad SBS Latam SpA"
+  },
+  {
+    "Nº empresa": 261,
+    "Rubro": "Seguridad / televigilancia",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "Curicó, Maule (alcance no verificado)",
+    "Relación": "N/A",
+    "Fuente": "ChileTrabajos",
+    "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Tecnologias+en+seguridad+Ltda",
+    "Notas": "Aviso monitor CCTV Curicó. Verificar empleador legal.",
+    "Empresa": "Tecnologías en Seguridad Ltda"
   }
 ]
