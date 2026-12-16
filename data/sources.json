@@ -6,7 +6,7 @@
     "query": "3M"
   },
   {
-    "name": "DuocLaboral Prácticas",
+    "name": "DuocLaboral PrÃ¡cticas",
     "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1",
     "scan": "duoc"
   },
@@ -27,7 +27,7 @@
     "query": "Chile"
   },
   {
-    "name": "Fundación Descúbreme",
+    "name": "FundaciÃ³n DescÃºbreme",
     "url": "https://www.descubreme.cl/quiero-trabajar/",
     "scan": "http"
   },
@@ -35,26 +35,26 @@
     "name": "ChileTrabajos",
     "url": "https://www.chiletrabajos.cl/",
     "scan": "chiletrabajos",
-    "note": "HTML público (sin login). Se extraen links de listados de informática/programación."
+    "note": "HTML pÃºblico (sin login). Se extraen links de listados de informÃ¡tica/programaciÃ³n."
   },
   {
     "name": "Laborum",
     "url": "https://www.laborum.cl/",
     "scan": "http",
-    "note": "Listado JS-rendered; sin extracción automática confiable. Usar intake manual/redirección de alerta (LNK-4/LNK-1)."
+    "note": "Listado JS-rendered; sin extracciÃ³n automÃ¡tica confiable. Usar intake manual/redirecciÃ³n de alerta (LNK-4/LNK-1)."
   },
   {
     "name": "Computrabajo",
     "url": "https://cl.computrabajo.com/",
     "scan": "http",
-    "note": "Listado JS-rendered/403 fetch; sin extracción automática confiable. Usar link manual compartido por usuario (LNK-1)."
+    "note": "Listado JS-rendered/403 fetch; sin extracciÃ³n automÃ¡tica confiable. Usar link manual compartido por usuario (LNK-1)."
   },
   {
     "name": "GetOnBoard",
     "url": "https://www.getonbrd.com/",
     "scan": "getonboard",
     "apiUrl": "https://www.getonbrd.com/api/v0/categories/{category}/jobs?per_page=50&page=1&country_code=CL",
-    "note": "API pública GetOnBoard CL (sin login). Categorías: programming,data-science-analytics,sysadmin-devops-qa,design-ux,mobile,innovation-agile."
+    "note": "API pÃºblica GetOnBoard CL (sin login). CategorÃ­as: programming,data-science-analytics,sysadmin-devops-qa,design-ux,mobile,innovation-agile."
   },
   {
     "name": "Empleos Inclusivos",
@@ -107,7 +107,7 @@
     "scan": "http"
   },
   {
-    "name": "Empleos Públicos",
+    "name": "Empleos PÃºblicos",
     "url": "https://www.empleospublicos.cl/",
     "scan": "http"
   },
@@ -151,14 +151,14 @@
     "url": "https://remoteok.com/api",
     "scan": "remoteok",
     "apiUrl": "https://remoteok.com/api",
-    "note": "Remote jobs global; filtrado por ubicación/remoto"
+    "note": "Remote jobs global; filtrado por ubicaciÃ³n/remoto"
   },
   {
     "name": "Arbeitnow API",
     "url": "https://www.arbeitnow.com/api/job-board-api",
     "scan": "arbeitnow",
     "apiUrl": "https://www.arbeitnow.com/api/job-board-api",
-    "note": "Jobs remotos/globales; filtrado por ubicación/remoto"
+    "note": "Jobs remotos/globales; filtrado por ubicaciÃ³n/remoto"
   },
   {
     "name": "Trabajo y Discapacidad (MinTrabajo)",
@@ -173,25 +173,25 @@
     "query": "Demanda laboral O'Higgins (referencia)"
   },
   {
-    "name": "Radar Laboral (Subsecretaría del Trabajo)",
+    "name": "Radar Laboral (SubsecretarÃ­a del Trabajo)",
     "url": "https://www.subtrab.gob.cl/radarlaboral/",
     "scan": false,
     "query": "Portales regionales demanda laboral (referencia)"
   },
   {
-    "name": "Empleo 360 (Subsecretaría del Trabajo)",
+    "name": "Empleo 360 (SubsecretarÃ­a del Trabajo)",
     "url": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
     "scan": false,
     "query": "Ecosistema empleo/subtrab (referencia)"
   },
   {
-    "name": "BNE Ley de Inclusión Laboral",
+    "name": "BNE Ley de InclusiÃ³n Laboral",
     "url": "https://ms.bne.cl/ley-de-inclusion-laboral",
     "scan": false,
-    "query": "Referencia inclusión laboral BNE (no scraping)"
+    "query": "Referencia inclusiÃ³n laboral BNE (no scraping)"
   },
   {
-    "name": "Dirección del Trabajo (registro Ley 21.015)",
+    "name": "DirecciÃ³n del Trabajo (registro Ley 21.015)",
     "url": "https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html",
     "scan": false,
     "query": "Registro contratos Ley 21.015 (referencia)"
@@ -200,13 +200,13 @@
     "name": "Incluye Laboral",
     "url": "https://incluyelaboral.cl/",
     "scan": false,
-    "query": "Intermediación laboral inclusiva (referencia)"
+    "query": "IntermediaciÃ³n laboral inclusiva (referencia)"
   },
   {
-    "name": "Fundación ConTrabajo",
+    "name": "FundaciÃ³n ConTrabajo",
     "url": "https://fundacioncontrabajo.cl/",
     "scan": false,
-    "query": "Intermediación/asesoría inclusión laboral (referencia)"
+    "query": "IntermediaciÃ³n/asesorÃ­a inclusiÃ³n laboral (referencia)"
   },
   {
     "name": "Incluyeme Chile",
@@ -215,73 +215,73 @@
     "query": "Bolsa empleo inclusiva (referencia)"
   },
   {
-    "name": "ChileValora Registro Público (perfiles/certificación)",
+    "name": "ChileValora Registro PÃºblico (perfiles/certificaciÃ³n)",
     "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesEdit.html?id=66&paramRequest=1890",
     "scan": false,
-    "query": "Perfil/certificación Gestor de Inclusión Laboral (referencia)"
+    "query": "Perfil/certificaciÃ³n Gestor de InclusiÃ³n Laboral (referencia)"
   },
   {
     "name": "ChileValora noticia Ley 21.275 (gestores)",
     "url": "https://chilevalora.gob.cl/archivo/noticias/ley-21-275-chilevalora-reitera-llamado-a-certificar-competencias-de-gestores-as-de-inclusion-laboral",
     "scan": false,
-    "query": "Contexto certificación gestores inclusión (referencia)"
+    "query": "Contexto certificaciÃ³n gestores inclusiÃ³n (referencia)"
   },
   {
-    "name": "SENADIS descarga listado (gestión inclusión laboral)",
+    "name": "SENADIS descarga listado (gestiÃ³n inclusiÃ³n laboral)",
     "url": "https://senadis.gob.cl/descarga/i/6973/documento",
     "scan": false,
-    "query": "Descarga/listado público SENADIS (referencia)"
+    "query": "Descarga/listado pÃºblico SENADIS (referencia)"
   },
   {
-    "name": "BCN Ley Fácil inclusión laboral discapacidad",
+    "name": "BCN Ley FÃ¡cil inclusiÃ³n laboral discapacidad",
     "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral",
     "scan": false,
-    "query": "Guía legal accesible Ley 21.015 (referencia)"
+    "query": "GuÃ­a legal accesible Ley 21.015 (referencia)"
   },
   {
-    "name": "Trabajo y Discapacidad - Comunicación Electrónica Ley 21.015",
+    "name": "Trabajo y Discapacidad - ComunicaciÃ³n ElectrÃ³nica Ley 21.015",
     "url": "https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/",
     "scan": false,
-    "query": "Guía/obligación comunicación electrónica Ley 21.015 (referencia)"
+    "query": "GuÃ­a/obligaciÃ³n comunicaciÃ³n electrÃ³nica Ley 21.015 (referencia)"
   },
   {
-    "name": "SUAC Dirección del Trabajo",
+    "name": "SUAC DirecciÃ³n del Trabajo",
     "url": "https://suac.dt.gob.cl/",
     "scan": false,
-    "query": "Canal atención DT (referencia)"
+    "query": "Canal atenciÃ³n DT (referencia)"
   },
   {
-    "name": "ChileAtiende - Comunicación electrónica Ley 21.015",
+    "name": "ChileAtiende - ComunicaciÃ³n electrÃ³nica Ley 21.015",
     "url": "https://portal.chileatiende.gob.cl/fichas/75317/",
     "scan": false,
-    "query": "Trámite/guía comunicación electrónica Ley 21.015 (referencia)"
+    "query": "TrÃ¡mite/guÃ­a comunicaciÃ³n electrÃ³nica Ley 21.015 (referencia)"
   },
   {
-    "name": "BNE (gob) Ley de Inclusión Laboral",
+    "name": "BNE (gob) Ley de InclusiÃ³n Laboral",
     "url": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
     "scan": false,
-    "query": "Portal BNE inclusión laboral (referencia)"
+    "query": "Portal BNE inclusiÃ³n laboral (referencia)"
   },
   {
-    "name": "DT guía Ley 21.015 (PDF)",
+    "name": "DT guÃ­a Ley 21.015 (PDF)",
     "url": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
     "scan": false,
-    "query": "Guía DT inclusión laboral (referencia)"
+    "query": "GuÃ­a DT inclusiÃ³n laboral (referencia)"
   },
   {
-    "name": "ChileValora - Catálogo público de perfiles laborales",
+    "name": "ChileValora - CatÃ¡logo pÃºblico de perfiles laborales",
     "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesList.html?limpiarFiltros",
     "scan": false,
-    "query": "Catálogo perfiles laborales/certificación (referencia)"
+    "query": "CatÃ¡logo perfiles laborales/certificaciÃ³n (referencia)"
   },
   {
-    "name": "ChileValora - Centros de evaluación acreditados (público)",
+    "name": "ChileValora - Centros de evaluaciÃ³n acreditados (pÃºblico)",
     "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/centrosList.html?limpiarFiltros",
     "scan": false,
     "query": "Centros acreditados (referencia)"
   },
   {
-    "name": "ChileValora - Evaluadores habilitados (público)",
+    "name": "ChileValora - Evaluadores habilitados (pÃºblico)",
     "url": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros",
     "scan": false,
     "query": "Evaluadores habilitados (referencia)"
@@ -296,13 +296,13 @@
     "name": "TrabajoPublico.cl (Servicio Civil)",
     "url": "https://trabajopublico.cl/",
     "scan": false,
-    "query": "Empleos públicos (referencia/manual)"
+    "query": "Empleos pÃºblicos (referencia/manual)"
   },
   {
-    "name": "BNE búsqueda remoto + discapacidad",
+    "name": "BNE bÃºsqueda remoto + discapacidad",
     "url": "https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true",
     "scan": false,
-    "query": "Filtro BNE remoto con aceptación discapacidad (manual)"
+    "query": "Filtro BNE remoto con aceptaciÃ³n discapacidad (manual)"
   },
   {
     "name": "Indeed Chile",
@@ -335,40 +335,40 @@
     "query": "Ofertas laborales municipales O'Higgins (referencia/manual)"
   },
   {
-    "name": "SENCE Discapacidad - Fórmate para el Trabajo",
+    "name": "SENCE Discapacidad - FÃ³rmate para el Trabajo",
     "url": "https://sence.gob.cl/personas/discapacidad",
     "scan": false,
-    "query": "Capacitación/inclusión laboral PcD (referencia)"
+    "query": "CapacitaciÃ³n/inclusiÃ³n laboral PcD (referencia)"
   },
   {
     "name": "Emplea X Chile (INACAP)",
     "url": "https://empleaxchile.cl/",
     "scan": false,
-    "query": "Portal empleo/prácticas Chile (referencia/manual)"
+    "query": "Portal empleo/prÃ¡cticas Chile (referencia/manual)"
   },
   {
-    "name": "Fundación TACAL",
+    "name": "FundaciÃ³n TACAL",
     "url": "https://fundaciontacal.cl/",
     "scan": false,
-    "query": "Intermediación laboral PcD (referencia, verificar acceso)"
+    "query": "IntermediaciÃ³n laboral PcD (referencia, verificar acceso)"
   },
   {
-    "name": "AVANZA Inclusión",
+    "name": "AVANZA InclusiÃ³n",
     "url": "https://avanzainclusion.cl/",
     "scan": false,
-    "query": "Programa inclusión laboral PcD (referencia, verificar acceso)"
+    "query": "Programa inclusiÃ³n laboral PcD (referencia, verificar acceso)"
   },
   {
-    "name": "Fundación Emplea",
+    "name": "FundaciÃ³n Emplea",
     "url": "https://fundacionemplea.cl/",
     "scan": false,
-    "query": "Intermediación/capacitación inclusión laboral (referencia)"
+    "query": "IntermediaciÃ³n/capacitaciÃ³n inclusiÃ³n laboral (referencia)"
   },
   {
-    "name": "Fundación Emplea (Linktree programas)",
+    "name": "FundaciÃ³n Emplea (Linktree programas)",
     "url": "https://linktr.ee/empleafundacion",
     "scan": false,
-    "query": "Programas/capacitación/inclusión laboral (referencia)"
+    "query": "Programas/capacitaciÃ³n/inclusiÃ³n laboral (referencia)"
   },
   {
     "name": "Remotos LATAM",
@@ -399,5 +399,11 @@
     "url": "https://cl.jooble.org/",
     "scan": false,
     "query": "Meta-buscador de empleo Chile (referencia/manual)"
+  },
+  {
+    "name": "ENADI (Subsecretaría del Trabajo)",
+    "url": "https://www.subtrab.gob.cl/enadi/",
+    "scan": false,
+    "query": "Anticipacion demanda laboral/inversiones (referencia)"
   }
 ]

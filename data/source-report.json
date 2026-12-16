@@ -849,6 +849,18 @@
       "rendering": 0,
       "lastRun": "2026-12-16",
       "status": "error"
+    },
+    {
+      "name": "ENADI (Subsecretaría del Trabajo)",
+      "url": "https://www.subtrab.gob.cl/enadi/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "status": "not_scanned"
     }
   ]
 }

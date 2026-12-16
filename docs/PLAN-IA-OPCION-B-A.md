@@ -100,3 +100,12 @@ node scripts/ai-job-analyzer.mjs --env-file "C:\Users\daos3\AppData\Local\Temp\o
 - Usar `node scripts/security-check.mjs --staged` antes de commit.
 - `.gitignore` y `security-check` deben bloquear `.env*` reales.
 
+
+## Busqueda diaria programada (Opcion B+ / reporte)
+- Config de perfil: `data/search-profile.json` (criterios: remoto Chile/LATAM, O'Higgins, junior/trainee/Ley 21.015, stack TI/soporte, exclusiones).
+- Script: `node scripts/daily-job-search.mjs`
+- Salida: `reports/daily/job-search-latest.md` (local/ignorado por git en daily reports).
+- Modo: `report_only_no_apply` (no postula, no contacta).
+- Fuentes automaticas v1: GetOnBrd API publica (whitelist).
+- Fuentes manuales por diseno: LinkedIn (solo manual por riesgo de bloqueo/login), Laborum/Computrabajo (manual/URL directa cuando haya JS/bloqueo).
+- Programacion sugerida (1 vez/dia): GitHub Actions o tarea local Windows; al abrir chat pedir "revisa el ultimo scan/reporte".

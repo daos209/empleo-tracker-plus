@@ -298,3 +298,18 @@ gh run list --workflow=pages.yml --limit 5
 3. Agregar/actualizar tracker (build + tests + push).
 4. Marcar cerradas/expiradas/postuladas con fecha.
 5. Actualizar plan/README solo si cambian números o reglas.
+
+## Análisis de mercado (no es búsqueda de vacantes)
+- **RADAR Laboral** (https://www.subtrab.gob.cl/radarlaboral/): análisis de demanda laboral en Chile/regiones (O'Higgins), ocupaciones y habilidades.
+- **ENADI** (https://www.subtrab.gob.cl/enadi/): proyección de demanda por proyectos de inversión/oficios.
+- **Frecuencia sugerida:** RADAR semanal (O'Higgins + nacional) y revisión mensual completa; ENADI mensual o cuando haya nuevos proyectos/región. Portales de inclusión: verificación mensual de links.
+
+## Búsqueda de vacantes (separada)
+- Portales/BNE/GetOnBrd/ChileTrabajos/otros: búsqueda diaria de vacantes reales (ya definida en scan diario).
+
+## Cómo conectar ambos (manual, verificable)
+1. Revisar RADAR/ENADI y anotar señales (ocupación, región, período, fuente URL).
+2. Convertir señal en criterio de búsqueda (data/search-profile.json: roles/keywords/región).
+3. Buscar vacantes reales en portales y verificar URL/fecha antes de agregar.
+4. Registrar evidencia en reports/verification-log.md; solo agregar a data/jobs.json si está verificada.
+- **Límite:** RADAR/ENADI orientan qué buscar; no reemplazan una vacante real verificada.
