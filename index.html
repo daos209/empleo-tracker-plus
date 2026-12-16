@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=20261216.6">
+  <link rel="stylesheet" href="styles.css?v=20261216.7">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -234,7 +234,10 @@ Quedo atento/a.
 
 Saludos cordiales,
 [Tu nombre]</textarea></label>
-        <p class="muted">CV/versión sugerida (local): <strong id="contact-cv-version">No definida</strong> <a href="#cv" data-tab-link="cv">(editar en CV)</a></p>
+        <label>Versión/archivo CV a usar (solo local)
+            <input id="cv-version" type="text" placeholder="Ej: CV Soporte TI v3 (local)">
+          </label>
+          <p class="muted">Se guarda solo en este navegador. No se sube.</p>
           <label>Adjuntar CV o documento (opcional; cualquier formato: PDF, DOCX, ODT, TXT, imagen, etc.; queda en tu navegador; no se sube)<input id="attachment" type="file"></label>
         <label class="check"><input id="reviewed" type="checkbox"> Confirmo que revisé destinatarios, mensaje, adjuntos y condiciones; esto no enviará nada.</label>
       </fieldset>
@@ -268,38 +271,7 @@ Saludos cordiales,
       <p class="muted">Etiquetas como apto, inclusivo, ReIN, SENADIS, Fundalurp, Incluyeme, Jobsora, publica vacantes, postulación espontánea o contacto no prueban <code>Ley inclusión=Sí</code>.</p>
     </section>
 
-    <section id="cv" class="panel" aria-labelledby="cv-title">
-      <h2 id="cv-title">CV y preparación</h2>
-      <p class="muted">No se guarda CV ni datos personales en el repo. Aquí solo guardas notas locales en tu navegador (nombre de versión/recordatorios) para preparar el contacto.</p>
-      <div class="cards">
-        <article class="card">
-          <h3>CV para esta postulación (solo local)</h3>
-          <label>Versión/archivo local a usar
-            <input id="cv-version" type="text" placeholder="Ej: CV Soporte TI v3 (local)">
-          </label>
-          <p class="muted">Se guarda solo en este navegador. No se sube.</p>
-          <div class="actions-row">
-            <a class="button" href="CV_TEMPLATE.md" download>Descargar plantilla (.md)</a>
-            <button id="download-cv-txt" type="button" class="button">Descargar plantilla (.txt)</button>
-            <button id="copy-cv-template" type="button" class="button">Copiar plantilla</button>
-          </div>
-          <p class="muted">Puedes usarla en Word, Google Docs, PDF o texto: copia la plantilla o descarga el TXT y edítala en el formato que te pidan.</p>
-        </article>
-        <article class="card">
-          <h3>Vacante seleccionada para borrador</h3>
-          <div id="cv-job-target" class="muted">Ninguna. Abre una vacante y usa “Usar en borrador de contacto”.</div>
-          <p class="actions-row"><button id="cv-go-contacts" type="button" class="button">Ir a Contactos</button></p>
-        </article>
-      </div>
-      <div class="checklist">
-        <h3>Revisión antes de enviar</h3>
-        <label><input type="checkbox"> Revisé que el cargo y la empresa coinciden con la vacante.</label>
-        <label><input type="checkbox"> Experiencia, estudios y certificados mencionados son verificables.</label>
-        <label><input type="checkbox"> No inventé conocimientos, match, salario ni resultados.</label>
-        <label><input type="checkbox"> Revisé destinatarios, asunto, mensaje y adjunto correcto.</label>
-        <label><input type="checkbox"> Confirmé modalidad/condiciones/fecha de cierre en la fuente original.</label>
-      </div>
-    </section>
+    
 
     <section id="diario" class="panel" aria-labelledby="diario-title">
       <h2 id="diario-title">Cada día</h2>
@@ -323,12 +295,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=20261216.6"></script>
-  <script src="data/companies.js?v=20261216.6"></script>
-  <script src="data/contacts.js?v=20261216.6"></script>
-  <script src="data/candidates.js?v=20261216.6"></script>
-  <script src="data/source-report.js?v=20261216.6"></script>
-  <script src="data/status.js?v=20261216.6"></script>
-  <script src="app.js?v=20261216.6"></script>
+  <script src="data/jobs.js?v=20261216.7"></script>
+  <script src="data/companies.js?v=20261216.7"></script>
+  <script src="data/contacts.js?v=20261216.7"></script>
+  <script src="data/candidates.js?v=20261216.7"></script>
+  <script src="data/source-report.js?v=20261216.7"></script>
+  <script src="data/status.js?v=20261216.7"></script>
+  <script src="app.js?v=20261216.7"></script>
 </body>
 </html>

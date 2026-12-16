@@ -328,23 +328,9 @@ function saveCvVersion(value) {
 function renderCvVersion() {
   const value = loadCvVersion().trim();
   const input = $('cv-version');
-  const out = $('contact-cv-version');
   if (input && input.value !== value) input.value = value;
-  if (out) out.textContent = value || 'No definida';
 }
-function renderCvTarget() {
-  const el = $('cv-job-target');
-  if (!el) return;
-  if (!selectedDraftJob) {
-    el.innerHTML = 'Ninguna. Abre una vacante y usa “Usar en borrador de contacto”.';
-    return;
-  }
-  const j = selectedDraftJob;
-  const link = String(j['Link original'] || '').trim();
-  el.innerHTML = `<p><strong>${esc(safe(j.Cargo))}</strong> — ${esc(safe(j.Empresa))}</p>
-    <p class="muted">${esc(safe(j.Modalidad, UNKNOWN))} · ${esc(safe(j.Tipo, UNKNOWN))} · ${esc(safe(j.Estado, UNKNOWN))}</p>
-    ${link.startsWith('http') ? `<p><a href="${esc(link)}" target="_blank" rel="noopener">Abrir vacante original</a></p>` : ''}`;
-}
+function renderCvTarget() { /* CV tab removed */ }
 
 function prefillDraftForJob(job) {
   selectedDraftJob = job;
@@ -1223,11 +1209,7 @@ $('contact-search').addEventListener('input', renderContacts);
 $('contact-filter').addEventListener('change', renderContacts);
 $('select-visible').addEventListener('click', () => { document.querySelectorAll('.contact-card').forEach((card) => { if (contactEmails(contacts.find((c) => contactName(c) === card.querySelector('h3')?.textContent) || {}).length || [...card.querySelectorAll('a[href^="mailto:"]')].length) card.querySelector('[data-contact-select]').checked = true; }); renderContactStatsOnly(); });
 $('clear-selected').addEventListener('click', () => { document.querySelectorAll('[data-contact-select]').forEach((x) => { x.checked = false; }); renderContactStatsOnly(); });
-$('download-cv-txt')?.addEventListener('click', downloadCvTemplateTxt);
-$('copy-cv-template')?.addEventListener('click', copyCvTemplate);
 $('cv-version')?.addEventListener('input', (e) => { saveCvVersion(e.target.value); renderCvVersion(); });
-$('cv-go-contacts')?.addEventListener('click', () => { document.querySelector('[data-tab="contactos"]')?.click(); document.getElementById('subject')?.scrollIntoView({behavior:'smooth', block:'start'}); });
-document.querySelectorAll('[data-tab-link]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); const tab = a.getAttribute('data-tab-link'); if (tab) document.querySelector(`[data-tab="${tab}"]`)?.click(); }));
 $('export-contacts').addEventListener('click', () => exportContactsCsv(false));
 $('reviewed').addEventListener('change', () => { $('make-eml').disabled = !$('reviewed').checked; });
 $('make-mailto').addEventListener('click', renderMailtoDrafts);
