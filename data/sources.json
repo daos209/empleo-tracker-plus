@@ -499,5 +499,12 @@
     "type": "portal",
     "category": "inclusion",
     "notes": "Portal de talento inclusivo. Revisado 2026-12-16; bloqueado por verificación anti-bot (no se pudo listar)."
+  },
+  {
+    "name": "Google Careers (Chile)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/?location=Chile",
+    "type": "company",
+    "category": "ti",
+    "notes": "Portal oficial Google Careers. Revisado 2026-12-16; roles en Chile suelen ser senior, pero hay vacantes técnicas puntuales."
   }
 ]

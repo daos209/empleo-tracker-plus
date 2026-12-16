@@ -1033,6 +1033,16 @@ window.EMPLEO_SOURCE_REPORT = {
       "notes": "Revisado 2026-12-16; bloqueado por verificación anti-bot.",
       "jobsFound": 0,
       "jobsAdded": 0
+    },
+    {
+      "name": "Google Careers (Chile)",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/?location=Chile",
+      "type": "company",
+      "category": "ti",
+      "status": "checked",
+      "notes": "Revisado 2026-12-16; agregado Data Center Technician II Santiago (bajo calce).",
+      "jobsFound": 1,
+      "jobsAdded": 1
     }
   ]
 };
