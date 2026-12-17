@@ -65,7 +65,10 @@ Si falta un dato: `No verificado`.
 - No `n8n`, `Make`, SMTP automático ni envío masivo.
 - No enviar correos, WhatsApp ni formularios desde la página.
 - La persona revisa y decide manualmente.
-- No incluir datos personales, CV, teléfono, correo personal, dirección, foto, documentos ni credenciales.
+- - No incluir datos personales del usuario (CV, teléfono, correo personal, dirección, foto, documentos, credenciales).
+- No guardar secretos/tokens.
+- Sí se puede guardar información pública útil para buscar trabajo (URLs de vacantes/empresas, canales corporativos de postulación publicados por la empresa, nombres de empresa/cargo, ubicación laboral, requisitos y evidencia).
+- No recopilar ni guardar listas masivas de datos personales de terceros (correos personales, teléfonos personales, perfiles privados).
 
 ## Candidatos diarios
 
