@@ -9259,7 +9259,7 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Contactar/revisar manualmente para vacantes TI/soporte/junior en Chimbarongo/O’Higgins; canal útil para inclusión laboral.",
-    "Notas": "Canal municipal. Intermediación laboral dependiente/independiente, ayudas técnicas (según disponibilidad), gestión RND, apoyo cuidadoras, asesoría organizaciones. Contacto público: Javiera Carrera 604, +56 72 2283 966, bgaray@municipalidadchimbarongo.cl, lun-vie 08:30-14:00. Fuente: web municipal (pegado por usuario 2026-12-17).",
+    "Notas": "Canal municipal. Intermediación laboral dependiente/independiente, ayudas técnicas (según disponibilidad), gestión RND, apoyo cuidadoras, asesoría organizaciones. Contacto público: Javiera Carrera 604, +56 72 2283 966, bgaray@municipalidadchimbarongo.cl, lun-vie 08:30-14:00. Fuente: web municipal (pegado por usuario 2026-12-17). Teléfono publicado +56 72 2283 966: no confirmado/no respondió al intentar contacto (reportado por usuario 2026-12-17); preferir correo o visita presencial.",
     "Última revisión": "2026-12-17"
   },
   {
