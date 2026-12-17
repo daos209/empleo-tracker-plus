@@ -715,6 +715,10 @@ function candidateDuplicateInfo(candidate, counts = duplicateCounts()) {
 }
 
 const CANDIDATE_STATE_KEY = 'empleo-tracker-candidate-state-v1';
+const CANDIDATE_UI_KEY = 'empleo-tracker-candidate-ui-v1';
+function loadCandidateUi(){ try { return JSON.parse(localStorage.getItem(CANDIDATE_UI_KEY)||'{}')||{}; } catch { return {}; } }
+function saveCandidateUi(){ try { localStorage.setItem(CANDIDATE_UI_KEY, JSON.stringify({ onlyNew: !!$('candidate-only-new')?.checked, hideSeen: !!$('candidate-hide-seen')?.checked, hideDiscarded: !!$('candidate-hide-discarded')?.checked, dedupeUrl: !!$('candidate-dedupe-url')?.checked })); } catch {} }
+function applyCandidateUi(){ const ui=loadCandidateUi(); if(!$('candidate-only-new')) return; if(typeof ui.onlyNew==='boolean') $('candidate-only-new').checked=ui.onlyNew; if(typeof ui.hideSeen==='boolean') $('candidate-hide-seen').checked=ui.hideSeen; if(typeof ui.hideDiscarded==='boolean') $('candidate-hide-discarded').checked=ui.hideDiscarded; if(typeof ui.dedupeUrl==='boolean') $('candidate-dedupe-url').checked=ui.dedupeUrl; }
 function loadCandidateState() {
   try { return JSON.parse(localStorage.getItem(CANDIDATE_STATE_KEY) || '{}') || {}; } catch { return {}; }
 }
@@ -764,11 +768,15 @@ function renderCandidates() {
   const profileMatches = profileConfigured ? combined.filter(candidateMatchesProfileValues).length : 'Sin perfil';
   const duplicateVisible = list.filter((candidate) => candidateDuplicateInfo(candidate, duplicateMap).possible).length;
   const generated = candidateData?.generatedAt ? new Date(candidateData.generatedAt).toLocaleString('es-CL') : 'Sin ejecución';
+  const seenCount = combined.filter(isCandidateSeen).length;
+  const discardedCount = combined.filter((c)=>isCandidateDiscarded(c) || String(c?.EstadoRevision||'').toLowerCase().startsWith('descartado')).length;
   $('candidate-stats').innerHTML = [
     ['Candidatos visibles', list.length],
     ['Nuevos hoy', newToday],
     ['Coincidencias perfil', profileState.apply ? profileMatches : `${profileMatches} (sin aplicar)`],
     ['Posibles duplicados', duplicateVisible],
+    ['Vistos (local)', seenCount],
+    ['Descartados (local/datos)', discardedCount],
     ['Programada', scheduledCandidates.length],
     ['En vivo', liveCandidates.length],
     ['Última ejecución', generated]
@@ -1206,9 +1214,13 @@ $('candidate-only-new').addEventListener('change', renderCandidates);
     if (action === 'seen') markCandidate(url, { seen: !candidateState[url]?.seen });
     if (action === 'discard') markCandidate(url, { discarded: !candidateState[url]?.discarded });
   });
-  $('candidate-hide-seen')?.addEventListener('change', renderCandidates);
-  $('candidate-hide-discarded')?.addEventListener('change', renderCandidates);
-  $('candidate-dedupe-url')?.addEventListener('change', renderCandidates);
+  const onCandUi = () => { saveCandidateUi(); renderCandidates(); };
+  $('candidate-only-new')?.removeEventListener?.('change', renderCandidates);
+  $('candidate-only-new')?.addEventListener('change', onCandUi);
+  $('candidate-hide-seen')?.addEventListener('change', onCandUi);
+  $('candidate-hide-discarded')?.addEventListener('change', onCandUi);
+  $('candidate-dedupe-url')?.addEventListener('change', onCandUi);
+  $('candidate-clear-local')?.addEventListener('click', () => { candidateState={}; saveCandidateState(); showToast('Estado local de candidatos limpiado (vistos/descartados).'); renderCandidates(); });
 $('refresh-candidates').addEventListener('click', refreshCandidates);
 $('export-candidates').addEventListener('click', exportCandidatesCsv);
 $('run-live-search').addEventListener('click', runLiveSearch);
