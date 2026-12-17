@@ -39,3 +39,13 @@ pm run build, etc.) visibles en README/docs. | Alta | Hecho |
 ### Próxima acción sugerida (si se aprueba)
 - [ ] Definir si conviene crear docs/adr/ para decisiones de arquitectura (solo cuando haya una decisión real).
 - [ ] Agregar checklist de release/rollback corto en docs/ (nombre propuesto: docs/RELEASE-Y-ROLLBACK.md).
+
+## Evaluación rápida de herramientas OSINT (2026-12-17)
+
+| Herramienta | Qué hace | ¿Sirve en este proyecto? | Regla / cuidado |
+|---|---|---|---|
+| Sherlock | Busca nombres de usuario en redes sociales. | No. No aporta a verificación de vacantes. | No usar para perfilar personas; no guardar datos personales. |
+| theHarvester | OSINT de correos/subdominios/hosts desde fuentes públicas. | En general no para este flujo. Solo podría usarse puntualmente para identificar dominio/contacto corporativo público, sin recolectar ni guardar PII. | **No** guardar correos personales, listas de personas, teléfonos ni datos sensibles en el repo. No contacto masivo/automático. Preferir canales oficiales publicados por la empresa (web de empleo/RRHH). |
+| SpiderFoot | Automatización OSINT amplia (muchos módulos). | No recomendado (sobrekill). | Alto riesgo de recolectar datos innecesarios/sensibles; fuera de alcance. |
+
+**Decisión del proyecto:** no integrar estas herramientas al flujo automático. Si se usa OSINT, solo evidencia pública mínima relacionada a la vacante/empresa y respetando privacidad/ToS.
