@@ -207,6 +207,8 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 - Regla de automatización (2026-12-17): automatizar lo máximo posible (scan/report/validación/build), pero **toda incorporación de vacante debe ser revisada** con evidencia antes de pasar a `data/jobs.json`. Fuentes bloqueadas/JS/login se marcan manuales (sin evasión).
 
+- Regla manual/automatización por versión (2026-12-17): lo manual no se elimina: avanza en versiones nuevas junto con automatización permitida. Cada página/fuente tiene TOS distintos; si no se puede automatizar legalmente, se mantiene flujo manual/intake.
+
 ### Regla de seguimiento
 - No marcar tarea como completa sin evidencia (commit/test/registro).
 - Cada tarea cerrada actualiza este porcentaje y `docs/ESTADO.md`.
