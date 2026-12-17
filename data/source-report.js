@@ -1,13 +1,13 @@
 window.EMPLEO_SOURCE_REPORT = {
-  "generatedAt": "2026-12-16T20:49:33.047Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T04:47:59.501Z",
+  "date": "2026-12-17",
   "candidateCount": 450,
   "summary": {
-    "total": 82,
+    "total": 87,
     "withCandidates": 4,
-    "withErrors": 23,
-    "blocked": 23,
-    "rendering": 9
+    "withErrors": 24,
+    "blocked": 24,
+    "rendering": 10
   },
   "sources": [
     {
@@ -19,7 +19,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -31,7 +31,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -43,7 +43,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -55,7 +55,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -67,7 +67,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -79,19 +79,19 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
       "name": "ChileTrabajos",
       "url": "https://www.chiletrabajos.cl/",
       "scan": "chiletrabajos",
-      "candidates": 10,
+      "candidates": 33,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -103,7 +103,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -115,19 +115,19 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
       "name": "GetOnBoard",
       "url": "https://www.getonbrd.com/",
       "scan": "getonboard",
-      "candidates": 54,
+      "candidates": 158,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -139,7 +139,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -151,7 +151,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -163,7 +163,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -175,7 +175,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -187,7 +187,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -199,7 +199,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -211,7 +211,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -223,7 +223,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -235,7 +235,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -247,7 +247,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -259,7 +259,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -271,7 +271,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -283,7 +283,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -295,31 +295,31 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
       "name": "Remotive API",
       "url": "https://remotive.com/api/remote-jobs?limit=100",
       "scan": "remotive",
-      "candidates": 7,
+      "candidates": 2,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
       "name": "Jobicy LATAM API",
       "url": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam",
       "scan": "jobicy",
-      "candidates": 75,
+      "candidates": 15,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -331,7 +331,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -343,7 +343,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -355,7 +355,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -367,7 +367,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -379,7 +379,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -391,7 +391,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -403,7 +403,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -415,7 +415,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -427,7 +427,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -439,7 +439,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -451,7 +451,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -463,7 +463,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -475,7 +475,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -487,7 +487,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -499,7 +499,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -511,7 +511,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -523,7 +523,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -535,7 +535,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -547,7 +547,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -559,7 +559,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -571,7 +571,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -583,7 +583,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -595,7 +595,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -607,7 +607,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -619,7 +619,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -631,7 +631,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -643,7 +643,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -655,7 +655,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -667,7 +667,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -679,7 +679,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -691,7 +691,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -703,7 +703,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -715,7 +715,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -727,7 +727,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -739,7 +739,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -751,7 +751,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -763,7 +763,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -775,7 +775,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -787,7 +787,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -799,7 +799,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -811,7 +811,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -823,7 +823,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -835,7 +835,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -847,7 +847,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -859,7 +859,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -871,7 +871,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 1,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "rendering"
     },
     {
@@ -883,7 +883,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -895,7 +895,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -907,7 +907,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -919,7 +919,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -931,7 +931,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 1,
       "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "error"
     },
     {
@@ -943,7 +943,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -955,7 +955,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -967,7 +967,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -979,7 +979,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "errors": 0,
       "blocked": 0,
       "rendering": 0,
-      "lastRun": "2026-12-16",
+      "lastRun": "2026-12-17",
       "status": "ok"
     },
     {
@@ -988,61 +988,71 @@ window.EMPLEO_SOURCE_REPORT = {
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 0,
-      "blocked": 0,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
-      "lastRun": "2026-12-16",
-      "status": "ok"
+      "lastRun": "2026-12-17",
+      "status": "error"
     },
     {
       "name": "Fundación Wazú - Bolsa laboral inclusiva (Buk)",
       "url": "https://wazu.buk.cl/trabaja-con-nosotros",
-      "type": "portal",
-      "category": "inclusion",
-      "status": "checked",
-      "notes": "Bolsa laboral inclusiva (personas con discapacidad). Revisada 2026-12-16; 1 vacante TI soporte agregada (iG5H2TacUaFjiHZu).",
-      "jobsFound": 1,
-      "jobsAdded": 1
+      "scan": "http",
+      "candidates": 0,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-17",
+      "status": "ok"
     },
     {
       "name": "EmpleoInclusivo.cl",
       "url": "https://empleoinclusivo.cl/PublicacionEmpleo",
-      "type": "portal",
-      "category": "inclusion",
-      "status": "checked",
-      "notes": "Revisado 2026-12-16; 7 ofertas vigentes, ninguna TI/soporte.",
-      "jobsFound": 0,
-      "jobsAdded": 0
+      "scan": "http",
+      "candidates": 0,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-17",
+      "status": "ok"
     },
     {
       "name": "Reqlut Inclusivo",
       "url": "https://trabajosinclusivos.reqlut.com/trabajo/trabajos-en-chile",
-      "type": "portal",
-      "category": "inclusion",
-      "status": "checked",
-      "notes": "Revisado 2026-12-16; 0 trabajos disponibles.",
-      "jobsFound": 0,
-      "jobsAdded": 0
+      "scan": "http",
+      "candidates": 0,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 1,
+      "lastRun": "2026-12-17",
+      "status": "rendering"
     },
     {
       "name": "Talento Inclusivo (Kosmo Inclusión)",
       "url": "https://talento-inclusivo.kosmoinclusion.cl/",
-      "type": "portal",
-      "category": "inclusion",
-      "status": "blocked",
-      "notes": "Revisado 2026-12-16; bloqueado por verificación anti-bot.",
-      "jobsFound": 0,
-      "jobsAdded": 0
+      "scan": "http",
+      "candidates": 0,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-17",
+      "status": "ok"
     },
     {
       "name": "Google Careers (Chile)",
       "url": "https://www.google.com/about/careers/applications/jobs/results/?location=Chile",
-      "type": "company",
-      "category": "ti",
-      "status": "checked",
-      "notes": "Revisado 2026-12-16; agregado Data Center Technician II Santiago (bajo calce).",
-      "jobsFound": 1,
-      "jobsAdded": 1
+      "scan": "http",
+      "candidates": 0,
+      "checks": 1,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": "2026-12-17",
+      "status": "ok"
     }
   ]
 };
