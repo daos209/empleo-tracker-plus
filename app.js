@@ -195,10 +195,19 @@ function clearFilterState(message = '') {
   updateFilterStatus(message || 'Filtros guardados borrados.');
 }
 
+function isGlobalOnlyLocation(text) {
+  const t = norm(text);
+  if (!t) return false;
+  const hasChileLatam = /\b(chile|latam|latinoamerica|latin america|santiago|rancagua|valparaiso|vina del mar|concepcion|antofagasta|temuco|iquique|coquimbo|la serena|talca|curico|ohiggins|o higgins|rm|metropolitana)\b/.test(t) || CHILE_RE.test(text);
+  if (hasChileLatam) return false;
+  return /\b(worldwide|global|anywhere|usa|united states|europe|emea|apac|canada|uk|united kingdom|australia|india|poland|germany|france|spain|portugal|argentina only|mexico only|colombia only|brazil only|peru only)\b/.test(t);
+}
+
 function filteredJobs() {
   const query = norm($('search')?.value);
   const f = getFilters();
   const location = norm(f.ubicacion);
+  const scope = f['scope-ubicacion'] || 'chile-latam';
   let result = jobs.filter((job) => {
     if (query && !norm(textOf(job)).includes(query)) return false;
     if (f.match && matchOf(job) !== f.match) return false;

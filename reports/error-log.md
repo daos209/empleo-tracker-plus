@@ -29,3 +29,13 @@ Registro de errores/incidencias para evitar repetición y dejar evidencia.
 - **Datos afectados:** no se detectó pérdida de datos en `data/jobs.json` por este reporte; pendiente confirmar si fue solo cambio visual.
 - **Acción inmediata:** registrar incidente; antes de cambios UI futuros documentar columna/objetivo en commit y en docs; pedir captura/comparación si reaparece.
 - **Prevención:** no cambiar columnas de tabla sin nota en `docs/GUIA-DE-USO.md`/changelog; agregar checklist de UI en PR/commit (qué cambió, por qué, impacto).
+
+## 2026-12-17 - Vacantes desaparecieron en web (scope no definido)
+
+- **Tipo:** ui_runtime_error / process_error
+- **Síntoma reportado:** en https://daos209.github.io/empleo-tracker-plus/#vacantes no aparecían vacantes (probado también en incógnito).
+- **Causa:** al implementar V2-2 (filtro Chile/LATAM vs global) se usó `scope` e `isGlobalOnlyLocation()` en `filteredJobs()` pero un parche parcial dejó fuera sus declaraciones; provocó `ReferenceError` (`scope is not defined` / `isGlobalOnlyLocation is not defined`) y la UI no pudo renderizar.
+- **Impacto:** vacantes no visibles en la web.
+- **Detección:** reporte de usuario + simulación local de `app.js` con VM/DOM mock.
+- **Corrección:** declarar `scope` y agregar `isGlobalOnlyLocation()` en `app.js`; validar con `npm test` + smoke local (VM/DOM mock).
+- **Prevención:** después de parches de UI/filtros ejecutar smoke de render (simulación o navegador) además de `node --check app.js`; registrar incidente en error-log.
