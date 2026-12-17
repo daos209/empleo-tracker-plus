@@ -6753,5 +6753,70 @@
     "Fuente": "Investigación local",
     "Fuente URL": "https://institutochimbaron.wixsite.com/inchi",
     "Notas": "Colegio TP local. Posible necesidad soporte TI/redes/laboratorio PC."
+  },
+  {
+    "Nº empresa": 293,
+    "Empresa": "Farmacia M & M (Chimbarongo)",
+    "key": "farmacia m & m",
+    "Rubro": "Farmacia / retail salud",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "Carmen Larraín 42, Chimbarongo",
+    "Relación": "Empresa objetivo local",
+    "Fuente": "Investigación local",
+    "Fuente URL": "No verificado",
+    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras."
+  },
+  {
+    "Nº empresa": 294,
+    "Empresa": "Farmacia Principal (Chimbarongo)",
+    "key": "farmacia principal",
+    "Rubro": "Farmacia / retail salud",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "Miraflores 497, Chimbarongo",
+    "Relación": "Empresa objetivo local",
+    "Fuente": "Investigación local",
+    "Fuente URL": "No verificado",
+    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras."
+  },
+  {
+    "Nº empresa": 295,
+    "Empresa": "Farmacia Dr. Simi (Chimbarongo)",
+    "key": "dr. simi chimbarongo",
+    "Rubro": "Farmacia / retail salud",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "Pisagua 20, Chimbarongo",
+    "Relación": "Empresa objetivo local",
+    "Fuente": "Investigación local",
+    "Fuente URL": "No verificado",
+    "Notas": "Sucursal local cadena; verificar empleador/contacto local."
+  },
+  {
+    "Nº empresa": 296,
+    "Empresa": "Roberto y Consuelo (Abastible) Chimbarongo",
+    "key": "roberto y consuelo",
+    "Rubro": "Distribución gas / Abastible",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "Miraflores 1051, Chimbarongo",
+    "Relación": "Empresa objetivo local",
+    "Fuente": "Investigación local",
+    "Fuente URL": "No verificado",
+    "Notas": "Distribuidor local gas. Posible necesidad soporte TI/admin."
+  },
+  {
+    "Nº empresa": 297,
+    "Empresa": "Canalla Gas (Tinguiririca)",
+    "key": "canalla gas",
+    "Rubro": "Distribución gas",
+    "Página empresa": "No verificado",
+    "Web": "No verificado",
+    "Ubicación/alcance": "Sector Tinguiririca, Chimbarongo",
+    "Relación": "Empresa objetivo local",
+    "Fuente": "Investigación local",
+    "Fuente URL": "No verificado",
+    "Notas": "Distribuidor local gas mencionado por usuario."
   }
 ]
