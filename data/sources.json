@@ -18,13 +18,15 @@
   {
     "name": "3M Chile",
     "url": "https://www.3mchile.cl/",
-    "scan": "http"
+    "scan": "manual",
+    "note": "Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "3M Workday",
     "url": "https://3m.wd1.myworkdayjobs.com/Search",
-    "scan": "workday3m",
-    "query": "Chile"
+    "scan": "manual",
+    "query": "Chile",
+    "note": "Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "FundaciÃ³n DescÃºbreme",
@@ -46,8 +48,8 @@
   {
     "name": "Computrabajo",
     "url": "https://cl.computrabajo.com/",
-    "scan": "http",
-    "note": "Listado JS-rendered/403 fetch; sin extracciÃ³n automÃ¡tica confiable. Usar link manual compartido por usuario (LNK-1)."
+    "scan": "manual",
+    "note": "Listado JS-rendered/403 fetch; sin extracciÃ³n automÃ¡tica confiable. Usar link manual compartido por usuario (LNK-1). Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "GetOnBoard",
@@ -59,7 +61,8 @@
   {
     "name": "Empleos Inclusivos",
     "url": "https://chile.empleosinclusivos.com/",
-    "scan": "http"
+    "scan": "manual",
+    "note": "Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "Empleos Nexo",
@@ -89,7 +92,8 @@
   {
     "name": "Jobsora",
     "url": "https://www.jobsora.cl/",
-    "scan": "http"
+    "scan": "manual",
+    "note": "Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "ACHS",
@@ -104,7 +108,8 @@
   {
     "name": "BNE",
     "url": "https://www.bne.cl/",
-    "scan": "http"
+    "scan": "manual",
+    "note": "Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "Empleos PÃºblicos",
@@ -114,7 +119,8 @@
   {
     "name": "Trabaja en el Estado",
     "url": "https://www.trabajaenelgobierno.cl/",
-    "scan": "http"
+    "scan": "manual",
+    "note": "Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "Corfo",
@@ -139,7 +145,8 @@
   {
     "name": "WeWorkRemotely",
     "url": "https://weworkremotely.com/",
-    "scan": "http"
+    "scan": "manual",
+    "note": "Manual: bloqueo/JS/login o inestable; revisar por link."
   },
   {
     "name": "HireLATAM",

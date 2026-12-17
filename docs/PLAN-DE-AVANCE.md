@@ -205,6 +205,8 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | V2-9 | P1 | CVs y flujo de envío por borradores | Plantillas/checklists CV por tipo de rol + flujo local de borradores (correo/GitHub/manual) sin PII ni auto-envío | Parcial (docs base creadas: `PLANTILLAS-CV.md`, `ENVIO-BORRADORES.md`) | 30% |
 | V2-10 | P1 | Verificar postulantes en vacantes verificadas | Registrar número de postulantes cuando la fuente lo publica; si no, “No publicado por fuente” con evidencia | Hecho (116/116 revisadas: 53 con número publicado, 63 sin número publicado por fuente; evidencia 2026-12-13) | 100% |
 
+- Regla de automatización (2026-12-17): automatizar lo máximo posible (scan/report/validación/build), pero **toda incorporación de vacante debe ser revisada** con evidencia antes de pasar a `data/jobs.json`. Fuentes bloqueadas/JS/login se marcan manuales (sin evasión).
+
 ### Regla de seguimiento
 - No marcar tarea como completa sin evidencia (commit/test/registro).
 - Cada tarea cerrada actualiza este porcentaje y `docs/ESTADO.md`.

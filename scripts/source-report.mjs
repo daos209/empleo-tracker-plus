@@ -16,6 +16,7 @@ function classifyAccess(source, status) {
   if (name.includes('linkedin')) return { accessMode: 'manual_only', action: 'No automatizar (ToS/anti-bot/login; solo URL manual)' };
   if (status === 'rendering' || scan === 'duoc' || scan === 'render') return { accessMode: 'js_render', action: 'Manual o extractor con navegador ya permitido; no evadir anti-bot' };
   if (status === 'error') return { accessMode: 'blocked_or_unstable', action: 'Revisar manualmente; no evadir 403/CAPTCHA/login' };
+  if (scan === 'manual' || scan === 'none' || source.enabled === false) return { accessMode: 'manual', action: 'Revisión manual por link (bloqueo/JS/login/inestable o deshabilitada).' };
   if (['getonboard','remotive','jobicy','remoteok','arbeitnow','himalayas','api'].includes(scan) || url.includes('/api') || url.endsWith('.json')) {
     return { accessMode: 'api_publica', action: 'Automatizable (API pública, con rate limit)' };
   }

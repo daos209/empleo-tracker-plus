@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T17:43:09.652Z",
+  "generatedAt": "2026-12-17T17:43:09.644Z",
   "date": "2026-12-17",
   "candidateCount": 450,
   "summary": {
     "total": 87,
     "withCandidates": 4,
-    "withErrors": 27,
-    "blocked": 27,
-    "rendering": 10,
+    "withErrors": 24,
+    "blocked": 24,
+    "rendering": 11,
     "byAccessMode": {
-      "js_render": 9,
-      "blocked_or_unstable": 27,
-      "html_publico": 46,
+      "js_render": 10,
+      "blocked_or_unstable": 24,
+      "html_publico": 48,
       "api_publica": 5
     }
   },
@@ -61,7 +61,7 @@
     {
       "name": "3M Chile",
       "url": "https://www.3mchile.cl/",
-      "scan": "http",
+      "scan": "manual",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -75,7 +75,7 @@
     {
       "name": "3M Workday",
       "url": "https://3m.wd1.myworkdayjobs.com/Search",
-      "scan": "workday3m",
+      "scan": "manual",
       "candidates": 0,
       "checks": 0,
       "errors": 1,
@@ -120,18 +120,18 @@
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 1,
-      "blocked": 1,
+      "errors": 0,
+      "blocked": 0,
       "rendering": 0,
       "lastRun": "2026-12-17",
-      "status": "error",
-      "accessMode": "blocked_or_unstable",
-      "action": "Revisar manualmente; no evadir 403/CAPTCHA/login"
+      "status": "ok",
+      "accessMode": "html_publico",
+      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
     },
     {
       "name": "Computrabajo",
       "url": "https://cl.computrabajo.com/",
-      "scan": "http",
+      "scan": "manual",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -159,7 +159,7 @@
     {
       "name": "Empleos Inclusivos",
       "url": "https://chile.empleosinclusivos.com/",
-      "scan": "http",
+      "scan": "manual",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -218,13 +218,13 @@
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 1,
-      "blocked": 1,
+      "errors": 0,
+      "blocked": 0,
       "rendering": 0,
       "lastRun": "2026-12-17",
-      "status": "error",
-      "accessMode": "blocked_or_unstable",
-      "action": "Revisar manualmente; no evadir 403/CAPTCHA/login"
+      "status": "ok",
+      "accessMode": "html_publico",
+      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
     },
     {
       "name": "Incluyeme",
@@ -243,7 +243,7 @@
     {
       "name": "Jobsora",
       "url": "https://www.jobsora.cl/",
-      "scan": "http",
+      "scan": "manual",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -285,7 +285,7 @@
     {
       "name": "BNE",
       "url": "https://www.bne.cl/",
-      "scan": "http",
+      "scan": "manual",
       "candidates": 0,
       "checks": 2,
       "errors": 1,
@@ -313,7 +313,7 @@
     {
       "name": "Trabaja en el Estado",
       "url": "https://www.trabajaenelgobierno.cl/",
-      "scan": "http",
+      "scan": "manual",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -383,7 +383,7 @@
     {
       "name": "WeWorkRemotely",
       "url": "https://weworkremotely.com/",
-      "scan": "http",
+      "scan": "manual",
       "candidates": 0,
       "checks": 1,
       "errors": 1,
@@ -582,13 +582,13 @@
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 1,
-      "blocked": 1,
-      "rendering": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 1,
       "lastRun": "2026-12-17",
-      "status": "error",
-      "accessMode": "blocked_or_unstable",
-      "action": "Revisar manualmente; no evadir 403/CAPTCHA/login"
+      "status": "rendering",
+      "accessMode": "js_render",
+      "action": "Manual o extractor con navegador ya permitido; no evadir anti-bot"
     },
     {
       "name": "SENADIS descarga listado (gestiÃ³n inclusiÃ³n laboral)",
@@ -792,13 +792,13 @@
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 1,
-      "blocked": 1,
+      "errors": 0,
+      "blocked": 0,
       "rendering": 0,
       "lastRun": "2026-12-17",
-      "status": "error",
-      "accessMode": "blocked_or_unstable",
-      "action": "Revisar manualmente; no evadir 403/CAPTCHA/login"
+      "status": "ok",
+      "accessMode": "html_publico",
+      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
     },
     {
       "name": "Torre.ai Jobs",
@@ -834,13 +834,13 @@
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 0,
-      "blocked": 0,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
       "lastRun": "2026-12-17",
-      "status": "ok",
-      "accessMode": "html_publico",
-      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
+      "status": "error",
+      "accessMode": "blocked_or_unstable",
+      "action": "Revisar manualmente; no evadir 403/CAPTCHA/login"
     },
     {
       "name": "SENCE Discapacidad - FÃ³rmate para el Trabajo",
@@ -974,13 +974,13 @@
       "scan": "http",
       "candidates": 0,
       "checks": 1,
-      "errors": 1,
-      "blocked": 1,
+      "errors": 0,
+      "blocked": 0,
       "rendering": 0,
       "lastRun": "2026-12-17",
-      "status": "error",
-      "accessMode": "blocked_or_unstable",
-      "action": "Revisar manualmente; no evadir 403/CAPTCHA/login"
+      "status": "ok",
+      "accessMode": "html_publico",
+      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
     },
     {
       "name": "Jooble Chile",
@@ -1142,13 +1142,13 @@
       "scan": "http",
       "candidates": 0,
       "checks": 2,
-      "errors": 0,
-      "blocked": 0,
+      "errors": 1,
+      "blocked": 1,
       "rendering": 0,
       "lastRun": "2026-12-17",
-      "status": "ok",
-      "accessMode": "html_publico",
-      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
+      "status": "error",
+      "accessMode": "blocked_or_unstable",
+      "action": "Revisar manualmente; no evadir 403/CAPTCHA/login"
     },
     {
       "name": "OMIL Rancagua Instagram",
