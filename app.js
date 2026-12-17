@@ -891,9 +891,15 @@ function fullSearchUrl() {
 function renderCompanies() {
   if (!$('companies')) return;
   const query = norm($('company-search')?.value);
-  const result = companies.filter((c) => !query || norm([c.Empresa, c.Correo, c['Contacto RRHH'], c['Fuente URL'], c['Página empresa'], c['Página empleo'], c.Sector, c.Región, c['Comuna/ciudad'], c['Roles TI probables'], c.Notas].join(' ')).includes(query));
+  const result = companies.filter((c) => !query || norm([c.Empresa, c.Rubro, c.Correo, c['Contacto RRHH'], c['Fuente URL'], c['Página empresa'], c['Página empleo'], c.Web, c['Ubicación/alcance'], c.Sector, c['Región'], c['Comuna/ciudad'], c['Roles TI probables'], c.Notas, c.Relación].join(' ')).includes(query));
   $('company-count').textContent = `${result.length} de ${companies.length} empresas.`;
-  $('companies').innerHTML = result.map((c) => `<article class="card"><h3>${esc(c.Empresa)}</h3><p class="muted">${esc(c['Nº empresa'] ?? c['N�� empresa'])} · ${esc(safe(c.Sector))}</p><p><strong>Ubicación/alcance:</strong> ${esc(safe(c['Región'] ?? c['Regi��n'], UNKNOWN))}${isKnown(c['Comuna/ciudad']) ? ` · ${esc(c['Comuna/ciudad'])}` : ''}</p><dl class="compact">${['Match con perfil', 'Modalidad', 'Ley inclusión', 'Tamaño', 'Empleador legal', 'Marca', 'Publica vacantes', 'Postulación espontánea', 'Licencia/movilidad', 'Próximo paso'].map((name) => `<dt>${esc(name)}</dt><dd>${esc(safe(c[name], name === 'Match con perfil' ? 'No evaluado' : UNKNOWN))}</dd>`).join('')}</dl><p>${safe(c['Fuente URL'], '').startsWith('http') ? `<a href="${esc(c['Fuente URL'])}" target="_blank" rel="noopener">Fuente</a>` : ''}</p></article>`).join('') || '<p class="empty">Sin resultados. No inventar empresa ni contacto.</p>';
+  $('companies').innerHTML = result.map((c) => {
+    const rubro = safe(c.Rubro || c.Sector, UNKNOWN);
+    const ubic = safe(c['Ubicación/alcance'] || c['Región'] || c['Regi\u00F3n'], UNKNOWN);
+    const web = safe(c.Web || c['Página empresa'], '');
+    const fuente = safe(c['Fuente URL'], '');
+    return `<article class="card"><h3>${esc(c.Empresa)}</h3><p class="muted">${esc(c['Nº empresa'] ?? c['N\u00BA empresa'])} · ${esc(rubro)}</p><p><strong>Ubicación/alcance:</strong> ${esc(ubic)}${isKnown(c['Comuna/ciudad']) ? ` · ${esc(c['Comuna/ciudad'])}` : ''}</p><dl class="compact">${['Relación', 'Match con perfil', 'Modalidad', 'Ley inclusión', 'Tamaño', 'Empleador legal', 'Marca', 'Publica vacantes', 'Postulación espontánea', 'Licencia/movilidad', 'Próximo paso'].map((name) => { const v = safe(c[name], name === 'Match con perfil' ? 'No evaluado' : UNKNOWN); return isKnown(v) || name === 'Match con perfil' ? `<dt>${esc(name)}</dt><dd>${esc(v)}</dd>` : ''; }).join('')}</dl><p>${web.startsWith('http') ? `<a href="${esc(web)}" target="_blank" rel="noopener">Web</a>` : ''}${web.startsWith('http') && fuente.startsWith('http') && web !== fuente ? ' · ' : ''}${fuente.startsWith('http') ? `<a href="${esc(fuente)}" target="_blank" rel="noopener">Fuente</a>` : ''}</p>${isKnown(c.Notas) ? `<p class="muted">${esc(c.Notas)}</p>` : ''}</article>`;
+  }).join('') || '<p class="empty">Sin resultados. No inventar empresa ni contacto.</p>';
 }
 
 function renderContacts() {
