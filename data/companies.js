@@ -6974,5 +6974,17 @@ window.EMPLEO_COMPANIES = [
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
     "Notas": "Taller de mimbre local; posible necesidad web/catálogo digital/redes/soporte PC/cámaras."
+  },
+  {
+    "Nº empresa": 310,
+    "Empresa": "Inmobiliaria Galilea Centro SpA",
+    "Rubro": "Inmobiliaria / construcción",
+    "Página empresa": "https://www.galilea.cl/",
+    "Web": "https://www.galilea.cl/",
+    "Ubicación/alcance": "Santiago (Las Condes) y operaciones relacionadas Galilea (alcance no verificado)",
+    "Relación": "Lead",
+    "Fuente": "ChileTrabajos",
+    "Fuente URL": "https://www.chiletrabajos.cl/trabajo/analista-de-soporte-ti-3927140",
+    "Notas": "Aviso publicado también como Constructora Calán en Trabajando (6158596). Verificar razón social/empleador real."
   }
 ];
