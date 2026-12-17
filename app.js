@@ -413,6 +413,7 @@ function renderDetail(id) {
     <h3>Condiciones</h3><ul>${[...['Salud', 'Seguridad', 'Traslado', 'Alojamiento', 'Viajes'], ...unknownConditions.filter((x) => !['Empleador legal', 'Marca', 'Horas'].includes(x))].map((name) => `<li><strong>${esc(name)}:</strong> ${esc(safe(job[name]))}</li>`).join('')}</ul>
     <h3>Inclusión</h3><p><strong>${esc(safe(job['Ley inclusión'], 'No verificado'))}</strong>. ${esc(safe(job['Ajustes razonables']))}. No inferir.</p>
     <h3>Próximo paso</h3><p>${esc(safe(job['Próximo paso']))}</p><h3>Notas verificadas / respaldo</h3><p>${esc(safe(job.Notas))}</p>
+    <h3>Historial local</h3><ul>${(jobHistoryRows(job['Nº fila']).length?jobHistoryRows(job['Nº fila']):[{at:'-',event:'Sin cambios locales',detail:''}]).map(h=>`<li><strong>${esc(h.at)}</strong> — ${esc(h.event)} ${esc(h.detail||'')}</li>`).join('')}</ul>
     <p>${String(job['Link original'] || '').startsWith('http') ? `<a class="button" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Abrir original</a>` : ''}</p>`;
   const actions = document.createElement('div');
   actions.className = 'actions-row';
@@ -1151,12 +1152,18 @@ function setPreset(name) {
 }
 
 function showToast(message) { const toast = $('toast'); toast.textContent = message; toast.hidden = false; setTimeout(() => { toast.hidden = true; }, 2500); }
+const JOB_HISTORY_KEY='empleo-tracker-job-history-v1';
+function loadJobHistory(){ try { return JSON.parse(localStorage.getItem(JOB_HISTORY_KEY)||'{}')||{}; } catch { return {}; } }
+let jobHistory=loadJobHistory();
+function saveJobHistory(){ try { localStorage.setItem(JOB_HISTORY_KEY, JSON.stringify(jobHistory)); } catch {} }
+function pushJobHistory(id, event, detail=''){ const k=String(id); if(!jobHistory[k]) jobHistory[k]=[]; jobHistory[k].unshift({at:new Date().toISOString().slice(0,19).replace('T',' '), event, detail}); jobHistory[k]=jobHistory[k].slice(0,30); saveJobHistory(); }
+function jobHistoryRows(id){ return (jobHistory[String(id)]||[]); }
 const SEGUIMIENTO_KEY='empleo-tracker-seguimiento-v1';
 function loadSeguimiento(){ try { return JSON.parse(localStorage.getItem(SEGUIMIENTO_KEY)||'{}')||{}; } catch { return {}; } }
 let seguimientoState=loadSeguimiento();
 function saveSeguimiento(){ try { localStorage.setItem(SEGUIMIENTO_KEY, JSON.stringify(seguimientoState)); } catch {} }
 function seguimientoFor(job){ const id=String(job['Nº fila']); const st=seguimientoState[id]||{}; return { next: st.next ?? (job['Próximo paso']||''), reminder: st.reminder ?? '' }; }
-function setSeguimiento(id, patch){ seguimientoState[String(id)]={...(seguimientoState[String(id)]||{}), ...patch}; saveSeguimiento(); renderSeguimiento(); }
+function setSeguimiento(id, patch){ const before=seguimientoFor({['Nº fila']:id}); seguimientoState[String(id)]={...(seguimientoState[String(id)]||{}), ...patch}; saveSeguimiento(); const after=seguimientoFor({['Nº fila']:id}); if(before.next!==after.next) pushJobHistory(id,'Próximo paso',after.next||'(vacío)'); if(before.reminder!==after.reminder) pushJobHistory(id,'Recordatorio',after.reminder||'(vacío)'); renderSeguimiento(); }
 function seguimientoRows(){ return jobs.filter(j => j.Postulada || j['En proceso'] || /Postulada|En proceso/i.test(String(j.Estado||''))); }
 function renderSeguimiento(){
   if(!$('seguimiento-list')) return;

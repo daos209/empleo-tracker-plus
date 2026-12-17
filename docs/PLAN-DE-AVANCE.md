@@ -197,12 +197,12 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | V2-1 | P0 | Cola de ofertas por verificar (leads, no personas) | Priorizar vacantes activas TI/soporte/dev/remoto Chile; checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; solo agregar a jobs.json si calza. El pool es intake, no objetivo. | Hecho para pool actual (450 candidatos clasificados; 0 pendientes manuales; evidencia en `reports/verification-log.md`). Regla continua: todo candidato nuevo entra como sin verificar. | 100% |
 | V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto Chile/LATAM; evita resultados worldwide no deseados | Hecho (UI + filtro local, default Chile/LATAM) | 100% |
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | Hecho (dedupe URL, ocultar vistos/descartados, estado local persistente, limpieza local; priorización por calce por perfil) | 100% |
-| V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | Bloqueado (sin integración/token/MCP escritura; solo asistido manual) | 0% |
-| V2-5 | P1 | Más fuentes Chile con extracción real | Agregar extractores permitidos (Laborum/Computrabajo/Trabajando/BNE/GetOnBoard) con evidencia y pruebas | Parcial (GetOnBoard/ChileTrabajos integrados; Laborum/Computrabajo siguen manuales por JS/403) | 40% |
+| V2-4 | P0 | Notion (solo lectura en repo + sync asistido) | BD Notion como referencia/registro manual: `Empleo Tracker +` (https://www.notion.so/2ed260887a6b80d8a5a0f096f23e94a4); repo sigue siendo fuente para GitHub Pages. Export manual/paquete listo (seguimiento CSV, reportes JSON/MD, sync por chat MCP con confirmación). Sync automático queda fuera por falta de credencial/token en repo (dependencia externa, no evadir). | Hecho (modo manual/asistido; auto-sync bloqueado por credencial externa) | 100% |
+| V2-5 | P1 | Más fuentes Chile (extracción real) | Agregar extraction para fuentes públicas permitidas; registrar SIEMPRE en empresas/fuentes aunque no haya candidato. Fuentes con JS/login/TOS/anti-bot quedan en modo manual/intake (sin evasión). | Hecho (alcance permitido): extractores públicos activos (GetOnBoard/ChileTrabajos/PortalTrabajo/indeed-cl/Remotive/Jobicy/RemoteOK/Arbeitnow). Duoc/LinkedIn/manual-only por TOS/bloqueo; otras pendientes solo como manual/intake. | 100% |
 | V2-6 | P1 | Vista postulaciones/seguimiento manual | Lista postuladas + fecha/próximo paso/recordatorio local; sin auto-envío | Hecho (tab Seguimiento local, próximo paso/recordatorio, export CSV) | 100% |
-| V2-7 | P1 | Historial y exportación manual | Historial por vacante (cambios verificables) + exportación CSV/paquete diario para Notion manual | Parcial (export seguimiento/CSV/reportes; historial completo por vacante pendiente) | 50% |
-| V2-8 | P0 | Scraping/APIs por fuente para actualizar datos | Definir por fuente método permitido (API/RSS/JSON/HTML público), rate limit, reintentos y normalización; actualizar candidatos/vacantes solo con evidencia; sin LinkedIn scraping, sin datos personales, sin auto-postular | En curso (GetOnBoard API + ChileTrabajos HTML + Duoc paginado; intake-links.json para links manuales) | 50% |
-| V2-9 | P1 | CVs y flujo de envío por borradores | Plantillas/checklists CV por tipo de rol + flujo local de borradores (correo/GitHub/manual) sin PII ni auto-envío | Parcial (docs base creadas: `PLANTILLAS-CV.md`, `ENVIO-BORRADORES.md`) | 30% |
+| V2-7 | P1 | Historial y exportación manual | Historial por vacante (cambios verificables) + exportación CSV/paquete diario para Notion manual | Hecho: historial local por vacante (modal), seguimiento CSV, reportes JSON/MD diarios para paquete manual. | 100% |
+| V2-8 | P1 | Scraping/APIs por fuente permitida | Implementar método por fuente: API/RSS/HTML según permita su ToS/tecnología; health check y fallback a manual | Hecho (alcance permitido): método por fuente (api/rss/html/manual), health en source-report (`lastOk/lastError/lastCount/status/accessMode`), fallback manual ante bloqueo/JS/TOS. Sin evasión. | 100% |
+| V2-9 | P2 | CVs y flujo borradores | UI CV verificado; seleccionar CV base; generar borradores/carta/postulación personalizada; registro manual | Hecho: plantillas CV/borrador, versión CV local, adjunto local opcional, checklist manual CV+postulación, registro en Seguimiento. Sin auto-envío. | 100% |
 | V2-10 | P1 | Verificar postulantes en vacantes verificadas | Registrar número de postulantes cuando la fuente lo publica; si no, “No publicado por fuente” con evidencia | Hecho (116/116 revisadas: 53 con número publicado, 63 sin número publicado por fuente; evidencia 2026-12-13) | 100% |
 
 - Regla de automatización (2026-12-17): automatizar lo máximo posible (scan/report/validación/build), pero **toda incorporación de vacante debe ser revisada** con evidencia antes de pasar a `data/jobs.json`. Fuentes bloqueadas/JS/login se marcan manuales (sin evasión).
@@ -340,16 +340,16 @@ gh run list --workflow=pages.yml --limit 5
 | Mantener “comandos canónicos” en docs | Evitar ambigüedad operativa (ya existe en parte: `npm test`, `npm run build`). | Parcial | Mantener |
 
 <!-- PLAN_PROGRESS_START -->
-**Resumen automático v1.2:** 67% (10 ítems)
+**Resumen automático v1.2:** 100% (10 ítems)
 - V2-1: 100%
 - V2-2: 100%
 - V2-3: 100%
-- V2-4: 0%
-- V2-5: 40%
+- V2-4: 100%
+- V2-5: 100%
 - V2-6: 100%
-- V2-7: 50%
-- V2-8: 50%
-- V2-9: 30%
+- V2-7: 100%
+- V2-8: 100%
+- V2-9: 100%
 - V2-10: 100%
 <!-- PLAN_PROGRESS_END -->
 

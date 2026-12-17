@@ -49,6 +49,9 @@ export function buildSourceReport({ sources, candidates, checks = [], errors = [
       blocked,
       rendering: sourceRendering.length,
       lastRun: date,
+      lastOk: status === 'ok' ? date : null,
+      lastError: status === 'error' ? (String(sourceErrors[0]?.status || sourceErrors[0]?.error || 'error')) : null,
+      lastCount: sourceCandidates.length,
       status,
       ...access
     };
@@ -93,5 +96,6 @@ export function sourceReportFromFiles() {
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const report = sourceReportFromFiles();
   fs.writeFileSync(`${base}/data/source-report.json`, JSON.stringify(report, null, 2) + '\n');
+  fs.writeFileSync(`${base}/data/source-report.js`, 'window.EMPLEO_SOURCE_REPORT = ' + JSON.stringify(report, null, 2) + ';\n');
   console.log(JSON.stringify({ file: 'data/source-report.json', date: report.date, sources: report.sources.length, candidates: report.candidateCount, errors: report.summary.withErrors, byAccessMode: report.summary.byAccessMode }, null, 2));
 }
