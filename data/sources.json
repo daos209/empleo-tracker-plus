@@ -2,18 +2,21 @@
   {
     "name": "DuocLaboral Ofertas laborales",
     "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
-    "scan": "duoc",
-    "query": "3M"
+    "scan": "manual",
+    "query": "3M",
+    "note": "Manual por TOS Duoc (prohíbe extracción automatizada/scraping). Usar intake de links."
   },
   {
     "name": "DuocLaboral PrÃ¡cticas",
     "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1",
-    "scan": "duoc"
+    "scan": "manual",
+    "note": "Manual por TOS Duoc (prohíbe extracción automatizada/scraping). Usar intake de links."
   },
   {
     "name": "DuocLaboral Otros empleos",
     "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=2",
-    "scan": "duoc"
+    "scan": "manual",
+    "note": "Manual por TOS Duoc (prohíbe extracción automatizada/scraping). Usar intake de links."
   },
   {
     "name": "3M Chile",
