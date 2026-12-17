@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=5a519ae4ee">
+  <link rel="stylesheet" href="styles.css?v=56c32811fb">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -23,6 +23,7 @@
   <nav aria-label="Secciones">
     <button type="button" class="tab active" data-tab="vacantes">Vacantes</button>
     <button type="button" class="tab" data-tab="nuevos">Nuevos</button>
+    <button type="button" class="tab" data-tab="seguimiento">Seguimiento</button>
     <button type="button" class="tab" data-tab="perfil">Mi búsqueda</button>
     <button type="button" class="tab" data-tab="empresas">Empresas</button>
     <button type="button" class="tab" data-tab="contactos">Contactos</button>
@@ -292,6 +293,21 @@ Saludos cordiales,
 
     
 
+
+    <section id="seguimiento" class="panel" aria-labelledby="seguimiento-title">
+      <h2 id="seguimiento-title">Seguimiento</h2>
+      <p class="muted">Seguimiento manual (local en este navegador). No envía nada ni postula automáticamente.</p>
+      <div class="stats" id="seguimiento-stats"></div>
+      <div class="toolbar">
+        <button id="export-seguimiento" type="button">Exportar seguimiento CSV</button>
+      </div>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Estado</th><th>Postulada el</th><th>Próximo paso</th><th>Recordatorio</th><th></th></tr></thead>
+          <tbody id="seguimiento-list"></tbody>
+        </table>
+      </div>
+    </section>
     <section id="diario" class="panel" aria-labelledby="diario-title">
       <h2 id="diario-title">Cada día</h2>
       <p>La búsqueda programada corre sola en GitHub Actions, guarda candidatos nuevos y publica la página actualizada. No necesitas escribir instrucciones cada día. Los candidatos quedan separados de las vacantes verificadas; no hay auto-postulación, contacto automático, match inventado ni re-ranking.</p>
@@ -314,12 +330,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=5a519ae4ee"></script>
-  <script src="data/companies.js?v=5a519ae4ee"></script>
-  <script src="data/contacts.js?v=5a519ae4ee"></script>
-  <script src="data/candidates.js?v=5a519ae4ee"></script>
-  <script src="data/source-report.js?v=5a519ae4ee"></script>
-  <script src="data/status.js?v=5a519ae4ee"></script>
-  <script src="app.js?v=5a519ae4ee"></script>
+  <script src="data/jobs.js?v=56c32811fb"></script>
+  <script src="data/companies.js?v=56c32811fb"></script>
+  <script src="data/contacts.js?v=56c32811fb"></script>
+  <script src="data/candidates.js?v=56c32811fb"></script>
+  <script src="data/source-report.js?v=56c32811fb"></script>
+  <script src="data/status.js?v=56c32811fb"></script>
+  <script src="app.js?v=56c32811fb"></script>
 </body>
 </html>

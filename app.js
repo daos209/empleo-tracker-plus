@@ -1137,7 +1137,25 @@ function setPreset(name) {
 }
 
 function showToast(message) { const toast = $('toast'); toast.textContent = message; toast.hidden = false; setTimeout(() => { toast.hidden = true; }, 2500); }
-function render() { renderJobs(); renderCandidates(); renderCompanies(); renderContacts(); renderSourceReport(); }
+const SEGUIMIENTO_KEY='empleo-tracker-seguimiento-v1';
+function loadSeguimiento(){ try { return JSON.parse(localStorage.getItem(SEGUIMIENTO_KEY)||'{}')||{}; } catch { return {}; } }
+let seguimientoState=loadSeguimiento();
+function saveSeguimiento(){ try { localStorage.setItem(SEGUIMIENTO_KEY, JSON.stringify(seguimientoState)); } catch {} }
+function seguimientoFor(job){ const id=String(job['Nº fila']); const st=seguimientoState[id]||{}; return { next: st.next ?? (job['Próximo paso']||''), reminder: st.reminder ?? '' }; }
+function setSeguimiento(id, patch){ seguimientoState[String(id)]={...(seguimientoState[String(id)]||{}), ...patch}; saveSeguimiento(); renderSeguimiento(); }
+function seguimientoRows(){ return jobs.filter(j => j.Postulada || j['En proceso'] || /Postulada|En proceso/i.test(String(j.Estado||''))); }
+function renderSeguimiento(){
+  if(!$('seguimiento-list')) return;
+  const rows=seguimientoRows();
+  $('seguimiento-stats').innerHTML=[['En seguimiento',rows.length],['Postuladas',rows.filter(j=>j.Postulada||/Postulada/i.test(String(j.Estado||''))).length],['En proceso',rows.filter(j=>j['En proceso']||/En proceso/i.test(String(j.Estado||''))).length]].map(([label,value])=>'<div class="stat"><strong>'+esc(value)+'</strong><span>'+esc(label)+'</span></div>').join('');
+  $('seguimiento-list').innerHTML = rows.map(j=>{ const id=j['Nº fila']; const sg=seguimientoFor(j); const link=String(j['Link original']||''); return '<tr><td class="num">'+esc(id)+'</td><td><strong>'+esc(j.Cargo)+'</strong></td><td>'+esc(j.Empresa)+'</td><td>'+esc(j.Postulada?'Postulada':(j.Estado||''))+'</td><td>'+esc(j['Postulada el']||'')+'</td><td><input data-seg-next="'+esc(id)+'" value="'+esc(sg.next)+'" placeholder="Próximo paso"></td><td><input data-seg-rem="'+esc(id)+'" value="'+esc(sg.reminder)+'" placeholder="YYYY-MM-DD"></td><td class="act">'+(link.startsWith('http')?'<a href="'+esc(link)+'" target="_blank" rel="noopener">Abrir</a>':'')+'</td></tr>'; }).join('') || '<tr><td colspan="8" class="empty">Sin postulaciones/en proceso registradas.</td></tr>';
+}
+function exportSeguimientoCsv(){
+  const rows=seguimientoRows().map(j=>{ const sg=seguimientoFor(j); return [j['Nº fila'],j.Cargo,j.Empresa,(j.Postulada?'Postulada':j.Estado||''),j['Postulada el']||'',sg.next,sg.reminder,j['Link original']||'']; });
+  downloadText('empleo-tracker-seguimiento.csv', '\ufeff' + csv(['Nº','Cargo','Empresa','Estado','Postulada el','Próximo paso','Recordatorio','Link'], rows), 'text/csv;charset=utf-8');
+  showToast('Seguimiento exportado (local/manual).');
+}
+function render() { renderJobs(); renderCandidates(); renderCompanies(); renderContacts(); renderSourceReport(); renderSeguimiento(); }
 
 function renderReadiness() {
   const status = window.EMPLEO_STATUS;
@@ -1176,6 +1194,7 @@ function switchTab(name) {
   if (name === 'empresas') renderCompanies();
   if (name === 'nuevos') renderCandidates();
   if (name === 'diario') renderSourceReport();
+  if (name === 'seguimiento') renderSeguimiento();
   if (name === 'perfil') updateProfileStatus();
 }
 
@@ -1232,6 +1251,8 @@ $('candidate-only-new').addEventListener('change', renderCandidates);
   $('candidate-clear-local')?.addEventListener('click', () => { candidateState={}; saveCandidateState(); showToast('Estado local de candidatos limpiado (vistos/descartados).'); renderCandidates(); });
 $('refresh-candidates').addEventListener('click', refreshCandidates);
 $('export-candidates').addEventListener('click', exportCandidatesCsv);
+  $('export-seguimiento')?.addEventListener('click', exportSeguimientoCsv);
+  $('seguimiento-list')?.addEventListener('input', (e)=>{ const n=e.target.closest('[data-seg-next]'); const r=e.target.closest('[data-seg-rem]'); if(n) setSeguimiento(n.getAttribute('data-seg-next'), {next:n.value}); if(r) setSeguimiento(r.getAttribute('data-seg-rem'), {reminder:r.value}); });
 $('run-live-search').addEventListener('click', runLiveSearch);
 $('edit-profile').addEventListener('click', () => switchTab('perfil'));
 $('run-full-search').href = fullSearchUrl();
