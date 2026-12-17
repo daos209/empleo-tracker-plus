@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=2c3f47c629">
+  <link rel="stylesheet" href="styles.css?v=e68d8c2b6e">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -64,6 +64,12 @@
           <select id="contrato"><option value="">Todos</option><option value="indefinido">Indefinido</option><option value="plazo-fijo">Plazo fijo</option><option value="proyecto">Proyecto/Temporal</option><option value="honorarios">Honorarios/Boleta</option><option value="sin-honorarios">Sin honorarios (contrato)</option><option value="no-verificado">No verificado</option></select>
         </label>
         <label>Ubicación <input id="ubicacion" type="search" placeholder="Santiago, Rancagua, Chile, LATAM"></label>
+        <label>Alcance ubicación
+          <select id="scope-ubicacion">
+            <option value="chile-latam" selected>Chile/LATAM (default)</option>
+            <option value="global">Global (incluir worldwide)</option>
+          </select>
+        </label>
         <label>Inclusión
           <select id="inclusion"><option value="">Todas</option><option value="Sí">Sí verificado</option><option value="No verificado">No verificado</option><option value="No">No</option><option value="No aplica">No aplica</option></select>
         </label>
@@ -140,6 +146,9 @@
       <div class="toolbar">
         <label>Buscar candidato <input id="candidate-search" type="search" placeholder="Cargo, empresa, fuente, categoría, ubicación, modalidad"></label>
         <label class="check"><input id="candidate-only-new" type="checkbox"> Solo primera detección hoy</label>
+        <label class="check"><input id="candidate-hide-seen" type="checkbox"> Ocultar vistos</label>
+        <label class="check"><input id="candidate-hide-discarded" type="checkbox"> Ocultar descartados</label>
+        <label class="check"><input id="candidate-dedupe-url" type="checkbox" checked> Deduplicar URL</label>
       </div>
       <p id="candidate-profile-note" class="muted"></p>
       <p id="candidate-live-status" class="muted" aria-live="polite"></p>
@@ -304,12 +313,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=2c3f47c629"></script>
-  <script src="data/companies.js?v=2c3f47c629"></script>
-  <script src="data/contacts.js?v=2c3f47c629"></script>
-  <script src="data/candidates.js?v=2c3f47c629"></script>
-  <script src="data/source-report.js?v=2c3f47c629"></script>
-  <script src="data/status.js?v=2c3f47c629"></script>
-  <script src="app.js?v=2c3f47c629"></script>
+  <script src="data/jobs.js?v=e68d8c2b6e"></script>
+  <script src="data/companies.js?v=e68d8c2b6e"></script>
+  <script src="data/contacts.js?v=e68d8c2b6e"></script>
+  <script src="data/candidates.js?v=e68d8c2b6e"></script>
+  <script src="data/source-report.js?v=e68d8c2b6e"></script>
+  <script src="data/status.js?v=e68d8c2b6e"></script>
+  <script src="app.js?v=e68d8c2b6e"></script>
 </body>
 </html>
