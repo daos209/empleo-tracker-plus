@@ -68,7 +68,8 @@ Si falta un dato: `No verificado`.
 - - No incluir datos personales del usuario (CV, teléfono, correo personal, dirección, foto, documentos, credenciales).
 - No guardar secretos/tokens.
 - Sí se puede guardar información pública útil para buscar trabajo (URLs de vacantes/empresas, canales corporativos de postulación publicados por la empresa, nombres de empresa/cargo, ubicación laboral, requisitos y evidencia).
-- No recopilar ni guardar listas masivas de datos personales de terceros (correos personales, teléfonos personales, perfiles privados).
+- Datos de terceros para búsqueda laboral: permitido solo si son públicos y relevantes (ej. nombre/cargo público, correo/teléfono corporativo publicado para contacto laboral, URL de perfil/empresa pública, canal RRHH). Guardar con fuente.
+- No guardar datos sensibles/privados de terceros (dirección personal, documentos, datos no públicos) ni dumps masivos sin contexto laboral.
 
 ## Candidatos diarios
 
