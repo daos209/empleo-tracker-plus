@@ -17,3 +17,8 @@ tmp/
 drafts/
 *.eml
 !docs/*.eml
+.vscode/
+.idea/
+*.log
+*.tmp
+reports/daily/*.html
