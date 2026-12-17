@@ -456,6 +456,10 @@ async function scanArbeitnow(source) {
   } catch (error) { errors.push({ name: source.name, url, status: 'blocked', error: String(error?.message || error) }); }
 }
 for (const source of sources) {
+  if (source.enabled === false || source.scan === false || source.scan === 'manual' || source.scan === 'none') {
+    checks.push({ name: source.name, url: source.url || '', status: 'manual', note: 'Fuente manual/deshabilitada para scan automático.' });
+    continue;
+  }
   if (source.scan === 'duoc') await scanDuoc(source);
   else if (source.scan === 'workday3m') await scanWorkday3m(source);
   else if (source.scan === 'remotive') await scanRemotive(source);
