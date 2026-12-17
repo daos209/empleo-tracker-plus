@@ -200,7 +200,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | Bloqueado (sin integración/token/MCP escritura; solo asistido manual) | 0% |
 | V2-5 | P1 | Más fuentes Chile con extracción real | Agregar extractores permitidos (Laborum/Computrabajo/Trabajando/BNE/GetOnBoard) con evidencia y pruebas | Parcial (GetOnBoard/ChileTrabajos integrados; Laborum/Computrabajo siguen manuales por JS/403) | 40% |
 | V2-6 | P1 | Vista postulaciones/seguimiento manual | Lista postuladas + fecha/próximo paso/recordatorio local; sin auto-envío | Hecho (tab Seguimiento local, próximo paso/recordatorio, export CSV) | 100% |
-| V2-7 | P1 | Historial y exportación manual | Historial por vacante (cambios verificables) + exportación CSV/paquete diario para Notion manual | Parcial (export seguimiento/CSV y reportes; falta historial por vacante) | 40% |
+| V2-7 | P1 | Historial y exportación manual | Historial por vacante (cambios verificables) + exportación CSV/paquete diario para Notion manual | Parcial (export seguimiento/CSV/reportes; historial completo por vacante pendiente) | 50% |
 | V2-8 | P0 | Scraping/APIs por fuente para actualizar datos | Definir por fuente método permitido (API/RSS/JSON/HTML público), rate limit, reintentos y normalización; actualizar candidatos/vacantes solo con evidencia; sin LinkedIn scraping, sin datos personales, sin auto-postular | En curso (GetOnBoard API + ChileTrabajos HTML + Duoc paginado; intake-links.json para links manuales) | 50% |
 | V2-9 | P1 | CVs y flujo de envío por borradores | Plantillas/checklists CV por tipo de rol + flujo local de borradores (correo/GitHub/manual) sin PII ni auto-envío | Parcial (docs base creadas: `PLANTILLAS-CV.md`, `ENVIO-BORRADORES.md`) | 30% |
 | V2-10 | P1 | Verificar postulantes en vacantes verificadas | Registrar número de postulantes cuando la fuente lo publica; si no, “No publicado por fuente” con evidencia | Hecho (116/116 revisadas: 53 con número publicado, 63 sin número publicado por fuente; evidencia 2026-12-13) | 100% |
@@ -350,7 +350,7 @@ Objetivo: capturar más vacantes automáticamente desde fuentes permitidas, deja
 
 | ID | Acción | Salida esperada | Estado |
 |---|---|---|---|
-| A1 | Importador masivo de intake | Script para pegar URLs/texto y generar `data/intake-links.json` (dedupe, normalización). | Pendiente |
+| A1 | Importador masivo de intake | Script para pegar URLs/texto y generar `data/intake-links.json` (dedupe, normalización). | Hecho (`scripts/import-intake-links.mjs`) |
 | A2 | Registro de adaptadores por fuente | Definir por fuente: `api/rss/html/manual`, URL base, campos, rate limit, enabled/scan. | Parcial |
 | A3 | Parsers seguros por fuente pública | Extraer título/empresa/ubicación/link/fecha cuando el HTML/API sea público. | Parcial |
 | A4 | Detección de cambio/rotura de página | Guardar `lastOk`, `lastError`, `lastCount`, hash de muestra/selector; alertar si 0 resultados inesperados, 403/captcha, o cambia estructura. | Pendiente |
