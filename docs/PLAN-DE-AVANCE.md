@@ -343,3 +343,19 @@ gh run list --workflow=pages.yml --limit 5
 - **No es evidencia de cierre:** 403, captcha, timeout, error de red, login requerido, cambio temporal de portal.
 - 404: registrar incidente/evidencia; solo marcar cerrada si también hay confirmación de baja/expiración (si no, dejar nota "link caído/no confirmado").
 - Al cerrar: mantener registro (no borrar), `Estado`=Cerrada/Expirada/Descartada, `Ranking`=E, `Porcentaje ingreso`=0, `Cerrada el`/nota con evidencia.
+
+## Plan de automatización amplia (masiva pero revisada)
+
+Objetivo: capturar más vacantes automáticamente desde fuentes permitidas, dejando revisión humana obligatoria antes de `data/jobs.json`.
+
+| ID | Acción | Salida esperada | Estado |
+|---|---|---|---|
+| A1 | Importador masivo de intake | Script para pegar URLs/texto y generar `data/intake-links.json` (dedupe, normalización). | Pendiente |
+| A2 | Registro de adaptadores por fuente | Definir por fuente: `api/rss/html/manual`, URL base, campos, rate limit, enabled/scan. | Parcial |
+| A3 | Parsers seguros por fuente pública | Extraer título/empresa/ubicación/link/fecha cuando el HTML/API sea público. | Parcial |
+| A4 | Detección de cambio/rotura de página | Guardar `lastOk`, `lastError`, `lastCount`, hash de muestra/selector; alertar si 0 resultados inesperados, 403/captcha, o cambia estructura. | Pendiente |
+| A5 | Reporte de salud de fuentes | `data/source-report.json/md` con estado: ok, manual, bloqueado, cambió estructura, requiere reprogramar. | Parcial |
+| A6 | Ejecución programada | GitHub Actions corre scan+reporte; commit solo de candidatos/reportes; nunca auto-postula. | Parcial (ya existe) |
+| A7 | Cola de revisión humana | Revisar candidatos nuevos, marcar verificado/descartado y recién ahí pasar a `data/jobs.json`. | En curso |
+
+Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos privados/sensibles de terceros; toda vacante verificada requiere evidencia.
