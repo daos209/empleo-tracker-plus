@@ -7,13 +7,27 @@
   "scripts": {
     "start": "node scripts/serve.mjs",
     "build": "node scripts/build-data.mjs",
-    "test": "npm run build && node --check app.js && node --test tests/*.test.mjs",
+    "test": "npm run validate && npm run build && node --check app.js && node --test tests/*.test.mjs",
     "scan": "node scripts/daily-scan.mjs",
     "report:sources": "node scripts/source-report.mjs",
     "backup": "node scripts/backup.mjs",
-    "schedule:daily": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule-daily.ps1"
+    "schedule:daily": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule-daily.ps1",
+    "validate": "node scripts/validate-data.mjs",
+    "sync:counts": "node scripts/sync-counts.mjs"
   },
-  "keywords": ["empleo", "chile", "remoto", "LATAM", "inclusión", "TI", "adyacente", "no-TI", "github-pages"],
+  "keywords": [
+    "empleo",
+    "chile",
+    "remoto",
+    "LATAM",
+    "inclusión",
+    "TI",
+    "adyacente",
+    "no-TI",
+    "github-pages"
+  ],
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
