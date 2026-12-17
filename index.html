@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=80f035e629">
+  <link rel="stylesheet" href="styles.css?v=b69f2dd024">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -36,6 +36,8 @@
       <p class="muted">La búsqueda incluye <strong>todas las ofertas y empresas</strong>, estén o no etiquetadas como inclusivas. <strong>Ley inclusión=No verificado</strong> no excluye ni significa que la empresa no contrate personas con discapacidad.</p>
       <div id="stats" class="stats" aria-live="polite"></div>
 
+      <details class="filters-wrap" open>
+        <summary>Filtros</summary>
       <form id="filters" class="filters">
         <label class="wide">Buscar
           <input id="search" type="search" placeholder="Nº, cargo, empresa, requisitos, palabra clave, ubicación">
@@ -78,6 +80,7 @@
         <label class="check"><input id="hide-closed" type="checkbox"> Ocultar cerrada/expirada/descartada</label>
         <div class="filter-actions wide"><button type="reset">Limpiar</button><button id="save-filters" type="button">Guardar filtros</button><button id="export-jobs" type="button">Exportar CSV</button></div>
       </form>
+      </details>
       <p id="filters-status" class="muted" aria-live="polite"></p>
 
       <div class="quick" aria-label="Filtros rápidos">
@@ -301,12 +304,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=80f035e629"></script>
-  <script src="data/companies.js?v=80f035e629"></script>
-  <script src="data/contacts.js?v=80f035e629"></script>
-  <script src="data/candidates.js?v=80f035e629"></script>
-  <script src="data/source-report.js?v=80f035e629"></script>
-  <script src="data/status.js?v=80f035e629"></script>
-  <script src="app.js?v=80f035e629"></script>
+  <script src="data/jobs.js?v=b69f2dd024"></script>
+  <script src="data/companies.js?v=b69f2dd024"></script>
+  <script src="data/contacts.js?v=b69f2dd024"></script>
+  <script src="data/candidates.js?v=b69f2dd024"></script>
+  <script src="data/source-report.js?v=b69f2dd024"></script>
+  <script src="data/status.js?v=b69f2dd024"></script>
+  <script src="app.js?v=b69f2dd024"></script>
 </body>
 </html>
