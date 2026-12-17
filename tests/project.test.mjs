@@ -40,10 +40,10 @@ test('Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-rank
   }
 });
 
-test('395 empresas, N empresa contiguo 1-395', () => {
-  assert.equal(companies.length, 395);
+test('422 empresas, N empresa contiguo 1-422', () => {
+  assert.equal(companies.length, 422);
   const nums = companies.map((c) => c['Nº empresa']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 395 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 422 }, (_, i) => i + 1));
 });
 
 test('Contactos no autoenviados; 7 canales inclusivos verificados con fuente y correo', () => {

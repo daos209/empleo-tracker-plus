@@ -516,5 +516,71 @@
     "type": "company",
     "category": "ti",
     "notes": "Portal oficial Google Careers. Revisado 2026-12-16; roles en Chile suelen ser senior, pero hay vacantes técnicas puntuales."
+  },
+  {
+    "name": "Bolsa Nacional de Empleo (BNE)",
+    "url": "https://www.bne.cl/",
+    "scan": false,
+    "query": "Canal estatal empleo; revisar manualmente (Ley 21.015/falta postulantes)."
+  },
+  {
+    "name": "Dirección del Trabajo - Inclusión Laboral",
+    "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-22799.html",
+    "scan": false,
+    "query": "Referencia normativa/fiscalización; no es bolsa."
+  },
+  {
+    "name": "IncluyeLaboral",
+    "url": "https://incluyelaboral.cl/",
+    "scan": false,
+    "query": "Portal inclusivo Ley 21.015; revisar manualmente."
+  },
+  {
+    "name": "ExpoInclusión",
+    "url": "https://expoinclusion.cl/",
+    "scan": false,
+    "query": "Feria virtual inclusiva; revisar manualmente."
+  },
+  {
+    "name": "Trabajando.com",
+    "url": "https://www.trabajando.cl/",
+    "scan": false,
+    "query": "Portal masivo; revisar manualmente ofertas Ley 21.015/inclusión."
+  },
+  {
+    "name": "Fundación ConTrabajo",
+    "url": "https://fundacioncontrabajo.cl/",
+    "scan": false,
+    "query": "Intermediación inclusiva; revisar manualmente (postulaciones pueden estar suspendidas)."
+  },
+  {
+    "name": "Fundación Ronda",
+    "url": "https://rondachile.cl/",
+    "scan": false,
+    "query": "Formación/intermediación inclusiva; revisar manualmente."
+  },
+  {
+    "name": "Fundación Emplea",
+    "url": "https://fundacionemplea.cl/",
+    "scan": false,
+    "query": "Capacitación/intermediación inclusiva; revisar manualmente."
+  },
+  {
+    "name": "Fundación Luz",
+    "url": "https://fundacionluz.cl/",
+    "scan": false,
+    "query": "Intermediación discapacidad visual; revisar manualmente."
+  },
+  {
+    "name": "Fundación Descúbreme",
+    "url": "https://descubreme.cl/",
+    "scan": false,
+    "query": "Inclusión cognitiva; revisar manualmente."
+  },
+  {
+    "name": "Fundación Coanil",
+    "url": "https://coanil.cl/",
+    "scan": false,
+    "query": "Empleo con apoyo; revisar manualmente."
   }
 ]
