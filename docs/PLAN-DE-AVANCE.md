@@ -360,3 +360,4 @@ Objetivo: capturar más vacantes automáticamente desde fuentes permitidas, deja
 | A8 | Dedupe entre fuentes | Detectar duplicados por URL normalizada + empresa+cargo+ubicación; marcar “duplicado en otra fuente” pero conservarlo como evidencia. No eliminar ni bajar prioridad del registro principal; vincular fuente secundaria. | Parcial |
 
 Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos privados/sensibles de terceros; toda vacante verificada requiere evidencia.
+- Regla de incompletos/no verificados (2026-12-17): mantener registros incompletos como `No verificado` (no inventar). Guardar URL/fuente/evidencia y listar campos faltantes para completar después; no descartarlos solo por faltar detalles.
