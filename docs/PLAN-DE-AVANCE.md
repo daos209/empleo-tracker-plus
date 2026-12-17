@@ -330,7 +330,7 @@ gh run list --workflow=pages.yml --limit 5
 
 | Idea | Uso en este proyecto | Estado | Decisión |
 |---|---|---|---|
-| ADRs livianos en `docs/adr/` | Registrar decisiones estructurales (cache-busting, modelo candidatos, AI local-first) con contexto/alternativas. | Pendiente | Por decidir |
-| Checklist release/rollback | Checklist corto para GitHub Pages: build/test, cache-bust, push, verificación en web, rollback por commit. | Pendiente | Por decidir |
-| Convención de “migración JSON” | Cuando cambie esquema de `data/*.json`, documentar compatibilidad + script + test. | Pendiente | Por decidir |
+| ADRs livianos en `docs/adr/` | Registrar decisiones estructurales (cache-busting, modelo candidatos, AI local-first) con contexto/alternativas. | Implementado | Aprobado (2026-12-17) |
+| Checklist release/rollback | Checklist corto para GitHub Pages: build/test, cache-bust, push, verificación en web, rollback por commit. | Implementado | Aprobado (2026-12-17) |
+| Convención de “migración JSON” | Cuando cambie esquema de `data/*.json`, documentar compatibilidad + script + test. | Implementado | Aprobado (2026-12-17) |
 | Mantener “comandos canónicos” en docs | Evitar ambigüedad operativa (ya existe en parte: `npm test`, `npm run build`). | Parcial | Mantener |

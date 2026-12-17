@@ -10,6 +10,8 @@ Regla: si un documento no está listado aquí, es borrador/legacy y debe revisar
 3. `ESTADO.md` — estado real actual (vigente).
 4. `PLAN-DE-AVANCE.md` — plan vigente y backlog.
 5. `REGLAS-DE-DATOS.md` — reglas de datos (qué se puede registrar y cómo).
+- `CONVENCION-MIGRACION-JSON.md` - regla para cambios de esquema en `data/*.json`.
+- `adr/` - decisiones de arquitectura/operación (ADRs).
 
 ## Documentos por propósito
 
@@ -17,6 +19,7 @@ Regla: si un documento no está listado aquí, es borrador/legacy y debe revisar
 - `GUIA-DE-USO.md` — uso de la UI/pestañas.
 - `INSTALACION.md` — instalación/despliegue local.
 - `DATOS-Y-RESPALDO.md` — datos, respaldo y restauración.
+- `RELEASE-Y-ROLLBACK.md` - checklist de publicación GitHub Pages y rollback.
 - `AUTOMATIZACION.md` — escaneo/reportes automáticos (qué hace y qué NO hace).
 - `NOTION.md` — uso de Notion/manual sync (sin secretos).
 
