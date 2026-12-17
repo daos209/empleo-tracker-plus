@@ -322,3 +322,15 @@ gh run list --workflow=pages.yml --limit 5
 ## Pendiente técnico (cache/web)
 - [ ] Automatizar versión cache-busting (`?v=`) en `index.html` al ejecutar `scripts/build-data.mjs` (o hash por archivo) para evitar que GitHub Pages/navegador sirvan JS/CSS/data viejos.
 - [ ] Antes de push UI: `node --check app.js` + `node --test` (regla obligatoria).
+
+
+## Ideas externas (por evaluar, no aprobadas)
+> Fuente de detalle: `docs/REFERENCIAS-EXTERNAS-IDEAS.md` (registro de referencia).  
+> Estas ideas **no cambian** el alcance ni las reglas hasta que se aprueben.
+
+| Idea | Uso en este proyecto | Estado | Decisión |
+|---|---|---|---|
+| ADRs livianos en `docs/adr/` | Registrar decisiones estructurales (cache-busting, modelo candidatos, AI local-first) con contexto/alternativas. | Pendiente | Por decidir |
+| Checklist release/rollback | Checklist corto para GitHub Pages: build/test, cache-bust, push, verificación en web, rollback por commit. | Pendiente | Por decidir |
+| Convención de “migración JSON” | Cuando cambie esquema de `data/*.json`, documentar compatibilidad + script + test. | Pendiente | Por decidir |
+| Mantener “comandos canónicos” en docs | Evitar ambigüedad operativa (ya existe en parte: `npm test`, `npm run build`). | Parcial | Mantener |
