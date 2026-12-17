@@ -357,6 +357,6 @@ Objetivo: capturar más vacantes automáticamente desde fuentes permitidas, deja
 | A5 | Reporte de salud de fuentes | `data/source-report.json/md` con estado: ok, manual, bloqueado, cambió estructura, requiere reprogramar. | Parcial |
 | A6 | Ejecución programada | GitHub Actions corre scan+reporte; commit solo de candidatos/reportes; nunca auto-postula. | Parcial (ya existe) |
 | A7 | Cola de revisión humana | Revisar candidatos nuevos, marcar verificado/descartado y recién ahí pasar a `data/jobs.json`. | En curso |
-| A8 | Dedupe entre fuentes | Detectar duplicados por URL normalizada + empresa+cargo+ubicación; marcar “duplicado en otra fuente” y conservar la fuente original. | Parcial |
+| A8 | Dedupe entre fuentes | Detectar duplicados por URL normalizada + empresa+cargo+ubicación; marcar “duplicado en otra fuente” pero conservarlo como evidencia. No eliminar ni bajar prioridad del registro principal; vincular fuente secundaria. | Parcial |
 
 Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos privados/sensibles de terceros; toda vacante verificada requiere evidencia.
