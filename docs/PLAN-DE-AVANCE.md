@@ -334,3 +334,10 @@ gh run list --workflow=pages.yml --limit 5
 | Checklist release/rollback | Checklist corto para GitHub Pages: build/test, cache-bust, push, verificación en web, rollback por commit. | Implementado | Aprobado (2026-12-17) |
 | Convención de “migración JSON” | Cuando cambie esquema de `data/*.json`, documentar compatibilidad + script + test. | Implementado | Aprobado (2026-12-17) |
 | Mantener “comandos canónicos” en docs | Evitar ambigüedad operativa (ya existe en parte: `npm test`, `npm run build`). | Parcial | Mantener |
+
+## Regla operativa: cómo detectar cierre/expiración de vacante
+- No asumir cierre por una sola señal débil.
+- Evidencia válida: aviso original indica cerrada/expirada/proceso finalizado/no disponible; desaparece del listado oficial con verificación; fecha de expiración vencida (evidencia); confirmación del empleador/fuente oficial.
+- **No es evidencia de cierre:** 403, captcha, timeout, error de red, login requerido, cambio temporal de portal.
+- 404: registrar incidente/evidencia; solo marcar cerrada si también hay confirmación de baja/expiración (si no, dejar nota "link caído/no confirmado").
+- Al cerrar: mantener registro (no borrar), `Estado`=Cerrada/Expirada/Descartada, `Ranking`=E, `Porcentaje ingreso`=0, `Cerrada el`/nota con evidencia.
