@@ -582,5 +582,47 @@ window.EMPLEO_SOURCES = [
     "url": "https://coanil.cl/",
     "scan": false,
     "query": "Empleo con apoyo; revisar manualmente."
+  },
+  {
+    "name": "Portal de Empleos Públicos",
+    "url": "https://www.empleospublicos.cl",
+    "scan": false,
+    "query": "Portal estatal empleos públicos; revisar manualmente (ajustes por discapacidad)."
+  },
+  {
+    "name": "Talent.com Chile",
+    "url": "https://cl.talent.com",
+    "scan": false,
+    "query": "Agregador; revisar manualmente ofertas Ley 21.015."
+  },
+  {
+    "name": "Trabajo.org Chile",
+    "url": "https://cl.trabajo.org",
+    "scan": false,
+    "query": "Agregador; revisar manualmente ofertas inclusivas/discapacidad."
+  },
+  {
+    "name": "Buscojobs Chile",
+    "url": "https://www.buscojobs.cl",
+    "scan": false,
+    "query": "Portal empleo; revisar manualmente ofertas Ley 21.015."
+  },
+  {
+    "name": "Inclusiva Consultores",
+    "url": "https://www.inclusivaconsultores.com",
+    "scan": false,
+    "query": "Consultora DEI; canal postulación manual."
+  },
+  {
+    "name": "Edutalent",
+    "url": "https://www.edutalent.cl",
+    "scan": false,
+    "query": "Portal educativo; revisar vacantes inclusivas manualmente."
+  },
+  {
+    "name": "LatoJobs",
+    "url": "https://www.latojobs.com",
+    "scan": false,
+    "query": "Portal remoto LATAM; revisar vacantes inclusivas manualmente."
   }
 ];
