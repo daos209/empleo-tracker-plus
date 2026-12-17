@@ -14,7 +14,8 @@
     "schedule:daily": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule-daily.ps1",
     "validate": "node scripts/validate-data.mjs",
     "sync:counts": "node scripts/sync-counts.mjs",
-    "intake:import": "node scripts/import-intake-links.mjs"
+    "intake:import": "node scripts/import-intake-links.mjs",
+    "sync:plan": "node scripts/sync-plan-progress.mjs"
   },
   "keywords": [
     "empleo",

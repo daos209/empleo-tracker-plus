@@ -194,7 +194,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
-| V2-1 | P0 | Cola de ofertas por verificar (leads, no personas) | Priorizar vacantes activas TI/soporte/dev/remoto Chile; checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; solo agregar a jobs.json si calza. El pool es intake, no objetivo. | En curso (pool 450 candidatos (revisados por metadatos; 0 pendientes manuales) sin verificar; verificación manual por lotes con evidencia en `reports/verification-log.md`) | En curso |
+| V2-1 | P0 | Cola de ofertas por verificar (leads, no personas) | Priorizar vacantes activas TI/soporte/dev/remoto Chile; checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; solo agregar a jobs.json si calza. El pool es intake, no objetivo. | En curso (pool 450 candidatos (revisados por metadatos; 0 pendientes manuales) sin verificar; verificación manual por lotes con evidencia en `reports/verification-log.md`) | 40% |
 | V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto Chile/LATAM; evita resultados worldwide no deseados | Hecho (UI + filtro local, default Chile/LATAM) | 100% |
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | Hecho (dedupe URL, ocultar vistos/descartados, estado local persistente, limpieza local; priorización por calce por perfil) | 100% |
 | V2-4 | P0 | Sync Notion asistido (chat/MCP) | Flujo dry-run + confirmación + aplicar diffs por lotes; reporte; sin auto-sync | Bloqueado (sin integración/token/MCP escritura; solo asistido manual) | 0% |
@@ -338,6 +338,20 @@ gh run list --workflow=pages.yml --limit 5
 | Checklist release/rollback | Checklist corto para GitHub Pages: build/test, cache-bust, push, verificación en web, rollback por commit. | Implementado | Aprobado (2026-12-17) |
 | Convención de “migración JSON” | Cuando cambie esquema de `data/*.json`, documentar compatibilidad + script + test. | Implementado | Aprobado (2026-12-17) |
 | Mantener “comandos canónicos” en docs | Evitar ambigüedad operativa (ya existe en parte: `npm test`, `npm run build`). | Parcial | Mantener |
+
+<!-- PLAN_PROGRESS_START -->
+**Resumen automático v1.2:** 61% (10 ítems)
+- V2-1: 40%
+- V2-2: 100%
+- V2-3: 100%
+- V2-4: 0%
+- V2-5: 40%
+- V2-6: 100%
+- V2-7: 50%
+- V2-8: 50%
+- V2-9: 30%
+- V2-10: 100%
+<!-- PLAN_PROGRESS_END -->
 
 ## Regla operativa: cómo detectar cierre/expiración de vacante
 - No asumir cierre por una sola señal débil.
