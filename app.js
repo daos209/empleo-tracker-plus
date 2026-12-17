@@ -747,14 +747,15 @@ function renderCandidates() {
     ['En vivo', liveCandidates.length],
     ['Última ejecución', generated]
   ].map(([label, value]) => `<div class="stat"><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('');
-  $('candidate-list').innerHTML = list.map((candidate) => {
+  $('candidate-list').innerHTML = list.map((candidate, i) => {
     const link = String(candidate['Link original'] || '');
     const isNew = candidate['Primera detección'] === today;
     const isProfileMatch = profileState.apply && terms.length > 0 && candidateMatchesProfileValues(candidate);
     const duplicate = candidateDuplicateInfo(candidate, duplicateMap);
-    const fields = ['Fuente', 'Categoría', 'Tags', 'Ubicación', 'Modalidad', 'Tipo', 'Salario', 'Publicado', 'Primera detección', 'Última detección', 'Ley inclusión', 'Match con perfil'];
-    return `<article class="card"><h3>${esc(candidate.Cargo)} ${isNew ? '<span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? '<span class="type-badge">Mi perfil</span>' : ''}${duplicate.possible ? `<span class="type-badge duplicate">Posible duplicado (${esc(duplicate.count)})</span>` : ''}</h3><p class="muted"><strong>${esc(candidate.Empresa)}</strong> · ${esc(safe(candidate['Estado'], 'Candidato sin verificar'))}</p><dl class="compact">${fields.map((name) => `<dt>${esc(name)}</dt><dd>${esc(safe(candidate[name]))}</dd>`).join('')}</dl>${duplicate.possible ? `<p class="muted"><strong>Posible duplicado:</strong> hay ${esc(duplicate.count)} candidatos con empresa y cargo equivalentes. No se borra ni fusiona; revisa los originales antes de decidir.</p>` : ''}<p class="muted">Candidato sin verificar. No es una vacante confirmada; no postular ni contactar automáticamente.</p>${link.startsWith('http') ? `<a class="button" href="${esc(link)}" target="_blank" rel="noopener">Abrir original</a>` : ''}</article>`;
-  }).join('') || '<p class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa “Buscar ahora” o ejecuta la búsqueda completa; un bloqueo no es cierre.</p>';
+    const review = safe(candidate['EstadoRevision'] || candidate['Estado revisión'] || candidate.Estado, 'Sin revisar');
+    const badges = `${isNew ? ' <span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? ' <span class="type-badge">Mi perfil</span>' : ''}${duplicate.possible ? ` <span class="type-badge duplicate">Posible dup. (${esc(duplicate.count)})</span>` : ''}`;
+    return `<tr><td class="num">${i + 1}</td><td><strong>${esc(candidate.Cargo)}</strong>${badges}<small>${esc(safe(candidate.Categoría))}</small></td><td>${esc(candidate.Empresa)}</td><td>${esc(safe(candidate['Ubicación']))}</td><td>${esc(safe(candidate.Modalidad))}</td><td>${esc(safe(candidate.Fuente))}</td><td>${esc(safe(candidate.Publicado || candidate['Primera detección']))}</td><td>${esc(review)}${duplicate.possible ? '<small>Posible duplicado</small>' : ''}</td><td class="act">${link.startsWith('http') ? `<a href="${esc(link)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td></tr>`;
+  }).join('') || '<tr><td colspan="9" class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa "Buscar ahora" o ejecuta la búsqueda completa.</td></tr>';
   $('candidate-live-status').textContent = candidateStatusText();
   updateCandidateProfileNote();
   updateProfileStatus();
