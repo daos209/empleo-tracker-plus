@@ -1,5 +1,5 @@
 window.EMPLEO_CANDIDATES = {
-  "generatedAt": "2026-12-17T04:47:59.495Z",
+  "generatedAt": "2026-12-17T17:43:09.644Z",
   "date": "2026-12-17",
   "searchScope": "all_jobs_including_unlabeled",
   "source": "GitHub Actions daily-scan",
@@ -6838,7 +6838,7 @@ window.EMPLEO_CANDIDATES = {
       "Cargo": "Analista De Datos Jr Startup Retail Tech 1 A 3 Anos De Experiencia",
       "Empresa": "No verificado",
       "Fuente": "ChileTrabajos",
-      "Fuente URL": "https://www.chiletrabajos.cl/trabajos/desarrollo",
+      "Fuente URL": "https://www.chiletrabajos.cl/trabajos/informatica",
       "Link original": "https://www.chiletrabajos.cl/trabajo/analista-de-datos-jr-startup-retail-tech-1-a-3-anos-de-experiencia-3950775",
       "Ubicación": "Chile",
       "Modalidad": "No verificado",
