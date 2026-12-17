@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const base = process.cwd();
@@ -6,7 +6,21 @@ const readJson = (path) => JSON.parse(fs.readFileSync(`${base}/${path}`, 'utf8')
 
 function matchesSourceName(item, name) {
   const actual = String(item?.name || '');
-  return actual === name || actual.startsWith(`${name} /`) || actual.startsWith(`${name} ·`) || actual.startsWith(`${name} (`);
+  return actual === name || actual.startsWith(`${name} /`) || actual.startsWith(`${name} ��`) || actual.startsWith(`${name} (`);
+}
+
+function classifyAccess(source, status) {
+  const scan = String(source.scan || 'http').toLowerCase();
+  const url = String(source.url || '').toLowerCase();
+  const name = String(source.name || '').toLowerCase();
+  if (name.includes('linkedin')) return { accessMode: 'manual_only', action: 'No automatizar (ToS/anti-bot/login; solo URL manual)' };
+  if (status === 'rendering' || scan === 'duoc' || scan === 'render') return { accessMode: 'js_render', action: 'Manual o extractor con navegador ya permitido; no evadir anti-bot' };
+  if (status === 'error') return { accessMode: 'blocked_or_unstable', action: 'Revisar manualmente; no evadir 403/CAPTCHA/login' };
+  if (['getonboard','remotive','jobicy','remoteok','arbeitnow','himalayas','api'].includes(scan) || url.includes('/api') || url.endsWith('.json')) {
+    return { accessMode: 'api_publica', action: 'Automatizable (API pública, con rate limit)' };
+  }
+  if (scan === 'rss' || url.includes('rss') || url.includes('feed')) return { accessMode: 'rss_publico', action: 'Automatizable (RSS público, con rate limit)' };
+  return { accessMode: 'html_publico', action: 'Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)' };
 }
 
 export function buildSourceReport({ sources, candidates, checks = [], errors = [], renderingChecks = [], date = null, generatedAt = null }) {
@@ -19,10 +33,11 @@ export function buildSourceReport({ sources, candidates, checks = [], errors = [
     const sourceRendering = renderingChecks.filter((item) => matchesSourceName(item, name));
     const sourceCandidates = candidateList.filter((candidate) => {
       const actual = String(candidate.Fuente || '');
-      return actual === name || actual.startsWith(`${name} ·`) || actual.startsWith(`${name} (`);
+      return actual === name || actual.startsWith(`${name} ��`) || actual.startsWith(`${name} (`);
     });
     const blocked = sourceErrors.filter((item) => /blocked|not_found|DNS|TLS|http_|captcha|rendering/i.test(String(item.status || item.error || ''))).length;
     const status = sourceErrors.length ? 'error' : sourceRendering.length ? 'rendering' : sourceChecks.length ? 'ok' : 'not_checked';
+    const access = classifyAccess(source, status);
     return {
       name,
       url: source.url || '',
@@ -33,7 +48,8 @@ export function buildSourceReport({ sources, candidates, checks = [], errors = [
       blocked,
       rendering: sourceRendering.length,
       lastRun: date,
-      status
+      status,
+      ...access
     };
   });
   const summary = {
@@ -41,7 +57,8 @@ export function buildSourceReport({ sources, candidates, checks = [], errors = [
     withCandidates: rows.filter((row) => row.candidates > 0).length,
     withErrors: rows.filter((row) => row.errors > 0).length,
     blocked: rows.filter((row) => row.blocked > 0).length,
-    rendering: rows.filter((row) => row.rendering > 0).length
+    rendering: rows.filter((row) => row.rendering > 0).length,
+    byAccessMode: rows.reduce((acc, row) => { acc[row.accessMode] = (acc[row.accessMode] || 0) + 1; return acc; }, {})
   };
   return {
     generatedAt: generatedAt || new Date().toISOString(),
@@ -75,5 +92,5 @@ export function sourceReportFromFiles() {
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const report = sourceReportFromFiles();
   fs.writeFileSync(`${base}/data/source-report.json`, JSON.stringify(report, null, 2) + '\n');
-  console.log(JSON.stringify({ file: 'data/source-report.json', date: report.date, sources: report.sources.length, candidates: report.candidateCount, errors: report.summary.withErrors }, null, 2));
+  console.log(JSON.stringify({ file: 'data/source-report.json', date: report.date, sources: report.sources.length, candidates: report.candidateCount, errors: report.summary.withErrors, byAccessMode: report.summary.byAccessMode }, null, 2));
 }
