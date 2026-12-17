@@ -360,5 +360,6 @@ Objetivo: capturar más vacantes automáticamente desde fuentes permitidas, deja
 | A8 | Dedupe entre fuentes | Detectar duplicados por URL normalizada + empresa+cargo+ubicación; marcar “duplicado en otra fuente” pero conservarlo como evidencia. No eliminar ni bajar prioridad del registro principal; vincular fuente secundaria. | Parcial |
 
 Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos privados/sensibles de terceros; toda vacante verificada requiere evidencia.
+- Regla TOS por fuente (2026-12-17): antes de automatizar una fuente, revisar sus Términos y Condiciones/robots/política de uso. Si prohíben scraping/extracción automatizada o requieren login, usar modo manual/intake de URLs y registrar la restricción en `data/sources.json`/`docs`.
 - Restricción Duoc (2026-12-17): Términos DuocLaboral prohíben herramientas automatizadas de extracción de datos (scraping). Duoc queda en modo manual/intake de URLs; no usar extracción automatizada.
 - Regla de incompletos/no verificados (2026-12-17): mantener registros incompletos como `No verificado` (no inventar). Guardar URL/fuente/evidencia y listar campos faltantes para completar después; no descartarlos solo por faltar detalles.
