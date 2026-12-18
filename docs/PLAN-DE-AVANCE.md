@@ -17,7 +17,7 @@
 | Inclusión (decisión documentada) | 100% | 165/165; incluye overrides manuales documentados |
 | Revisión browser fuentes activas (lote) | 100% | Fuentes activas del tracker revisadas (Duoc, CT, CL, Lab, Trabajando, GetOnBrd, HiringCafe, BNE/Accenture/Google/Remotive/etc.). Cierres evidenciados: Nº72, Nº141. Alertas/correos nuevos = flujo continuo |
 | TOS/automatización segura | 100% | Revisión operativa completa (2026-12-18): todas las fuentes con decisión registrada (manual/conservador/condiciones). No asesoría legal; revalidar si cambian TOS. |
-| V2-4 Notion auto-sync | 0% | Bloqueado por token/MCP write |
+| Notion sync | N/A | Descartado (no requerido; proyecto/seguimiento quedan en el repo) |
 
 _Actualizar estos % en cada sesión cuando cambie el estado._
 
@@ -314,7 +314,7 @@ gh run list --workflow=pages.yml --limit 5
 | P1 | Normalizar sueldo/contrato para priorizar | Orden/filtro consistente; preferir contrato sobre honorarios | Pendiente |
 | P1 | Dedupe y calidad de datos | Sin duplicados por URL/ID; campos obligatorios completos | Pendiente |
 | P2 | Adaptadores de fuentes (BNE/OMIL/Computrabajo) | Extracción más robusta sin bypass anti-bot | Pendiente |
-| Bloqueado | Sync automático Notion GitHub→Notion | Requiere integración/token/configuración fuera del repo | Bloqueado |
+| Descartado | Sync automático Notion | No requerido; proyecto/seguimiento en repo | Descartado |
 
 ### Decisiones vigentes
 - Priorizar empleos **con contrato** (indefinido/plazo fijo/dependiente) y sueldo sobre mínimo; honorarios solo si el usuario lo decide.
@@ -386,6 +386,22 @@ gh run list --workflow=pages.yml --limit 5
 - **No es evidencia de cierre:** 403, captcha, timeout, error de red, login requerido, cambio temporal de portal.
 - 404: registrar incidente/evidencia; solo marcar cerrada si también hay confirmación de baja/expiración (si no, dejar nota "link caído/no confirmado").
 - Al cerrar: mantener registro (no borrar), `Estado`=Cerrada/Expirada/Descartada, `Ranking`=E, `Porcentaje ingreso`=0, `Cerrada el`/nota con evidencia.
+
+## Plan v1.3 (propuesta, mejora continua)
+
+Objetivo: mejorar calidad operativa y UX sin romper reglas (sin auto-postulación, sin bypass, sin PII).
+
+| ID | Tarea | Estado | % | Criterio de listo |
+|---|---|---|---:|---|
+| V3-1 | Indicador "stale" (días desde última revisión) + filtro "requiere revisión" | Pendiente | 0% | Se ve en tabla/filtros y no altera datos fuente. |
+| V3-2 | Validación de esquema JSON en tests/CI (campos, enums, Nº fila contiguo) | Hecho | 100% | Test `V3-2` valida esquema/enums de jobs/candidates/contacts/sources; además normalizó faltantes de esquema en jobs 148-165. |
+| V3-3 | Vista rápida de acciones (Postular/Revisar/Seguimiento/Cerradas) + filtro mención inclusión sí / Ley no verificada | Pendiente | 0% | Filtros útiles sin cambiar reglas de datos. |
+| V3-4 | Reporte salud de fuentes (OK/bloqueado/manual/cambió) | Pendiente | 0% | Reporte generado desde datos/revisión, con evidencia/fecha. |
+| V3-5 | Normalización suave ubicación/modalidad/contrato (sin inventar) | Pendiente | 0% | Solo normaliza valores existentes; faltantes siguen `No verificado`. |
+
+Notas:
+- Notion sync descartado (no requerido; proyecto/seguimiento quedan en el repo).
+- Alertas/correos nuevos: flujo continuo (investigar -> evidencia -> agregar/cerrar).
 
 ## Plan de automatización amplia (masiva pero revisada)
 

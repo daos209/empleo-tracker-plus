@@ -317,3 +317,43 @@ test('Generated JS data exists and no secrets', () => {
   const source = readFileSync(`${base}/app.js`, 'utf8');
   assert.doesNotMatch(source, /Bearer\s+[A-Za-z0-9_-]+|ghp_[A-Za-z0-9]+|ntn_[A-Za-z0-9]+/);
 });
+
+test('Schema JSON: campos requeridos y enums válidos (V3-2)', () => {
+  const jobKeys = ['id','Nº fila','Cargo','Empresa','Nº empresa','Empleador legal','Marca','Estado','Cerrada','Cerrada el','Motivo cierre','Modalidad','Ubicación','Turnos','Rotación','Horas','Noche','7x2','7x7','Faena','Seniority','Tipo','Salario','Renta','Salud','Seguridad','Traslado','Alojamiento','Viajes','Fecha publicación','Fecha expira','Última revisión','Fuente','Fuente URL','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Movilidad','Movilidad propia','Movilidad propia requerida','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Carta personalizada','Postulada','Postulada el','En proceso','Notion URL','Mención inclusión en oferta','Norma/ley mencionada'];
+  const estados = new Set(['Abierta','Por revisar','Cerrada','Expirada','Activa','Postulada','Lead nuevo','Descartada']);
+  const match = new Set(['Alto','Medio','Bajo','No evaluado']);
+  const ranking = new Set(['A','B','C','D','E']);
+  const familia = new Set(['TI','Adyacente','No TI','No evaluado']);
+  const ley = new Set(['Sí','No','No verificado','No aplica']);
+  const mencion = new Set(['Sí','No','No verificado']);
+  for (const job of jobs) {
+    for (const k of jobKeys) assert.ok(Object.hasOwn(job, k), `job ${job['Nº fila']} missing ${k}`);
+    assert.ok(Number.isInteger(job['Nº fila']) && job['Nº fila'] > 0);
+    assert.ok(estados.has(job.Estado), `Estado inválido ${job['Nº fila']}: ${job.Estado}`);
+    assert.ok(match.has(job['Match con perfil']), `Match inválido ${job['Nº fila']}`);
+    assert.ok(ranking.has(job.Ranking), `Ranking inválido ${job['Nº fila']}`);
+    assert.ok(familia.has(job['Familia de cargo']), `Familia inválida ${job['Nº fila']}`);
+    assert.ok(ley.has(job['Ley inclusión']), `Ley inclusión inválida ${job['Nº fila']}`);
+    assert.ok(mencion.has(job['Mención inclusión en oferta']), `Mención inválida ${job['Nº fila']}`);
+    assert.equal(typeof job.Cerrada, 'boolean', `Cerrada bool ${job['Nº fila']}`);
+    assert.equal(typeof job.Postulada, 'boolean', `Postulada bool ${job['Nº fila']}`);
+    assert.equal(typeof job['En proceso'], 'boolean', `En proceso bool ${job['Nº fila']}`);
+    assert.equal(typeof job['Porcentaje ingreso'], 'number');
+  }
+  const companyKeys = ['Nº empresa','Empresa'];
+  for (const c of companies) {
+    for (const k of companyKeys) assert.ok(Object.hasOwn(c, k), `company missing ${k}`);
+    assert.equal(typeof c['Nº empresa'], 'number');
+    assert.equal(typeof c.Empresa, 'string');
+  }
+  const contactKeys = ['Nº_empresa','Empresa','Correo','ContactoRRHH','WhatsApp','FuenteURL','Match','LeyInclusion','ContactoEnviado'];
+  for (const c of contacts) for (const k of contactKeys) assert.ok(Object.hasOwn(c, k), `contact missing ${k}`);
+  const candKeys = ['Cargo','Empresa','Fuente','Fuente URL','Link original','Ubicación','Modalidad','Tipo','Categoría','Tags','Resumen','Salario','Publicado','Estado','Ley inclusión','Match con perfil','Ranking','Porcentaje ingreso','Primera detección','Última detección','Notas','VerificacionEstado','VerificacionFecha','VerificacionNota'];
+  for (const c of (candidateData.candidates || [])) for (const k of candKeys) assert.ok(Object.hasOwn(c, k), `candidate missing ${k}`);
+  const src = readJson('data/sources.json');
+  const sourceList = Array.isArray(src) ? src : (src.sources || []);
+  for (const s2 of sourceList) {
+    assert.equal(typeof s2.name, 'string', 'source.name string');
+    assert.equal(typeof s2.url, 'string', 'source.url string');
+  }
+});
