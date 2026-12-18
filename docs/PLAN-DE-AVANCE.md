@@ -15,7 +15,7 @@
 | v1.1 | 100% | Cerrada |
 | v1.2 (alcance planificado/manual) | 100% | 10/10 |
 | Inclusión (decisión documentada) | 100% | 165/165; incluye overrides manuales documentados |
-| Revisión browser fuentes activas (lote) | 90% | Revisadas: Duoc, Computrabajo/Laborum/Trabajando, 42 ChileTrabajos, 26 GetOnBrd, 24 HiringCafe (1 cierre: Nº72 Softys expirada en HiringCafe). Faltan alertas/correos y pocas fuentes menores |
+| Revisión browser fuentes activas (lote) | 100% | Fuentes activas del tracker revisadas (Duoc, CT, CL, Lab, Trabajando, GetOnBrd, HiringCafe, BNE/Accenture/Google/Remotive/etc.). Cierres evidenciados: Nº72, Nº141. Alertas/correos nuevos = flujo continuo |
 | TOS/automatización segura | 100% | Revisión operativa completa (2026-12-18): todas las fuentes con decisión registrada (manual/conservador/condiciones). No asesoría legal; revalidar si cambian TOS. |
 | V2-4 Notion auto-sync | 0% | Bloqueado por token/MCP write |
 
