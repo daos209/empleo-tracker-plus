@@ -36,6 +36,12 @@ for (const [i, j] of (Array.isArray(jobs)?jobs:[]).entries()) {
     if (!isNum(j["Porcentaje ingreso"]) || j["Porcentaje ingreso"] < 0 || j["Porcentaje ingreso"] > 100) err("data/jobs.json", where, "Porcentaje ingreso debe ser 0-100");
   }
   if (isNonEmptyStr(j?.["Ley inclusión"]) && !["Sí", "No", "No verificado"].includes(j["Ley inclusión"])) warn("data/jobs.json", where, `Ley inclusión no estándar "${j["Ley inclusión"]}"`);
+  if (isNonEmptyStr(j?.["Mención inclusión en oferta"]) && !["Sí","No","No verificado"].includes(j["Mención inclusión en oferta"])) warn("data/jobs.json", where, `Mención inclusión en oferta no estándar "${j["Mención inclusión en oferta"]}"`);
+  if (isNonEmptyStr(j?.["Norma/ley mencionada"])) {
+    const parts = j["Norma/ley mencionada"].split(";").map(x=>x.trim()).filter(Boolean);
+    const ok = new Set(["No mencionada","No verificado","Ley 21.015","Ley 21.690","Ley 21.275","Otra","Otra (mención inclusiva sin ley específica)"]);
+    for (const p of parts) if (!ok.has(p) && !p.startsWith("Otra")) warn("data/jobs.json", where, `Norma/ley mencionada no estándar "${p}"`);
+  }
 }
 
 // Companies

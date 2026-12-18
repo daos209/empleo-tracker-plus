@@ -9,7 +9,7 @@ const SOURCE_STATUS_LABELS = { ok: 'OK', error: 'Error/bloqueo', rendering: 'Req
 
 const PROFILE_STORAGE_KEY = 'empleo-tracker-search-profile-v1';
 const FILTER_STORAGE_KEY = 'empleo-tracker-filters-v1';
-const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'inclusion', 'condition', 'sort', 'scope-ubicacion'];
+const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'inclusion', 'mencion-inclusion', 'norma-ley', 'condition', 'sort', 'scope-ubicacion'];
 const PROFILE_STOPWORDS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'en', 'y', 'o', 'u', 'para', 'con', 'por', 'a', 'al', 'un', 'una', 'unos', 'unas', 'the', 'and', 'of', 'for', 'with', 'to']);
 const CHILE_RE = /chile|santiago|providencia|rancagua|valparaiso|valparaíso|viña del mar|vina del mar|concepcion|concepción|antofagasta|iquique|temuco|puerto montt|la serena|coquimbo|talca|chillan|chillán|osorno|punta arenas|arica|calama|los andes|san antonio|quillota|curico|curicó|talca|ovalle|castro|valdivia/i;
 const CAREER_EXAMPLES = [
@@ -159,7 +159,7 @@ function contratoMatch(job, value) {
 }
 
 function getFilters() {
-  return Object.fromEntries(['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'ubicacion', 'inclusion', 'condition', 'sort', 'scope-ubicacion'].map((id) => [id, $(id)?.value || '']));
+  return Object.fromEntries(['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'ubicacion', 'inclusion', 'mencion-inclusion', 'norma-ley', 'condition', 'sort', 'scope-ubicacion'].map((id) => [id, $(id)?.value || '']));
 }
 
 function filterStateFromForm() {
@@ -234,6 +234,13 @@ function filteredJobs() {
     if (location && !norm(job.Ubicación + ' ' + job.Notas).includes(location)) return false;
     if (scope === 'chile-latam' && isGlobalOnlyLocation(job['Ubicación'] + ' ' + job.Modalidad + ' ' + job.Notas)) return false;
     if (f.inclusion && safe(job['Ley inclusión'], 'No verificado') !== f.inclusion) return false;
+    if (f['mencion-inclusion'] && safe(job['Mención inclusión en oferta'], 'No verificado') !== f['mencion-inclusion']) return false;
+    if (f['norma-ley']) {
+      const nl = safe(job['Norma/ley mencionada'], 'No verificado');
+      const parts = nl.split(';').map(x=>x.trim());
+      if (f['norma-ley'] === 'Otra') { if (!(nl.startsWith('Otra') || parts.includes('Otra'))) return false; }
+      else if (!parts.includes(f['norma-ley']) && nl !== f['norma-ley']) return false;
+    }
     if (!conditionMatch(job, f.condition)) return false;
     if ($('hide-closed')?.checked && isClosed(job)) return false;
     return true;
@@ -411,7 +418,9 @@ function renderDetail(id) {
     <h3>Faltantes (No verificado)</h3><p>${esc(missingJobFields(job).join(', ') || 'Ninguno (según campos clave)')}</p>
     <h3>Requisitos</h3><p>${esc(safe(job.Requisitos))}</p><h3>Palabras clave</h3><p>${esc(safe(job.Keywords))}</p>
     <h3>Condiciones</h3><ul>${[...['Salud', 'Seguridad', 'Traslado', 'Alojamiento', 'Viajes'], ...unknownConditions.filter((x) => !['Empleador legal', 'Marca', 'Horas'].includes(x))].map((name) => `<li><strong>${esc(name)}:</strong> ${esc(safe(job[name]))}</li>`).join('')}</ul>
-    <h3>Inclusión</h3><p><strong>${esc(safe(job['Ley inclusión'], 'No verificado'))}</strong>. ${esc(safe(job['Ajustes razonables']))}. No inferir.</p>
+    <h3>Inclusión</h3>
+    <p><strong>Mención en oferta:</strong> ${esc(safe(job['Mención inclusión en oferta'], 'No verificado'))} · <strong>Norma/ley mencionada:</strong> ${esc(safe(job['Norma/ley mencionada'], 'No verificado'))}</p>
+    <p><strong>Cumplimiento verificado (Ley inclusión):</strong> ${esc(safe(job['Ley inclusión'] ?? job['Ley inclusi��n'], 'No verificado'))}. ${esc(safe(job['Ajustes razonables']))}. Mención ≠ cumplimiento verificado.</p>
     <h3>Próximo paso</h3><p>${esc(safe(job['Próximo paso']))}</p><h3>Notas verificadas / respaldo</h3><p>${esc(safe(job.Notas))}</p>
     <h3>Historial local</h3><ul>${(jobHistoryRows(job['Nº fila']).length?jobHistoryRows(job['Nº fila']):[{at:'-',event:'Sin cambios locales',detail:''}]).map(h=>`<li><strong>${esc(h.at)}</strong> — ${esc(h.event)} ${esc(h.detail||'')}</li>`).join('')}</ul>
     <p>${String(job['Link original'] || '').startsWith('http') ? `<a class="button" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Abrir original</a>` : ''}</p>`;

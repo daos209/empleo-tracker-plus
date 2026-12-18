@@ -9,6 +9,9 @@
 - `Estado`: `Abierta`, `Por revisar`, `Postulada`, `En proceso`, `Cerrada`, `Expirada`, `Descartada`.
 - `Ley inclusión`: `Sí`, `No`, `No verificado`, `No aplica`.
 
+- `Mención inclusión en oferta`: `Sí`, `No`, `No verificado`.
+- `Norma/ley mencionada`: `No mencionada`, `No verificado`, `Ley 21.015`, `Ley 21.690`, `Ley 21.275`, `Otra` (separar con `;` si hay varias).
+
 ## Reglas de cierre
 
 - `Cerrada`, `Expirada` y `Descartada`: `Ranking=E`, `Porcentaje=0`, no borrar.

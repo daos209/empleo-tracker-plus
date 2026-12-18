@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=b928a7e90b">
+  <link rel="stylesheet" href="styles.css?v=8248394c5a">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -71,8 +71,14 @@
             <option value="global">Global (incluir worldwide)</option>
           </select>
         </label>
-        <label>Inclusión
+        <label>Inclusión (cumplimiento verificado)
           <select id="inclusion"><option value="">Todas</option><option value="Sí">Sí verificado</option><option value="No verificado">No verificado</option><option value="No">No</option><option value="No aplica">No aplica</option></select>
+        </label>
+        <label>Mención inclusión en oferta
+          <select id="mencion-inclusion"><option value="">Todas</option><option value="Sí">Sí (menciona)</option><option value="No">No (revisada, no menciona)</option><option value="No verificado">No verificado (por revisar)</option></select>
+        </label>
+        <label>Norma/ley mencionada
+          <select id="norma-ley"><option value="">Todas</option><option value="Ley 21.015">Ley 21.015</option><option value="Ley 21.690">Ley 21.690</option><option value="Ley 21.275">Ley 21.275</option><option value="Otra">Otra (mención sin ley específica)</option><option value="No mencionada">No mencionada</option><option value="No verificado">No verificado</option></select>
         </label>
         <label>Condición
           <select id="condition">
@@ -103,6 +109,8 @@
         <button type="button" data-preset="no-ti">No TI</button>
         <button type="button" data-preset="inclusion">Inclusión verificada</button>
         <button type="button" data-preset="inclusion-unverified">Inclusión no verificada</button>
+        <button type="button" data-preset="mencion-inclusion">Mención inclusión (oferta)</button>
+        <button type="button" data-preset="mencion-pendiente">Inclusión por revisar</button>
         <button type="button" data-preset="cerrada">Cerrada</button>
         <button type="button" data-preset="expirada">Expirada</button>
       </div>
@@ -351,12 +359,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=b928a7e90b"></script>
-  <script src="data/companies.js?v=b928a7e90b"></script>
-  <script src="data/contacts.js?v=b928a7e90b"></script>
-  <script src="data/candidates.js?v=b928a7e90b"></script>
-  <script src="data/source-report.js?v=b928a7e90b"></script>
-  <script src="data/status.js?v=b928a7e90b"></script>
-  <script src="app.js?v=b928a7e90b"></script>
+  <script src="data/jobs.js?v=8248394c5a"></script>
+  <script src="data/companies.js?v=8248394c5a"></script>
+  <script src="data/contacts.js?v=8248394c5a"></script>
+  <script src="data/candidates.js?v=8248394c5a"></script>
+  <script src="data/source-report.js?v=8248394c5a"></script>
+  <script src="data/status.js?v=8248394c5a"></script>
+  <script src="app.js?v=8248394c5a"></script>
 </body>
 </html>

@@ -624,5 +624,47 @@ window.EMPLEO_SOURCES = [
     "url": "https://www.latojobs.com",
     "scan": false,
     "query": "Portal remoto LATAM; revisar vacantes inclusivas manualmente."
+  },
+  {
+    "name": "Teck Resources Chile - Empleos",
+    "url": "https://jobs.teck.com/",
+    "scan": false,
+    "query": "Portal empleo Teck; revisar manualmente vacantes Chile."
+  },
+  {
+    "name": "BHP Chile - Empleos",
+    "url": "https://careers.bhp.com/",
+    "scan": false,
+    "query": "Portal empleo BHP; revisar manualmente vacantes Chile."
+  },
+  {
+    "name": "Codelco - Trabaja con nosotros",
+    "url": "https://www.codelco.com/trabaja-con-nosotros",
+    "scan": false,
+    "query": "Portal empleo Codelco; revisar manualmente."
+  },
+  {
+    "name": "Antofagasta Minerals - Careers",
+    "url": "https://www.aminerals.cl/trabaja-con-nosotros/",
+    "scan": false,
+    "query": "Portal empleo Antofagasta Minerals; revisar manualmente."
+  },
+  {
+    "name": "WOM Chile - Trabaja con nosotros",
+    "url": "https://www.wom.cl/trabaja-en-wom/",
+    "scan": false,
+    "query": "Portal empleo WOM; revisar manualmente."
+  },
+  {
+    "name": "GTD - Trabaja con nosotros",
+    "url": "https://www.gtd.cl/trabaja-con-nosotros",
+    "scan": false,
+    "query": "Portal empleo GTD; revisar manualmente (TI)."
+  },
+  {
+    "name": "Betterfly - Careers",
+    "url": "https://betterfly.com/cl-es/careers",
+    "scan": false,
+    "query": "Portal empleo Betterfly; revisar manualmente."
   }
 ];

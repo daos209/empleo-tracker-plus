@@ -13,10 +13,10 @@ Tracker estático (GitHub Pages) para buscar y dar seguimiento a vacantes verifi
 <!-- README_PROGRESS_END -->
 
 - **Vacantes verificadas:** 164
-- **Empresas:** 429
+- **Empresas:** 461
 - **Contactos:** 16
 - **Candidatos (sin verificar):** 450
-- **Fuentes:** 105
+- **Fuentes:** 112
 - **Tests:** 19/19
 
 ## Qué incluye

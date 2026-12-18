@@ -56,7 +56,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8143ad01f07b5e60c050"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8143ad01f07b5e60c050",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 23,
@@ -115,7 +117,9 @@ window.EMPLEO_JOBS = [
     "Postulada": true,
     "Postulada el": "2026-12-12",
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8109a3dded4f1c28ed12"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8109a3dded4f1c28ed12",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 41,
@@ -174,7 +178,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e815fa42def1abd4e7b7e"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e815fa42def1abd4e7b7e",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 28,
@@ -233,7 +239,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e819b9af1cd8dbd525ada"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e819b9af1cd8dbd525ada",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 91,
@@ -292,7 +300,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81749961cd9838e07485"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81749961cd9838e07485",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 31,
@@ -351,7 +361,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81feb3abd7f83f2ec245"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81feb3abd7f83f2ec245",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 30,
@@ -410,7 +422,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81c0a651cba648120b6e"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81c0a651cba648120b6e",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 42,
@@ -469,7 +483,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e817a980fe217596b490c"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e817a980fe217596b490c",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 94,
@@ -528,7 +544,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8149bc2ef97c139e2aa0"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8149bc2ef97c139e2aa0",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 45,
@@ -587,7 +605,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e81bdae00d674dcfeed1e"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e81bdae00d674dcfeed1e",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 71,
@@ -646,7 +666,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8158a3b9e8c064a53f3b"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8158a3b9e8c064a53f3b",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 6,
@@ -705,7 +727,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e811292cccbfd45a4ef41"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e811292cccbfd45a4ef41",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 72,
@@ -764,7 +788,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81688cead6a0f4e86649"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81688cead6a0f4e86649",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 79,
@@ -823,7 +849,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81b7b40cfe6143a78d82"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81b7b40cfe6143a78d82",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 84,
@@ -882,7 +910,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81df9615eee4db4be931"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81df9615eee4db4be931",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 65,
@@ -941,7 +971,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81f39348ed1942beaf9b"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81f39348ed1942beaf9b",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 73,
@@ -1000,7 +1032,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8177b748e2424e95647c"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8177b748e2424e95647c",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 8,
@@ -1059,7 +1093,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81f9a6f5f15220b99828"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81f9a6f5f15220b99828",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 22,
@@ -1118,7 +1154,9 @@ window.EMPLEO_JOBS = [
     "Postulada": true,
     "Postulada el": "2026-12-15",
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81049c0dfdbd63539455"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81049c0dfdbd63539455",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 95,
@@ -1177,7 +1215,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81b2bb42f33c67e7aaea"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81b2bb42f33c67e7aaea",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 76,
@@ -1236,7 +1276,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e818a9823dea988099c7a"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e818a9823dea988099c7a",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 13,
@@ -1295,7 +1337,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8181af76fdb4b6cd3c21"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8181af76fdb4b6cd3c21",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 47,
@@ -1354,7 +1398,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e81fab73ceade1461fa03"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e81fab73ceade1461fa03",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 10,
@@ -1413,7 +1459,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8142a56bc22bf95667be"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8142a56bc22bf95667be",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 18,
@@ -1472,7 +1520,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81d9846ee4627563c51b"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81d9846ee4627563c51b",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 103,
@@ -1531,7 +1581,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43134b851e3e81bf9a60cef710b54a19"
+    "Notion URL": "https://app.notion.com/p/43134b851e3e81bf9a60cef710b54a19",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 98,
@@ -1590,7 +1642,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e811e99e4f79c53b751d4"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e811e99e4f79c53b751d4",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 106,
@@ -1649,7 +1703,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43134b851e3e8147a80ff090678e6692"
+    "Notion URL": "https://app.notion.com/p/43134b851e3e8147a80ff090678e6692",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 92,
@@ -1708,7 +1764,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8134ae08ff2fa3f13b19"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8134ae08ff2fa3f13b19",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 78,
@@ -1767,7 +1825,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81b4b3a0c7e54bda5621"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81b4b3a0c7e54bda5621",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 52,
@@ -1826,7 +1886,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e813cae96ccbb64493be5"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e813cae96ccbb64493be5",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 93,
@@ -1885,7 +1947,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81f9b11bf7afdb667284"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81f9b11bf7afdb667284",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 99,
@@ -1944,7 +2008,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81efbb3fd6b4d5982fb4"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81efbb3fd6b4d5982fb4",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 97,
@@ -2003,7 +2069,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e810a8fc2dd035f06a18d"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e810a8fc2dd035f06a18d",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 100,
@@ -2062,7 +2130,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e814e976bc11896e1537f"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e814e976bc11896e1537f",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 2,
@@ -2121,7 +2191,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8113b32eef7ec4e78cb8"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8113b32eef7ec4e78cb8",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 24,
@@ -2180,7 +2252,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8110b744d8ed57ef91f9"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8110b744d8ed57ef91f9",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 63,
@@ -2239,7 +2313,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81cf8b6cdc9d73b91187"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81cf8b6cdc9d73b91187",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 26,
@@ -2298,7 +2374,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81709aeaf5371c2af48f"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81709aeaf5371c2af48f",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 102,
@@ -2357,7 +2435,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43134b851e3e81b7b169cf74af877971"
+    "Notion URL": "https://app.notion.com/p/43134b851e3e81b7b169cf74af877971",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 105,
@@ -2416,7 +2496,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43134b851e3e817fbb8ade3e785ba0e0"
+    "Notion URL": "https://app.notion.com/p/43134b851e3e817fbb8ade3e785ba0e0",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 5,
@@ -2475,7 +2557,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8193a8cfd34c1c1d1f5b"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8193a8cfd34c1c1d1f5b",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 36,
@@ -2534,7 +2618,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81cb8006d4f33806b8e4"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81cb8006d4f33806b8e4",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 27,
@@ -2593,7 +2679,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e818f802bc96e98228b0f"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e818f802bc96e98228b0f",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 101,
@@ -2652,7 +2740,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43134b851e3e8141a335fb7a217b3b57"
+    "Notion URL": "https://app.notion.com/p/43134b851e3e8141a335fb7a217b3b57",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 104,
@@ -2711,7 +2801,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43134b851e3e816a8b84cc68822a9114"
+    "Notion URL": "https://app.notion.com/p/43134b851e3e816a8b84cc68822a9114",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 43,
@@ -2770,7 +2862,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e8196b6ddf71646bbf360"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e8196b6ddf71646bbf360",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 12,
@@ -2829,7 +2923,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81648cdcea3ae22838fa"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81648cdcea3ae22838fa",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 86,
@@ -2888,7 +2984,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8115a944fb7a4ba63272"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8115a944fb7a4ba63272",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 17,
@@ -2947,7 +3045,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81cbb46be53cd2e2d70c"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81cbb46be53cd2e2d70c",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 53,
@@ -3006,7 +3106,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81429a71e099ce7ec689"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81429a71e099ce7ec689",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 33,
@@ -3065,7 +3167,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81418297c33e9b85c618"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81418297c33e9b85c618",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 1,
@@ -3124,7 +3228,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e810d8f08cf8470334c94"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e810d8f08cf8470334c94",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 4,
@@ -3183,7 +3289,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81388b64db16bbf28c25"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81388b64db16bbf28c25",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 67,
@@ -3242,7 +3350,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e810ab1cbc913df3d0f09"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e810ab1cbc913df3d0f09",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 87,
@@ -3301,7 +3411,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e811c92d7ce5d78e906c3"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e811c92d7ce5d78e906c3",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 96,
@@ -3360,7 +3472,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81579c5ced794c2a13cf"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81579c5ced794c2a13cf",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 75,
@@ -3419,7 +3533,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e817e82f1edfdd0956dff"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e817e82f1edfdd0956dff",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 82,
@@ -3478,7 +3594,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81c9af9bd25109cb26e9"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81c9af9bd25109cb26e9",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 20,
@@ -3537,7 +3655,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e810981c7e1911177dbb2"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e810981c7e1911177dbb2",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 85,
@@ -3596,7 +3716,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81f08fd2daef8155b85c"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81f08fd2daef8155b85c",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 107,
@@ -3655,7 +3777,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43134b851e3e81e29099fd7125a54bb4"
+    "Notion URL": "https://app.notion.com/p/43134b851e3e81e29099fd7125a54bb4",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 40,
@@ -3714,7 +3838,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e815c8c17e444d7cf3a22"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e815c8c17e444d7cf3a22",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 90,
@@ -3773,7 +3899,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81d985cac5b999ddadb6"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81d985cac5b999ddadb6",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 74,
@@ -3832,7 +3960,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e817db56ce05143b46679"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e817db56ce05143b46679",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 80,
@@ -3891,7 +4021,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81b8ac1ed57762421dd8"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81b8ac1ed57762421dd8",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 68,
@@ -3950,7 +4082,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8115b919c8f05c5b1ec8"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8115b919c8f05c5b1ec8",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 69,
@@ -4009,7 +4143,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8136a1b7ead662dd1a0b"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8136a1b7ead662dd1a0b",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 88,
@@ -4068,7 +4204,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e813a8edfe580e1fbf9a0"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e813a8edfe580e1fbf9a0",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 89,
@@ -4127,7 +4265,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e816fb6c9d738956893f0"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e816fb6c9d738956893f0",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 3,
@@ -4186,7 +4326,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81368d22c73d16be2b46"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81368d22c73d16be2b46",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 70,
@@ -4245,7 +4387,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e815797ebdefff2e59d56"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e815797ebdefff2e59d56",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 59,
@@ -4304,7 +4448,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81b1a4fae27e1e625eb1"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81b1a4fae27e1e625eb1",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 60,
@@ -4363,7 +4509,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81be9bc5e91e9db5d674"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81be9bc5e91e9db5d674",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 50,
@@ -4422,7 +4570,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e811f80ece50cd5cdf310"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e811f80ece50cd5cdf310",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 15,
@@ -4481,7 +4631,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81a9aaccfca13e2e4166"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81a9aaccfca13e2e4166",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 57,
@@ -4540,7 +4692,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e818e988fdd3bf4dce748"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e818e988fdd3bf4dce748",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 54,
@@ -4599,7 +4753,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81579e93f4955aa6ab77"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81579e93f4955aa6ab77",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 62,
@@ -4658,7 +4814,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81c3b59df5a135968d1b"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81c3b59df5a135968d1b",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 55,
@@ -4717,7 +4875,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e816d9c0ee99166669755"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e816d9c0ee99166669755",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 58,
@@ -4776,7 +4936,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e819d9b57c2e3a8fff281"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e819d9b57c2e3a8fff281",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 66,
@@ -4835,7 +4997,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81fa8cc2d1719724f766"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81fa8cc2d1719724f766",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 51,
@@ -4894,7 +5058,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e8134989ae0d8168311bd"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e8134989ae0d8168311bd",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 19,
@@ -4953,7 +5119,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81da85d8dcd65f6b5fad"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81da85d8dcd65f6b5fad",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 34,
@@ -5012,7 +5180,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e814aafd4ee80f4022c4a"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e814aafd4ee80f4022c4a",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 81,
@@ -5071,7 +5241,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81bb9c55c1dc3fe9ce9a"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81bb9c55c1dc3fe9ce9a",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 77,
@@ -5130,7 +5302,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81a2a9f5cdcf5689a520"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81a2a9f5cdcf5689a520",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 39,
@@ -5189,7 +5363,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e81059957e940d2f84847"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e81059957e940d2f84847",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 48,
@@ -5248,7 +5424,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e81ff8469d95a123392da"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e81ff8469d95a123392da",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 49,
@@ -5307,7 +5485,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e811d83d0e55f5486132e"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e811d83d0e55f5486132e",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 35,
@@ -5366,7 +5546,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8155852fd5440fb5eed4"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8155852fd5440fb5eed4",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 9,
@@ -5425,7 +5607,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81099cd1e2c070e9a94e"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81099cd1e2c070e9a94e",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 83,
@@ -5484,7 +5668,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81d9bb70e3619029057a"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81d9bb70e3619029057a",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 25,
@@ -5543,7 +5729,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8161966bdd464f334291"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8161966bdd464f334291",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 7,
@@ -5602,7 +5790,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e813396cbc96491928b0b"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e813396cbc96491928b0b",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 61,
@@ -5661,7 +5851,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81bfa176ed7ca51ce01b"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81bfa176ed7ca51ce01b",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 64,
@@ -5720,7 +5912,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e81b695a7d82e85f7e111"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e81b695a7d82e85f7e111",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 16,
@@ -5779,7 +5973,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81c69cf3e0ff2043be56"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81c69cf3e0ff2043be56",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 44,
@@ -5838,7 +6034,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e81b7a4d0c51de3c9cc1e"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e81b7a4d0c51de3c9cc1e",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 56,
@@ -5897,7 +6095,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/43034b851e3e817cb3b3fc60b1bdb7de"
+    "Notion URL": "https://app.notion.com/p/43034b851e3e817cb3b3fc60b1bdb7de",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 14,
@@ -5956,7 +6156,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e818faa8acaef8e436db0"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e818faa8acaef8e436db0",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 38,
@@ -6015,7 +6217,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81fa9ececc4b7b1877c2"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81fa9ececc4b7b1877c2",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 32,
@@ -6074,7 +6278,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e811aae82e93e94ee67d4"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e811aae82e93e94ee67d4",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 46,
@@ -6133,7 +6339,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42c34b851e3e81c48b29c9fbc82a0812"
+    "Notion URL": "https://app.notion.com/p/42c34b851e3e81c48b29c9fbc82a0812",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 11,
@@ -6192,7 +6400,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e8152b664cee74b844b2b"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e8152b664cee74b844b2b",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 37,
@@ -6251,7 +6461,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81e7a149d5a84e258073"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81e7a149d5a84e258073",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 21,
@@ -6310,7 +6522,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "https://app.notion.com/p/42b34b851e3e81368f81f2a475079288"
+    "Notion URL": "https://app.notion.com/p/42b34b851e3e81368f81f2a475079288",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 108,
@@ -6369,7 +6583,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 109,
@@ -6428,7 +6644,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 110,
@@ -6487,7 +6705,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 111,
@@ -6546,7 +6766,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 112,
@@ -6605,7 +6827,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 113,
@@ -6664,7 +6888,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 114,
@@ -6723,7 +6949,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 115,
@@ -6782,7 +7010,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 116,
@@ -6841,7 +7071,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 117,
@@ -6900,7 +7132,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 118,
@@ -6959,7 +7193,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 119,
@@ -7018,7 +7254,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 120,
@@ -7077,7 +7315,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 121,
@@ -7136,7 +7376,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 122,
@@ -7195,7 +7437,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 123,
@@ -7254,7 +7498,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 124,
@@ -7313,7 +7559,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 125,
@@ -7372,7 +7620,9 @@ window.EMPLEO_JOBS = [
     "Postulada": true,
     "Postulada el": "2026-12-15",
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 126,
@@ -7431,7 +7681,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 127,
@@ -7490,7 +7742,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 128,
@@ -7549,7 +7803,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 129,
@@ -7608,7 +7864,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 130,
@@ -7667,7 +7925,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 131,
@@ -7726,7 +7986,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 132,
@@ -7785,7 +8047,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 133,
@@ -7844,7 +8108,9 @@ window.EMPLEO_JOBS = [
     "Postulada": true,
     "Postulada el": "2026-12-15",
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 134,
@@ -7903,7 +8169,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 135,
@@ -7962,7 +8230,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 136,
@@ -8021,7 +8291,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 137,
@@ -8080,7 +8352,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 138,
@@ -8139,7 +8413,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 139,
@@ -8198,7 +8474,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 140,
@@ -8257,7 +8535,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 141,
@@ -8316,7 +8596,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 142,
@@ -8375,7 +8657,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Otra (mención inclusiva sin ley específica)"
   },
   {
     "id": 143,
@@ -8434,7 +8718,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 144,
@@ -8493,7 +8779,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 145,
@@ -8552,7 +8840,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 146,
@@ -8611,7 +8901,9 @@ window.EMPLEO_JOBS = [
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "id": 147,
@@ -8670,7 +8962,9 @@ window.EMPLEO_JOBS = [
     "Postulada": true,
     "Postulada el": "2026-12-16",
     "En proceso": false,
-    "Notion URL": "No verificado"
+    "Notion URL": "No verificado",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 148,
@@ -8717,7 +9011,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "Accenture (según aviso)",
     "Marca": "Accenture",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 149,
@@ -8764,7 +9060,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "CORPORACIÓN INSTITUTO PROFESIONAL INACAP (según aviso)",
     "Marca": "INACAP",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 150,
@@ -8811,7 +9109,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "ProntoPaga (según aviso)",
     "Marca": "ProntoPaga",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 151,
@@ -8858,7 +9158,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "No verificado (empresa confidencial)",
     "Marca": "No verificado",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "Nº fila": 152,
@@ -8905,7 +9207,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "No verificado (publicada vía Fundación Wazú)",
     "Marca": "No verificado",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 153,
@@ -8952,7 +9256,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "Netaxion",
     "Marca": "Netaxion",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 154,
@@ -8999,7 +9305,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "Agrosuper",
     "Marca": "Agrosuper",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "Cargo": "Analista QA Automatizador",
@@ -9046,7 +9354,9 @@ window.EMPLEO_JOBS = [
     "Marca": "TCIT",
     "Postulada": false,
     "Respuesta": "No",
-    "Nº fila": 155
+    "Nº fila": 155,
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "Cargo": "Analista QA",
@@ -9093,7 +9403,9 @@ window.EMPLEO_JOBS = [
     "Marca": "TCIT",
     "Postulada": false,
     "Respuesta": "No",
-    "Nº fila": 156
+    "Nº fila": 156,
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "Nº fila": 157,
@@ -9140,7 +9452,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "Google",
     "Marca": "Google",
     "Postulada": false,
-    "Respuesta": "No"
+    "Respuesta": "No",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 158,
@@ -9187,7 +9501,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "No verificado",
     "Marca": "Akzio",
     "Postulada": false,
-    "Respuesta": "N/A"
+    "Respuesta": "N/A",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "Nº fila": 159,
@@ -9234,7 +9550,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "No verificado",
     "Marca": "Supermercados Cugat",
     "Postulada": false,
-    "Respuesta": "N/A"
+    "Respuesta": "N/A",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "Nº fila": 160,
@@ -9281,7 +9599,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "No verificado",
     "Marca": "Tecnología y Seguridad SBS Latam SpA",
     "Postulada": false,
-    "Respuesta": "N/A"
+    "Respuesta": "N/A",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 161,
@@ -9328,7 +9648,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "No verificado",
     "Marca": "Tecnologías en Seguridad Ltda",
     "Postulada": false,
-    "Respuesta": "N/A"
+    "Respuesta": "N/A",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 162,
@@ -9375,7 +9697,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "No verificado",
     "Marca": "Grupo Eulen",
     "Postulada": false,
-    "Respuesta": "N/A"
+    "Respuesta": "N/A",
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "Nº fila": 163,
@@ -9422,7 +9746,9 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "Inmobiliaria Galilea Centro SpA (según aviso; verificar)",
     "Marca": "Galilea / Constructora Calán",
     "Postulada": false,
-    "Respuesta": "N/A"
+    "Respuesta": "N/A",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   },
   {
     "Nº fila": 164,
@@ -9469,6 +9795,8 @@ window.EMPLEO_JOBS = [
     "Empleador legal": "Inmobiliaria Galilea Centro SpA (según aviso; verificar)",
     "Marca": "Galilea",
     "Postulada": false,
-    "Respuesta": "N/A"
+    "Respuesta": "N/A",
+    "Mención inclusión en oferta": "No verificado",
+    "Norma/ley mencionada": "No verificado"
   }
 ];
