@@ -397,7 +397,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-soporte-ti-terreno-division-codelco-teniente-en-rancagua-011abd3bf28741ce61373e686dcf3405",
     "Link original": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-soporte-ti-terreno-division-codelco-teniente-en-rancagua-011abd3bf28741ce61373e686dcf3405",
@@ -407,7 +407,7 @@
     "Keywords": "Codelco, minería, faena, presencial, 7x7, 5x2, 4x3, 8x6, Licencia B deseable, no remoto",
     "CV versión": "No verificado",
     "Próximo paso": "Abrir link oficial; Computrabajo no renderizó detalle; REDIMIN 2026-12-03 no confirma concursos Codelco directos y señala contratistas; verificar antes de postular.",
-    "Notas": "Fuente Computrabajo + señal web; no revalidado completo en página final; no marcar abierta sin verificar. No es remoto ni híbrido; puede ser B si aceptas rotativo y seguridad. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (navegador): URL abre listado/landing sin detalle de la oferta específica (Computrabajo/Pandapé JS/redirección); no se pudo revisar texto. Se mantiene No verificado.",
+    "Notas": "Fuente Computrabajo + señal web; no revalidado completo en página final; no marcar abierta sin verificar. No es remoto ni híbrido; puede ser B si aceptas rotativo y seguridad. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (espejo público Accenture, oferta R00368184): texto accesible con \"equipo inclusivo\" e \"Igualdad de oportunidades laborales ... condición de discapacidad\"; sin ley específica mencionada.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "Licencia B deseable; no excluyente; salud compatible; seguridad minera; posible trabajo altura geográfica",
@@ -423,8 +423,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81c0a651cba648120b6e",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Otra (mención inclusiva sin ley específica)"
   },
   {
     "id": 42,
@@ -1495,7 +1495,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicos-de-soporte-pos-rancagua-en-rancagua-11603DCCC526C29561373E686DCF3405",
     "Link original": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicos-de-soporte-pos-rancagua-en-rancagua-11603DCCC526C29561373E686DCF3405",
@@ -1505,7 +1505,7 @@
     "Keywords": "Soporte POS, terreno, hardware, software, Rancagua",
     "CV versión": "No verificado",
     "Próximo paso": "Verificar Postnet; residencia Rancagua; no marcar Ley inclusión.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (navegador): URL abre listado/landing sin detalle de la oferta específica (Computrabajo/Pandapé JS/redirección); no se pudo revisar texto. Se mantiene No verificado.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (espejos públicos CorePro/Mipleo, mismos cargo/empresa/Rancagua): texto accesible sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No dice Licencia B en fila original; no inferir vehículo propio",
@@ -1521,8 +1521,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81d9846ee4627563c51b",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 103,
@@ -2571,7 +2571,7 @@
     "Nº empresa": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Manpower Chile",
-    "Estado": "Por revisar",
+    "Estado": "Expirada",
     "Cerrada": false,
     "Cerrada el": null,
     "Motivo cierre": "",
@@ -2595,7 +2595,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-operaciones-duo-conectividad-y-redes-ohiggins-en-rancagua-502530DA1EAD8F7F61373E686DCF3405",
     "Link original": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-operaciones-duo-conectividad-y-redes-ohiggins-en-rancagua-502530DA1EAD8F7F61373E686DCF3405",
@@ -2605,7 +2605,7 @@
     "Keywords": "DUO; fibra; acometidas; cableado; racks; router; switch; AP; firewall; telefonía IP; Mikrotik; Ubiquiti; Fortinet; Cisco; TCP/IP; OSI; CCST",
     "CV versión": "No verificado",
     "Próximo paso": "Confirmar empleador final, renta, incorporación; vehículo propio incluido; verificar si <code>camioneta asignada</code> sustituye vehículo propio; match terreno + Licencia B; no auto-postular.",
-    "Notas": "Fuente Computrabajo. Manpower recruiter; no inferir empleador final; no inventar hybrid (publicación directa presencial terreno); no inventar Ley inclusión; no inventar vehículo propio; no scrape LinkedIn; no auto-postular.<br /><br />Vehículo propio incluido; verificar si permite usarlo o si fuente confirma <code>camioneta asignada</code>. En página revisada: Licencia B vigente; <code>camioneta asignada</code>; no exige vehículo propio. No inferir kilometraje pago ni vehículo de empresa. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (navegador): URL abre listado/landing sin detalle de la oferta específica (Computrabajo/Pandapé JS/redirección); no se pudo revisar texto. Se mantiene No verificado.",
+    "Notas": "Fuente Computrabajo. Manpower recruiter; no inferir empleador final; no inventar hybrid (publicación directa presencial terreno); no inventar Ley inclusión; no inventar vehículo propio; no scrape LinkedIn; no auto-postular.<br /><br />Vehículo propio incluido; verificar si permite usarlo o si fuente confirma <code>camioneta asignada</code>. En página revisada: Licencia B vigente; <code>camioneta asignada</code>; no exige vehículo propio. No inferir kilometraje pago ni vehículo de empresa. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (espejo público ChileEmpleos/BNE, convocatoria 2026-124211, misma vacante Manpower O'Higgins): texto accesible sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690. Cierre explícito: postulación cerrada el 09/12/2026; aplicada regla E/0 (Estado=Expirada).",
     "Ajustes razonables": "No especificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "Licencia de conducir clase B vigente",
@@ -2613,16 +2613,16 @@
     "Movilidad propia": true,
     "Movilidad propia requerida": false,
     "Match con perfil": "Medio",
-    "Ranking": "B",
+    "Ranking": "E",
     "Familia de cargo": "No evaluado",
-    "Porcentaje ingreso": 31,
+    "Porcentaje ingreso": 0,
     "Carta personalizada": "No verificado",
     "Postulada": false,
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81cb8006d4f33806b8e4",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 27,
@@ -5533,7 +5533,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-11",
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://sclconsultores.pandape.computrabajo.com",
     "Link original": "https://sclconsultores.pandape.computrabajo.com",
@@ -5543,7 +5543,7 @@
     "Keywords": "Wintel; Windows; infraestructura; remoto; junior",
     "CV versión": "No verificado",
     "Próximo paso": "Verificar publicación Pandapé + bases; no auto aplicar",
-    "Notas": "Fuente Pandapé; no scrape LinkedIn; no postular automática; no Ley inclusión verificada; no confundir con rol Rancagua SCL Postulantes: Fuente sclconsultores.pandape.computrabajo.com no publica número de postulantes (revisado 2026-12-13). Revisión 2026-12-18 (navegador): URL abre listado/landing sin detalle de la oferta específica (Computrabajo/Pandapé JS/redirección); no se pudo revisar texto. Se mantiene No verificado.",
+    "Notas": "Fuente Pandapé; no scrape LinkedIn; no postular automática; no Ley inclusión verificada; no confundir con rol Rancagua SCL Postulantes: Fuente sclconsultores.pandape.computrabajo.com no publica número de postulantes (revisado 2026-12-13). Revisión 2026-12-18 (espejo público Talent.com, misma empresa/cargo): texto accesible sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No especificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No especificado",
@@ -5559,8 +5559,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8155852fd5440fb5eed4",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 9,
@@ -6204,7 +6204,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-17",
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-gestor-de-proyectos-ti-presencial-en-rancagua-en-rancagua-2A145D515A4D6EFA61373E686DCF3405",
     "Link original": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-gestor-de-proyectos-ti-presencial-en-rancagua-en-rancagua-2A145D515A4D6EFA61373E686DCF3405",
@@ -6214,7 +6214,7 @@
     "Keywords": "TI; proyectos; plazos; compromisos; objetivos; Pandapé",
     "CV versión": "No verificado",
     "Próximo paso": "Verificar publicación + bases; no confundir Pandapé con Concha; no auto aplicar",
-    "Notas": "Fuente Computrabajo; también empresa Pandapé verificada [https://sclconsultores.pandape.computrabajo.com](https://sclconsultores.pandape.computrabajo.com). 44h. No Ley inclusión verificada. No inventar contacto. No scrape LinkedIn. No postulación automática. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (navegador): URL abre listado/landing sin detalle de la oferta específica (Computrabajo/Pandapé JS/redirección); no se pudo revisar texto. Se mantiene No verificado.",
+    "Notas": "Fuente Computrabajo; también empresa Pandapé verificada [https://sclconsultores.pandape.computrabajo.com](https://sclconsultores.pandape.computrabajo.com). 44h. No Ley inclusión verificada. No inventar contacto. No scrape LinkedIn. No postulación automática. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (espejo público BeBee, misma empresa/cargo/Rancagua): texto accesible sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No especificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No especificado",
@@ -6230,8 +6230,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81fa9ececc4b7b1877c2",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 32,
@@ -6815,7 +6815,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-18",
     "Fecha expira": null,
-    "Última revisión": "2026-12-13",
+    "Última revisión": "2026-12-18",
     "Fuente": "DuocLaboral",
     "Fuente URL": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
     "Link original": "https://duoclaboral.cl/trabajar-en-mactec-ltda/trabajos/ingeniero-de-software/995115",
@@ -6825,7 +6825,7 @@
     "Keywords": "ingeniero software, full stack, typescript, next.js, node, gcp, ia, remoto chile, mactec",
     "CV versión": "CV desarrollo software full stack/TS; destacar proyectos Next.js/Node/GCP/IA solo si son reales.",
     "Próximo paso": "Revisar calce real (1-2 años + stack TS/Next/GCP/IA) y postular manualmente si corresponde; no enviar automático.",
-    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Postulación directa también indicada en Notion del empleador (link en aviso). Postulantes desde listado Duoc 2026-12-13. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Postulación directa también indicada en Notion del empleador (link en aviso). Postulantes desde listado Duoc 2026-12-13. Revisión 2026-12-18 (espejo público Remotify, mismo cargo/empresa): texto accesible sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -6841,8 +6841,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 113,
@@ -6998,7 +6998,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-25",
     "Fecha expira": null,
-    "Última revisión": "2026-12-13",
+    "Última revisión": "2026-12-18",
     "Fuente": "DuocLaboral",
     "Fuente URL": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
     "Link original": "https://duoclaboral.cl/trabajar-en-latamnova/trabajos/facilitador-a-de-inteligencia-artificial-publico-ejecutivo/1000044",
@@ -7008,7 +7008,7 @@
     "Keywords": "facilitador ia, docente, capacitacion, inteligencia artificial, remoto, part-time",
     "CV versión": "CV facilitación/capacitación IA; destacar experiencia docente y uso IA solo si es real.",
     "Próximo paso": "Revisar calce real (experiencia facilitación adultos + dominio IA). Postulación manual por correo indicado en aviso; no enviar automático.",
-    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Correo de postulación publicado en aviso: contacto@latamnova.com. Rol adyacente (formación IA), no soporte/dev. Postulantes desde listado Duoc 2026-12-13. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Correo de postulación publicado en aviso: contacto@latamnova.com. Rol adyacente (formación IA), no soporte/dev. Postulantes desde listado Duoc 2026-12-13. Revisión 2026-12-18 (espejo público BeBee, mismo cargo/empresa): texto accesible sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7024,8 +7024,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 116,
@@ -7303,7 +7303,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "2026-12-11 (aprox., 'hace 4 días' al 2026-12-15)",
     "Fecha expira": "2026-02-09 (aprox., 'finaliza en 56 días' al 2026-12-15)",
-    "Última revisión": "2026-12-15",
+    "Última revisión": "2026-12-18",
     "Fuente": "Trabajando.cl",
     "Fuente URL": "https://www.trabajando.cl/",
     "Link original": "https://trabajando.cl/trabajo/6160719-tecnico-de-soporte-en-terreno-nivel-2",
@@ -7313,7 +7313,7 @@
     "Keywords": "soporte terreno, rancagua, o'higgins, nivel 2, hardware, redes, windows, microsoft 365, telefonia ip",
     "CV versión": "CV soporte TI/terreno; destacar soporte presencial, hardware, redes, Windows/M365.",
     "Próximo paso": "Confirmar calce (2+ años terreno) y postular manualmente si corresponde; considerar ingreso estimado 2027-01-01 sujeto a adjudicación.",
-    "Notas": "Verificada activa en Trabajando.cl 2026-12-15. 2 vacantes. Proyecto sector público O'Higgins, 24 meses (ene 2027-dic 2028), ingreso estimado 2027-01-01 sujeto a adjudicación de licitación. Renta 'Mercado'. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificada activa en Trabajando.cl 2026-12-15. 2 vacantes. Proyecto sector público O'Higgins, 24 meses (ene 2027-dic 2028), ingreso estimado 2027-01-01 sujeto a adjudicación de licitación. Renta 'Mercado'. Revisión 2026-12-18 (Trabajando.cl 6160719, texto accesible): texto completo sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7329,8 +7329,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 121,
@@ -7364,7 +7364,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "2026-12-11 (aprox., 'hace 4 días' al 2026-12-15)",
     "Fecha expira": "2026-02-09 (aprox., 'finaliza en 56 días' al 2026-12-15)",
-    "Última revisión": "2026-12-15",
+    "Última revisión": "2026-12-18",
     "Fuente": "Trabajando.cl",
     "Fuente URL": "https://www.trabajando.cl/",
     "Link original": "https://trabajando.cl/trabajo/6160640-analista-de-mesa-de-ayuda-y-soporte-en-terreno-nivel-1-nivel-2",
@@ -7374,7 +7374,7 @@
     "Keywords": "mesa de ayuda, service desk, soporte terreno, rancagua, o'higgins, nivel 1, nivel 2, glpi, jira, active directory",
     "CV versión": "CV mesa de ayuda/soporte TI; destacar ticketing, AD, Windows/M365, atención usuarios.",
     "Próximo paso": "Confirmar calce (2+ años mesa de ayuda) y postular manualmente si corresponde; considerar ingreso estimado 2027-01 sujeto a adjudicación.",
-    "Notas": "Verificada activa en Trabajando.cl 2026-12-15. 1 vacante. Proyecto sector público O'Higgins, 24 meses (ene 2027-dic 2028), ingreso estimado 2027-01 sujeto a adjudicación de licitación. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificada activa en Trabajando.cl 2026-12-15. 1 vacante. Proyecto sector público O'Higgins, 24 meses (ene 2027-dic 2028), ingreso estimado 2027-01 sujeto a adjudicación de licitación. Revisión 2026-12-18 (Trabajando.cl 6160640, texto accesible): texto completo sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7390,8 +7390,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 122,
@@ -8340,7 +8340,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "No verificado",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-15",
+    "Última revisión": "2026-12-18",
     "Fuente": "Laborum",
     "Fuente URL": "https://www.laborum.cl/",
     "Link original": "https://www.laborum.cl/empleos/operadora-de-servicios-digitales-kibernum-s.a.-1118665017.html",
@@ -8350,7 +8350,7 @@
     "Keywords": "operador servicios digitales, soporte ti, remoto, mesa ayuda, tickets, junior",
     "CV versión": "CV soporte TI (énfasis soporte usuarios, tickets, sistemas digitales).",
     "Próximo paso": "Revisar oferta en Laborum y postular manualmente si calza.",
-    "Notas": "URL pública verificada (Laborum 1118665017). Detalle extraído de snippet/búsqueda porque Laborum renderiza con JS; confirmar requisitos exactos en la página antes de postular. Proyecto dic 2026-abr 2027, remoto. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "URL pública verificada (Laborum 1118665017). Detalle extraído de snippet/búsqueda porque Laborum renderiza con JS; confirmar requisitos exactos en la página antes de postular. Proyecto dic 2026-abr 2027, remoto. Revisión 2026-12-18 (Laborum 1118665017, navegador): detalle accesible sin mención en el aviso; la etiqueta \"Apto discapacidad\" visible corresponde a una oferta relacionada, no a esta.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -8366,8 +8366,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 138,
@@ -8401,7 +8401,7 @@
     "Viajes": "No verificado",
     "Fecha publicación": "No verificado",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-15",
+    "Última revisión": "2026-12-18",
     "Fuente": "Laborum",
     "Fuente URL": "https://www.laborum.cl/",
     "Link original": "https://www.laborum.cl/empleos/analista-mesa-de-ayuda-ti-datco-chile-s-a-1118515943.html",
@@ -8411,7 +8411,7 @@
     "Keywords": "mesa de ayuda, soporte ti, remoto, analista, helpdesk",
     "CV versión": "CV soporte TI N1 (énfasis mesa de ayuda/remoto).",
     "Próximo paso": "Abrir oferta en Laborum y confirmar requisitos/experiencia/contrato antes de postular.",
-    "Notas": "URL pública verificada (Laborum 1118515943). Contenido JS-rendered; solo se pudo confirmar parcialmente por snippet ('soporte técnico remoto y atención integral...'). No agregar supuestos de experiencia sin abrir la oferta. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "URL pública verificada (Laborum 1118515943). Contenido JS-rendered; solo se pudo confirmar parcialmente por snippet ('soporte técnico remoto y atención integral...'). No agregar supuestos de experiencia sin abrir la oferta. Revisión 2026-12-18 (Laborum 1118515943, navegador): detalle accesible sin mención en el aviso; las etiquetas de discapacidad visibles corresponden a ofertas relacionadas, no a esta.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -8427,8 +8427,8 @@
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 139,
@@ -9051,7 +9051,7 @@
     "Rotación": "No verificado",
     "Fecha publicación": "2026-12-15 aprox. (publicada ayer al 2026-12-16)",
     "Fecha expira": "2026-12-22 aprox. (finaliza en 6 días al 2026-12-16)",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Trabajando.cl",
     "Fuente URL": "https://trabajando.cl/",
     "Link original": "https://trabajando.cl/trabajo/6161572-auxiliar-operador-tecnico-sede-curico",
@@ -9061,7 +9061,7 @@
     "Keywords": "soporte informático, redes, Curicó, Maule, INACAP, helpdesk, Windows Server, videoconferencia, impresoras, técnico",
     "CV versión": "No aplica",
     "Próximo paso": "Revisar vacante oficial y postular manualmente si calza; confirmar sede real (Curicó), tipo de contrato y renta.",
-    "Notas": "Verificado en Trabajando.cl 2026-12-16. Título indica Sede Curicó y funciones de soporte TI presencial; la ficha muestra ubicación Talca/Maule en portal (posible inconsistencia de portal), confirmar sede antes de postular. Pide Técnico Nivel Superior y sin experiencia; buen calce para soporte TI junior. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificado en Trabajando.cl 2026-12-16. Título indica Sede Curicó y funciones de soporte TI presencial; la ficha muestra ubicación Talca/Maule en portal (posible inconsistencia de portal), confirmar sede antes de postular. Pide Técnico Nivel Superior y sin experiencia; buen calce para soporte TI junior. Revisión 2026-12-18 (Trabajando.cl 6161572, texto accesible): texto completo sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -9074,8 +9074,8 @@
     "Marca": "INACAP",
     "Postulada": false,
     "Respuesta": "No",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "Nº fila": 150,
