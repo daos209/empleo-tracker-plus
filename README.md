@@ -12,12 +12,13 @@ Tracker estático (GitHub Pages) para buscar y dar seguimiento a vacantes verifi
 **Progreso v1.2 (auto):** 100% (10 ítems V2). Detalle en [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md).
 <!-- README_PROGRESS_END -->
 
-- **Vacantes verificadas:** 164
+- **Vacantes verificadas:** 165
 - **Empresas:** 461
 - **Contactos:** 16
 - **Candidatos (sin verificar):** 450
 - **Fuentes:** 112
 - **Tests:** 19/19
+- **Inclusión (mención):** 78 Sí / 86 No / 0 No verificado (decisiones documentadas)
 
 ## Qué incluye
 
@@ -25,7 +26,7 @@ Tracker estático (GitHub Pages) para buscar y dar seguimiento a vacantes verifi
 - **Nuevos:** candidatos diarios **sin verificar** (no se agregan automáticamente a vacantes).
 - **Mi búsqueda:** perfil local en navegador; no se envía a GitHub ni se publica.
 - **Empresas/Contactos:** fichas y canales de referencia.
-- **CV/Borradores:** plantillas locales; nada se envía automáticamente.
+- **Borradores:** plantillas locales; nada se envía automáticamente.
 - **Cada día:** reporte de fuentes/scan.
 
 ## Uso rápido
@@ -37,12 +38,6 @@ npm start
 ```
 
 Publicación: GitHub Pages con `.github/workflows/pages.yml` (Settings → Pages → Source: GitHub Actions).
-
-## Documentación
-
-- Índice de docs: `docs/README.md`
-- Índice de reportes: `reports/README.md`
-- Reglas de registros/coordinación (agentes): `docs/REGISTROS-Y-COORDINACION.md`
 
 ## Actualización diaria
 
@@ -56,6 +51,7 @@ Publicación: GitHub Pages con `.github/workflows/pages.yml` (Settings → Pages
 - `Cerrada/Expirada/Descartada` no se borran (historial conservado).
 - `Ley inclusión=Sí` solo con evidencia verificada.
 - Sin datos personales, CV real, credenciales ni secretos en el repo.
+- Revisión browser manual-asistida: sesión iniciada por usuario; sin bypass/captcha/login automatizado.
 
 ## Documentación
 
