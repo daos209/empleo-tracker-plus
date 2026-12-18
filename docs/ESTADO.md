@@ -2,7 +2,7 @@
 
 **Última verificación:** 2026-12-18  
 **Versión actual (base estable):** `v1.1.0` (cerrada)
-**Versión en curso:** `v1.2` (verificación/orden/mejoras)
+**Versión en curso:** `v1.2` (plan 10/10 alcance permitido/manual; pendientes externos).
 **Listo para uso (v1.1):** **100 %**
 **Corte v1.1:** **6 / 6 P0** completados.
 **Base anterior:** `v1.0.0`, 11 / 11 P0, 100 %.
@@ -42,7 +42,7 @@ El porcentaje mide el **alcance v1.1** definido en [`PLAN-V1.1.md`](PLAN-V1.1.md
 - Tag de cierre: **`v1.1.0`**.
 - Issues abiertos: **0**.
 - Pull requests abiertos: **0**.
-- Datos: **164 vacantes**, **461 empresas**, **16 contactos**, **450 candidatos** (pool revisado por metadatos; 0 pendientes manuales), **112 fuentes**.
+- Datos: **164 vacantes**, **461 empresas**, **16 contactos**, **450 candidatos**, **112 fuentes**. Inclusión (2026-12-18): **78 Sí / 85 No / 1 No verificado** (ID 32 cerrada, sin publicación verificable).
 - README breve; detalles en `docs/`.
 
 ## Criterios de “listo para uso” v1.1

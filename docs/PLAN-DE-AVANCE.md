@@ -256,6 +256,8 @@ gh run list --workflow=pages.yml --limit 5
 | 2026-12-12 | Panel de avance para uso | `docs/ESTADO.md`; banner en el sitio; 11/11 P0; tests 16/16 | Hecho |
 | 2026-12-12 | Plan v1.1 creado | `docs/PLAN-V1.1.md`; 0/6 P0; alcance y fases | Planificado |
 | 2026-12-12 | v1.1.0 cerrada | Filtros guardados, export CSV candidatos, duplicados, métricas de fuentes, accesibilidad/móvil; `npm test` 19/19; Pages/daily scan verdes; tag `v1.1.0` | Hecho |
+| 2026-12-18 | Alineación v1.2 + inclusión (lotes) | `data/status.json/js` alineado (v1.2 10/10 alcance manual); inclusión revisada por evidencia/espejos; registro 78 Sí / 82 No / 4 pendientes (lote) | Hecho |
+| 2026-12-18 | Revisión browser Duoc + cierre Nº32 | Duoc (sesión iniciada): 108/109/116 cerradas por "oferta no fue encontrada"; 112/113/114/115/130 re-verificadas activas sin mención inclusión. Nº32 cerrada excepcional (sin publicación verificable). Estado final inclusión: 78 Sí / 85 No / 1 No verificado (ID 32 cerrado). `npm test` OK; commits `c1b45c8`,`897cbee` | Hecho |
 
 ---
 
