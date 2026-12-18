@@ -1556,7 +1556,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": "2027-01-02",
-    "Última revisión": "2026-12-09",
+    "Última revisión": "2026-12-18",
     "Fuente": "Empleos Inclusivos",
     "Fuente URL": "https://chile.empleosinclusivos.com/oferta-laboral/digital-professional/1567",
     "Link original": "https://chile.empleosinclusivos.com/oferta-laboral/digital-professional/1567",
@@ -1566,7 +1566,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Digital Professional inclusión remoto Chile LATAM informática agile cloud data development Junior",
     "CV versión": "CV verificado + verificar herramientas desarrollo/datos + agile + cloud + proyectos; no inventar",
     "Próximo paso": "Verificar match verificado herramientas desarrollo/datos + agile + cloud + formación; verificar renta/cierre/horario/ajustes; postular manualmente.",
-    "Notas": "Fuente original verificada <code>Empleos Inclusivos</code>. <code>Posición abierta a postulaciones de personas en situación de discapacidad</code>, <code>Somos un empleador inclusivo para personas con discapacidad</code>. <code>Postula hasta 02/01/2027</code>. Contrato plazo fijo 3 meses con posibilidad continuidad. <code>Informática</code>, <code>Remoto</code>. Salario, renta, fecha publicación, postulantes, salud/seguridad, horario, ajustes concedidos, empleador legal verificado no inventado. <code>Ley inclusión=Sí</code> por evidencia explícita. No postulado. Postulantes: Fuente revisada 2026-12-13 (chile.empleosinclusivos.com, HTTP 200) sin número de postulantes público.",
+    "Notas": "Fuente original verificada <code>Empleos Inclusivos</code>. <code>Posición abierta a postulaciones de personas en situación de discapacidad</code>, <code>Somos un empleador inclusivo para personas con discapacidad</code>. <code>Postula hasta 02/01/2027</code>. Contrato plazo fijo 3 meses con posibilidad continuidad. <code>Informática</code>, <code>Remoto</code>. Salario, renta, fecha publicación, postulantes, salud/seguridad, horario, ajustes concedidos, empleador legal verificado no inventado. <code>Ley inclusión=Sí</code> por evidencia explícita. No postulado. Postulantes: Fuente revisada 2026-12-13 (chile.empleosinclusivos.com, HTTP 200) sin número de postulantes público. Revisión manual/publicación accesible 2026-12-18: menciona \"abierta a postulaciones de personas en situación de discapacidad, en el marco de la Ley de Inclusión Laboral en Chile\" (evidencia URL).",
     "Ajustes razonables": "Verificar <code>Si estás en situación de discapacidad, cuéntanos si necesitas algún requerimiento especial para tu entrevista</code>; accesibilidad remota; no inventar.",
     "Ley inclusión": "Sí",
     "Licencia requerida": "No verificado",
@@ -1582,8 +1582,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43134b851e3e81bf9a60cef710b54a19",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 98,
@@ -2410,7 +2410,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": "2027-01-02",
-    "Última revisión": "2026-12-17",
+    "Última revisión": "2026-12-18",
     "Fuente": "Empleos Inclusivos",
     "Fuente URL": "https://chile.empleosinclusivos.com/oferta-laboral/analista-junior/1566",
     "Link original": "https://chile.empleosinclusivos.com/oferta-laboral/analista-junior/1566",
@@ -2420,7 +2420,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "No verificado",
     "CV versión": "CV verificado + verificar SQL/Power BI/Python/Google; no inventar; KPIs/data",
     "Próximo paso": "Verificar match verificado <code>SQL</code>, <code>Power BI</code>, <code>Python</code>, Herramientas Google, formación; verificar renta/cierre/horario/traslado/ajustes/match; postular manualmente.",
-    "Notas": "Fuente original verificada <code>Empleos Inclusivos</code>. <code>Posición abierta a postulaciones de personas en situación de discapacidad</code>, <code>Somos un empleador inclusivo para personas con discapacidad</code>. <code>Postula hasta 02/01/2027</code>. Contrato plazo fijo 3 meses con posibilidad continuidad. Salario, renta, fecha publicación, postulantes, traslado, salud/seguridad, horario, ajustes concedidos, empleador legal verificado no inventado. <code>Ley inclusión=Sí</code> por evidencia explícita; no inventar ajustes. No postulado. Postulantes: Fuente revisada 2026-12-13 (chile.empleosinclusivos.com, HTTP 200) sin número de postulantes público. Seguimiento indicado en entrevista: contactar 2 veces por semana (proceso LATAM/viajes). Nota usuario/reunión (2026-12-17, no oficial): modalidad híbrida aprox. 2 días/semana presencial; comentaron beneficio de viajes y sueldo aprox. $800.000, no publicado en aviso (No verificado).",
+    "Notas": "Fuente original verificada <code>Empleos Inclusivos</code>. <code>Posición abierta a postulaciones de personas en situación de discapacidad</code>, <code>Somos un empleador inclusivo para personas con discapacidad</code>. <code>Postula hasta 02/01/2027</code>. Contrato plazo fijo 3 meses con posibilidad continuidad. Salario, renta, fecha publicación, postulantes, traslado, salud/seguridad, horario, ajustes concedidos, empleador legal verificado no inventado. <code>Ley inclusión=Sí</code> por evidencia explícita; no inventar ajustes. No postulado. Postulantes: Fuente revisada 2026-12-13 (chile.empleosinclusivos.com, HTTP 200) sin número de postulantes público. Seguimiento indicado en entrevista: contactar 2 veces por semana (proceso LATAM/viajes). Nota usuario/reunión (2026-12-17, no oficial): modalidad híbrida aprox. 2 días/semana presencial; comentaron beneficio de viajes y sueldo aprox. $800.000, no publicado en aviso (No verificado). Revisión manual/publicación accesible 2026-12-18: menciona \"abierta a postulaciones de personas en situación de discapacidad, en el marco de la Ley de Inclusión Laboral en Chile\" (evidencia URL).",
     "Ajustes razonables": "Verificar <code>Si estás en situación de discapacidad, cuéntanos si necesitas algún requerimiento especial para tu entrevista</code>; accesibilidad/traslado/turnos; no inventar.",
     "Ley inclusión": "Sí",
     "Licencia requerida": "No verificado",
@@ -2436,8 +2436,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43134b851e3e81b7b169cf74af877971",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Ley 21.015"
   },
   {
     "id": 105,
