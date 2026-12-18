@@ -19,6 +19,7 @@ El porcentaje mide el **alcance v1.1** definido en [`PLAN-V1.1.md`](PLAN-V1.1.md
 
 - **Listo para uso:** sí, para buscar, filtrar, revisar, exportar candidatos, revisar fuentes, respaldar y ejecutar la búsqueda diaria.
 - **No incluye:** sincronización automática con Notion, edición de LinkedIn, CV definitivo, 3M Workday ni tarea local de Windows. Esos ítems están bloqueados o fuera del alcance y **no impiden usar el proyecto**.
+- **Revisión browser (nuevo):** disponible revisión manual-asistida en lote con navegador conectado (sesión iniciada por el usuario). Sin credenciales por el agente, sin bypass/captcha/anti-bot y respetando TOS.
 - **Ideas nuevas:** van a un backlog posterior; no reducen el 100 % de la v1.1.
 
 ## Avance v1.1
