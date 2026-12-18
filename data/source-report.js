@@ -3,14 +3,14 @@ window.EMPLEO_SOURCE_REPORT = {
   "date": "2026-12-18",
   "candidateCount": 450,
   "summary": {
-    "total": 112,
+    "total": 115,
     "withCandidates": 6,
     "withErrors": 1,
     "blocked": 1,
     "rendering": 1,
     "byAccessMode": {
       "html_publico": 96,
-      "manual": 8,
+      "manual": 11,
       "api_publica": 6,
       "blocked_or_unstable": 1,
       "js_render": 1
@@ -1920,6 +1920,57 @@ window.EMPLEO_SOURCE_REPORT = {
       "status": "ok",
       "accessMode": "html_publico",
       "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
+    },
+    {
+      "name": "Mertopru (inclusión laboral)",
+      "url": "https://www.mertopru.com/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "lastOk": null,
+      "lastError": null,
+      "lastCount": 0,
+      "status": "ok",
+      "accessMode": "manual",
+      "action": "Revisión manual por link (bloqueo/JS/login/inestable o deshabilitada)."
+    },
+    {
+      "name": "Randstad Chile - Inclusión Laboral",
+      "url": "https://www.randstad.cl/sobre-nosotros/inclusion-laboral/",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "lastOk": null,
+      "lastError": null,
+      "lastCount": 0,
+      "status": "ok",
+      "accessMode": "manual",
+      "action": "Revisión manual por link (bloqueo/JS/login/inestable o deshabilitada)."
+    },
+    {
+      "name": "COALIVI - Donaciones/Ley 21.015 (inclusión discapacidad visual)",
+      "url": "https://coalivi.cl/inclusion.php",
+      "scan": false,
+      "candidates": 0,
+      "checks": 0,
+      "errors": 0,
+      "blocked": 0,
+      "rendering": 0,
+      "lastRun": null,
+      "lastOk": null,
+      "lastError": null,
+      "lastCount": 0,
+      "status": "ok",
+      "accessMode": "manual",
+      "action": "Revisión manual por link (bloqueo/JS/login/inestable o deshabilitada)."
     }
   ]
 };

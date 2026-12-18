@@ -669,5 +669,26 @@
     "url": "https://betterfly.com/cl-es/careers",
     "scan": false,
     "query": "Portal empleo Betterfly; revisar manualmente."
+  },
+  {
+    "name": "Mertopru (inclusión laboral)",
+    "url": "https://www.mertopru.com/",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: página con verificación anti-bot (\"Espere mientras se verifica...\"). No bypass. Manual/intake únicamente."
+  },
+  {
+    "name": "Randstad Chile - Inclusión Laboral",
+    "url": "https://www.randstad.cl/sobre-nosotros/inclusion-laboral/",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: página de servicio de reclutamiento inclusivo (Ley 21.015). No es bolsa pública de vacantes; contacto/formulario. Manual."
+  },
+  {
+    "name": "COALIVI - Donaciones/Ley 21.015 (inclusión discapacidad visual)",
+    "url": "https://coalivi.cl/inclusion.php",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: fundación Biobío (discapacidad visual). Contacto público: contacto@coalivi.cl. Canal donación/cumplimiento Ley 21.015; no bolsa de vacantes. Manual."
   }
 ]

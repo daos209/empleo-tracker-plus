@@ -2,21 +2,21 @@ window.EMPLEO_SOURCES = [
   {
     "name": "DuocLaboral Ofertas laborales",
     "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
-    "scan": "manual",
+    "scan": false,
     "query": "3M",
-    "note": "Manual por TOS Duoc (prohíbe extracción automatizada/scraping). Usar intake de links."
+    "note": "TOS DuocLaboral (2026-12-18): prohíbe extracción automatizada/scraping. Manual/intake únicamente."
   },
   {
     "name": "DuocLaboral PrÃ¡cticas",
     "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1",
-    "scan": "manual",
-    "note": "Manual por TOS Duoc (prohíbe extracción automatizada/scraping). Usar intake de links."
+    "scan": false,
+    "note": "TOS DuocLaboral (2026-12-18): prohíbe extracción automatizada/scraping. Manual/intake únicamente."
   },
   {
     "name": "DuocLaboral Otros empleos",
     "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=2",
-    "scan": "manual",
-    "note": "Manual por TOS Duoc (prohíbe extracción automatizada/scraping). Usar intake de links."
+    "scan": false,
+    "note": "TOS DuocLaboral (2026-12-18): prohíbe extracción automatizada/scraping. Manual/intake únicamente."
   },
   {
     "name": "3M Chile",
@@ -40,26 +40,26 @@ window.EMPLEO_SOURCES = [
     "name": "ChileTrabajos",
     "url": "https://www.chiletrabajos.cl/",
     "scan": "chiletrabajos",
-    "note": "HTML pÃºblico (sin login). Se extraen links de listados de informÃ¡tica/programaciÃ³n."
+    "note": "HTML público (sin login) parseado conservador. TOS/terminos visibles (2026-12-18) sin cláusula scraping obvia en búsqueda rápida; mantener bajo volumen y revisar antes de ampliar."
   },
   {
     "name": "Laborum",
     "url": "https://www.laborum.cl/",
     "scan": "http",
-    "note": "Listado JS-rendered; sin extracciÃ³n automÃ¡tica confiable. Usar intake manual/redirecciÃ³n de alerta (LNK-4/LNK-1)."
+    "note": "Listado JS-rendered; sin extracción automática confiable. TOS visible (2026-12-18), revisión detallada pendiente. Usar intake manual/redirección de alerta (LNK-4/LNK-1)."
   },
   {
     "name": "Computrabajo",
     "url": "https://cl.computrabajo.com/",
     "scan": "manual",
-    "note": "Listado JS-rendered/403 fetch; sin extracciÃ³n automÃ¡tica confiable. Usar link manual compartido por usuario (LNK-1). Manual: bloqueo/JS/login o inestable; revisar por link."
+    "note": "Listado JS-rendered/403 fetch; sin extracción automática confiable. TOS/aviso legal: prohíbe copiar mediante Robot/Crawler (revisado 2026-12-18). Usar link manual/intake (LNK-1)."
   },
   {
     "name": "GetOnBoard",
     "url": "https://www.getonbrd.com/",
     "scan": "getonboard",
     "apiUrl": "https://www.getonbrd.com/api/v0/categories/{category}/jobs?per_page=50&page=1&country_code=CL",
-    "note": "API pÃºblica GetOnBoard CL (sin login). CategorÃ­as: programming,data-science-analytics,sysadmin-devops-qa,design-ux,mobile,innovation-agile."
+    "note": "API pública GetOnBoard CL (sin login). TOS visible (2026-12-18), sin cláusula scraping obvia en búsqueda rápida; uso conservador, bajo volumen. Categorías: programming,data-science-analytics,sysadmin-devops-qa,design-ux,mobile,innovation-agile."
   },
   {
     "name": "Empleos Inclusivos",
@@ -168,7 +168,7 @@ window.EMPLEO_SOURCES = [
     "url": "https://www.arbeitnow.com/api/job-board-api",
     "scan": "arbeitnow",
     "apiUrl": "https://www.arbeitnow.com/api/job-board-api",
-    "note": "Jobs remotos/globales; filtrado por ubicaciÃ³n/remoto"
+    "note": "API pública JSON. Términos visibles (2026-12-18) sin cláusula explícita de API/scraping en revisión rápida; uso conservador/bajo volumen."
   },
   {
     "name": "Trabajo y Discapacidad (MinTrabajo)",
@@ -300,7 +300,8 @@ window.EMPLEO_SOURCES = [
     "name": "Trabajando.cl",
     "url": "https://www.trabajando.cl/",
     "scan": false,
-    "query": "Portal empleo Chile (referencia/manual)"
+    "query": "Portal empleo Chile (referencia/manual)",
+    "note": "TOS (2026-12-18) prohíbe robots/arañas/agentes inteligentes para navegar/buscar fuera de su motor. Manual/intake, conservador."
   },
   {
     "name": "TrabajoPublico.cl (Servicio Civil)",
@@ -318,7 +319,8 @@ window.EMPLEO_SOURCES = [
     "name": "Indeed Chile",
     "url": "https://cl.indeed.com/",
     "scan": false,
-    "query": "Portal empleo Chile (referencia/manual, listado JS/anti-bot)"
+    "query": "Portal empleo Chile (referencia/manual, listado JS/anti-bot)",
+    "note": "Portal empleo (referencia/manual). TOS/legal visible (2026-12-18); revisar cláusula de acceso automatizado antes de automatizar. Conservador."
   },
   {
     "name": "Opcionempleo Chile",
@@ -545,7 +547,8 @@ window.EMPLEO_SOURCES = [
     "name": "Trabajando.com",
     "url": "https://www.trabajando.cl/",
     "scan": false,
-    "query": "Portal masivo; revisar manualmente ofertas Ley 21.015/inclusión."
+    "query": "Portal masivo; revisar manualmente ofertas Ley 21.015/inclusión.",
+    "note": "Alias/portal. TOS Trabajando (2026-12-18) restringe robots/arañas/agentes inteligentes. Manual/intake."
   },
   {
     "name": "Fundación ConTrabajo",
@@ -666,5 +669,26 @@ window.EMPLEO_SOURCES = [
     "url": "https://betterfly.com/cl-es/careers",
     "scan": false,
     "query": "Portal empleo Betterfly; revisar manualmente."
+  },
+  {
+    "name": "Mertopru (inclusión laboral)",
+    "url": "https://www.mertopru.com/",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: página con verificación anti-bot (\"Espere mientras se verifica...\"). No bypass. Manual/intake únicamente."
+  },
+  {
+    "name": "Randstad Chile - Inclusión Laboral",
+    "url": "https://www.randstad.cl/sobre-nosotros/inclusion-laboral/",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: página de servicio de reclutamiento inclusivo (Ley 21.015). No es bolsa pública de vacantes; contacto/formulario. Manual."
+  },
+  {
+    "name": "COALIVI - Donaciones/Ley 21.015 (inclusión discapacidad visual)",
+    "url": "https://coalivi.cl/inclusion.php",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: fundación Biobío (discapacidad visual). Contacto público: contacto@coalivi.cl. Canal donación/cumplimiento Ley 21.015; no bolsa de vacantes. Manual."
   }
 ];
