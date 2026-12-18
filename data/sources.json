@@ -168,7 +168,7 @@
     "url": "https://www.arbeitnow.com/api/job-board-api",
     "scan": "arbeitnow",
     "apiUrl": "https://www.arbeitnow.com/api/job-board-api",
-    "note": "API pública JSON. No se encontró TOS visible en URLs probadas (2026-12-18); conservador, bajo volumen."
+    "note": "API pública JSON. Términos visibles (2026-12-18) sin cláusula explícita de API/scraping en revisión rápida; uso conservador/bajo volumen."
   },
   {
     "name": "Trabajo y Discapacidad (MinTrabajo)",
