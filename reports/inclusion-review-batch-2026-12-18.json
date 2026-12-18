@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-18",
+  "batchSize": 20,
+  "pendingBefore": 82,
+  "reviewed": 0,
+  "markedYes": 0,
+  "markedNo": 0,
+  "skipped": 77,
+  "errors": 5,
+  "pendingAfter": 82,
+  "log": [
+    {
+      "n": 30,
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-soporte-ti-terreno-division-codelco-teniente-en-rancagua-011abd3bf28741ce61373e686dcf3405",
+      "domain": "cl.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 94,
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-soporte-ti-3936373",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 71,
+      "url": "https://hiringcafe.com/job/it-support-trainee-arkho-santiago-santiago-metropolitan-region-juygtwnjyfsdx6lj",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 72,
+      "url": "https://hiringcafe.com/job/analista-de-automatizacion-y-continuidad-operacional-softys-santiago-vz9kiyr75dnzky43",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 79,
+      "url": "https://hiringcafe.com/job/business-analyst-producto-cencosudmedia-cencosud-media-santiago-dn1gnh8slu244hcu",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 84,
+      "url": "https://hiringcafe.com/job/junior-trading-operations-engineer-pepperstone-santiago-rfz1pu53wwluxwys",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 73,
+      "url": "https://hiringcafe.com/job/operations-analyst-pasito-argentina-01wl5uinsq7boepw",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 8,
+      "url": "https://www.chiletrabajos.cl/trabajo/soporte-ti-n1-3922998",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 95,
+      "url": "https://www.chiletrabajos.cl/trabajo/soporte-ti-chiloe-3919204",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 76,
+      "url": "https://hiringcafe.com/job/soporte-tecnico-u6-agrosuper-libertador-general-bernardo-ohiggins-g1h9a2w3q1gc21ng",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 18,
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicos-de-soporte-pos-rancagua-en-rancagua-11603DCCC526C29561373E686DCF3405",
+      "domain": "cl.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 103,
+      "url": "https://chile.empleosinclusivos.com/oferta-laboral/digital-professional/1567",
+      "domain": "chile.empleosinclusivos.com",
+      "result": "blocked_or_http_200"
+    },
+    {
+      "n": 98,
+      "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-de-redes-especialista-lan-y-wifi-3944054",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 78,
+      "url": "https://hiringcafe.com/job/especialista-en-datos-y-control-de-gestion-de-mantenimiento-sgs-92tiw3q43378uuu7",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 63,
+      "url": "https://hiringcafe.com/job/help-desk-agent-operations-signant-health-santiago-santiago-5o8x6dauwusi8jyb",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 102,
+      "url": "https://chile.empleosinclusivos.com/oferta-laboral/analista-junior/1566",
+      "domain": "chile.empleosinclusivos.com",
+      "result": "blocked_or_http_200"
+    },
+    {
+      "n": 36,
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-operaciones-duo-conectividad-y-redes-ohiggins-en-rancagua-502530DA1EAD8F7F61373E686DCF3405",
+      "domain": "cl.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 27,
+      "url": "https://chiletrabajos.cl/trabajo/tecnico-a-de-soporte-ti-nivel-1-3937261",
+      "domain": "chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 101,
+      "url": "https://imagemaker.pinpointhq.com/es/postings/3f0862b5-8738-4cc8-b096-e0fac091fce3",
+      "domain": "imagemaker.pinpointhq.com",
+      "result": "blocked_or_http_200"
+    },
+    {
+      "n": 12,
+      "url": "https://www.getonbrd.com/jobs/technical-support/ingeniero-a-soporte-it-msp-next-play-secure-remote",
+      "domain": "www.getonbrd.com",
+      "result": "blocked_or_http_404"
+    },
+    {
+      "n": 86,
+      "url": "https://hiringcafe.com/job/administrativo-sucursal-u2-agrosuper-san-bernardo-santiago-a03qf3f46yh0afka",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 53,
+      "url": "https://hiringcafe.com/job/especialista-de-soporte-help-desk-nivel-1-workana-chile-tpz372bbynt107z2",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 96,
+      "url": "https://portal.chiletrabajos.cl/empresa/rancocherries/trabajo/administrativo-de-remuneraciones-ranco-cherries-chimbarongo-3908016",
+      "domain": "portal.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 75,
+      "url": "https://hiringcafe.com/job/analista-infraestructura-ti-universidad-san-sebastian-santiago-wf1ldk74iwv510iz",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 82,
+      "url": "https://hiringcafe.com/job/operador-de-informatica-ripley-la-calera-valparaiso-2pm5mtejywc45gx4",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 85,
+      "url": "https://hiringcafe.com/job/associate-gtm-ai-engineer-sales-and-marketing-remote-work-latam-epdto4t4f3n0xoe9",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 90,
+      "url": "https://hiringcafe.com/job/administrativo-expedicion-carozzi-san-bernardo-region-metropolitana-nyekeltrmg5ycjl8",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 74,
+      "url": "https://hiringcafe.com/job/administrativo-a-distribucion-softys-santiago-santiago-metropolitan-xfqs4whmlnq2q9g8",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 80,
+      "url": "https://hiringcafe.com/job/analista-conciliaciones-global66-las-condes-santiago-metropolitan-ni15pzz90vf87e16",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 68,
+      "url": "https://hiringcafe.com/job/analista-de-operaciones-principal-international-santiago-region-8cwnfiurtc55w98q",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 69,
+      "url": "https://hiringcafe.com/job/analista-revenue-management-softys-santiago-santiago-metropolitan-0h1w52a7433bhkgk",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 88,
+      "url": "https://hiringcafe.com/job/asistente-administrativo-davita-la-serena-coquimbo-w89mx877x01jm4vx",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 89,
+      "url": "https://hiringcafe.com/job/asistente-de-logistica-y-servicios-fam-minerals-and-mining-calama-25f808bwrt3qhyxs",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 70,
+      "url": "https://hiringcafe.com/job/research-analyst-euromonitor-international-santiago-santiago-ncplhg6i9lgd4bbz",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 59,
+      "url": "https://hiringcafe.com/job/business-analyst-jr-cencosud-santiago-santiago-metropolitan-region-ko23qo6yt7kug86s",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 60,
+      "url": "https://hiringcafe.com/job/id-101-noc-and-soc-analyst-ifx-networks-santiago-santiago-vn7vk68as47lonjr",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 50,
+      "url": "https://hiringcafe.com/job/ingeniero-a-analista-de-datos-sgs-pudahuel-region-metropolitana-wlcrm99s74g6xp8m",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 57,
+      "url": "https://hiringcafe.com/job/junior-data-analyst-marcus-thomas-providencia-region-metropolitana-de-h44vkrbdjomkfumj",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 54,
+      "url": "https://hiringcafe.com/job/junior-data-analyst-latin-america-enveritas-south-america-905hfakbimotpt30",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 62,
+      "url": "https://hiringcafe.com/job/junior-software-development-engineer-in-test-sdet-ordermesh-chile-vywudc9bc5way9p6",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 55,
+      "url": "https://hiringcafe.com/job/pasante-area-qa-crawford-and-company-santiago-santiago-metropolitan-zlg9ve1hq25lfc6m",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 58,
+      "url": "https://hiringcafe.com/job/quality-assurance-engineer-thrivecart-south-america-ypsphgma7zj5vnuo",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 66,
+      "url": "https://hiringcafe.com/job/summer-intern-2027-is-and-t-support-summer-intern-2027-soporte-is-and-budpgyjd4zxn84v1",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 51,
+      "url": "https://hiringcafe.com/job/support-facilitator-facilitador-de-soporte-intersystems-santiago-6udnyayya8m0mwym",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 81,
+      "url": "https://hiringcafe.com/job/american-english-tier-1-phone-support-specialist-remote-latam-8ef2ockgw2d1er76",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 77,
+      "url": "https://hiringcafe.com/job/support-specialist-latam-remote-360dialog-chile-9vhuclbeohxyik8w",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 35,
+      "url": "https://sclconsultores.pandape.computrabajo.com",
+      "domain": "sclconsultores.pandape.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 83,
+      "url": "https://hiringcafe.com/job/support-engineer-checkr-santiago-region-metropolitana-4m9d3jq5hve2yz67",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 56,
+      "url": "https://hiringcafe.com/job/ingeniero-a-de-soporte-y-tecnologia-finning-pica-tarapaca-za8mlvlsowd9rld9",
+      "domain": "hiringcafe.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 38,
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-gestor-de-proyectos-ti-presencial-en-rancagua-en-rancagua-2A145D515A4D6EFA61373E686DCF3405",
+      "domain": "cl.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 32,
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-soporte-instalador-cctv-alarmas-soporte-y-networking-en-rancagua-E6DBF3568E2DCCC661373E686DCF3405",
+      "domain": "cl.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 37,
+      "url": "https://www.chiletrabajos.cl/trabajo/3886535",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 112,
+      "url": "https://duoclaboral.cl/trabajar-en-mactec-ltda/trabajos/ingeniero-de-software/995115",
+      "domain": "duoclaboral.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 113,
+      "url": "https://duoclaboral.cl/trabajar-en-handl-auditores-consultores/trabajos/desarrollador-de-software/993740",
+      "domain": "duoclaboral.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 114,
+      "url": "https://duoclaboral.cl/trabajar-en-value-site/trabajos/ejecutivo-de-soporte-servicio-al-cliente-remoto/963718",
+      "domain": "duoclaboral.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 115,
+      "url": "https://duoclaboral.cl/trabajar-en-latamnova/trabajos/facilitador-a-de-inteligencia-artificial-publico-ejecutivo/1000044",
+      "domain": "duoclaboral.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 117,
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-gobierno-ti-junior-scrum-kanban-modalidad-hibrida-3941784",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 119,
+      "url": "https://www.chiletrabajos.cl/trabajo/coordinador-a-de-soporte-de-aplicaciones-de-software-productos-digitales-3946528",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 120,
+      "url": "https://trabajando.cl/trabajo/6160719-tecnico-de-soporte-en-terreno-nivel-2",
+      "domain": "trabajando.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 121,
+      "url": "https://trabajando.cl/trabajo/6160640-analista-de-mesa-de-ayuda-y-soporte-en-terreno-nivel-1-nivel-2",
+      "domain": "trabajando.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 124,
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-soporte-ti-en-santiago-providencia-B19687CEE746EE5F61373E686DCF3405",
+      "domain": "cl.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 125,
+      "url": "https://www.chiletrabajos.cl/trabajo/soporte-n2-reemplazo-2-semanas-3944228",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 126,
+      "url": "https://www.chiletrabajos.cl/trabajo/soperte-mesa-de-ayuda-3936173",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 129,
+      "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-programador-en-santiago-centro-BE0FA6D657DFB71F61373E686DCF3405",
+      "domain": "cl.computrabajo.com",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 130,
+      "url": "https://duoclaboral.cl/trabajar-en-adis-chile1/trabajos/tecnico-de-soporte-ti-nivel-1-n1/998559",
+      "domain": "duoclaboral.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 131,
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-mesa-de-ayuda-y-soporte-en-terreno-nivel-1-nivel-2-3948684",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 132,
+      "url": "https://www.chiletrabajos.cl/trabajo/3945434",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 133,
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-qa-tester-junior-100-remoto-1774911",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 134,
+      "url": "https://www.chiletrabajos.cl/trabajo/administrador-y-soporte-de-procesos-remoto-por-turnos-3888886",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 135,
+      "url": "https://www.chiletrabajos.cl/trabajo/soporte-y-capacitacion-para-aplicacion-en-crecimiento-3942697",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 136,
+      "url": "https://www.chiletrabajos.cl/trabajo/especialista-de-soporte-tecnico-3944861",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 137,
+      "url": "https://www.laborum.cl/empleos/operadora-de-servicios-digitales-kibernum-s.a.-1118665017.html",
+      "domain": "www.laborum.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 138,
+      "url": "https://www.laborum.cl/empleos/analista-mesa-de-ayuda-ti-datco-chile-s-a-1118515943.html",
+      "domain": "www.laborum.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 139,
+      "url": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-tecnico-en-informatica-soporte-ti-3935935",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 140,
+      "url": "https://www.bne.cl/ofertas/1593267",
+      "domain": "www.bne.cl",
+      "result": "blocked_or_http_200"
+    },
+    {
+      "n": 144,
+      "url": "https://www.chiletrabajos.cl/trabajo/agente-de-mesa-de-ayuda-tecnica-42hrs-nocturno-remoto-3938102",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 149,
+      "url": "https://trabajando.cl/trabajo/6161572-auxiliar-operador-tecnico-sede-curico",
+      "domain": "trabajando.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 153,
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-onsite-horario-administrativo-faena-minera-los-bronces-3948984",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 160,
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-instalador-en-la-zona-de-curico-3940174",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 161,
+      "url": "https://www.chiletrabajos.cl/trabajo/monitor-de-camaras-cctv-3948181",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 163,
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-soporte-ti-3927140",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    },
+    {
+      "n": 164,
+      "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-de-ventas-inmobiliario-3948411",
+      "domain": "www.chiletrabajos.cl",
+      "result": "skip_dominio_manual_o_bloqueado"
+    }
+  ]
+}

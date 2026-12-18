@@ -1312,7 +1312,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/technical-support/soporte-ti-experiencia-con-mac-prontopaga-santiago",
     "Link original": "https://www.getonbrd.com/jobs/technical-support/soporte-ti-experiencia-con-mac-prontopaga-santiago",
@@ -1322,7 +1322,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Soporte TI, MacOS, mesa de ayuda, junior",
     "CV versión": "No verificado",
     "Próximo paso": "Verificar Mac; CV + requisitos; no hay Ley inclusión.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -1338,8 +1338,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8181af76fdb4b6cd3c21",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 47,
@@ -1434,7 +1434,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/hardware-electronics/tecnico-a-junior-en-corrientes-debiles-ps-grupo-hunting-santiago-176d",
     "Link original": "https://www.getonbrd.com/jobs/hardware-electronics/tecnico-a-junior-en-corrientes-debiles-ps-grupo-hunting-santiago-176d",
@@ -1444,7 +1444,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Corrientes débiles, CCTV, redes, soporte, terreno",
     "CV versión": "No verificado",
     "Próximo paso": "Reabrir link; verificar abierta/cerrada, fecha, requisitos, modalidad, licencia y salario antes de postular.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -1460,8 +1460,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8142a56bc22bf95667be",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 18,
@@ -1922,7 +1922,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-09-24",
     "Fecha expira": null,
-    "Última revisión": "2026-12-08",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/programming/desarrollador-fullstack-laravel-usercode-spa-santiago",
     "Link original": "https://www.getonbrd.com/jobs/programming/desarrollador-fullstack-laravel-usercode-spa-santiago",
@@ -1932,7 +1932,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Laravel PHP PostgreSQL PL/SQL SQL MySQL Git SCRUM FullStack APIsREST Vue Bootstrap jQuery remoto híbrido",
     "CV versión": "CV verificado + Multi-Stock-Sync Laravel/MySQL/PHP + verificar PostgreSQL/PL/SQL/SCRUM/certificaciones",
     "Próximo paso": "Verificar titulación; 3 años +3 proyectos Laravel; PostgreSQL/PL/SQL; SCRUM; 3 certificaciones; Vue/Bootstrap; match MultiStockSync; si no cumple excluyentes no postular; no inventar.",
-    "Notas": "Fuente original verificada GetOnBoard. Publicado 2026-09-24. Fecha expira no verificado. Salario no verificado. Empleador legal Usercode SpA. Hybrid no es 100% remoto. Multi-Stock-Sync verificado Laravel/MySQL/PHP; no inventar PostgreSQL/PL/SQL/SCRUM/3 proyectos/3 años/certificaciones. Ley inclusión no verificada. No postulado.",
+    "Notas": "Fuente original verificada GetOnBoard. Publicado 2026-09-24. Fecha expira no verificado. Salario no verificado. Empleador legal Usercode SpA. Hybrid no es 100% remoto. Multi-Stock-Sync verificado Laravel/MySQL/PHP; no inventar PostgreSQL/PL/SQL/SCRUM/3 proyectos/3 años/certificaciones. Ley inclusión no verificada. No postulado. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "Verificar accesibilidad, remoto/híbrido, presencialidad, apoyos, traslado, confidencialidad; no inventar.",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -1948,8 +1948,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43034b851e3e81f9b11bf7afdb667284",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 99,
@@ -1983,7 +1983,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-05-13",
     "Fecha expira": null,
-    "Última revisión": "2026-12-08",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/programming/desarrollador-a-full-stack-jr-bc-tecnologia-remote",
     "Link original": "https://www.getonbrd.com/jobs/programming/desarrollador-a-full-stack-jr-bc-tecnologia-remote",
@@ -1993,7 +1993,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "FullStack Junior Angular CSharp .NET PostgreSQL APIsREST Git Scrum remoto LATAM BC Tecnología",
     "CV versión": "CV verificado + verificar Angular/[CSharp.NET/PostgreSQL](http://CSharp.NET/PostgreSQL) + proyectos reales; no inventar",
     "Próximo paso": "Verificar 1 año + Angular + C#/.NET + PostgreSQL + APIs + Git + Inglés + match; no inventar; verificar cierre/renta/turnos/ajustes; postular manualmente si condiciones sirven.",
-    "Notas": "Fuente original verificada GetOnBoard. Publicado 2026-05-13; última revisión hoy. <code>Last checked today</code>. Fecha expira no verificado. Salario no verificado. Header <code>Remote (Chile)</code>; Remote work policy <code>Locally remote only</code>: candidates must reside in Chile. No marcar remoto LATAM. Requisitos incluyen proyecto remoto; no inventar proyecto México/LATAM sin confirmar. No postulado.",
+    "Notas": "Fuente original verificada GetOnBoard. Publicado 2026-05-13; última revisión hoy. <code>Last checked today</code>. Fecha expira no verificado. Salario no verificado. Header <code>Remote (Chile)</code>; Remote work policy <code>Locally remote only</code>: candidates must reside in Chile. No marcar remoto LATAM. Requisitos incluyen proyecto remoto; no inventar proyecto México/LATAM sin confirmar. No postulado. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "Verificar acceso remoto, horario, zona horaria, comunicación, apoyos, confidencialidad; no inventar.",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -2009,8 +2009,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43034b851e3e81efbb3fd6b4d5982fb4",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 97,
@@ -2776,7 +2776,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-12-03",
     "Fecha expira": null,
-    "Última revisión": "2026-12-09",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://remotive.com/remote/jobs/software-development/junior-solutions-developer-6792382",
     "Link original": "https://remotive.com/remote/jobs/software-development/junior-solutions-developer-6792382",
@@ -2786,7 +2786,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Ruvixx Junior Solutions Developer LATAM remoto AI coding tools Claude Cursor ChatGPT Gemini Git ClickUp Python JavaScript APIs automation",
     "CV versión": "CV verificado + verificar AI tools + English CV + projects + APIs; no inventar Claude/Cursor/ChatGPT/Gemini usage by el usuario",
     "Próximo paso": "Verificar AI tools evidence + English CV + 1–3 años + match internal platforms + insurance/anti-piracy + ClickUp + contractor renta + horario; postular manualmente si condiciones sirven.",
-    "Notas": "Fuente original verificada <code>Remotive</code>; fecha publicación 2026-12-03. Fecha expira no verificado. Postulantes no verificado. Salario verified source; contractor renta no invented. <code>Applicants</code> conditions verified. No postulado. Postulantes: Fuente remotive.com no publica número de postulantes (revisado 2026-12-13).",
+    "Notas": "Fuente original verificada <code>Remotive</code>; fecha publicación 2026-12-03. Fecha expira no verificado. Postulantes no verificado. Salario verified source; contractor renta no invented. <code>Applicants</code> conditions verified. No postulado. Postulantes: Fuente remotive.com no publica número de postulantes (revisado 2026-12-13). Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "Verificar acceso remoto, horario/zona horaria, comunicación, apoyos, equipo; no inventar.",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -2802,8 +2802,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43134b851e3e816a8b84cc68822a9114",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 43,
@@ -3020,7 +3020,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/soporte-de-aplicaciones-n1-lisit-santiago-903a",
     "Link original": "https://www.getonbrd.com/jobs/soporte-de-aplicaciones-n1-lisit-santiago-903a",
@@ -3030,7 +3030,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Soporte aplicaciones N1, Active Directory, GPO, ofimática, redes",
     "CV versión": "No verificado",
     "Próximo paso": "Postular si acepta presencial/turnos; no hay Ley inclusión.",
-    "Notas": "Copiado desde 2o + 2l; marcado verificado 3-dic-2026; no reabrir en esta pasada.",
+    "Notas": "Copiado desde 2o + 2l; marcado verificado 3-dic-2026; no reabrir en esta pasada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -3046,8 +3046,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81cbb46be53cd2e2d70c",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 53,
@@ -3142,7 +3142,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-03",
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/empleos/sysadmin-devops-qa/ingeniero-infraestructura-it-ot-onpremise-cloud-agrosuper-rancagua",
     "Link original": "https://www.getonbrd.com/empleos/sysadmin-devops-qa/ingeniero-infraestructura-it-ot-onpremise-cloud-agrosuper-rancagua",
@@ -3152,7 +3152,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "IT/OT; on-premise; cloud; VMware; OpenShift; Windows; Linux; AIX; SCCM; FinOps; AWS; Azure; ITIL",
     "CV versión": "No verificado; empresa provee computador, no equivale CV preparado",
     "Próximo paso": "Revisar publicación GetOnBoard 63617; verificar turno, salario, residencia, movilidad, Licencia B, ajustes, inclusión, CV; manual apply si procede",
-    "Notas": "Fuente GetOnBoard. Gross salary USD1700-2200/month. No Ley inclusión verificada. No inventar Licencia B. No scrape LinkedIn. No postulación automática.",
+    "Notas": "Fuente GetOnBoard. Gross salary USD1700-2200/month. No Ley inclusión verificada. No inventar Licencia B. No scrape LinkedIn. No postulación automática. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No especificado en publicación",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No especificado; no inferir Licencia B",
@@ -3168,8 +3168,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81418297c33e9b85c618",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 1,
@@ -3752,7 +3752,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-10-20",
     "Fecha expira": null,
-    "Última revisión": "2026-12-09",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.empleosnexo.cl/trabajo/bimbo-personas-con-discapacidad-entregador-repartidora-de-pedidos-san-fernando/",
     "Link original": "https://www.empleosnexo.cl/trabajo/bimbo-personas-con-discapacidad-entregador-repartidora-de-pedidos-san-fernando/",
@@ -3762,7 +3762,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "San Fernando discapacidad inclusión Ley21.015 ajustes Bimbo Entregador reparto Licencia B vehiculo medio mecánico L-S",
     "CV versión": "CV verificado no calza TI; usar CV no TI/logística si verifica match + Licencia B + experiencia reparto; no inventar",
     "Próximo paso": "Verificar match experiencia vehículos tamaño medio mecánicos + consumo/retail/supermercado + educación media; verificar accesibilidad por discapacidad + ajustes + horario + renta + seguridad + traslado + empleador legal; verificar si vehículo propio suficiente; postular manualmente.",
-    "Notas": "Fuente original verificada <code>Empleos Nexo</code>. <code>Personas con Discapacidad</code>; <code>Ver análisis puesto + ajustes</code>; <code>Oferta inclusiva</code>. Publicado 2026-10-20. <code>Bimbo</code> empresa en listado; beneficios mencionan <code>Ideal</code>, no inventar empleador legal. <code>Fuente=Otro</code> porque <code>Empleos Nexo</code> no está opción. Salario, renta, cierre, salud, seguridad, traslado, vehículo propio, pago kilometraje, contrato no verificado. No postulado. Postulantes: Fuente revisada 2026-12-13 (www.empleosnexo.cl, HTTP 200) sin número de postulantes público.",
+    "Notas": "Fuente original verificada <code>Empleos Nexo</code>. <code>Personas con Discapacidad</code>; <code>Ver análisis puesto + ajustes</code>; <code>Oferta inclusiva</code>. Publicado 2026-10-20. <code>Bimbo</code> empresa en listado; beneficios mencionan <code>Ideal</code>, no inventar empleador legal. <code>Fuente=Otro</code> porque <code>Empleos Nexo</code> no está opción. Salario, renta, cierre, salud, seguridad, traslado, vehículo propio, pago kilometraje, contrato no verificado. No postulado. Postulantes: Fuente revisada 2026-12-13 (www.empleosnexo.cl, HTTP 200) sin número de postulantes público. Revisión inclusión lote 2026-12-18: mención detectada.",
     "Ajustes razonables": "Fuente verifica <code>Ajustes razonables</code>. Verificar ajuste para necesidad de accesibilidad + salud + horario + ruta + apoyos + comunicación; ajuste <code>Controles médicos</code> + <code>Viaje fuera ciudad para controles médicos</code> marcado Sí en análisis; no inventar concesión.",
     "Ley inclusión": "Sí",
     "Licencia requerida": "Licencia conducir vigente clase B; antigüedad mínima licencia 2 años",
@@ -3778,8 +3778,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43134b851e3e81e29099fd7125a54bb4",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Otra (mención inclusiva sin ley específica)"
   },
   {
     "id": 40,
@@ -4606,7 +4606,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/cybersecurity/ingeniero-a-redes-y-seguridad-n1-ps-grupo-hunting-santiago",
     "Link original": "https://www.getonbrd.com/jobs/cybersecurity/ingeniero-a-redes-y-seguridad-n1-ps-grupo-hunting-santiago",
@@ -4616,7 +4616,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Redes, seguridad, N1, N2, ciberseguridad",
     "CV versión": "No verificado",
     "Próximo paso": "CCNA excluyente; confirmar salario contradictorio; match bajo.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -4632,8 +4632,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81a9aaccfca13e2e4166",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 57,
@@ -5582,7 +5582,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/programming/junior-salesforce-developer-crest-it-resources-llc-remote",
     "Link original": "https://www.getonbrd.com/jobs/programming/junior-salesforce-developer-crest-it-resources-llc-remote",
@@ -5592,7 +5592,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Salesforce, junior, remoto",
     "CV versión": "No verificado",
     "Próximo paso": "Reabrir link; verificar abierta/cerrada, fecha, requisitos, modalidad, licencia y salario antes de postular.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -5608,8 +5608,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81099cd1e2c070e9a94e",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 83,
@@ -5765,7 +5765,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://ssioutsourcing.pandape.computrabajo.com/Detail/13718050",
     "Link original": "https://ssioutsourcing.pandape.computrabajo.com/Detail/13718050",
@@ -5775,7 +5775,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Soporte TI POS, Home Office, híbrido, Licencia B, vehículo propio, kilómetros, Coquimbo, turnos 5x2",
     "CV versión": "CV verificado + Licencia B + vehículo propio + verificar Conducción a la Defensiva + seguro adicional vehículo",
     "Próximo paso": "Vehículo propio incluido. Si hay match por Coquimbo + residencia + Licencia B, verificar seguro adicional vehículo + documentación al día + Conducción a la Defensiva + contrato; no O'Higgins.",
-    "Notas": "Fuente Computrabajo, no ChileTrabajos. Oferta no marcada expirada en página revisada. Fuerte match licencia+vehículo, pero NO calza O'Higgins; requiere residencia en Coquimbo. Sin honorarios asalariado indefinido no verificado.<br /><br />Vehículo propio incluido; condición <code>vehiculo propio</code> satisfecha. Fuente además exige Licencia B vigente + documentación al día + seguro adicional vehículo + Conducción a la Defensiva; <code>Conducción a la Defensiva</code> no se afirma hasta verificar. <code>Movilidad propia requerida=Sí</code>. Postulantes: ssioutsourcing.pandape.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13).",
+    "Notas": "Fuente Computrabajo, no ChileTrabajos. Oferta no marcada expirada en página revisada. Fuerte match licencia+vehículo, pero NO calza O'Higgins; requiere residencia en Coquimbo. Sin honorarios asalariado indefinido no verificado.<br /><br />Vehículo propio incluido; condición <code>vehiculo propio</code> satisfecha. Fuente además exige Licencia B vigente + documentación al día + seguro adicional vehículo + Conducción a la Defensiva; <code>Conducción a la Defensiva</code> no se afirma hasta verificar. <code>Movilidad propia requerida=Sí</code>. Postulantes: ssioutsourcing.pandape.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "Licencia B vigente + vehículo propio + documentación al día + seguro adicional vehículo; Conducción a la Defensiva",
@@ -5791,8 +5791,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e813396cbc96491928b0b",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 61,
@@ -5948,7 +5948,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/customer-support/ingeniero-a-de-soporte-funcional-ps-grupo-hunting-santiago",
     "Link original": "https://www.getonbrd.com/jobs/customer-support/ingeniero-a-de-soporte-funcional-ps-grupo-hunting-santiago",
@@ -5958,7 +5958,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Soporte funcional, usuarios, incidentes",
     "CV versión": "No verificado",
     "Próximo paso": "Residencia Santiago excluyente; verificar match app + SQL.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -5974,8 +5974,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81c69cf3e0ff2043be56",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 44,
@@ -6131,7 +6131,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/programming/desarrollador-full-stack-java-net-bc-tecnologia-santiago",
     "Link original": "https://www.getonbrd.com/jobs/programming/desarrollador-full-stack-java-net-bc-tecnologia-santiago",
@@ -6141,7 +6141,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Full Stack, Java, .NET, C#, SQL",
     "CV versión": "No verificado",
     "Próximo paso": "Match bajo; requiere Java/.NET/J2EE/Angular/SQL Server/Oracle.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -6157,8 +6157,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e818faa8acaef8e436db0",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 38,
@@ -6375,7 +6375,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": null,
     "Fecha expira": null,
-    "Última revisión": "2026-12-03",
+    "Última revisión": "2026-12-18",
     "Fuente": "Otro",
     "Fuente URL": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-a-de-calidad-de-datos-agrosuper-rancagua",
     "Link original": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-a-de-calidad-de-datos-agrosuper-rancagua",
@@ -6385,7 +6385,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Calidad de datos, Rancagua, SQL, informes",
     "CV versión": "No verificado",
     "Próximo paso": "Match bajo; requiere Purview/servicios datos Microsoft excluyentes.",
-    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada.",
+    "Notas": "Copiado desde la lista original del 3-dic-2026; verificado 3-dic-2026; no reabrir cada link en esta pasada. Revisión inclusión lote 2026-12-18: mención detectada.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado; no inferir Licencia B salvo que la oferta lo diga",
@@ -6401,8 +6401,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8152b664cee74b844b2b",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Otra (mención inclusiva sin ley específica)"
   },
   {
     "id": 37,
@@ -7168,7 +7168,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-12",
     "Fecha expira": null,
-    "Última revisión": "2026-12-13",
+    "Última revisión": "2026-12-18",
     "Fuente": "GetOnBoard",
     "Fuente URL": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/database-administrator-junior-prontopaga-santiago",
     "Link original": "https://www.getonbrd.com/jobs/database-administrator-junior-prontopaga-santiago",
@@ -7178,7 +7178,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "dba junior, sql, postgresql, mariadb, mongodb, aws, soporte datos, santiago hibrido",
     "CV versión": "CV TI/infra/datos junior; destacar SQL/DBA/backups/AWS solo si es real.",
     "Próximo paso": "Revisar calce real (1-3 años + DB relacionales/no relacionales) y postular manualmente si corresponde.",
-    "Notas": "Verificada activa en GetOnBoard 2026-12-13. 336 aplicaciones según fuente. Postulación por GetOnBoard. | Revisado 2026-12-15: GetOnBoard activo, sin fecha expira publicada.",
+    "Notas": "Verificada activa en GetOnBoard 2026-12-13. 336 aplicaciones según fuente. Postulación por GetOnBoard. | Revisado 2026-12-15: GetOnBoard activo, sin fecha expira publicada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7194,8 +7194,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 119,
@@ -8571,7 +8571,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-12-09",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Greenhouse/Sezzle",
     "Fuente URL": "https://job-boards.greenhouse.io/sezzle",
     "Link original": "https://job-boards.greenhouse.io/sezzle/jobs/6110233003",
@@ -8581,7 +8581,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "junior, software engineer, remoto, chile, go, typescript, react, backend, fullstack",
     "CV versión": "CV desarrollo (backend/fullstack, Laravel/PHP/JS/SQL; destacar aprendizaje Go/TS/React).",
     "Próximo paso": "Revisar posting completo y postular manualmente si calza (remoto Chile). Confirmar idioma inglés y tipo de contrato.",
-    "Notas": "Verificada URL pública Greenhouse 2026-12-16. Rol dev remoto Chile; calce medio (no soporte TI). No postular automáticamente.",
+    "Notas": "Verificada URL pública Greenhouse 2026-12-16. Rol dev remoto Chile; calce medio (no soporte TI). No postular automáticamente. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No requerida",
@@ -8597,8 +8597,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 142,
@@ -8693,7 +8693,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "No verificado",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "CreaEmpleo",
     "Fuente URL": "https://creaempleo.cl/",
     "Link original": "https://creaempleo.cl/trabajar-en-gocar-ltda-cl/trabajos/tecnico-microinformatico-libertador-bernardo-o-higgins/993023",
@@ -8703,7 +8703,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "soporte ti, microinformatica, rancagua, ohiggins, tecnico, terreno",
     "CV versión": "CV soporte TI (microinformática, hardware/redes, terreno).",
     "Próximo paso": "Abrir aviso y confirmar funciones, horario, contrato y renta; postular manualmente si calza.",
-    "Notas": "URL pública verificada en sesión anterior. Calce alto por ubicación O'Higgins y soporte TI junior.",
+    "Notas": "URL pública verificada en sesión anterior. Calce alto por ubicación O'Higgins y soporte TI junior. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -8719,8 +8719,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 144,
@@ -8815,7 +8815,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-18",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Incluye Laboral",
     "Fuente URL": "https://incluyelaboral.cl/postulante/ofertas",
     "Link original": "https://incluyelaboral.cl/postulante/ofertas#xtreme-mining-tecnico-informatica-2026-11-18",
@@ -8825,7 +8825,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "soporte ti, tecnico informatica, helpdesk, hardware, software, redes, lampa, hibrido, primer empleo, ley 21.015",
     "CV versión": "CV soporte TI (hardware/software/redes, tickets, atención usuarios).",
     "Próximo paso": "Revisar URL específica en Incluye Laboral (sesión usuario) y confirmar si hay remoto real; postular si calza desplazamiento a Lampa.",
-    "Notas": "Detalle proporcionado por usuario desde Incluye Laboral 2026-12-16 (URL específica requiere sesión). Calce medio: soporte TI junior/sin experiencia; contra: Lampa RM, híbrido no remoto total.",
+    "Notas": "Detalle proporcionado por usuario desde Incluye Laboral 2026-12-16 (URL específica requiere sesión). Calce medio: soporte TI junior/sin experiencia; contra: Lampa RM, híbrido no remoto total. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -8841,8 +8841,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 146,
@@ -8876,7 +8876,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-10-20",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Incluye Laboral",
     "Fuente URL": "https://incluyelaboral.cl/postulante/ofertas",
     "Link original": "https://incluyelaboral.cl/postulante/oferta/19bf07b3-0ccd-4727-acc8-52796134892d",
@@ -8886,7 +8886,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "data engineer junior, gcp, bigquery, sql, python, etl, las condes, hibrido",
     "CV versión": "CV datos/dev (SQL, Python, proyectos datos).",
     "Próximo paso": "Solo considerar si se decide pivot a datos; requiere 2+ años experiencia data engineering y stack GCP.",
-    "Notas": "Detalle/URL proporcionado por usuario desde Incluye Laboral 2026-12-16. Calce bajo para perfil soporte TI junior (rol data, requiere 2 años+ y stack específico).",
+    "Notas": "Detalle/URL proporcionado por usuario desde Incluye Laboral 2026-12-16. Calce bajo para perfil soporte TI junior (rol data, requiere 2 años+ y stack específico). Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -8902,8 +8902,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 147,
@@ -8937,7 +8937,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-10-20",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Incluye Laboral",
     "Fuente URL": "https://incluyelaboral.cl/postulante/ofertas",
     "Link original": "https://incluyelaboral.cl/postulante/ofertas#accenture-qa-automation-trainee-2026-10-20",
@@ -8947,7 +8947,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "qa automation trainee, testing, remoto, chile, junior, sin experiencia, accenture, ley 21.015",
     "CV versión": "CV TI junior/QA (testing básico, SQL/Git si aplica).",
     "Próximo paso": "Confirmar en Accenture/Incluye Laboral si es práctica o empleo trainee (y si es dependiente/boleta); decidir continuidad según respuesta.",
-    "Notas": "Detalle proporcionado por usuario desde Incluye Laboral 2026-12-16. Postulación enviada por usuario. Aviso mostraba Trainee/Indefinido/Fulltime (no texto \"práctica\"), pero usuario observó luego que en listado Incluye Laboral podría estar categorizada como práctica: confirmar tipo real (práctica vs trainee/contrato). Modalidad contractual (dependiente/boleta) no confirmada.",
+    "Notas": "Detalle proporcionado por usuario desde Incluye Laboral 2026-12-16. Postulación enviada por usuario. Aviso mostraba Trainee/Indefinido/Fulltime (no texto \"práctica\"), pero usuario observó luego que en listado Incluye Laboral podría estar categorizada como práctica: confirmar tipo real (práctica vs trainee/contrato). Modalidad contractual (dependiente/boleta) no confirmada. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -8963,8 +8963,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": "2026-12-16",
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "Nº fila": 148,
@@ -8989,7 +8989,7 @@ window.EMPLEO_JOBS = [
     "Rotación": "No verificado",
     "Fecha publicación": "No verificado",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Accenture Careers",
     "Fuente URL": "https://accenture.com/cl-es/careers/jobsearch",
     "Link original": "https://accenture.com/cl-es/careers/jobdetails?id=R00368184_es",
@@ -8999,7 +8999,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "soporte TI, terreno, help desk, El Teniente, Rancagua, O'Higgins, tickets, ITSM, hardware, impresión",
     "CV versión": "No aplica",
     "Próximo paso": "Revisar vacante oficial y postular manualmente si calza experiencia/licencia/disponibilidad; confirmar contrato, renta y requisitos de faena.",
-    "Notas": "Verificado en página oficial Accenture 2026-12-16. Rol presencial en División El Teniente; residencia Rancagua/alrededores. Calce posible para perfil soporte TI junior, pero pide 1-2 años experiencia y turno 5x2/faena; confirmar ajuste antes de postular. No se detectó honorarios en aviso.",
+    "Notas": "Verificado en página oficial Accenture 2026-12-16. Rol presencial en División El Teniente; residencia Rancagua/alrededores. Calce posible para perfil soporte TI junior, pero pide 1-2 años experiencia y turno 5x2/faena; confirmar ajuste antes de postular. No se detectó honorarios en aviso. Revisión inclusión lote 2026-12-18: mención detectada.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "Deseable clase B (no excluyente en aviso)",
@@ -9012,8 +9012,8 @@ window.EMPLEO_JOBS = [
     "Marca": "Accenture",
     "Postulada": false,
     "Respuesta": "No",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Otra (mención inclusiva sin ley específica)"
   },
   {
     "Nº fila": 149,
@@ -9087,7 +9087,7 @@ window.EMPLEO_JOBS = [
     "Rotación": "No verificado",
     "Fecha publicación": "2026-12-16",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Get on Board",
     "Fuente URL": "https://www.getonbrd.com/empleos/tech",
     "Link original": "https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
@@ -9097,7 +9097,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "monitoreo transaccional, junior, soporte TI, MySQL, Grafana, Datadog, incidentes, SLA, Santiago, presencial",
     "CV versión": "No aplica",
     "Próximo paso": "Revisar vacante oficial y postular manualmente si calza; confirmar sueldo, tipo contractual y horarios/turnos de monitoreo.",
-    "Notas": "Verificado en Get on Board 2026-12-16. Rol junior sin experiencia previa, presencial en Santiago. Enfocado en monitoreo transaccional/operaciones TI (no soporte escritorio tradicional), pero calce posible para perfil TI junior. Sueldo no publicado.",
+    "Notas": "Verificado en Get on Board 2026-12-16. Rol junior sin experiencia previa, presencial en Santiago. Enfocado en monitoreo transaccional/operaciones TI (no soporte escritorio tradicional), pero calce posible para perfil TI junior. Sueldo no publicado. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -9110,8 +9110,8 @@ window.EMPLEO_JOBS = [
     "Marca": "ProntoPaga",
     "Postulada": false,
     "Respuesta": "No",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "Nº fila": 151,
@@ -9185,7 +9185,7 @@ window.EMPLEO_JOBS = [
     "Rotación": "No verificado",
     "Fecha publicación": "No verificado",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Fundación Wazú (Buk)",
     "Fuente URL": "https://wazu.buk.cl/trabaja-con-nosotros",
     "Link original": "https://wazu.buk.cl/s/iG5H2TacUaFjiHZu",
@@ -9195,7 +9195,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "mesa de ayuda, soporte TI, helpdesk, tickets, remoto, teletrabajo, junior, practicante, Macul, inclusión",
     "CV versión": "No aplica",
     "Próximo paso": "Revisar vacante en Buk/Wazú y postular manualmente si calza; confirmar empleador real, sueldo, horarios y tipo de contrato.",
-    "Notas": "Verificado en Fundación Wazú (Buk) 2026-12-16. Oferta publicada por bolsa laboral inclusiva; empleador final no identificado en la ficha pública. Formato teletrabajo (inducción presencial). No indica sueldo.",
+    "Notas": "Verificado en Fundación Wazú (Buk) 2026-12-16. Oferta publicada por bolsa laboral inclusiva; empleador final no identificado en la ficha pública. Formato teletrabajo (inducción presencial). No indica sueldo. Revisión inclusión lote 2026-12-18: mención detectada.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -9208,8 +9208,8 @@ window.EMPLEO_JOBS = [
     "Marca": "No verificado",
     "Postulada": false,
     "Respuesta": "No",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "Sí",
+    "Norma/ley mencionada": "Otra (mención inclusiva sin ley específica)"
   },
   {
     "Nº fila": 153,
@@ -9430,7 +9430,7 @@ window.EMPLEO_JOBS = [
     "Rotación": "No verificado",
     "Fecha publicación": "No verificado",
     "Fecha expira": "No verificado",
-    "Última revisión": "2026-12-16",
+    "Última revisión": "2026-12-18",
     "Fuente": "Google Careers",
     "Fuente URL": "https://www.google.com/about/careers/applications/jobs/results/?location=Chile",
     "Link original": "https://www.google.com/about/careers/applications/jobs/results/133455063463928518-data-center-technician-ii-english",
@@ -9440,7 +9440,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "data center, hardware, Linux, servidores, Santiago, Google, infraestructura",
     "CV versión": "No aplica",
     "Próximo paso": "Evaluar solo si interesa rol data center físico en Santiago y calza inglés/experiencia hardware; postular manualmente.",
-    "Notas": "Verificado en Google Careers 2026-12-16. Rol presencial Santiago (lejos de Chimbarongo), foco hardware/data center físico (no soporte de usuarios/software). Calce bajo para perfil soporte TI/software; puede servir como opción TI en Chile si se acepta traslado.",
+    "Notas": "Verificado en Google Careers 2026-12-16. Rol presencial Santiago (lejos de Chimbarongo), foco hardware/data center físico (no soporte de usuarios/software). Calce bajo para perfil soporte TI/software; puede servir como opción TI en Chile si se acepta traslado. Revisión inclusión lote 2026-12-18: sin mención detectada en publicación accesible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -9453,8 +9453,8 @@ window.EMPLEO_JOBS = [
     "Marca": "Google",
     "Postulada": false,
     "Respuesta": "No",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "Nº fila": 158,
