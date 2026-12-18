@@ -11,7 +11,8 @@ const normRe = [
   ["Ley 21.275", /21\.?\s?275|ley\s*21\.?275/i],
 ];
 const mentionRe = /inclusi[oó]n laboral|vacante inclusiva|persona(?:s)? con discapacidad|pcd\b|discapacidad|ajustes razonables|ley de inclusi[oó]n|selecci[oó]n inclusiva/i;
-const blockedRe = /captcha|access denied|forbidden|just a moment|enable javascript|cloudflare|incapsula|request blocked/i;
+const blockedRe = /captcha|access denied|forbidden|just a moment|enable javascript|checking your browser|cloudflare|incapsula|request blocked/i;
+const notFoundRe = /oferta (no )?(disponible|encontrada|ya no existe|expirada|cerrada)|no encontramos esta oferta|p(á|a)gina no encontrada|404|this job is no longer available|job not found/i;
 
 const skipDomains = new Set(["hiringcafe.com","www.chiletrabajos.cl","chiletrabajos.cl","portal.chiletrabajos.cl","cl.computrabajo.com","sclconsultores.pandape.computrabajo.com","duoclaboral.cl","www.laborum.cl","trabajando.cl"]);
 const now = new Date().toISOString().slice(0,10);
@@ -38,8 +39,18 @@ for (const job of pending){
   try{
     const r = await fetchText(url);
     const text = (r.text||"").slice(0,300000);
-    if (!r.ok || blockedRe.test(text.slice(0,5000))){
-      errors++; log.push({n:job["Nº fila"], url, domain, result:"blocked_or_http_"+r.status}); continue;
+    const head = text.slice(0,8000);
+    if (!r.ok || blockedRe.test(head)){
+      errors++; 
+      const note = ` Revisión inclusión lote ${now}: no revisable (${!r.ok ? 'http_'+r.status : 'bloqueo/js/captcha'}); queda No verificado.`;
+      if (!String(job["Notas"]||"").includes(note)) job["Notas"] = String(job["Notas"]||"") + note;
+      log.push({n:job["Nº fila"], url, domain, result:"blocked_or_http_"+r.status}); continue;
+    }
+    if (notFoundRe.test(head) && text.length < 4000){
+      errors++;
+      const note = ` Revisión inclusión lote ${now}: página/oferta no encontrada o no disponible (no es cierre confirmado); queda No verificado para revisión manual.`;
+      if (!String(job["Notas"]||"").includes(note)) job["Notas"] = String(job["Notas"]||"") + note;
+      log.push({n:job["Nº fila"], url, domain, result:"not_found_or_unavailable_needs_manual_review"}); continue;
     }
     const found = normRe.filter(([_,rx])=>rx.test(text)).map(([n])=>n);
     const mention = found.length>0 || mentionRe.test(text);

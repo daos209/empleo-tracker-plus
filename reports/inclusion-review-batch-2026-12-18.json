@@ -1,13 +1,13 @@
 {
   "date": "2026-12-18",
   "batchSize": 20,
-  "pendingBefore": 82,
+  "pendingBefore": 80,
   "reviewed": 0,
   "markedYes": 0,
   "markedNo": 0,
   "skipped": 77,
-  "errors": 5,
-  "pendingAfter": 82,
+  "errors": 3,
+  "pendingAfter": 80,
   "log": [
     {
       "n": 30,
@@ -76,12 +76,6 @@
       "result": "skip_dominio_manual_o_bloqueado"
     },
     {
-      "n": 103,
-      "url": "https://chile.empleosinclusivos.com/oferta-laboral/digital-professional/1567",
-      "domain": "chile.empleosinclusivos.com",
-      "result": "blocked_or_http_200"
-    },
-    {
       "n": 98,
       "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-de-redes-especialista-lan-y-wifi-3944054",
       "domain": "www.chiletrabajos.cl",
@@ -98,12 +92,6 @@
       "url": "https://hiringcafe.com/job/help-desk-agent-operations-signant-health-santiago-santiago-5o8x6dauwusi8jyb",
       "domain": "hiringcafe.com",
       "result": "skip_dominio_manual_o_bloqueado"
-    },
-    {
-      "n": 102,
-      "url": "https://chile.empleosinclusivos.com/oferta-laboral/analista-junior/1566",
-      "domain": "chile.empleosinclusivos.com",
-      "result": "blocked_or_http_200"
     },
     {
       "n": 36,
