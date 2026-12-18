@@ -393,9 +393,9 @@ Objetivo: mejorar calidad operativa y UX sin romper reglas (sin auto-postulació
 
 | ID | Tarea | Estado | % | Criterio de listo |
 |---|---|---|---:|---|
-| V3-1 | Indicador "stale" (días desde última revisión) + filtro "requiere revisión" | Pendiente | 0% | Se ve en tabla/filtros y no altera datos fuente. |
+| V3-1 | Indicador "stale" (días desde última revisión) + filtro "requiere revisión" | Hecho | 100% | Columna Estado muestra "Revisada hace X días/sin fecha" y filtro `Revisión` (requiere revisión / reciente). |
 | V3-2 | Validación de esquema JSON en tests/CI (campos, enums, Nº fila contiguo) | Hecho | 100% | Test `V3-2` valida esquema/enums de jobs/candidates/contacts/sources; además normalizó faltantes de esquema en jobs 148-165. |
-| V3-3 | Vista rápida de acciones (Postular/Revisar/Seguimiento/Cerradas) + filtro mención inclusión sí / Ley no verificada | Pendiente | 0% | Filtros útiles sin cambiar reglas de datos. |
+| V3-3 | Vista rápida de acciones (Postular/Revisar/Seguimiento/Cerradas) + filtro mención inclusión sí / Ley no verificada | Hecho | 100% | Barra de acciones rápidas + presets (postular/revisar/seguimiento/cerradas/mención sí + ley no verificada). |
 | V3-4 | Reporte salud de fuentes (OK/bloqueado/manual/cambió) | Pendiente | 0% | Reporte generado desde datos/revisión, con evidencia/fecha. |
 | V3-5 | Normalización suave ubicación/modalidad/contrato (sin inventar) | Pendiente | 0% | Solo normaliza valores existentes; faltantes siguen `No verificado`. |
 

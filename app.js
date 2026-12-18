@@ -9,7 +9,7 @@ const SOURCE_STATUS_LABELS = { ok: 'OK', error: 'Error/bloqueo', rendering: 'Req
 
 const PROFILE_STORAGE_KEY = 'empleo-tracker-search-profile-v1';
 const FILTER_STORAGE_KEY = 'empleo-tracker-filters-v1';
-const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'inclusion', 'mencion-inclusion', 'norma-ley', 'condition', 'sort', 'scope-ubicacion'];
+const FILTER_SELECT_IDS = ['match', 'ranking', 'familia', 'area', 'estado', 'modalidad', 'contrato', 'inclusion', 'mencion-inclusion', 'norma-ley', 'condition', 'review-state', 'sort', 'scope-ubicacion'];
 const PROFILE_STOPWORDS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'en', 'y', 'o', 'u', 'para', 'con', 'por', 'a', 'al', 'un', 'una', 'unos', 'unas', 'the', 'and', 'of', 'for', 'with', 'to']);
 const CHILE_RE = /chile|santiago|providencia|rancagua|valparaiso|valparaíso|viña del mar|vina del mar|concepcion|concepción|antofagasta|iquique|temuco|puerto montt|la serena|coquimbo|talca|chillan|chillán|osorno|punta arenas|arica|calama|los andes|san antonio|quillota|curico|curicó|talca|ovalle|castro|valdivia/i;
 const CAREER_EXAMPLES = [
@@ -208,6 +208,29 @@ function clearFilterState(message = '') {
   updateFilterStatus(message || 'Filtros guardados borrados.');
 }
 
+function daysSinceReview(job) {
+  const raw = String(job?.['Última revisión'] || '').trim();
+  const m = raw.match(/(20\d{2}-\d{2}-\d{2})/);
+  if (!m) return null;
+  const d = new Date(m[1] + 'T00:00:00Z');
+  if (Number.isNaN(d.getTime())) return null;
+  const now = new Date();
+  const today = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+  return Math.floor((today - d) / 86400000);
+}
+function reviewStateOf(job, staleDays = 14) {
+  const days = daysSinceReview(job);
+  if (days == null || days > staleDays) return 'stale';
+  return 'recent';
+}
+function reviewLabel(job) {
+  const days = daysSinceReview(job);
+  if (days == null) return 'Sin fecha revisión';
+  if (days === 0) return 'Revisada hoy';
+  if (days === 1) return 'Revisada hace 1 día';
+  return `Revisada hace ${days} días`;
+}
+
 function isGlobalOnlyLocation(text) {
   const t = norm(text);
   if (!t) return false;
@@ -242,6 +265,7 @@ function filteredJobs() {
       else if (!parts.includes(f['norma-ley']) && nl !== f['norma-ley']) return false;
     }
     if (!conditionMatch(job, f.condition)) return false;
+    if (f['review-state'] && reviewStateOf(job) !== f['review-state']) return false;
     if ($('hide-closed')?.checked && isClosed(job)) return false;
     return true;
   });
@@ -285,7 +309,7 @@ function renderJobs() {
       <td data-label="Cargo"><strong>${esc(job.Cargo)}</strong><small>${esc(safe(job['ID oferta']))}</small>${(() => { const m=missingJobFields(job); return m.length ? `<small class="muted">Faltan: ${esc(m.slice(0,4).join(', '))}${m.length>4?'…':''}</small>` : ''; })()}</td>
       <td data-label="Empresa">${esc(job.Empresa)}<small>${esc(safe(job['Nº empresa']))}</small></td>
       <td data-label="Match"><span class="badge match-${norm(matchOf(job)).replace(/\s+/g, '-')}">${esc(matchOf(job))}</span></td>
-      <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Área">${esc(areaOf(job))}</td><td data-label="Estado">${esc(job.Postulada ? 'Postulada' : job.Estado)}${job.Postulada && job['Postulada el'] ? `<small>${esc(job['Postulada el'])}</small>` : ''}</td><td data-label="Modalidad">${esc(job.Modalidad)}${isKnown(job.Tipo) ? `<small>${esc(job.Tipo)}</small>` : ''}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Inclusión / ley"><strong>${esc(safe(job['Norma/ley mencionada'], 'No verificado'))}</strong><small>Mención: ${esc(safe(job['Mención inclusión en oferta'], 'No verificado'))} · Cumplimiento: ${esc(safe(job['Ley inclusión'] ?? job['Ley inclusi�n'], 'No verificado'))}</small></td>
+      <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Área">${esc(areaOf(job))}</td><td data-label="Estado">${esc(job.Postulada ? 'Postulada' : job.Estado)}${job.Postulada && job['Postulada el'] ? `<small>${esc(job['Postulada el'])}</small>` : ''}<small class="${reviewStateOf(job)==='stale' ? 'warn' : 'muted'}">${esc(reviewLabel(job))}</small></td><td data-label="Modalidad">${esc(job.Modalidad)}${isKnown(job.Tipo) ? `<small>${esc(job.Tipo)}</small>` : ''}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Inclusión / ley"><strong>${esc(safe(job['Norma/ley mencionada'], 'No verificado'))}</strong><small>Mención: ${esc(safe(job['Mención inclusión en oferta'], 'No verificado'))} · Cumplimiento: ${esc(safe(job['Ley inclusión'] ?? job['Ley inclusi�n'], 'No verificado'))}</small></td>
       <td class="actions" data-label="Acciones"><button type="button" data-detail="${esc(job['Nº fila'])}">Ver</button>${isKnown(job['Link original']) && String(job['Link original']).startsWith('http') ? `<a class="button-link" href="${esc(job['Link original'])}" target="_blank" rel="noopener">Original</a>` : ''}</td>
     </tr>`).join('');
 }
@@ -1156,6 +1180,9 @@ function setPreset(name) {
   if (name === 'inclusion-unverified') set('inclusion', 'No verificado');
   if (name === 'cerrada') set('estado', 'Cerrada');
   if (name === 'expirada') set('estado', 'Expirada');
+  if (name === 'postular') { $('hide-closed').checked = true; set('estado', 'Abierta'); set('sort', 'porcentaje-desc'); }
+  if (name === 'revisar') { set('review-state', 'stale'); set('sort', 'fecha-desc'); }
+  if (name === 'mencion-si-ley-noverificada') { set('mencion-inclusion', 'Sí'); set('inclusion', 'No verificado'); $('hide-closed').checked = true; }
   saveFilterState('Filtro rápido aplicado.');
   renderJobs();
 }
@@ -1255,6 +1282,7 @@ filters.addEventListener('input', renderJobs);
 filters.addEventListener('change', () => { saveFilterState(); renderJobs(); });
 filters.addEventListener('reset', () => { clearFilterState('Filtros limpiados.'); setTimeout(renderJobs, 0); });
 for (const button of document.querySelectorAll('[data-preset]')) button.addEventListener('click', () => setPreset(button.dataset.preset));
+for (const button of document.querySelectorAll('[data-action="go-seguimiento"]')) button.addEventListener('click', () => { const tab = document.querySelector('[data-tab="seguimiento"]'); tab?.click(); });
 $('save-filters').addEventListener('click', () => { saveFilterState('Filtros guardados.'); showToast('Filtros guardados en este navegador.'); });
 $('export-jobs').addEventListener('click', exportJobsCsv);
 $('close-dialog').addEventListener('click', () => $('dialog').close());
