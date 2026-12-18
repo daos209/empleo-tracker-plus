@@ -16,7 +16,7 @@
 | v1.2 (alcance planificado/manual) | 100% | 10/10 |
 | Inclusión (decisión documentada) | 100% | 165/165; incluye overrides manuales documentados |
 | Revisión browser fuentes activas (lote) | 30% | Duoc + lote Computrabajo/Laborum/Trabajando; faltan otras fuentes/alertas |
-| TOS/automatización segura | 65% | Confirmadas restricciones: Duoc, Computrabajo, Trabajando, LinkedIn (manual). Condiciones: Remotive/Jobicy/RemoteOK. Pendiente detalle: GetOnBoard/ChileTrabajos/Laborum/Indeed/Arbeitnow/HiringCafe |
+| TOS/automatización segura | 70% | Restricciones confirmadas y marcadas en sources: Duoc/Computrabajo/Trabajando/LinkedIn (manual). Condiciones: Remotive/Jobicy/RemoteOK. Pendiente detalle: GetOnBoard/ChileTrabajos/Laborum/Indeed/Arbeitnow/HiringCafe |
 | V2-4 Notion auto-sync | 0% | Bloqueado por token/MCP write |
 
 _Actualizar estos % en cada sesión cuando cambie el estado._
