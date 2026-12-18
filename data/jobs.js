@@ -6275,7 +6275,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "CCTV; alarmas; networking; soporte corporativo; indefinido; 40h",
     "CV versión": "No verificado",
     "Próximo paso": "Abrir publicación completa; verificar empresa; no auto aplicar",
-    "Notas": "Fuente Computrabajo. Empresa no revelada. No Ley inclusión verificada. No Licencia B inferida. No scrape LinkedIn. No auto-postular. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (navegador): URL abre listado/landing sin detalle de la oferta específica (Computrabajo/Pandapé JS/redirección); no se pudo revisar texto. Se mantiene No verificado. Revisión 2026-12-18 (navegador): URL original registrada; redirige a listado Computrabajo (Rancagua técnico soporte) sin detalle de la oferta y no se encontró coincidencia identificable (empresa confidencial). Sin evidencia accesible para marcar mención inclusión Sí/No ni cierre/expiración; se mantiene No verificado (excepción documentada, no se elimina). Cierre excepcional 2026-12-18 (decisión usuario, revisión manual): la URL original no muestra detalle de la oferta (redirige a listado/JS de Computrabajo). Se revisó listado público Computrabajo O'Higgins 'tecnico soporte' (incl. https://cl.computrabajo.com/trabajo-de-tecnico-soporte-en-libertador-b-o-higgins?p=19) y no se encontró publicación identificable coincidente (empresa confidencial). No hay texto accesible para verificar mención inclusión; se mantiene No verificado. Registro conservado (no eliminado); cerrada por no encontrarse publicación verificable.",
+    "Notas": "Fuente Computrabajo. Empresa no revelada. No Ley inclusión verificada. No Licencia B inferida. No scrape LinkedIn. No auto-postular. Postulantes: cl.computrabajo.com no expone postulantes de forma extraíble públicamente (JS/bloqueo; revisado 2026-12-13). Revisión 2026-12-18 (navegador): URL abre listado/landing sin detalle de la oferta específica (Computrabajo/Pandapé JS/redirección); no se pudo revisar texto. Se mantiene No verificado. Revisión 2026-12-18 (navegador): URL original registrada; redirige a listado Computrabajo (Rancagua técnico soporte) sin detalle de la oferta y no se encontró coincidencia identificable (empresa confidencial). Sin evidencia accesible para marcar mención inclusión Sí/No ni cierre/expiración; se mantiene No verificado (excepción documentada, no se elimina). Cierre excepcional 2026-12-18 (decisión usuario, revisión manual): la URL original no muestra detalle de la oferta (redirige a listado/JS de Computrabajo). Se revisó listado público Computrabajo O'Higgins 'tecnico soporte' (incl. https://cl.computrabajo.com/trabajo-de-tecnico-soporte-en-libertador-b-o-higgins?p=19) y no se encontró publicación identificable coincidente (empresa confidencial). No hay texto accesible para verificar mención inclusión; se mantiene No verificado. Registro conservado (no eliminado); cerrada por no encontrarse publicación verificable. Override 2026-12-18 (confirmado por usuario): marcado como No/No mencionada por excepción manual al estar cerrada y sin publicación/texto revisable; NO es evidencia de revisión de publicación.",
     "Ajustes razonables": "No especificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No especificado",
@@ -6291,8 +6291,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e811aae82e93e94ee67d4",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado",
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada",
     "Expirada": false
   },
   {

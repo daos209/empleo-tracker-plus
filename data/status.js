@@ -6,7 +6,7 @@ window.EMPLEO_STATUS = {
   "p0": "6/6",
   "tests": "19/19",
   "updatedAt": "2026-12-18",
-  "note": "v1.1 completa. v1.2 plan 10/10 (alcance permitido/manual). Inclusión 2026-12-18: 78 Sí / 85 No / 1 No verificado (ID 32). V2-4 auto-sync Notion bloqueado por credencial externa.",
+  "note": "v1.1 completa. v1.2 plan 10/10 (alcance permitido/manual). Inclusión 2026-12-18: 78 Sí / 86 No / 0 No verificado (ID 32 override manual). V2-4 auto-sync Notion bloqueado por credencial externa.",
   "docs": "docs/ESTADO.md",
   "previous": {
     "version": "v1.0.0",
