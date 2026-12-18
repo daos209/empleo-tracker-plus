@@ -6,6 +6,21 @@
 
 ---
 
+
+## Avance (% actualizable)
+
+| Área | % | Nota |
+|---|---:|---|
+| v1.0 | 100% | Cerrada |
+| v1.1 | 100% | Cerrada |
+| v1.2 (alcance planificado/manual) | 100% | 10/10 |
+| Inclusión (decisión documentada) | 100% | 165/165; incluye overrides manuales documentados |
+| Revisión browser fuentes activas (lote) | 30% | Duoc + lote Computrabajo/Laborum/Trabajando; faltan otras fuentes/alertas |
+| TOS/automatización segura | 65% | Confirmadas restricciones: Duoc, Computrabajo, Trabajando, LinkedIn (manual). Condiciones: Remotive/Jobicy/RemoteOK. Pendiente detalle: GetOnBoard/ChileTrabajos/Laborum/Indeed/Arbeitnow/HiringCafe |
+| V2-4 Notion auto-sync | 0% | Bloqueado por token/MCP write |
+
+_Actualizar estos % en cada sesión cuando cambie el estado._
+
 ## 1. Qué significa “100 %”
 
 El 100 % **no** significa cubrir todas las vacantes del mercado: el mercado cambia todos los días. Significa que la **versión 1.0** cumple todo su alcance definido y queda en modo mantenimiento.
