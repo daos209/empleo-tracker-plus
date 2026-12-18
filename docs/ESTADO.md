@@ -1,6 +1,6 @@
 # Estado y avance para uso
 
-**Última verificación:** 2026-12-16
+**Última verificación:** 2026-12-18  
 **Versión actual (base estable):** `v1.1.0` (cerrada)
 **Versión en curso:** `v1.2` (verificación/orden/mejoras)
 **Listo para uso (v1.1):** **100 %**

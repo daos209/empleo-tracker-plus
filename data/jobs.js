@@ -6876,7 +6876,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-17",
     "Fecha expira": null,
-    "Última revisión": "2026-12-13",
+    "Última revisión": "2026-12-18",
     "Fuente": "DuocLaboral",
     "Fuente URL": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
     "Link original": "https://duoclaboral.cl/trabajar-en-handl-auditores-consultores/trabajos/desarrollador-de-software/993740",
@@ -6886,7 +6886,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "desarrollador software, python, javascript, sql, gcp, presencial providencia, junior trainee",
     "CV versión": "CV desarrollo/software; destacar Python/JS/SQL/GCP solo si es real.",
     "Próximo paso": "Revisar calce real y modalidad presencial en Providencia; postular manualmente si corresponde.",
-    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Jornada 'No definido' en fuente; remoto viernes según beneficio descrito. Postulantes desde listado Duoc 2026-12-13. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Jornada 'No definido' en fuente; remoto viernes según beneficio descrito. Postulantes desde listado Duoc 2026-12-13. Revisión 2026-12-18 (DuocLaboral, navegador con sesión iniciada por usuario): publicación accesible revisada; sin mención de discapacidad/inclusión laboral/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -6902,8 +6902,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 114,
@@ -6937,7 +6937,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-10-06",
     "Fecha expira": null,
-    "Última revisión": "2026-12-13",
+    "Última revisión": "2026-12-18",
     "Fuente": "DuocLaboral",
     "Fuente URL": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
     "Link original": "https://duoclaboral.cl/trabajar-en-value-site/trabajos/ejecutivo-de-soporte-servicio-al-cliente-remoto/963718",
@@ -6947,7 +6947,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "soporte, servicio al cliente, mesa de ayuda, remoto chile, turnos, ti",
     "CV versión": "CV soporte TI/servicio al cliente; destacar atención usuarios y resolución problemas solo si es real.",
     "Próximo paso": "Revisar calce real (turnos rotativos + asistencia semanal Providencia) y postular manualmente si corresponde.",
-    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Modalidad remota con 1 día presencial semanal en Providencia y turnos rotativos. Postulantes desde listado Duoc 2026-12-13. Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificada activa en DuocLaboral 2026-12-13. Modalidad remota con 1 día presencial semanal en Providencia y turnos rotativos. Postulantes desde listado Duoc 2026-12-13. Revisión 2026-12-18 (DuocLaboral, navegador con sesión iniciada por usuario): publicación accesible revisada; sin mención de discapacidad/inclusión laboral/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -6963,8 +6963,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 115,
@@ -7913,7 +7913,7 @@ window.EMPLEO_JOBS = [
     "Viajes": "No verificado",
     "Fecha publicación": "2026-11-24",
     "Fecha expira": null,
-    "Última revisión": "2026-12-15",
+    "Última revisión": "2026-12-18",
     "Fuente": "Duoclaboral",
     "Fuente URL": "https://duoclaboral.cl/",
     "Link original": "https://duoclaboral.cl/trabajar-en-adis-chile1/trabajos/tecnico-de-soporte-ti-nivel-1-n1/998559",
@@ -7923,7 +7923,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "soporte ti, n1, mesa de ayuda, presencial, providencia, windows, redes, active directory",
     "CV versión": "CV soporte TI N1/N2.",
     "Próximo paso": "Postular manualmente si calza (revisar requisito 1 año experiencia).",
-    "Notas": "Verificada activa en Duoclaboral 2026-12-15. Buen calce soporte TI; requisito declara 1 año experiencia (perfil es cercano). Búsqueda espejo lote 2026-12-18: sin publicación accesible/espejo público revisable encontrado; fuente bloqueada/JS/confidencial o sin duplicado. Se mantiene No verificado (no se asume No).",
+    "Notas": "Verificada activa en Duoclaboral 2026-12-15. Buen calce soporte TI; requisito declara 1 año experiencia (perfil es cercano). Revisión 2026-12-18 (DuocLaboral, navegador con sesión iniciada por usuario): URL corresponde a ADIS Chile N1 (título confirmado). Publicación accesible revisada; sin mención de discapacidad/inclusión laboral/ley 21.015/21.275/21.690.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7939,8 +7939,8 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "No verificado",
-    "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Mención inclusión en oferta": "No",
+    "Norma/ley mencionada": "No mencionada"
   },
   {
     "id": 131,
