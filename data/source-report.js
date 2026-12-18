@@ -1,5 +1,5 @@
 window.EMPLEO_SOURCE_REPORT = {
-  "generatedAt": "2026-12-18T17:26:28.003Z",
+  "generatedAt": "2026-12-18T21:47:18.324Z",
   "date": "2026-12-18",
   "candidateCount": 450,
   "summary": {
@@ -9,8 +9,8 @@ window.EMPLEO_SOURCE_REPORT = {
     "blocked": 1,
     "rendering": 1,
     "byAccessMode": {
-      "manual": 11,
-      "html_publico": 93,
+      "html_publico": 96,
+      "manual": 8,
       "api_publica": 6,
       "blocked_or_unstable": 1,
       "js_render": 1
@@ -20,7 +20,7 @@ window.EMPLEO_SOURCE_REPORT = {
     {
       "name": "DuocLaboral Ofertas laborales",
       "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
-      "scan": "manual",
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -31,13 +31,13 @@ window.EMPLEO_SOURCE_REPORT = {
       "lastError": null,
       "lastCount": 0,
       "status": "ok",
-      "accessMode": "manual",
-      "action": "Revisión manual por link (bloqueo/JS/login/inestable o deshabilitada)."
+      "accessMode": "html_publico",
+      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
     },
     {
       "name": "DuocLaboral PrÃ¡cticas",
       "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1",
-      "scan": "manual",
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -48,13 +48,13 @@ window.EMPLEO_SOURCE_REPORT = {
       "lastError": null,
       "lastCount": 0,
       "status": "ok",
-      "accessMode": "manual",
-      "action": "Revisión manual por link (bloqueo/JS/login/inestable o deshabilitada)."
+      "accessMode": "html_publico",
+      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
     },
     {
       "name": "DuocLaboral Otros empleos",
       "url": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=2",
-      "scan": "manual",
+      "scan": "http",
       "candidates": 0,
       "checks": 1,
       "errors": 0,
@@ -65,8 +65,8 @@ window.EMPLEO_SOURCE_REPORT = {
       "lastError": null,
       "lastCount": 0,
       "status": "ok",
-      "accessMode": "manual",
-      "action": "Revisión manual por link (bloqueo/JS/login/inestable o deshabilitada)."
+      "accessMode": "html_publico",
+      "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
     },
     {
       "name": "3M Chile",
@@ -123,7 +123,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "name": "ChileTrabajos",
       "url": "https://www.chiletrabajos.cl/",
       "scan": "chiletrabajos",
-      "candidates": 44,
+      "candidates": 53,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
@@ -131,7 +131,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "lastRun": "2026-12-18",
       "lastOk": "2026-12-18",
       "lastError": null,
-      "lastCount": 44,
+      "lastCount": 53,
       "status": "ok",
       "accessMode": "html_publico",
       "action": "Automatizable con cuidado (HTML público, rate limit; si aparece 403/CAPTCHA/login pasar a manual)"
@@ -174,7 +174,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "name": "GetOnBoard",
       "url": "https://www.getonbrd.com/",
       "scan": "getonboard",
-      "candidates": 213,
+      "candidates": 218,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
@@ -182,7 +182,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "lastRun": "2026-12-18",
       "lastOk": "2026-12-18",
       "lastError": null,
-      "lastCount": 213,
+      "lastCount": 218,
       "status": "ok",
       "accessMode": "api_publica",
       "action": "Automatizable (API pública, con rate limit)"
@@ -446,7 +446,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "name": "Jobicy LATAM API",
       "url": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam",
       "scan": "jobicy",
-      "candidates": 133,
+      "candidates": 135,
       "checks": 1,
       "errors": 0,
       "blocked": 0,
@@ -454,7 +454,7 @@ window.EMPLEO_SOURCE_REPORT = {
       "lastRun": "2026-12-18",
       "lastOk": "2026-12-18",
       "lastError": null,
-      "lastCount": 133,
+      "lastCount": 135,
       "status": "ok",
       "accessMode": "api_publica",
       "action": "Automatizable (API pública, con rate limit)"
