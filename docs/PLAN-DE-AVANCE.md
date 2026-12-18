@@ -15,7 +15,7 @@
 | v1.1 | 100% | Cerrada |
 | v1.2 (alcance planificado/manual) | 100% | 10/10 |
 | Inclusión (decisión documentada) | 100% | 165/165; incluye overrides manuales documentados |
-| Revisión browser fuentes activas (lote) | 30% | Duoc + lote Computrabajo/Laborum/Trabajando; faltan otras fuentes/alertas |
+| Revisión browser fuentes activas (lote) | 60% | Duoc + Computrabajo/Laborum/Trabajando + 42 activas ChileTrabajos chequeadas (carga). Faltan GetOnBrd/HiringCafe/alertas/otros |
 | TOS/automatización segura | 100% | Revisión operativa completa (2026-12-18): todas las fuentes con decisión registrada (manual/conservador/condiciones). No asesoría legal; revalidar si cambian TOS. |
 | V2-4 Notion auto-sync | 0% | Bloqueado por token/MCP write |
 
@@ -287,7 +287,13 @@ gh run list --workflow=pages.yml --limit 5
 - 2026-12-13: Protección anti-bot/scraping para el sitio público: **no prioritaria por ahora**.
 - 2026-12-18: Revisión manual-asistida por browser: **disponible** (lote, más automatizada que revisión manual). Requiere sesión iniciada por el usuario en el navegador conectado; sin ingreso de credenciales por el agente, sin bypass/login/captcha/anti-bot, y respetando TOS. Evidencia visible antes de marcar/cerrar.
 - 2026-12-18: Caso excepcional (puede repetirse): si una vacante confidencial no tiene publicación verificable (URL redirige/listado sin detalle o no se encuentra tras revisión manual), se puede **cerrar** con nota/evidencia de búsqueda y decisión del usuario; se conserva el registro (no se elimina) y no se inventa mención de inclusión (queda No verificado si no hubo texto).
-- 2026-12-18: Errores/fallos externos (variados, pueden repetirse): 404/410, 403/bloqueo, 5xx, timeout, redirección a listado, JS vacío, login wall, DOM cambiado, aviso removido, duplicado/republicación, etc. Tratar caso a caso: registrar evidencia/fecha, no asumir cierre ni mención de inclusión sin texto visible; si luego aparece la misma vacante se actualiza; si difiere, se verifica como registro distinto. En GitHub Pages no hay bloqueo real (robots.txt/ToS solo disuaden). Si se requiere protección efectiva, usar Cloudflare (o equivalente) delante con dominio propio + rate limit/WAF. No implementar evasión de anti-bot en fuentes externas.
+- 2026-12-18: Errores/fallos externos (variados, pueden repetirse): 404/410, 403/bloqueo, 5xx, timeout, redirección a listado, JS vacío, login wall, DOM cambiado, aviso removido, duplicado/republicación, etc. Tratar caso a caso: registrar evidencia/fecha, no asumir cierre ni mención de inclusión sin texto visible; si luego aparece la misma vacante se actualiza; si difiere, se verifica como registro distinto.
+
+## Control de cambios TOS (cómo saber si cambió)
+- Revisión periódica (ej. mensual o antes de automatizar): abrir URL de términos/API en browser y comparar cambios.
+- Registrar evidencia/fecha en `reports/tos-review.md` y decisión en `data/sources.json`.
+- Señales de cambio: 403/429/bloqueo, captcha/login nuevo, API/HTML cambiado, texto legal actualizado.
+- Si hay duda o restricción nueva: pasar a manual/intake (sin bypass). En GitHub Pages no hay bloqueo real (robots.txt/ToS solo disuaden). Si se requiere protección efectiva, usar Cloudflare (o equivalente) delante con dominio propio + rate limit/WAF. No implementar evasión de anti-bot en fuentes externas.
 - 2026-12-13: Referencias oficiales inclusión laboral (para verificación, no prueba por vacante): trabajoydiscapacidad.gob.cl (normativa/gestores/datos), BNE sección inclusiva (https://www.bne.cl, https://ms.bne.cl/ley-de-inclusion-laboral), Senadis (Ley 21.015/guías), Dirección del Trabajo (registro contratos), Incluyeme/Incluye Laboral/fundaciones como canales de intermediación. Regla tracker: no marcar Ley inclusión=Sí sin evidencia de vacante/empleador + tamaño/obligación + credencial válida.
 - 2026-12-15: Fuentes de inclusión laboral/empleo agregadas y visibles en GitHub (`data/sources.json` + `data/source-report.*`, `scan:false` cuando corresponde) y documentadas en `docs/FUENTES-INCLUSION-LABORAL.md`. Incluye BNE (filtro discapacidad), SENCE Discapacidad, Emplea X Chile, Fundación Emplea/Linktree, TACAL, AVANZA Inclusión, OMIL Rancagua/Muni Rancagua, Indeed/Opcionempleo/Torre, etc. No guardar datos personales.
 - 2026-12-18: Revisión inclusión (mención/norma) en lote con navegador (público, sin bypass). ChileTrabajos + HiringCafe + Computrabajo (detalle) + Duoc (sesión iniciada por usuario, revisión manual). Resultado: 78 Sí / 85 No / 1 No verificado (Nº32 Computrabajo redirige a listado; confidencial, sin espejo confirmado). Reporte: `reports/inclusion-pending-manual-2026-12-18.md`.
