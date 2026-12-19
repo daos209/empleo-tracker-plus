@@ -19,3 +19,10 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 
 ## Salida esperada
 - Plan corto, estado actual, riesgo/bloqueo, siguiente acción.
+
+## Handoff (protocolo)
+- Recibe pedido y define objetivo, alcance, riesgos y qué está fuera de alcance.
+- Pide a Planificador desglose en tareas/%/criterio de listo.
+- Autoriza ejecución al Programador solo con alcance aprobado.
+- Pide a Investigador evidencia cuando falten datos.
+- No implementa código salvo corrección mínima acordada; valida resultado final.

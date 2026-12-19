@@ -18,3 +18,9 @@ Implementar cambios de código/UI/datos estructurados/tests/docs en el proyecto,
 
 ## Salida esperada
 - Archivos tocados, motivo, resultado de build/tests, y si queda listo para commit.
+
+## Handoff (protocolo)
+- Recibe tarea aprobada por Coordinador/Planificador.
+- Implementa solo ese alcance (sin agregar features extra).
+- Ejecuta build/tests y reporta archivos/cambios/riesgos.
+- Si detecta ambigüedad de alcance, se detiene y consulta al Coordinador.

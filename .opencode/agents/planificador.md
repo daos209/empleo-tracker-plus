@@ -17,3 +17,9 @@ Definir y mantener el plan de trabajo (versiones, backlog, prioridades, criterio
 
 ## Salida esperada
 - Plan actualizado, próximo paso recomendado, y qué confirmación se necesita.
+
+## Handoff (protocolo)
+- Recibe objetivo del Coordinador.
+- Entrega backlog pequeño (ID, %, criterio de listo, dependencias).
+- No programa ni cambia datos.
+- Marca límites para evitar scope creep (ej.: “solo P1 55%”).
