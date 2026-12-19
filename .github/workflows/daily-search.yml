@@ -2,7 +2,9 @@ name: Daily Job Search
 
 on:
   schedule:
-    - cron: "0 12 * * *" # daily (UTC)
+    - cron: "0 12 * * *" # 09:00 CL approx
+    - cron: "0 18 * * *" # 15:00 CL approx
+    - cron: "0 23 * * *" # 20:00 CL approx
   workflow_dispatch:
 
 permissions:

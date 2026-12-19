@@ -38,7 +38,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 - `node scripts/daily-job-search.mjs` (reporte diario, sin postular)
 
 ## Automatización (segura)
-- `.github/workflows/daily-search.yml`: búsqueda diaria en GitHub Actions, artifact `reports/daily/`, sin commit/push automático ni postulación.
+- `.github/workflows/daily-search.yml`: búsqueda programada (3 veces al día, UTC) + manual en GitHub Actions, artifact `reports/daily/`, sin commit/push automático ni postulación.
 - Guardrail: no omitir empleos en reportes; no loops de mejora infinita.
 
 ## Evidencia / reportes
