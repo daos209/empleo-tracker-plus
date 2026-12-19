@@ -113,6 +113,15 @@ function saveCandidate(item) {
 }
 
 function isLatamOrWorldwide(value) { return LATAM_RE.test(String(value || '')); }
+
+function normalizeModality(value) {
+  const v = String(value || '').toLowerCase();
+  if (!v) return UNKNOWN;
+  if (v.includes('remote') || v.includes('remoto')) return 'Remoto';
+  if (v.includes('hybrid') || v.includes('híbrido') || v.includes('hibrido')) return 'Híbrido';
+  if (v.includes('on-site') || v.includes('onsite') || v.includes('presencial')) return 'Presencial';
+  return UNKNOWN;
+}
 function matchChile(value) { return /(?:^|[\s",])CL(?:[\s",]|$)|Chile|Santiago|Providencia|cl-/i.test(String(value || '')); }
 
 function jobicySalary(job) {
@@ -368,16 +377,15 @@ async function scanChileTrabajos(source) {
           Fuente: source.name,
           'Fuente URL': page,
           'Link original': link,
-          Ubicación: 'Chile',
+          'Ubicación': 'Chile',
           Modalidad: UNKNOWN,
           Tipo: UNKNOWN,
           'Categoría': 'Informática/TI',
           Tags: 'chiletrabajos, chile, ti',
-          'Resumen': '',
+          'Resumen': UNKNOWN,
           'Salario': UNKNOWN,
-          'Fecha publicación': UNKNOWN,
-          Seniority: UNKNOWN,
-          'ID oferta': (idm||[])[1] || ''
+          'Publicado': UNKNOWN,
+          Notas: `Candidato ChileTrabajos (ID ${ (idm||[])[1] || 'No verificado' }). Verificar original, vigencia, requisitos y condiciones.`
         }));
       }
     }

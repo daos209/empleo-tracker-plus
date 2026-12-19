@@ -48,3 +48,9 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Causa raíz:** en `prelimMatchForCandidate()` se llamó `tokenizeTerms()` (no existe en `app.js`), provocando `ReferenceError` y cortando el render de candidatos.
 - **Fix:** reemplazado por split local (`String(q).toLowerCase().trim().split(/\s+/)`).
 - **Prevención:** al agregar helpers nuevos, verificar que existan en `app.js`; probar en navegador la pestaña Nuevos hallazgos; considerar test DOM/smoke para `renderCandidates()`.
+
+## 2026-12-19 - normalizeModality faltante en daily-scan.mjs
+- **Síntoma:** riesgo de `ReferenceError` en scan Arbeitnow cuando el job no es remoto.
+- **Causa raíz:** se usaba `normalizeModality()` sin definirla.
+- **Fix:** se agregó helper `normalizeModality()`.
+- **Prevención:** `node --check` en scripts tocados + revisar referencias a helpers antes de usar.
