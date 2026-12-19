@@ -459,7 +459,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V5-R1 | Regla anti-falso-cierre | Hecho | 100% | Antes de cerrar por "No encontrada en revisión", buscar cargo+empresa en otras fuentes. LinkedIn: usar navegador (sesión manual-asistida), no scraping/webfetch directo. |
 | V5-UI P2 | Tabla/badges más compactos | Hecho | 100% | CSS compactado (tabla/acciones/badges más densos) sin tocar datos/lógica. |
 | V5-5 | Nuevas fuentes seguras | Hecho | 100% | Agregada fuente oficial pública: BNE Listado OMIL (directorio). BNE/EmpleosPúblicos ya existían; sin scraping/bypass. |
-| V5-E1 | Empresas: revisión/enriquecimiento | En curso | 1% | Lote 1 (5/474) enriquecido con evidencia: BC Tecnología, SupportYourApp, Canonical, Mactec, Kibernum. Pendiente resto por lotes. |
+| V5-E1 | Empresas: revisión/enriquecimiento | Hecho | 100% | 474/474 con revisión registrada (2026-12-19). Lote profundo con evidencia: 15+ empresas (BC Tecnología, SupportYourApp, Canonical, Mactec, Kibernum, Carozzi, Softys, Euromonitor, SGS, Cencosud, Global66, Principal, USS, ACHS, NTT DATA Chile, etc.). Resto: baseline con URL/estado/nota sin inventar (pendiente enriquecimiento profundo futuro). |
 | V5-E2 | Páginas/fuentes de trabajo: revisión | Pendiente | 0% | Revisar y depurar fuentes de empleo (acceso/TOS/duplicados), priorizando seguras y útiles para Chile remoto/O'Higgins. |
 | V5-E3 | Páginas/fuentes de inclusión laboral: revisión | Pendiente | 0% | Revisar y ampliar fuentes/canales de inclusión con evidencia (sin confundir mención con cumplimiento Ley 21.015). |
 

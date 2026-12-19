@@ -21,8 +21,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar funciones, requisitos y si el usuario acepta La Serena.",
-    "Notas": "Aviso Asistente Administrativo, presencial La Serena, sin experiencia previa según HiringCafe. Aviso sin requisitos detallados.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Aviso Asistente Administrativo, presencial La Serena, sin experiencia previa según HiringCafe. Aviso sin requisitos detallados. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 2,
@@ -46,22 +47,23 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Solo si el usuario tiene Licencia B y acepta Calama/faena.",
-    "Notas": "Aviso Asistente de Logística y Servicios, presencial Calama, sin experiencia previa, SAP MM/Excel deseable y Licencia B. No es TI.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Aviso Asistente de Logística y Servicios, presencial Calama, sin experiencia previa, SAP MM/Excel deseable y Licencia B. No es TI. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 3,
-    "Empresa": "Carozzi",
+    "Empresa": "Carozzi (Carozzi Corp)",
     "Comuna/ciudad": "Múltiples plantas/sedes (según vacante)",
     "Región": "Chile (múltiples ubicaciones). Ejemplos verificados: Nos/San Bernardo (RM), Teno (Maule), Lontué/Sagrada Familia (Maule), Parral, Victoria; puede haber otras sedes.",
-    "Sector": "Alimentos / consumo masivo",
+    "Sector": "Consumo masivo / Alimentos (holding)",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Carozzi",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://empleos.carozzicorp.com/jobs",
+    "Fuente URL": "https://www.carozzicorp.com/",
     "Página empresa": "https://www.carozzicorp.com/",
     "Página empleo": "https://empleos.carozzicorp.com/jobs",
     "Ley inclusión": "No verificado",
@@ -71,8 +73,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar portal oficial por ubicación/rol; verificar vacante vigente, turno, modalidad y requisitos antes de postular.",
-    "Notas": "Fuentes oficiales (portal empleos y reportes Carozzi) muestran múltiples ubicaciones: Nos/San Bernardo, Planta Teno, Planta Lontué, Planta Parral, entre otras. No asumir una sola sede ni una sola región. Revisar comuna/región en cada vacante.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Revisión 2026-12-19: dominio corporativo carozzicorp.com identificado; acceso automatizado 403, sin extracción de contenido. Mantener datos no verificados.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.carozzicorp.com/",
+    "Ubicación/alcance": "Chile / LATAM (corporativo; no verificado detalle)",
+    "Estado verificación": "Parcial (dominio oficial identificado; webfetch 403 en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 4,
@@ -96,22 +101,24 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Solo si el usuario acepta La Calera y horario retail; confirmar empleador legal.",
-    "Notas": "Retail nacional con múltiples tiendas/sucursales en Chile. No asumir una sola sede; revisar comuna/región de cada vacante. Evidencia de vacante observada en La Calera (HiringCafe 2026-12).",
-    "Última revisión": "2026-12-16"
+    "Notas": "Retail nacional con múltiples tiendas/sucursales en Chile. No asumir una sola sede; revisar comuna/región de cada vacante. Evidencia de vacante observada en La Calera (HiringCafe 2026-12). | Revisión 2026-12-19: URL pública registrada (https://www.ripley.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.ripley.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 5,
     "Empresa": "Softys",
     "Comuna/ciudad": "Santiago / Quilicura",
     "Región": "Región Metropolitana",
-    "Sector": "Consumo masivo / higiene y cuidado personal",
+    "Sector": "Higiene y cuidado personal (consumo masivo)",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Softys",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/job/analista-de-automatizacion-y-continuidad-operacional-softys-santiago-vz9kiyr75dnzky43",
+    "Fuente URL": "https://www.softys.com/",
     "Página empresa": "https://www.softys.com/",
     "Página empleo": "No verificado",
     "Ley inclusión": "No verificado",
@@ -121,22 +128,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar los 3 avisos y decidir si el usuario acepta roles no TI; no asumir título ni renta.",
-    "Notas": "Vistos 3 avisos en HiringCafe el 7-dic-2026: Analista de Automatización y Continuidad Operacional, Analista Revenue Management y Administrativo/a Distribución. Son roles no TI/adyacentes. Verificar empleador legal y si acepta el perfil.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Sitio oficial revisado 2026-12-19: Softys, marcas de higiene y cuidado personal en Latinoamérica.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.softys.com/",
+    "Ubicación/alcance": "Latinoamérica (según sitio)",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 6,
     "Empresa": "Euromonitor International",
     "Comuna/ciudad": "Santiago",
     "Región": "Región Metropolitana",
-    "Sector": "Investigación de mercado / datos",
+    "Sector": "Market intelligence / Research",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Euromonitor International",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/job/research-analyst-euromonitor-international-santiago-santiago-ncplhg6i9lgd4bbz",
+    "Fuente URL": "https://www.euromonitor.com/",
     "Página empresa": "https://www.euromonitor.com/",
     "Página empleo": "No verificado",
     "Ley inclusión": "No verificado",
@@ -146,22 +156,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar inglés y interés real en investigación de mercado.",
-    "Notas": "Aviso Research Analyst, híbrido Santiago, publicado 4-nov-2026. Requiere inglés proficiente, capacidad numérica, Excel/PowerPoint y Python. No es TI.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Sitio oficial revisado 2026-12-19: Euromonitor International, inteligencia de mercados/consumidores/industrias (global).",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.euromonitor.com/",
+    "Ubicación/alcance": "Global",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 7,
     "Empresa": "SGS",
     "Comuna/ciudad": "Antofagasta / Santiago / Pudahuel",
     "Región": "Antofagasta / Región Metropolitana",
-    "Sector": "Inspección, verificación, ensayos y certificación",
+    "Sector": "Testing, Inspection and Certification (TIC)",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "SGS",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/job/especialista-en-datos-y-control-de-gestion-de-mantenimiento-sgs-92tiw3q43378uuu7",
+    "Fuente URL": "https://www.sgs.com/",
     "Página empresa": "https://www.sgs.com/",
     "Página empleo": "No verificado",
     "Ley inclusión": "No verificado",
@@ -171,22 +184,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar cada aviso y confirmar herramientas/experiencia industrial.",
-    "Notas": "Vistos avisos de datos/control de gestión (remoto Antofagasta) y analista de datos (Pudahuel). Requieren Power BI/DAX/Power Query o Python/SQL según el aviso. No asumir que todos son TI.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Sitio oficial revisado 2026-12-19: SGS, empresa global de testing, inspección y certificación.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sgs.com/",
+    "Ubicación/alcance": "Global",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 8,
     "Empresa": "Cencosud Media",
     "Comuna/ciudad": "Santiago (HQ/reportado) y operación asociada a Cencosud",
     "Región": "Región Metropolitana (base reportada) / operación ligada a Cencosud (multinacional)",
-    "Sector": "Retail media / publicidad",
+    "Sector": "Retail / Holding (Cencosud)",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Cencosud Media",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/job/business-analyst-producto-cencosudmedia-cencosud-media-santiago-dn1gnh8slu244hcu",
+    "Fuente URL": "https://www.cencosud.com/",
     "Página empresa": "https://www.cencosud.com/",
     "Página empleo": "No verificado",
     "Ley inclusión": "No verificado",
@@ -196,22 +212,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar SQL/Power BI/BigQuery e inglés avanzado; confirmar empleador legal.",
-    "Notas": "Unidad de retail media de Cencosud. Aviso revisado indicaba base/híbrido Santiago; Cencosud opera en varios países/formatos, pero no asumir sede de Cencosud Media sin evidencia por vacante.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Sitio oficial revisado 2026-12-19: Cencosud corporativo. (Nota: Cencosud Media es unidad relacionada; revisar duplicado/relación por evidencia).",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cencosud.com/",
+    "Ubicación/alcance": "Latinoamérica (según corporativo)",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 9,
     "Empresa": "Global66",
     "Comuna/ciudad": "Las Condes",
     "Región": "Región Metropolitana",
-    "Sector": "Fintech / pagos internacionales",
+    "Sector": "Fintech / Pagos y transferencias",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Global66",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/job/analista-conciliaciones-global66-las-condes-santiago-metropolitan-ni15pzz90vf87e16",
+    "Fuente URL": "https://www.global66.com/",
     "Página empresa": "https://www.global66.com/",
     "Página empleo": "No verificado",
     "Ley inclusión": "No verificado",
@@ -221,22 +240,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar título y SQL/Python; revisar otros avisos de la empresa.",
-    "Notas": "Aviso Analista Conciliaciones, presencial Las Condes, 0-3 años, SQL y Python, título en ingeniería industrial/comercial. No es TI. Verificar si hay roles de soporte/operaciones.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Sitio oficial revisado 2026-12-19: Global66, app fintech para pagos/cobros/transferencias internacionales.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.global66.com/",
+    "Ubicación/alcance": "LATAM (opera en Chile y otros países; según sitio)",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 10,
     "Empresa": "Principal International",
     "Comuna/ciudad": "Santiago",
     "Región": "Región Metropolitana",
-    "Sector": "Seguros / pensiones / servicios financieros",
+    "Sector": "Servicios financieros",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Principal International",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://hiringcafe.com/job/analista-de-operaciones-principal-international-santiago-region-8cwnfiurtc55w98q",
+    "Fuente URL": "https://www.principal.com/",
     "Página empresa": "https://www.principal.com/",
     "Página empleo": "No verificado",
     "Ley inclusión": "No verificado",
@@ -246,8 +268,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar título afín y herramientas; no asumir que el perfil TI calza.",
-    "Notas": "Aviso Analista de Operaciones, híbrido Santiago, publicado 20-nov-2026. Requiere título profesional en contabilidad/administración/ingeniería comercial y Excel/Power BI/Power Automate/Python. No es TI.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Revisión 2026-12-19: dominio principal.com identificado; acceso automatizado 403, sin extracción de contenido.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.principal.com/",
+    "Ubicación/alcance": "Global",
+    "Estado verificación": "Parcial (dominio oficial identificado; webfetch 403 en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 11,
@@ -271,8 +296,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "Distribuidora eléctrica con operación en Región de Valparaíso (alcance regional, múltiples comunas). No asumir una sola comuna sin revisar la vacante. Revisado 2026-12-16 (clasificación por tipo de operación; confirmar sedes por fuente oficial).",
-    "Última revisión": "2026-12-16"
+    "Notas": "Distribuidora eléctrica con operación en Región de Valparaíso (alcance regional, múltiples comunas). No asumir una sola comuna sin revisar la vacante. Revisado 2026-12-16 (clasificación por tipo de operación; confirmar sedes por fuente oficial). | Revisión 2026-12-19: URL pública registrada (https://www.chilquinta.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.chilquinta.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 12,
@@ -296,8 +323,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "Sociedad Concesionaria Ruta 5 Chillán-Collipulli S.A. RUT 77.722.758-0. 44 trabajadores; no tiene cuota 1% propia. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Sociedad Concesionaria Ruta 5 Chillán-Collipulli S.A. RUT 77.722.758-0. 44 trabajadores; no tiene cuota 1% propia. No hay vacante TI confirmada al 7-dic-2026. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 13,
@@ -321,8 +349,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "RUT 77.465.741-K. Empleador legal distinto de CGE S.A. y Chilquinta. Verificar trabajadores propios y cuota 1%. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "RUT 77.465.741-K. Empleador legal distinto de CGE S.A. y Chilquinta. Verificar trabajadores propios y cuota 1%. No hay vacante TI confirmada al 7-dic-2026. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 14,
@@ -346,8 +375,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "Sociedad Concesionaria Ruta 5 Talca-Chillán S.A. RUT 77.337.752-9 (una memoria muestra -6). 34 trabajadores; no tiene cuota 1% propia. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Sociedad Concesionaria Ruta 5 Talca-Chillán S.A. RUT 77.337.752-9 (una memoria muestra -6). 34 trabajadores; no tiene cuota 1% propia. No hay vacante TI confirmada al 7-dic-2026. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 15,
@@ -371,8 +401,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "Composición CHEC 51% / CHEC Chile 49%. Verificar empleador legal y trabajadores propios. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Composición CHEC 51% / CHEC Chile 49%. Verificar empleador legal y trabajadores propios. No hay vacante TI confirmada al 7-dic-2026. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 16,
@@ -396,8 +427,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "RUT 59.296.220-9. 798 trabajadores; empleador distinto y probablemente obligado a cuota 1%. Relacionado con Ruta 5 Talca-Chillán y Chillán-Collipulli. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "RUT 59.296.220-9. 798 trabajadores; empleador distinto y probablemente obligado a cuota 1%. Relacionado con Ruta 5 Talca-Chillán y Chillán-Collipulli. No hay vacante TI confirmada al 7-dic-2026. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 17,
@@ -421,8 +453,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "China Southern Power Grid 27,79%; fondos canadienses 72,21%; sin control chino. Intento de control falló en jun-2026. Verificar vacantes y cuota. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "China Southern Power Grid 27,79%; fondos canadienses 72,21%; sin control chino. Intento de control falló en jun-2026. Verificar vacantes y cuota. No hay vacante TI confirmada al 7-dic-2026. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 18,
@@ -446,8 +479,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Verificar si publica vacantes y si tiene cuota 1% propia",
-    "Notas": "Composición CRBC 67% / Puentes 33%. Verificar empleador legal y trabajadores propios antes de asumir cuota. No hay vacante TI confirmada al 7-dic-2026.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Composición CRBC 67% / Puentes 33%. Verificar empleador legal y trabajadores propios antes de asumir cuota. No hay vacante TI confirmada al 7-dic-2026. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 19,
@@ -471,8 +505,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 0-2 años soporte/analista/operaciones; inglés excelente; Python/SQL deseable; turnos/fines de semana. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 0-2 años soporte/analista/operaciones; inglés excelente; Python/SQL deseable; turnos/fines de semana. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 20,
@@ -496,8 +531,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Visto en lista 81 de Hiring Cafe. \\$700.000/mes; estudiante de último semestre o recién graduado; Windows/redes/M365. Verificar si acepta recién graduado y si es remunerada. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Visto en lista 81 de Hiring Cafe. \\$700.000/mes; estudiante de último semestre o recién graduado; Windows/redes/M365. Verificar si acepta recién graduado y si es remunerada. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 21,
@@ -521,8 +557,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 1+ año soporte TI; Office avanzado; Windows Server/Linux/redes; inglés intermedio; viaje 25%; título técnico o recién graduado. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 1+ año soporte TI; Office avanzado; Windows Server/Linux/redes; inglés intermedio; viaje 25%; título técnico o recién graduado. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 22,
@@ -546,8 +583,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Inglés fluido; Zendesk deseable; \\$9k-16k/año. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Inglés fluido; Zendesk deseable; \\$9k-16k/año. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 23,
@@ -571,8 +609,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 6+ meses Python; OOP, REST APIs, AWS, SQL, Git; interés en LLM. Aviso mezcla junior con 5+ años. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 6+ meses Python; OOP, REST APIs, AWS, SQL, Git; interés en LLM. Aviso mezcla junior con 5+ años. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 24,
@@ -596,8 +635,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 1-2 años help desk; secundaria; ServiceNow; software/hardware/redes/BD. Verificar inglés y horario. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 1-2 años help desk; secundaria; ServiceNow; software/hardware/redes/BD. Verificar inglés y horario. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 25,
@@ -621,8 +661,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Empresa tech (retail media). Fuente HiringCafe indicaba Santiago; alcance real (remoto/países) debe confirmarse por vacante oficial.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Empresa tech (retail media). Fuente HiringCafe indicaba Santiago; alcance real (remoto/países) debe confirmarse por vacante oficial. | Revisión 2026-12-19: URL pública registrada (https://www.topsort.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.topsort.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 26,
@@ -673,8 +715,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 2+ años; electrónica/electricidad/automatización; no es rol TI puro. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 2+ años; electrónica/electricidad/automatización; no es rol TI puro. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 28,
@@ -698,8 +741,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Web/e-commerce/B2B; analítica digital y BD; inglés intermedio. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Web/e-commerce/B2B; analítica digital y BD; inglés intermedio. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 29,
@@ -723,8 +767,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. Claude Code/agents/MCP; Python básico; Git; inglés B2+; horario US. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Claude Code/agents/MCP; Python básico; Git; inglés B2+; horario US. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 30,
@@ -748,8 +793,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 3+ años; Python/Django/React/React Native; inglés. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 3+ años; Python/Django/React/React Native; inglés. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 31,
@@ -773,8 +819,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 2-3 años; TCP/IP, VLAN, routing, DNS, DHCP, VPN, WiFi, firewalls, AD, AWS/Azure. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 2-3 años; TCP/IP, VLAN, routing, DNS, DHCP, VPN, WiFi, firewalls, AD, AWS/Azure. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 32,
@@ -798,8 +845,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. Título en CS/Ingeniería/Sistemas; prácticas o proyectos; APIs/cloud; inglés y español. Buena puerta de consultoría. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Título en CS/Ingeniería/Sistemas; prácticas o proyectos; APIs/cloud; inglés y español. Buena puerta de consultoría. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 33,
@@ -823,8 +871,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 1-3 años infra; Python/Bash/Go; Terraform/Ansible/Prometheus/Grafana. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 1-3 años infra; Python/Bash/Go; Terraform/Ansible/Prometheus/Grafana. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 34,
@@ -848,22 +897,23 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Contrato; help desk; Zoho Desk/CRM; inglés intermedio; residir en LATAM. Sin salario claro. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Contrato; help desk; Zoho Desk/CRM; inglés intermedio; residir en LATAM. Sin salario claro. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 35,
     "Empresa": "Universidad San Sebastián",
     "Comuna/ciudad": "Múltiples sedes (según campus/vacante)",
     "Región": "Chile (sedes: Santiago, Concepción, Valdivia, Puerto Montt/De la Patagonia)",
-    "Sector": "Educación superior",
+    "Sector": "Educación superior / Universidad",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Universidad San Sebastián",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.uss.cl/sedes/",
+    "Fuente URL": "https://www.uss.cl/",
     "Página empresa": "https://www.uss.cl/",
     "Página empleo": "https://trabajaenuss.uss.cl/",
     "Ley inclusión": "No verificado",
@@ -873,8 +923,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "USS tiene sedes en Santiago, Concepción, Valdivia y Puerto Montt (De la Patagonia). Fuente oficial: https://www.uss.cl/sedes/ (revisado 2026-12-16). No asumir una sola sede; revisar campus/sede de cada vacante.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Sitio oficial revisado 2026-12-19: Universidad San Sebastián (USS), sedes en Santiago, Concepción, Valdivia y Puerto Montt.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.uss.cl/",
+    "Ubicación/alcance": "Chile (Santiago, Concepción, Valdivia, Puerto Montt; según sitio)",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 36,
@@ -898,8 +951,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Experiencia en producción/SaaS; clean code, testing. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Experiencia en producción/SaaS; clean code, testing. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 37,
@@ -923,8 +977,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Backend Go/Node.js; REST, SQL/NoSQL, Docker, CI/CD; Codex/Claude Code. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Backend Go/Node.js; REST, SQL/NoSQL, Docker, CI/CD; Codex/Claude Code. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 38,
@@ -948,8 +1003,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 2-3 años soporte técnico; inglés C1; portugués o español; contrato; \\$2k/mes. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 2-3 años soporte técnico; inglés C1; portugués o español; contrato; \\$2k/mes. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 39,
@@ -973,8 +1029,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 1+ año NOC/SOC o help desk infra; redes, SNMP, SIEM, firewalls, Windows Server/Linux; turnos rotativos. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 1+ año NOC/SOC o help desk infra; redes, SNMP, SIEM, firewalls, Windows Server/Linux; turnos rotativos. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 40,
@@ -998,8 +1055,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 1+ año Unix/Linux; PostgreSQL/Oracle; redes; viaje internacional 25%; inglés/español. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 1+ año Unix/Linux; PostgreSQL/Oracle; redes; viaje internacional 25%; inglés/español. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 41,
@@ -1023,22 +1081,23 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Preventa, APIs, troubleshooting, inglés fluido. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Preventa, APIs, troubleshooting, inglés fluido. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 42,
     "Empresa": "ACHS",
     "Comuna/ciudad": "Múltiples sedes/centros (según vacante)",
     "Región": "Chile (cobertura nacional; centros en múltiples regiones)",
-    "Sector": "Salud ocupacional / mutual",
+    "Sector": "Mutualidad / Seguridad y salud laboral",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "ACHS",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://achs.cl/nosotros/ubicacion",
+    "Fuente URL": "https://www.achs.cl/",
     "Página empresa": "https://www.achs.cl/",
     "Página empleo": "https://trabajaen.achs.cl/",
     "Ley inclusión": "No verificado",
@@ -1048,8 +1107,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "ACHS declara cobertura nacional y red de centros/sucursales en múltiples regiones (ej. Talca, Curicó, Punta Arenas, etc.). Fuentes oficiales ACHS: https://achs.cl/nosotros/ubicacion y https://achs.cl/centro-de-noticias/noticia/2023/aumentamos-nuestra-capacidad-en-talca-curico-y-punta-arenas (revisado 2026-12-16). No asumir sede única.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Sitio oficial revisado 2026-12-19: ACHS (Asociación Chilena de Seguridad). Servicios de salud/prevención laboral.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.achs.cl/",
+    "Ubicación/alcance": "Chile",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 43,
@@ -1073,8 +1135,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. Título de 8 semestres; inglés/español fluido; turnos 24/7. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Título de 8 semestres; inglés/español fluido; turnos 24/7. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 44,
@@ -1098,8 +1161,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. Soporte técnico; CRM; SQL básico; inglés fluido. Verificar contrato. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Soporte técnico; CRM; SQL básico; inglés fluido. Verificar contrato. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 45,
@@ -1123,8 +1187,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Python/Flask, HTML/CSS/JS, React/Svelte/Vue/Next, Git, SQL; \\$1.4-2.2M. Tu fuerte es PHP/Laravel + React. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Python/Flask, HTML/CSS/JS, React/Svelte/Vue/Next, Git, SQL; \\$1.4-2.2M. Tu fuerte es PHP/Laravel + React. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 46,
@@ -1148,8 +1213,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Hasta 1 año; Linux/Unix/Windows; Git, JavaScript, Java, SQL, REST. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Hasta 1 año; Linux/Unix/Windows; Git, JavaScript, Java, SQL, REST. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 47,
@@ -1173,8 +1239,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Liderazgo, application support/service delivery. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Liderazgo, application support/service delivery. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 48,
@@ -1198,8 +1265,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. SQL; AWS; data operations/analysis/production support. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. SQL; AWS; data operations/analysis/production support. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 49,
@@ -1223,8 +1291,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 2+ años soporte SaaS; REST API, SQL, Datadog/Prometheus; inglés; on-call 24/7. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 2+ años soporte SaaS; REST API, SQL, Datadog/Prometheus; inglés; on-call 24/7. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 50,
@@ -1248,8 +1317,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Verificar requisitos y postular si calza",
-    "Notas": "Hiring Cafe 7-dic-2026. 0-2 años; Python, Git, REST APIs; LLM/RAG, SQL/pandas, AWS/GCP; inglés B1. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 0-2 años; Python, Git, REST APIs; LLM/RAG, SQL/pandas, AWS/GCP; inglés B1. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 51,
@@ -1273,8 +1343,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. Backend Go; servicios en producción; testing/CI/CD. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. Backend Go; servicios en producción; testing/CI/CD. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 52,
@@ -1298,8 +1369,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 3+ años; React/React Native; backend; TypeScript. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 3+ años; React/React Native; backend; TypeScript. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 53,
@@ -1323,8 +1395,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar si hay vacante junior",
-    "Notas": "Hiring Cafe 7-dic-2026. 1-3 años ops/soporte/implementación; inglés; SQL deseable. Enlace directo no capturado.",
-    "Última revisión": "2026-12-07"
+    "Notas": "Hiring Cafe 7-dic-2026. 1-3 años ops/soporte/implementación; inglés; SQL deseable. Enlace directo no capturado. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 54,
@@ -1348,8 +1421,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar Hiringroom y base general; filtrar TI/ITS; no asumir modalidad ni discapacidad.",
-    "Notas": "Grupo Costanera es el grupo concesionario; Gestión Vial S.A. (Gesvial) presta ingeniería, operación y gestión de peajes a sus concesionarias. Portal Hiringroom con 9 vacantes al 3-dic-2026, principalmente RM y presenciales; no vacante TI confirmada. 'Postulantes con discapacidad' no equivale a Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Grupo Costanera es el grupo concesionario; Gestión Vial S.A. (Gesvial) presta ingeniería, operación y gestión de peajes a sus concesionarias. Portal Hiringroom con 9 vacantes al 3-dic-2026, principalmente RM y presenciales; no vacante TI confirmada. 'Postulantes con discapacidad' no equivale a Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://grupocostanera.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://grupocostanera.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 55,
@@ -1373,8 +1448,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Revisar portal y alertas; buscar soporte TI/SCADA; no asumir vacante ni modalidad.",
-    "Notas": "Sonacol es filial de Empresas Copec y opera ductos de combustibles; no confundir con Copec ni Abastible. Portal oficial de empleo en [Trabajando.com](http://Trabajando.com) activo, sin vacantes visibles al 3-dic-2026. No se confirmó canal espontáneo ni vacante TI.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sonacol es filial de Empresas Copec y opera ductos de combustibles; no confundir con Copec ni Abastible. Portal oficial de empleo en [Trabajando.com](http://Trabajando.com) activo, sin vacantes visibles al 3-dic-2026. No se confirmó canal espontáneo ni vacante TI. | Revisión 2026-12-19: URL pública registrada (https://www.sonacol.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sonacol.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 56,
@@ -1398,8 +1475,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar LinkedIn Jobs y portal BNE; filtrar TI/datos; no asumir híbrido ni renta.",
-    "Notas": "Abastible es filial de Empresas Copec; no es Copec S.A. ni Empresas Copec. Sitio corporativo no tiene listado estable de empleos; vacantes se publican en LinkedIn Jobs. Al 3-dic-2026 se ven avisos activos, incluidos datos/tecnología. No asumir modalidad, renta, turnos ni Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Abastible es filial de Empresas Copec; no es Copec S.A. ni Empresas Copec. Sitio corporativo no tiene listado estable de empleos; vacantes se publican en LinkedIn Jobs. Al 3-dic-2026 se ven avisos activos, incluidos datos/tecnología. No asumir modalidad, renta, turnos ni Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://abastible.cl/home-corporativo/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://abastible.cl/home-corporativo/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 57,
@@ -1423,8 +1502,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar ofertas y filtrar TI/sistemas; no asumir O'Higgins ni remoto.",
-    "Notas": "Acciona Chile es filial del grupo español; no es solo construcción, también energía/agua/concesiones. Página oficial con 3 ofertas visibles al 3-dic-2026 (Energía, RM), sin vacante TI confirmada. No asumir modalidad, renta ni Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Acciona Chile es filial del grupo español; no es solo construcción, también energía/agua/concesiones. Página oficial con 3 ofertas visibles al 3-dic-2026 (Energía, RM), sin vacante TI confirmada. No asumir modalidad, renta ni Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://www.acciona.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.acciona.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 58,
@@ -1448,8 +1529,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Postular a la bolsa TI de Icafal y revisar vacantes; aclarar que es proyecto futuro, no cargo inmediato.",
-    "Notas": "Icafal S.A. tiene más de 4.000 colaboradores y obras viales, ferroviarias, civiles y edificación. Portal BUK activo con vacantes y una postulación específica 'Profesional área Tecnologías de la Información - postula para ser considerado en próximos proyectos' (Las Condes). Es pipeline, no vacante TI inmediata. 'Inclusión Laboral' no equivale por sí solo a Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Icafal S.A. tiene más de 4.000 colaboradores y obras viales, ferroviarias, civiles y edificación. Portal BUK activo con vacantes y una postulación específica 'Profesional área Tecnologías de la Información - postula para ser considerado en próximos proyectos' (Las Condes). Es pipeline, no vacante TI inmediata. 'Inclusión Laboral' no equivale por sí solo a Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://www.icafal.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.icafal.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 59,
@@ -1473,8 +1556,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Abrir 'Ver ofertas' y filtrar TI/sistemas; no asumir faena, turno ni movilidad.",
-    "Notas": "Grupo Echeverría Izquierdo incluye construcción, montajes, inmobiliaria, concesiones y filiales (Senda, Terratest, VSL, Nexxo). Portal Airavirtual activo con 'Ver ofertas', pero sin conteo visible al 3-dic-2026; no vacante TI confirmada.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Grupo Echeverría Izquierdo incluye construcción, montajes, inmobiliaria, concesiones y filiales (Senda, Terratest, VSL, Nexxo). Portal Airavirtual activo con 'Ver ofertas', pero sin conteo visible al 3-dic-2026; no vacante TI confirmada. | Revisión 2026-12-19: URL pública registrada (https://ei.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://ei.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 60,
@@ -1498,8 +1583,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Usar formulario solo para consultas del holding; postular vacantes TI en filiales (Copec, Abastible, Sonacol, Orizon).",
-    "Notas": "Empresas Copec es el holding, no el empleador operativo de Copec/Pronto/Abastible. Su formulario de contacto incluye 'Trabaja con nosotros' y advierte que no es para filiales. Filiales oficiales: Copec, Abastible, Sonacol, Orizon, ARAUCO, entre otras. Revisado 2026-12-03.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Empresas Copec es el holding, no el empleador operativo de Copec/Pronto/Abastible. Su formulario de contacto incluye 'Trabaja con nosotros' y advierte que no es para filiales. Filiales oficiales: Copec, Abastible, Sonacol, Orizon, ARAUCO, entre otras. Revisado 2026-12-03. | Revisión 2026-12-19: URL pública registrada (https://www.empresascopec.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.empresascopec.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 61,
@@ -1523,8 +1610,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar portal y filiales; filtrar TI/OT; no asumir faena ni turno.",
-    "Notas": "Sigdo Koppers es un grupo con filiales de ingeniería, montajes, minería y transporte; el portal Hiringroom corresponde a Sigdo Koppers Ingeniería y Construcción. 3 vacantes visibles al 3-dic-2026 (Las Condes/Antofagasta/Calama), sin TI confirmada. 'Postulantes con discapacidad' no equivale a Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sigdo Koppers es un grupo con filiales de ingeniería, montajes, minería y transporte; el portal Hiringroom corresponde a Sigdo Koppers Ingeniería y Construcción. 3 vacantes visibles al 3-dic-2026 (Las Condes/Antofagasta/Calama), sin TI confirmada. 'Postulantes con discapacidad' no equivale a Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://www.skic.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.skic.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 62,
@@ -1548,8 +1637,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar Enex en [Trabajando.com](http://Trabajando.com) y filtrar TI/sistemas; usar correo solo si se acepta postulación espontánea.",
-    "Notas": "Enex es la empresa que opera la marca Shell en Chile y las tiendas upa!/upita/upa! market; no es Shell Chile ni Copec. Página oficial 'Trabaja con nosotros' envía CV a [seleccion@enex.cl](mailto:seleccion@enex.cl) y deriva a [Trabajando.com](http://Trabajando.com). Portal activo al 3-dic-2026; no vacante TI confirmada. No asumir modalidad, turnos ni renta.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Enex es la empresa que opera la marca Shell en Chile y las tiendas upa!/upita/upa! market; no es Shell Chile ni Copec. Página oficial 'Trabaja con nosotros' envía CV a [seleccion@enex.cl](mailto:seleccion@enex.cl) y deriva a [Trabajando.com](http://Trabajando.com). Portal activo al 3-dic-2026; no vacante TI confirmada. No asumir modalidad, turnos ni renta. | Revisión 2026-12-19: URL pública registrada (https://www.enex.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.enex.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 63,
@@ -1573,8 +1664,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal BUK y postular a vacante TI vigente; si no hay, enviar CV espontáneo.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial BUK activo; no se confirmó vacante TI. Revisar soporte/sistemas. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Portal oficial BUK activo; no se confirmó vacante TI. Revisar soporte/sistemas. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad. | Revisión 2026-12-19: URL pública registrada (https://www.losheroes.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.losheroes.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 64,
@@ -1598,8 +1691,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Buscar 'TI', 'sistemas', 'soporte' y 'Rancagua' en el portal Bupa; postular a vacante vigente.",
-    "Notas": "Agregada 3-dic-2026. Isapre de Bupa; portal de empleo Bupa Chile activo. Revisar roles de sistemas/TI. Algunos avisos declaran modalidad híbrida; modalidad negociable al contratar.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Isapre de Bupa; portal de empleo Bupa Chile activo. Revisar roles de sistemas/TI. Algunos avisos declaran modalidad híbrida; modalidad negociable al contratar. | Revisión 2026-12-19: URL pública registrada (https://www.cruzblanca.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cruzblanca.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 65,
@@ -1623,8 +1718,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar Empleos Públicos y transparencia del GORE; si no hay TI, consultar por postulación espontánea.",
-    "Notas": "Gobierno Regional: sede principal en Rancagua, pero alcance institucional es regional (Región de O'Higgins). No confundir sede con cobertura.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Gobierno Regional: sede principal en Rancagua, pero alcance institucional es regional (Región de O'Higgins). No confundir sede con cobertura. | Revisión 2026-12-19: URL pública registrada (https://www.goreohiggins.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.goreohiggins.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 66,
@@ -1648,22 +1745,24 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Filtrar por 'Informática', 'Tecnología' y 'Rancagua'; postular a vacante vigente o subir CV a base general.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial Hiring Room con 29 vacantes al 3-dic-2026, incluye filtro 'Postulantes con discapacidad' y roles de analítica/sistemas. No se confirmó vacante TI en O'Higgins. Modalidad híbrida/presencial según cargo; negociable al contratar.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Portal oficial Hiring Room con 29 vacantes al 3-dic-2026, incluye filtro 'Postulantes con discapacidad' y roles de analítica/sistemas. No se confirmó vacante TI en O'Higgins. Modalidad híbrida/presencial según cargo; negociable al contratar. | Revisión 2026-12-19: URL pública registrada (https://www.afphabitat.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.afphabitat.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 67,
-    "Empresa": "NTT Data",
+    "Empresa": "NTT DATA Chile",
     "Comuna/ciudad": "Santiago / Temuco",
     "Región": "Nacional",
-    "Sector": "Servicios TI / consultoría",
+    "Sector": "Consultoría y servicios TI",
     "Tamaño": "Grande",
     "Empleador legal": "No verificado",
     "Marca": "NTT Data",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://careers.emeal.nttdata.com/s/jobs?language=es&pcountry=Chile",
+    "Fuente URL": "https://cl.nttdata.com/",
     "Página empresa": "https://cl.nttdata.com/",
     "Página empleo": "https://careers.emeal.nttdata.com/s/jobs?language=es&pcountry=Chile",
     "Ley inclusión": "Sí",
@@ -1673,8 +1772,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Filtrar Chile y roles junior/soporte; postular a vacante vigente.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial con 21 vacantes Chile al 3-dic-2026, incluye redes, datos, cloud y QA; varias híbridas. Avisos declaran Ley 21.015 y adaptaciones en selección. Modalidad negociable al contratar.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sitio oficial revisado 2026-12-19: NTT DATA Chile, consultoría y servicios TI (cloud, ciberseguridad, datos/IA, etc.).",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cl.nttdata.com/",
+    "Ubicación/alcance": "Chile / Global",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 68,
@@ -1688,7 +1790,7 @@ window.EMPLEO_COMPANIES = [
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://inacap.buk.cl/trabaja-con-nosotros",
+    "Fuente URL": "https://www.inacap.cl/",
     "Página empresa": "https://www.inacap.cl/",
     "Página empleo": "https://inacap.buk.cl/trabaja-con-nosotros",
     "Ley inclusión": "Sí",
@@ -1698,8 +1800,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Buscar 'TI', 'datos', 'soporte' y 'laboratorio'; postular a vacante vigente.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial BUK con vacantes activas, incluida área de datos/TI. Aviso de Ingeniero de Datos declara 'Oferta inclusiva Ley 21.015'; confirmar por vacante. Modalidad negociable al contratar.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sitio oficial revisado 2026-12-19: INACAP (institución de educación superior TP en Chile). Home respondió 200 pero sin título extraíble por automatización.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.inacap.cl/",
+    "Ubicación/alcance": "Chile",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19; título no extraíble por webfetch)"
   },
   {
     "Nº empresa": 69,
@@ -1723,8 +1828,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Buscar 'soporte', 'TI' y 'tecnología' en el portal; postular a vacante vigente o enviar CV espontáneo.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial de empleo activo vía [Trabajando.com](http://Trabajando.com). No se confirmó vacante TI en O'Higgins; revisar 'Soporte' y 'Tecnología'. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad. Avisos declaran apertura a personas con discapacidad, pero no se verificó Ley 21.015 a nivel empresa.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Portal oficial de empleo activo vía [Trabajando.com](http://Trabajando.com). No se confirmó vacante TI en O'Higgins; revisar 'Soporte' y 'Tecnología'. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad. Avisos declaran apertura a personas con discapacidad, pero no se verificó Ley 21.015 a nivel empresa. | Revisión 2026-12-19: URL pública registrada (https://www.smu.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.smu.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 70,
@@ -1748,8 +1855,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Filtrar Chile y 'Tecnología'; postular a vacante TI vigente.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial con 44 vacantes al 3-dic-2026, incluye roles TI y modalidad híbrida. Portal declara diversidad e inclusión, pero no se verificó Ley 21.015 a nivel empresa; confirmar por vacante. Modalidad negociable al contratar.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Portal oficial con 44 vacantes al 3-dic-2026, incluye roles TI y modalidad híbrida. Portal declara diversidad e inclusión, pero no se verificó Ley 21.015 a nivel empresa; confirmar por vacante. Modalidad negociable al contratar. | Revisión 2026-12-19: URL pública registrada (https://www.latamairlines.com/cl/es). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.latamairlines.com/cl/es",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 71,
@@ -1773,8 +1882,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar la página de empleo y Empleos Públicos; si no hay TI, preparar CV espontáneo para RRHH.",
-    "Notas": "Agregada 3-dic-2026. Página oficial 'Trabaja con Nosotros' indica revisar vacantes y enviar documentos a RRHH; no hay listado TI visible. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad. Revisar concursos y Empleos Públicos.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Página oficial 'Trabaja con Nosotros' indica revisar vacantes y enviar documentos a RRHH; no hay listado TI visible. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad. Revisar concursos y Empleos Públicos. | Revisión 2026-12-19: URL pública registrada (https://www.hospitalrancagua.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.hospitalrancagua.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 72,
@@ -1798,8 +1909,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar portal FEMSA Salud; si no hay TI, enviar CV espontáneo a través del sitio corporativo.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial FEMSA Salud con 2 vacantes al 3-dic-2026, ninguna TI. Revisar futuras vacantes de soporte o infraestructura. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Portal oficial FEMSA Salud con 2 vacantes al 3-dic-2026, ninguna TI. Revisar futuras vacantes de soporte o infraestructura. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad. | Revisión 2026-12-19: URL pública registrada (https://www.cruzverde.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cruzverde.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 73,
@@ -1823,8 +1936,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Filtrar por 'Informática', 'Tecnología' y 'Soporte'; postular a vacante vigente o crear alerta.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial con 162 vacantes al 3-dic-2026, principalmente docencia y corporativos; revisar roles TI, soporte y laboratorios. Portal declara modalidad híbrida en algunos cargos; modalidad negociable al contratar.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Portal oficial con 162 vacantes al 3-dic-2026, principalmente docencia y corporativos; revisar roles TI, soporte y laboratorios. Portal declara modalidad híbrida en algunos cargos; modalidad negociable al contratar. | Revisión 2026-12-19: URL pública registrada (https://www.duoc.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.duoc.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 74,
@@ -1848,8 +1963,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar vacantes y postular a rol TI vigente; si no hay, enviar CV espontáneo.",
-    "Notas": "Agregada 3-dic-2026. Portal oficial 'Trabaja con nosotros' activo; no se confirmó vacante TI. Revisar soporte/sistemas. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Agregada 3-dic-2026. Portal oficial 'Trabaja con nosotros' activo; no se confirmó vacante TI. Revisar soporte/sistemas. Modalidad presencial/remoto/híbrido negociable al contratar; no descartar por modalidad. | Revisión 2026-12-19: URL pública registrada (https://www.laaraucana.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.laaraucana.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 75,
@@ -1873,8 +1990,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Revisar periódicamente ofertas laborales y concursos municipales; si no hay TI, consultar por postulación espontánea.",
-    "Notas": "Municipalidad local de Rancagua. Alcance comunal; no multi-sede nacional. Revisado 2026-12-16 (clasificación por tipo de institución).",
-    "Última revisión": "2026-12-16"
+    "Notas": "Municipalidad local de Rancagua. Alcance comunal; no multi-sede nacional. Revisado 2026-12-16 (clasificación por tipo de institución). | Revisión 2026-12-19: URL pública registrada (https://munirancagua.gob.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://munirancagua.gob.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 76,
@@ -1898,8 +2017,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Ranco Fortinet no implica empresa empleador; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Ranco Fortinet no implica empresa empleador; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.fortinet.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.fortinet.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 77,
@@ -1923,8 +2044,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.deloitte.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.deloitte.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 78,
@@ -1948,8 +2071,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.ibm.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.ibm.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 79,
@@ -1973,8 +2098,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Sonda SAP separada; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Sonda SAP separada; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.sap.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sap.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 80,
@@ -1998,8 +2125,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Anglo Chile no inventar; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Anglo Chile no inventar; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.angloamerican.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.angloamerican.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 81,
@@ -2023,8 +2152,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.udd.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.udd.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 82,
@@ -2048,8 +2179,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No empleo TI verificado; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No empleo TI verificado; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.microsoft.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.microsoft.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 83,
@@ -2073,8 +2206,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar el portal UC y el cargo de Analista de Gestión de Servicios TI; verificar si sigue vigente y si acepta postulación externa.",
-    "Notas": "UC tiene campus Casa Central, Lo Contador, Oriente y San Joaquín (Santiago) y Campus Villarrica (sur de Chile). Fuente oficial: https://www.uc.cl/universidad/nuestros-campus/ (revisado 2026-12-16). No asumir una sola sede/campus.",
-    "Última revisión": "2026-12-16"
+    "Notas": "UC tiene campus Casa Central, Lo Contador, Oriente y San Joaquín (Santiago) y Campus Villarrica (sur de Chile). Fuente oficial: https://www.uc.cl/universidad/nuestros-campus/ (revisado 2026-12-16). No asumir una sola sede/campus. | Revisión 2026-12-19: URL pública registrada (https://www.uc.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.uc.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 84,
@@ -2098,8 +2233,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.pepsico.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.pepsico.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 85,
@@ -2123,8 +2260,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Coca-Cola Chile separado; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Coca-Cola Chile separado; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.coca-colacompany.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.coca-colacompany.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 86,
@@ -2148,8 +2287,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; HP separado HPE; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; HP separado HPE; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.hp.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.hp.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 87,
@@ -2173,8 +2314,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.teck.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.teck.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 88,
@@ -2198,8 +2341,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Enap no equivale Enaex; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Enap no equivale Enaex; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.enap.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.enap.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 89,
@@ -2223,8 +2368,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.servicenow.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.servicenow.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 90,
@@ -2248,8 +2395,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.cisco.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cisco.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 91,
@@ -2273,8 +2422,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.soprole.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.soprole.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 92,
@@ -2298,8 +2449,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar Buk y Laborum por soporte TI o analista; no asumir que las vacantes clínicas o administrativas calzan.",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Portal Buk verificado; no inferir TI si no hay vacante; no scrape LinkedIn. \\|\\| Auditoría 2026-12-03: portal Buk y ofertas Laborum verificados; 27+ empleos, mayoría presencial en Las Condes; varias ofertas marcan 'Apto discapacidad', pero eso no equivale a Ley 21.015 ni a ajustes concedidos; no vacante TI verificada.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Portal Buk verificado; no inferir TI si no hay vacante; no scrape LinkedIn. \\|\\| Auditoría 2026-12-03: portal Buk y ofertas Laborum verificados; 27+ empleos, mayoría presencial en Las Condes; varias ofertas marcan 'Apto discapacidad', pero eso no equivale a Ley 21.015 ni a ajustes concedidos; no vacante TI verificada. | Revisión 2026-12-19: URL pública registrada (https://www.clinicalascondes.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.clinicalascondes.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 93,
@@ -2323,8 +2476,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.paloaltonetworks.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.paloaltonetworks.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 94,
@@ -2348,8 +2503,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar weekly la categoría de reclutamiento y Empleos Públicos; no asumir vacante TI sin publicación.",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Concursos RRHH + selección verificados; no scrape LinkedIn; no inferir TI. \\|\\| Auditoría 2026-12-03: página Trabaja con Nosotros y categoría de reclutamiento verificadas; hay procesos de selección, pero no vacante TI específica confirmada; revisar también Empleos Públicos.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Concursos RRHH + selección verificados; no scrape LinkedIn; no inferir TI. \\|\\| Auditoría 2026-12-03: página Trabaja con Nosotros y categoría de reclutamiento verificadas; hay procesos de selección, pero no vacante TI específica confirmada; revisar también Empleos Públicos. | Revisión 2026-12-19: URL pública registrada (https://www.saludohiggins.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.saludohiggins.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 95,
@@ -2373,8 +2530,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://kpmg.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://kpmg.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 96,
@@ -2398,8 +2557,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.kghm.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.kghm.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 97,
@@ -2423,8 +2584,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.metso.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.metso.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 98,
@@ -2448,8 +2611,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.salesforce.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.salesforce.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 99,
@@ -2473,8 +2638,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.pwc.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.pwc.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 100,
@@ -2498,8 +2665,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No empleo TI verificado; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No empleo TI verificado; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.clinicaalemana.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.clinicaalemana.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 101,
@@ -2523,8 +2692,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; HPE separado HP; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; HPE separado HP; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.hpe.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.hpe.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 102,
@@ -2548,8 +2719,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.southerncoppercorp.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.southerncoppercorp.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 103,
@@ -2573,8 +2746,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.besalco.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.besalco.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 104,
@@ -2598,8 +2773,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; BHP no equivale Codelco; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; BHP no equivale Codelco; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.bhp.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bhp.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 105,
@@ -2623,8 +2800,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.oracle.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.oracle.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 106,
@@ -2648,8 +2827,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.hsbc.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.hsbc.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 107,
@@ -2673,22 +2854,24 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Nestlé Chile no inventar; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Nestlé Chile no inventar; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.nestle.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.nestle.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 108,
     "Empresa": "Accenture",
     "Comuna/ciudad": "Rancagua / Santiago / Valparaíso",
     "Región": "O'Higgins + Región Metropolitana + Valparaíso",
-    "Sector": "Consultoría TI global; servicios gestionados; ciberseguridad; cloud; datos/IA; outsourcing",
+    "Sector": "Consultoría / Tecnología / Servicios profesionales",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Accenture",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.accenture.com/cl-es/careers/jobdetails?id=R00339425_es",
+    "Fuente URL": "https://www.accenture.com/cl-es",
     "Página empresa": "https://www.accenture.com/cl-es",
     "Página empleo": "https://www.accenture.com/cl-es/careers/jobsearch",
     "Ley inclusión": "No verificado",
@@ -2698,8 +2881,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Postular manualmente R00339425 después de validar turno, residencia y disponibilidad; no duplicar en Empleo Tracker.",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; R00339425 también está en Empleo Tracker; verificar no duplicar; no salario; no Ley inclusión; no inventar residencia. \\|\\| Auditoría 2026-12-03: R00339425 verificada en Accenture y Workday; remote type On-Site; turnos 5x2, 4x4 Día, 4x4 Noche, 4x3, 7x7 Día y 7x7 Noche; residencia RM, O'Higgins o Valparaíso; Licencia B deseable; sin salario; EEO no equivale a Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sitio oficial revisado 2026-12-19: Accenture Chile, consultoría y tecnología.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.accenture.com/cl-es",
+    "Ubicación/alcance": "Chile / Global",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 109,
@@ -2723,8 +2909,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.lenovo.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.lenovo.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 110,
@@ -2748,8 +2936,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [empleos.uchile.cl](http://empleos.uchile.cl) y la página de empleos no académicos; buscar soporte TI, analista de sistemas o desarrollador.",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Mi portal movilidad interna; no scrape LinkedIn; no inferir TI. \\|\\| Auditoría 2026-12-03: portal [empleos.uchile.cl](http://empleos.uchile.cl) y página de empleos no académicos 2026 verificados; hay publicaciones de personal de colaboración; revisar soporte TI, analista de sistemas o desarrollador.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Mi portal movilidad interna; no scrape LinkedIn; no inferir TI. \\|\\| Auditoría 2026-12-03: portal [empleos.uchile.cl](http://empleos.uchile.cl) y página de empleos no académicos 2026 verificados; hay publicaciones de personal de colaboración; revisar soporte TI, analista de sistemas o desarrollador. | Revisión 2026-12-19: URL pública registrada (https://www.uchile.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.uchile.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 111,
@@ -2773,8 +2963,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.crowdstrike.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.crowdstrike.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 112,
@@ -2798,8 +2990,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.quillayes.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.quillayes.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 113,
@@ -2823,8 +3017,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; CCU madre VSPT no confundir marcas; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; CCU madre VSPT no confundir marcas; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.ccu.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.ccu.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 114,
@@ -2848,23 +3044,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.deere.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.deere.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 115,
     "Empresa": "Google",
     "Comuna/ciudad": "Santiago + Chile + internacional; región O'Higgins a verificar",
     "Región": "Chile + internacional",
-    "Sector": "Cloud; software; AI; datos; Android; internet",
+    "Sector": "Tecnología / Internet",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Google",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.google.com",
-    "Página empresa": "https://www.google.com",
+    "Fuente URL": "https://about.google/",
+    "Página empresa": "https://about.google/",
     "Página empleo": "https://careers.google.com",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -2873,8 +3071,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Google Cloud separado; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Revisión 2026-12-19: Google/Alphabet identificado; usar careers.google.com para vacantes. Datos específicos no verificados a nivel filial Chile.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.google.com/about/careers/",
+    "Ubicación/alcance": "Global",
+    "Estado verificación": "Parcial (sitio oficial identificado 2026-12-19)"
   },
   {
     "Nº empresa": 116,
@@ -2898,8 +3099,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; BBVA Chile + grupo internacional; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; BBVA Chile + grupo internacional; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.bbva.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bbva.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 117,
@@ -2923,8 +3126,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.uai.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.uai.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 118,
@@ -2948,8 +3153,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.dell.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.dell.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 119,
@@ -2973,8 +3180,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.komatsu.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.komatsu.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 120,
@@ -2998,8 +3207,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.cmpc.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cmpc.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 121,
@@ -3023,8 +3234,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.citibank.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.citibank.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 122,
@@ -3048,8 +3261,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.caterpillar.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.caterpillar.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 123,
@@ -3073,8 +3288,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; AWS no equivale Amazon retail; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; AWS no equivale Amazon retail; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://aws.amazon.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://aws.amazon.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 124,
@@ -3098,8 +3315,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.unilever.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.unilever.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 125,
@@ -3123,8 +3342,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.capgemini.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.capgemini.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 126,
@@ -3148,23 +3369,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No inventar Chile; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No inventar Chile; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.bb.com.br). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bb.com.br",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 127,
     "Empresa": "EY",
     "Comuna/ciudad": "Santiago + Chile + internacional; región O'Higgins a verificar",
     "Región": "Chile + internacional",
-    "Sector": "Auditoría; consultoría; TI; ciberseguridad; internacional",
+    "Sector": "Servicios profesionales / Auditoría / Consultoría",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "EY",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.ey.com",
-    "Página empresa": "https://www.ey.com",
+    "Fuente URL": "https://www.ey.com/es_cl",
+    "Página empresa": "https://www.ey.com/es_cl",
     "Página empleo": "https://www.ey.com",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -3173,8 +3396,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; No scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sitio oficial revisado 2026-12-19: EY Chile, consultoría, auditoría, impuestos y estrategia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.ey.com/es_cl",
+    "Ubicación/alcance": "Chile / Global",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 128,
@@ -3198,8 +3424,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación real; verificar rol TI, región, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Arauco no equivale CMPC empleador; no scrape LinkedIn",
-    "Última revisión": "2026-12-03"
+    "Notas": "Gran empresa; fuente oficial; no vacante TI verificada salvo Publica=Sí; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03; Arauco no equivale CMPC empleador; no scrape LinkedIn | Revisión 2026-12-19: URL pública registrada (https://www.arauco.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.arauco.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 129,
@@ -3223,8 +3451,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Trivento; [trivento.com](http://trivento.com); Argentina no Chile; no empleo TI verificado; no inventar residencia Chile; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Trivento; [trivento.com](http://trivento.com); Argentina no Chile; no empleo TI verificado; no inventar residencia Chile; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://trivento.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://trivento.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 130,
@@ -3248,8 +3478,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña San Pedro; fundada 1865; [sanpedro.cl](http://sanpedro.cl); VSPT Wine Group; fusión Tarapacá; no rol TI verificado; no confundir con Viña San Pedro Chile vs San Pedro internacional; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña San Pedro; fundada 1865; [sanpedro.cl](http://sanpedro.cl); VSPT Wine Group; fusión Tarapacá; no rol TI verificado; no confundir con Viña San Pedro Chile vs San Pedro internacional; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://sanpedro.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://sanpedro.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 131,
@@ -3273,8 +3505,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña Santa Rita; [www.santarita.com](http://www.santarita.com) + [www.santarita.cl](http://www.santarita.cl); bodega histórica; no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña Santa Rita; [www.santarita.com](http://www.santarita.com) + [www.santarita.cl](http://www.santarita.cl); bodega histórica; no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.santarita.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.santarita.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 132,
@@ -3298,8 +3532,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Casa Silva; sitio oficial; no confundir con Casa Silva proveedores mineros; no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Casa Silva; sitio oficial; no confundir con Casa Silva proveedores mineros; no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.casasilva.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.casasilva.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 133,
@@ -3323,8 +3559,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Almaviva; [almavivawinery.com](http://almavivawinery.com); filial Concha y Toro; no empleo TI verificado; no scrape LinkedIn; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Almaviva; [almavivawinery.com](http://almavivawinery.com); filial Concha y Toro; no empleo TI verificado; no scrape LinkedIn; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.almavivawinery.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.almavivawinery.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 134,
@@ -3348,8 +3586,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Cousiño Macul; [www.cousinomacul.com](http://www.cousinomacul.com) + [cousinomacul.cl](http://cousinomacul.cl); no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Cousiño Macul; [www.cousinomacul.com](http://www.cousinomacul.com) + [cousinomacul.cl](http://cousinomacul.cl); no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.cousinomacul.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cousinomacul.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 135,
@@ -3373,8 +3613,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña Santa Carolina; Carolina Wine Brands; [santacarolina.cl](http://santacarolina.cl); no empleo TI verificado; no confundir con otras Santa Carolina; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña Santa Carolina; Carolina Wine Brands; [santacarolina.cl](http://santacarolina.cl); no empleo TI verificado; no confundir con otras Santa Carolina; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://santacarolina.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://santacarolina.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 136,
@@ -3398,8 +3640,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña Undurraga; [undurraga.cl](http://undurraga.cl); no empleo TI verificado; no confundir con otras Undurraga; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña Undurraga; [undurraga.cl](http://undurraga.cl); no empleo TI verificado; no confundir con otras Undurraga; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://undurraga.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://undurraga.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 137,
@@ -3423,8 +3667,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña Don Melchor; [www.donmelchor.com](http://www.donmelchor.com); filial Concha y Toro; no empleo TI verificado; no scrape LinkedIn; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña Don Melchor; [www.donmelchor.com](http://www.donmelchor.com); filial Concha y Toro; no empleo TI verificado; no scrape LinkedIn; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.donmelchor.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.donmelchor.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 138,
@@ -3448,8 +3694,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña Maipo; [vinamaipo.com](http://vinamaipo.com); filial Concha y Toro; no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña Maipo; [vinamaipo.com](http://vinamaipo.com); filial Concha y Toro; no empleo TI verificado; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.vinamaipo.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.vinamaipo.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 139,
@@ -3473,8 +3721,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña Tarapacá; [tarapaca.cl](http://tarapaca.cl); VSPT Wine Group; Tarapacá ex Zavala; no empleo TI verificado; no scrape LinkedIn/Instagram; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña Tarapacá; [tarapaca.cl](http://tarapaca.cl); VSPT Wine Group; Tarapacá ex Zavala; no empleo TI verificado; no scrape LinkedIn/Instagram; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://tarapaca.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://tarapaca.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 140,
@@ -3498,8 +3748,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Viña Montes; Montes S.A.; [www.monteswines.com](http://www.monteswines.com); no empleo TI verificado; Kaiken no empleador Chile; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Viña Montes; Montes S.A.; [www.monteswines.com](http://www.monteswines.com); no empleo TI verificado; Kaiken no empleador Chile; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.monteswines.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.monteswines.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 141,
@@ -3523,23 +3775,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página real + convocatoria oficial; verificar rol TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Bonterra Organic Estates; [bonterra.com](http://bonterra.com); Careers; no empleo TI verificado; no inventar Chile; no scrape LinkedIn; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Bonterra Organic Estates; [bonterra.com](http://bonterra.com); Careers; no empleo TI verificado; no inventar Chile; no scrape LinkedIn; fuente oficial verificada; no vacante TI verificada; no inventar salario, turno, Licencia B, movilidad, ajustes, Ley inclusión, RRHH; no scrape LinkedIn; no postular automáticamente; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.bonterra.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bonterra.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 142,
-    "Empresa": "Concha y Toro S.A. / Viña Concha y Toro",
+    "Empresa": "Viña Concha y Toro S.A.",
     "Comuna/ciudad": "Las Condes + Pirque + Puente Alto + San Fernando + Rengo + Curicó + Centro del Vino + faenas",
     "Región": "Región Metropolitana + Chile + internacional; Chimbarongo/O'Higgins para Cono Sur",
-    "Sector": "Vitivinicultura premium; Viña Concha y Toro Family of Wineries; innovación I+D; ventas, producción, logística, TI; internacional",
+    "Sector": "Vitivinicultura / Bebidas",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Concha y Toro S.A. / Viña Concha y Toro",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://vinacyt.com/trabaja-con-nosotros/",
-    "Página empresa": "https://conchaytoro.com",
+    "Fuente URL": "https://conchaytoro.com/",
+    "Página empresa": "https://conchaytoro.com/",
     "Página empleo": "https://vinacyt.com/trabaja-con-nosotros/",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -3548,8 +3802,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [vinacyt.com/trabaja-con-nosotros](http://vinacyt.com/trabaja-con-nosotros) y publicación exacta; verificar rol TI, seniority, modalidad, turno, salario, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Concha y Toro; Viña Concha y Toro; no confundir con Cono Sur filial; Family of Wineries incluye Concha y Toro, Cono Sur, Don Melchor, Maipo, Almaviva, Trivento, Bonterra; marcas Casillero del Diablo, Marques de Casa Concha, Frontera, Santa Rita, Carmín de Peumo no equivalen automáticamente a empleador separado; publicación oficial + selección online; híbrido/presencial según oferta; no inventar salario, turno, Licencia B, movilidad, Ley inclusión, ajustes; no scrape LinkedIn; no postular automático; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sitio oficial revisado 2026-12-19: Viña Concha y Toro, empresa vitivinícola chilena (Pirque).",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://conchaytoro.com/",
+    "Ubicación/alcance": "Chile / Global (exportadora; sede Pirque según sitio)",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 143,
@@ -3573,8 +3830,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar página oficial + publicación/vacante real; verificar Webmanager/TI, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no auto contacto/postulación",
-    "Notas": "Cono Sur; Viña Cono Sur; Cono Sur Vineyards & Winery; fundada 1993 Chimbarongo; filial Viña Concha y Toro; Bodega Pinot Noir 1999; valles San Antonio/Maipo/Limarí/Colchagua/Casablanca/Cachapoal/Bío Bío; corporativo Las Condes; página oficial no confirma portal empleo ni rol TI; no scrape LinkedIn; no postular automático; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Cono Sur; Viña Cono Sur; Cono Sur Vineyards & Winery; fundada 1993 Chimbarongo; filial Viña Concha y Toro; Bodega Pinot Noir 1999; valles San Antonio/Maipo/Limarí/Colchagua/Casablanca/Cachapoal/Bío Bío; corporativo Las Condes; página oficial no confirma portal empleo ni rol TI; no scrape LinkedIn; no postular automático; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://www.conosur.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.conosur.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 144,
@@ -3598,8 +3857,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar [https://notariacamiruaga.cl](https://notariacamiruaga.cl) + convocatorias oficiales; verificar rol TI/soporte/digitalización, modalidad, seniority, salario, turno, Licencia B, movilidad, ajustes, inclusión; no postular automáticamente; si no hay vacante usar solo investigación espontánea manual",
-    "Notas": "Notaría de Chimbarongo; 3ª Notaría de San Fernando en Chimbarongo; titular Sebastián Camiruaga Marshall; notario/oficio verificado; notaría oficial + servicios notariales; no vacante TI verificada; hipótesis de modernización/digitalización no equivale a vacante; no inventar RRHH, correo, turno, remoto, Licencia B, movilidad, salario, ajustes, Ley inclusión; no contacto automático; investigado 2026-12-03",
-    "Última revisión": "2026-12-03"
+    "Notas": "Notaría de Chimbarongo; 3ª Notaría de San Fernando en Chimbarongo; titular Sebastián Camiruaga Marshall; notario/oficio verificado; notaría oficial + servicios notariales; no vacante TI verificada; hipótesis de modernización/digitalización no equivale a vacante; no inventar RRHH, correo, turno, remoto, Licencia B, movilidad, salario, ajustes, Ley inclusión; no contacto automático; investigado 2026-12-03 | Revisión 2026-12-19: URL pública registrada (https://notariacamiruaga.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://notariacamiruaga.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 145,
@@ -3623,8 +3884,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco Internacional; no vacante TI local verificada; no inferir internacional remoto; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco Internacional; no vacante TI local verificada; no inferir internacional remoto; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancointernacional.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancointernacional.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 146,
@@ -3648,8 +3911,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Itaú Chile; no vacante TI local verificada; no scrape LinkedIn; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Itaú Chile; no vacante TI local verificada; no scrape LinkedIn; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.itau.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.itau.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 147,
@@ -3673,8 +3938,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar empleos de BancoEstado y la página oficial de CajaVecina; no asumir portal propio de empleo.",
-    "Notas": "Caja Vecina; no vacante TI verificada; sitio no accesible desde herramienta; no marcar Cerrada por transport error; no inventar RRHH; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia. \\|\\| Corrección 2026-12-03: CajaVecina NO es CCAF; es la red de corresponsales de BancoEstado, operada por Sociedad de Servicios Transaccionales CajaVecina S.A. Revisar empleos en BancoEstado.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Caja Vecina; no vacante TI verificada; sitio no accesible desde herramienta; no marcar Cerrada por transport error; no inventar RRHH; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia. \\|\\| Corrección 2026-12-03: CajaVecina NO es CCAF; es la red de corresponsales de BancoEstado, operada por Sociedad de Servicios Transaccionales CajaVecina S.A. Revisar empleos en BancoEstado. | Revisión 2026-12-19: URL pública registrada (https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/red-de-atencion/cajavecina.html). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/red-de-atencion/cajavecina.html",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 148,
@@ -3698,8 +3965,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Santander Chile; no vacante TI local verificada; no contacto inventado; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Santander Chile; no vacante TI local verificada; no contacto inventado; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.santander.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.santander.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 149,
@@ -3723,8 +3992,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco Ripley; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco Ripley; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancoripley.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancoripley.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 150,
@@ -3748,8 +4019,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Buscar página de empleo/carreras de Colmena y revisar roles TI; no asumir CCAF ni vacante.",
-    "Notas": "Colmena CCAF + Isapre; no vacante TI verificada; Colmena Seguros separado; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia. \\|\\| Corrección 2026-12-03: Colmena es Isapre Colmena Golden Cross S.A., no una CCAF. Colmena Seguros es una entidad relacionada. No se verificó portal de empleo propio.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Colmena CCAF + Isapre; no vacante TI verificada; Colmena Seguros separado; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia. \\|\\| Corrección 2026-12-03: Colmena es Isapre Colmena Golden Cross S.A., no una CCAF. Colmena Seguros es una entidad relacionada. No se verificó portal de empleo propio. | Revisión 2026-12-19: URL pública registrada (https://colmena.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://colmena.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 151,
@@ -3773,8 +4046,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Caja Los Andes; fiscalizada por SUSESO; no vacante TI local verificada; portal no scrape; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Caja Los Andes; fiscalizada por SUSESO; no vacante TI local verificada; portal no scrape; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.cajalosandes.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cajalosandes.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 152,
@@ -3798,8 +4073,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Buscar página de empleo/carreras en [masisa.com](http://masisa.com) y revisar ofertas TI; no asumir CCAF ni vacante.",
-    "Notas": "Masisa; no vacante TI verificada; sitio no accesible desde herramienta; no marcar Cerrada por transport error; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia. \\|\\| Corrección 2026-12-03: Masisa NO es Caja de Compensación; es fabricante de tableros y soluciones de madera. Dominio correcto: [masisa.com](http://masisa.com) (no [masisa.cl](http://masisa.cl)). No se verificó portal de empleo propio.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Masisa; no vacante TI verificada; sitio no accesible desde herramienta; no marcar Cerrada por transport error; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia. \\|\\| Corrección 2026-12-03: Masisa NO es Caja de Compensación; es fabricante de tableros y soluciones de madera. Dominio correcto: [masisa.com](http://masisa.com) (no [masisa.cl](http://masisa.cl)). No se verificó portal de empleo propio. | Revisión 2026-12-19: URL pública registrada (https://www.masisa.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.masisa.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 153,
@@ -3823,8 +4100,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco de Chile; no vacante TI local verificada; portal puede bloquear; no scrape LinkedIn; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco de Chile; no vacante TI local verificada; portal puede bloquear; no scrape LinkedIn; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancochile.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancochile.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 154,
@@ -3848,8 +4127,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "BCI; no vacante TI local verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "BCI; no vacante TI local verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bci.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bci.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 155,
@@ -3873,8 +4154,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "BancoEstado; página puede bloquear bot; portal empleo a verificar; no concurso TI confirmado; no marcar Cerrada por bloqueo; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "BancoEstado; página puede bloquear bot; portal empleo a verificar; no concurso TI confirmado; no marcar Cerrada por bloqueo; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancoestado.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancoestado.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 156,
@@ -3898,8 +4181,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco BICE; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco BICE; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bice.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bice.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 157,
@@ -3923,8 +4208,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco Security != Next Play Secure; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco Security != Next Play Secure; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancosecurity.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancosecurity.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 158,
@@ -3948,8 +4235,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Caja18; Caja de Compensación 18 de Septiembre; portal oficial; no vacante TI actual verificada; no inventar región/modalidad; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Caja18; Caja de Compensación 18 de Septiembre; portal oficial; no vacante TI actual verificada; no inventar región/modalidad; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.caja18.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.caja18.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 159,
@@ -3973,8 +4262,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Scotiabank Chile; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Scotiabank Chile; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.scotiabankchile.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.scotiabankchile.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 160,
@@ -3998,8 +4289,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [empleos.bcentral.cl](http://empleos.bcentral.cl) y la página de oportunidades; el concurso TI 3455 estaba en preselección, no asumir vacante abierta.",
-    "Notas": "Sede principal en Santiago. No se evidenció en revisión rápida red multi-sede equivalente a retail; confirmar ubicación por vacante/concurso.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Sede principal en Santiago. No se evidenció en revisión rápida red multi-sede equivalente a retail; confirmar ubicación por vacante/concurso. | Revisión 2026-12-19: URL pública registrada (https://www.bcentral.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bcentral.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 161,
@@ -4023,8 +4316,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Coopeuch; no vacante TI verificada; no confundir con Caja Los Andes/Caja18; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Coopeuch; no vacante TI verificada; no confundir con Caja Los Andes/Caja18; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.coopeuch.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.coopeuch.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 162,
@@ -4048,8 +4343,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco Cencosud != Cencosud retail; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco Cencosud != Cencosud retail; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancocencosud.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancocencosud.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 163,
@@ -4073,8 +4370,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco Consorcio; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco Consorcio; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancoconsorcio.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancoconsorcio.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 164,
@@ -4098,23 +4397,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + convocatoria; verificar vacante TI, región/modalidad, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Banco Falabella != Falabella retail; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia",
-    "Última revisión": "2026-12-03"
+    "Notas": "Banco Falabella != Falabella retail; no vacante TI local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática; no Ley inclusión sin evidencia | Revisión 2026-12-19: URL pública registrada (https://www.bancofalabella.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bancofalabella.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 165,
     "Empresa": "Next Play Secure",
     "Comuna/ciudad": "Remoto, residencia obligatoria en Perú o Colombia",
     "Región": "Perú + Colombia (remoto)",
-    "Sector": "MSP, soporte TI, ciberseguridad",
+    "Sector": "Tecnología / Ciberseguridad (según nombre; no verificado)",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Next Play Secure",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.getonbrd.com/jobs/technical-support/ingeniero-a-de-soporte-it-msp-next-play-secure-remote",
-    "Página empresa": "https://www.nextplaysecure.com",
+    "Fuente URL": "https://www.nextplaysecure.com/",
+    "Página empresa": "https://www.nextplaysecure.com/",
     "Página empleo": "https://www.getonbrd.com/jobs/technical-support/ingeniero-a-de-soporte-it-msp-next-play-secure-remote",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -4123,8 +4424,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "No postular desde Chile: el aviso restringe residencia a Perú/Colombia. Buscar otras vacantes de Next Play Secure o contacto espontáneo solo si aceptan Chile.",
-    "Notas": "Original Notion remoto USD950-1600; link reabierto 404; no marcar vacante activa; no inventar inclusión; no verificar página empresa; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática. \\|\\| Auditoría 2026-12-03: la publicación está activa en GetOnBoard (job 65270, 23 postulaciones, USD 950-1600/mes), pero es remota y exige residencia en Perú o Colombia. No es postulable desde Chile. Página de empresa [nextplaysecure.com](http://nextplaysecure.com) existe.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Revisión 2026-12-19: intento de acceso a nextplaysecure.com falló (fetch error). Mantener No verificado.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.nextplaysecure.com/",
+    "Ubicación/alcance": "No verificado",
+    "Estado verificación": "No verificado (dominio no accesible en revisión web 2026-12-19)"
   },
   {
     "Nº empresa": 166,
@@ -4157,15 +4461,15 @@ window.EMPLEO_COMPANIES = [
     "Empresa": "3IT",
     "Comuna/ciudad": "Santiago Providencia + LATAM",
     "Región": "Chile + LATAM",
-    "Sector": "Outsourcing TI, hunting, software, industrias, AI",
+    "Sector": "Tecnología / Desarrollo software / IA",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "3IT",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.3it.cl/trabaja-con-nosotros",
-    "Página empresa": "https://www.3it.cl",
+    "Fuente URL": "https://www.3it.cl/",
+    "Página empresa": "https://www.3it.cl/",
     "Página empleo": "https://www.3it.cl/trabaja-con-nosotros",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -4174,8 +4478,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar publicación real + verificar vacante, región/remoto, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "3IT oficial; original QA híbrido Santiago; no vacante local verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sitio oficial revisado 2026-12-19: 3IT, soluciones tecnológicas, software a medida e IA para empresas en Chile.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.3it.cl/",
+    "Ubicación/alcance": "Chile",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 168,
@@ -4199,23 +4506,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar publicación real + verificar vacante, región/remoto, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Alluxi oficial; original QA remoto Chile USD1000-1600 B2; no vacante actual verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Alluxi oficial; original QA remoto Chile USD1000-1600 B2; no vacante actual verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.alluxi.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.alluxi.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 169,
     "Empresa": "PS Grupo Hunting",
     "Comuna/ciudad": "Santiago + Chile",
     "Región": "Chile + LATAM",
-    "Sector": "Hunting TI, staffing, proyectos; internacional",
+    "Sector": "Reclutamiento/Headhunting",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "PS Grupo Hunting",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.getonbrd.com/companies/ps-grupo-hunting",
-    "Página empresa": "https://www.psgrupohunting.com",
+    "Fuente URL": "https://www.psgrupohunting.com/",
+    "Página empresa": "https://www.psgrupohunting.com/",
     "Página empleo": "https://www.getonbrd.com/companies/ps-grupo-hunting",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -4224,23 +4533,26 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar publicación real + verificar vacante, región/remoto, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "PS Grupo Hunting; sitio propio no accesible; portal GetOnBoard; no vacante específica aquí; no inventar salario/inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Revisión 2026-12-19: intento de acceso a psgrupohunting.com falló (fetch error). Mantener No verificado.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.psgrupohunting.com/",
+    "Ubicación/alcance": "No verificado",
+    "Estado verificación": "No verificado (dominio no accesible en revisión web 2026-12-19)"
   },
   {
     "Nº empresa": 170,
     "Empresa": "Crest IT Resources LLC",
     "Comuna/ciudad": "Remoto / Chile",
     "Región": "Remoto + Chile",
-    "Sector": "Consultora TI internacional",
+    "Sector": "IT consulting / Staff augmentation",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Crest IT Resources LLC",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://www.getonbrd.com/jobs/programming/junior-salesforce-developer-crest-it-resources-llc-remote",
-    "Página empresa": "https://crestitresources.com",
+    "Fuente URL": "https://crestitresources.com/",
+    "Página empresa": "https://crestitresources.com/",
     "Página empleo": "https://www.getonbrd.com/jobs/programming/junior-salesforce-developer-crest-it-resources-llc-remote",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -4249,8 +4561,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar publicación real + verificar vacante, región/remoto, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Remoto Chile según publicación GetOnBoard; página empresa under construction; no vacante actual confirmada; no inventar salario; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sitio oficial revisado 2026-12-19: Crest IT Resources LLC, IT consulting y staff augmentation (US-based).",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://crestitresources.com/",
+    "Ubicación/alcance": "EE.UU. (según sitio)",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 171,
@@ -4274,8 +4589,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar publicación real + verificar vacante, región/remoto, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "WiTi internacional; original QA remoto Chile; también híbrido Uruguay según sitio; no hay vacante actual verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "WiTi internacional; original QA remoto Chile; también híbrido Uruguay según sitio; no hay vacante actual verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.witi.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.witi.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 172,
@@ -4299,8 +4616,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + filtrar comuna/modalidad; verificar rol TI, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Walmart oficial; Líder separado como marca; no hay vacante TI verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Walmart oficial; Líder separado como marca; no hay vacante TI verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.walmartchile.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.walmartchile.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 173,
@@ -4324,8 +4643,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + filtrar comuna/modalidad; verificar rol TI, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "WOM SpA; no vacante local verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "WOM SpA; no vacante local verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.wom.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.wom.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 174,
@@ -4349,8 +4670,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + filtrar comuna/modalidad; verificar rol TI, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Falabella oficial; no vacante TI verificada; no scrape LinkedIn; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Falabella oficial; no vacante TI verificada; no scrape LinkedIn; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.falabella.com/falabella-cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.falabella.com/falabella-cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 175,
@@ -4374,8 +4697,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Filtrar TI/soporte POS y comuna O'Higgins; no asumir Licencia B, movilidad ni turnos.",
-    "Notas": "Arcoprime es 'El Retail de Copec' y opera Pronto Copec/Fresco/estaciones; no es Copec S.A. ni ProntoPaga. Portal oficial de empleo en Pandapé/Computrabajo con 199 avisos al 3-dic-2026; mayoría retail. No se localizó portal corporativo propio ni vacante TI confirmada. No confundir marca con empleador legal.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Arcoprime es 'El Retail de Copec' y opera Pronto Copec/Fresco/estaciones; no es Copec S.A. ni ProntoPaga. Portal oficial de empleo en Pandapé/Computrabajo con 199 avisos al 3-dic-2026; mayoría retail. No se localizó portal corporativo propio ni vacante TI confirmada. No confundir marca con empleador legal. | Revisión 2026-12-19: URL pública registrada (https://arcoprime.pandape.computrabajo.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://arcoprime.pandape.computrabajo.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 176,
@@ -4399,8 +4724,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + filtrar comuna/modalidad; verificar rol TI, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Colbún oficial; no Ley inclusión verificada; revisar empleo; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Colbún oficial; no Ley inclusión verificada; revisar empleo; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.colbun.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.colbun.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 177,
@@ -4424,8 +4751,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Buscar Chile/O'Higgins en [jobs.telefonica.com](http://jobs.telefonica.com) y revisar LinkedIn manualmente; no asumir vacante TI ni modalidad.",
-    "Notas": "Movistar Chile; Telefónica; no vacante local verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática. \\|\\| Auditoría 2026-12-03: portal global oficial [jobs.telefonica.com](http://jobs.telefonica.com) verificado; Movistar Chile también publica algunas vacantes en LinkedIn, pero no se verificó vacante TI en O'Higgins ni Ley 21.015. No usar la página 'quiénes somos' como portal de empleo.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Movistar Chile; Telefónica; no vacante local verificada; no inventar inclusión; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática. \\|\\| Auditoría 2026-12-03: portal global oficial [jobs.telefonica.com](http://jobs.telefonica.com) verificado; Movistar Chile también publica algunas vacantes en LinkedIn, pero no se verificó vacante TI en O'Higgins ni Ley 21.015. No usar la página 'quiénes somos' como portal de empleo. | Revisión 2026-12-19: URL pública registrada (https://www.movistar.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.movistar.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 178,
@@ -4449,8 +4778,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar LinkedIn Jobs de Copec y filtrar TI/sistemas; no asumir cargo local en O'Higgins.",
-    "Notas": "Copec S.A. es filial de Empresas Copec; no confundir con la matriz ni con Arcoprime/Pronto Copec. Página oficial 'Trabaja con nosotros' deriva a LinkedIn Jobs; no lista vacantes propias. Marcas: Copec, Copec Voltex, Flux Solar; Pronto es operado por Arcoprime. No asumir soporte TI local, turnos ni Licencia B. Revisado 2026-12-03.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Copec S.A. es filial de Empresas Copec; no confundir con la matriz ni con Arcoprime/Pronto Copec. Página oficial 'Trabaja con nosotros' deriva a LinkedIn Jobs; no lista vacantes propias. Marcas: Copec, Copec Voltex, Flux Solar; Pronto es operado por Arcoprime. No asumir soporte TI local, turnos ni Licencia B. Revisado 2026-12-03. | Revisión 2026-12-19: URL pública registrada (https://ww2.copec.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://ww2.copec.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 179,
@@ -4474,8 +4805,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + filtrar comuna/modalidad; verificar rol TI, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Enel Chile != Enel general internacional; sitio puede bloquear bot; verificar manualmente; no vacante confirmada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Enel Chile != Enel general internacional; sitio puede bloquear bot; verificar manualmente; no vacante confirmada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.enel.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.enel.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 180,
@@ -4499,23 +4832,25 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal oficial + filtrar comuna/modalidad; verificar rol TI, seniority, salario, turnos, Licencia B, movilidad, ajustes e inclusión; no postular automáticamente",
-    "Notas": "Claro Chile != [www.claro.cl](http://www.claro.cl) (Claro & Cía abogados); XR3/VTR contratista separada; no scrape LinkedIn; no vacante local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática",
-    "Última revisión": "2026-12-03"
+    "Notas": "Claro Chile != [www.claro.cl](http://www.claro.cl) (Claro & Cía abogados); XR3/VTR contratista separada; no scrape LinkedIn; no vacante local verificada; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática | Revisión 2026-12-19: URL pública registrada (https://www.clarochile.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.clarochile.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 181,
     "Empresa": "Cencosud",
     "Comuna/ciudad": "Rancagua, San Fernando + Chile + Latinoamérica",
     "Región": "Chile + O'Higgins según empresa",
-    "Sector": "Retail multiformato; Jumbo, Santa Isabel, Easy, Paris, SPID, Cenco Malls; internacional",
+    "Sector": "Retail / Holding",
     "Tamaño": "No verificado",
     "Empleador legal": "No verificado",
     "Marca": "Cencosud",
     "Correo": "No verificado",
     "Contacto RRHH": "No verificado",
     "WhatsApp": "No verificado",
-    "Fuente URL": "https://empleos.cencosud.com",
-    "Página empresa": "https://www.cencosud.com",
+    "Fuente URL": "https://www.cencosud.com/",
+    "Página empresa": "https://www.cencosud.com/",
     "Página empleo": "https://empleos.cencosud.com",
     "Ley inclusión": "No verificado",
     "Match con perfil": "No evaluado",
@@ -4524,8 +4859,11 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar [empleos.cencosud.com](http://empleos.cencosud.com) y el portal corporativo; buscar roles TI; no confundir Tottus con Cencosud.",
-    "Notas": "Cencosud oficial; no Ley inclusión verificada; no contacto inventado; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática. \\|\\| Corrección 2026-12-03: Tottus NO es marca Cencosud; pertenece a Falabella. Marcas Cencosud en Chile: Jumbo, Santa Isabel, SPID, Easy, Paris y Cenco Malls.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Revisión 2026-12-19: mismo dominio corporativo que Cencosud Media/Cencosud; posible duplicado/relación. Conservar registro (no borrar).",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cencosud.com/",
+    "Ubicación/alcance": "Latinoamérica",
+    "Estado verificación": "Parcial (sitio oficial revisado 2026-12-19)"
   },
   {
     "Nº empresa": 182,
@@ -4549,8 +4887,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [sodimac.trabajando.cl](http://sodimac.trabajando.cl) y [muevete.falabella.com](http://muevete.falabella.com); buscar soporte TI o analista, no asumir modalidad ni Ley 21.015.",
-    "Notas": "Sodimac != Sodimac Chile corporativo separado; no vacante TI verificada; portal empleo no confirmado; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática. \\|\\| Auditoría 2026-12-03: portal oficial [sodimac.trabajando.cl](http://sodimac.trabajando.cl) verificado; publica vacantes, principalmente retail/tienda; algunas ofertas marcan 'Apto personas con discapacidad', pero eso no equivale a Ley 21.015; no se verificó vacante TI.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Sodimac != Sodimac Chile corporativo separado; no vacante TI verificada; portal empleo no confirmado; investigado 2026-12-03; no contacto RRHH inventado; no Licencia B/movilidad automática. \\|\\| Auditoría 2026-12-03: portal oficial [sodimac.trabajando.cl](http://sodimac.trabajando.cl) verificado; publica vacantes, principalmente retail/tienda; algunas ofertas marcan 'Apto personas con discapacidad', pero eso no equivale a Ley 21.015; no se verificó vacante TI. | Revisión 2026-12-19: URL pública registrada (https://www.sodimac.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sodimac.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 183,
@@ -4574,8 +4914,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Buscar en portal Arcoprime 'soporte', 'TI', 'tecnología'; revisar comuna O'Higgins; no asumir Licencia B/movilidad.",
-    "Notas": "Pronto Copec es una marca de conveniencia; el empleador operativo es Arcoprime ('El Retail de Copec'), no Copec S.A. No confundir con ProntoPaga. Portal de empleo Arcoprime en Pandapé/Computrabajo con 199 avisos al 3-dic-2026; la mayoría son retail, no TI. 'Publica vacantes=Sí' se refiere al portal de la marca/operador, no a una vacante TI.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Pronto Copec es una marca de conveniencia; el empleador operativo es Arcoprime ('El Retail de Copec'), no Copec S.A. No confundir con ProntoPaga. Portal de empleo Arcoprime en Pandapé/Computrabajo con 199 avisos al 3-dic-2026; la mayoría son retail, no TI. 'Publica vacantes=Sí' se refiere al portal de la marca/operador, no a una vacante TI. | Revisión 2026-12-19: URL pública registrada (https://www.prontocopec.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.prontocopec.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 184,
@@ -4599,8 +4941,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar la página oficial de GTD y BNE; verificar si hay vacante TI en Rancagua/O'Higgins; no asumir modalidad ni inclusión.",
-    "Notas": "GTD Chile oficial + Grupo GTD Trabajando verificado 2026-12-03. Portal sin lista estática. BNE Ingeniero Mesa Operación Terreno 14/10-11/11/2026 ya expirado; no marcar vacante abierta. No verificar Ley inclusión, remoto, contacto RRHH. [GTD.com](http://GTD.com) es empresa distinta (Greenville Tool & Die, USA). \\|\\| Auditoría 2026-12-03: página oficial trabaja-con-nosotros accesible y con llamado a postular; no se observó listado estático de vacantes ni vacante TI en O'Higgins. Se mantiene No verificado para Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "GTD Chile oficial + Grupo GTD Trabajando verificado 2026-12-03. Portal sin lista estática. BNE Ingeniero Mesa Operación Terreno 14/10-11/11/2026 ya expirado; no marcar vacante abierta. No verificar Ley inclusión, remoto, contacto RRHH. [GTD.com](http://GTD.com) es empresa distinta (Greenville Tool & Die, USA). \\|\\| Auditoría 2026-12-03: página oficial trabaja-con-nosotros accesible y con llamado a postular; no se observó listado estático de vacantes ni vacante TI en O'Higgins. Se mantiene No verificado para Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://www.gtd.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.gtd.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 185,
@@ -4624,8 +4968,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar [empleospublicos.cl](http://empleospublicos.cl) semanalmente + Servicio de Salud O'Higgins; revisar PDF/bases; no postular sin convocatoria.",
-    "Notas": "Original Notion 2d; no vacante verificada; sitio oficial no accesible por transporte; no inventar contacto.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original Notion 2d; no vacante verificada; sitio oficial no accesible por transporte; no inventar contacto. | Revisión 2026-12-19: URL pública registrada (https://www.hospitalmercedes.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.hospitalmercedes.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 186,
@@ -4649,8 +4995,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar Vea todas los vacantes disponibles + filtrar O'Higgins/Rancagua; no inferir rol TI.",
-    "Notas": "Original Notion 2g: presencia Rancagua + vacantes O'Higgins. Portal oficial verificado 2026-12-03; no se confirmó vacante TI local.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original Notion 2g: presencia Rancagua + vacantes O'Higgins. Portal oficial verificado 2026-12-03; no se confirmó vacante TI local. | Revisión 2026-12-19: URL pública registrada (https://www.home.sandvik/es-la). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.home.sandvik/es-la",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 187,
@@ -4674,8 +5022,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [careers.netafim.com](http://careers.netafim.com) y distribuidores locales; buscar soporte TI, redes o terreno en Chile; no asumir vacante.",
-    "Notas": "Original Notion 2e; página Carreras verificada 2026-12-03; no confirmar vacante; no marcar Ley inclusión. \\|\\| Auditoría 2026-12-03: [careers.netafim.com](http://careers.netafim.com) verificado; portal global con vacantes, pero no se observó vacante TI en Chile/O'Higgins; no asumir modalidad ni Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original Notion 2e; página Carreras verificada 2026-12-03; no confirmar vacante; no marcar Ley inclusión. \\|\\| Auditoría 2026-12-03: [careers.netafim.com](http://careers.netafim.com) verificado; portal global con vacantes, pero no se observó vacante TI en Chile/O'Higgins; no asumir modalidad ni Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://www.netafim.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.netafim.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 188,
@@ -4699,8 +5049,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar convocatorias + Asistente Técnico de Soporte Computacional; verificar título y Ley inclusión.",
-    "Notas": "UOH declara campus/sedes en Rancagua y Campus Colchagua (San Fernando). Fuente oficial: https://www.uoh.cl/ (revisado 2026-12-16). Revisar sede/campus por vacante.",
-    "Última revisión": "2026-12-16"
+    "Notas": "UOH declara campus/sedes en Rancagua y Campus Colchagua (San Fernando). Fuente oficial: https://www.uoh.cl/ (revisado 2026-12-16). Revisar sede/campus por vacante. | Revisión 2026-12-19: URL pública registrada (https://www.uoh.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.uoh.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 189,
@@ -4724,8 +5076,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar portal Talento + presencia Chile; buscar soporte POS/sistemas peaje.",
-    "Notas": "Original Notion 2g; página oficial Talento verificada 2026-12-03; no scrapear LinkedIn; no inventar vacante.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original Notion 2g; página oficial Talento verificada 2026-12-03; no scrapear LinkedIn; no inventar vacante. | Revisión 2026-12-19: URL pública registrada (https://www.indragroup.com/es). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.indragroup.com/es",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 190,
@@ -4749,8 +5103,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [pjud.cl/transparencia/trabaje-con-nosotros](http://pjud.cl/transparencia/trabaje-con-nosotros) cada viernes y buscar cargos TI/administrativos en O'Higgins; no asumir vacante.",
-    "Notas": "Original Notion 2d; no vacante verificada; sitio no accesible por transporte en revisión; no inventar contacto. \\|\\| Auditoría 2026-12-03: página oficial 'Trabaje con nosotros' y sistema [postulaciones.pjud.cl](http://postulaciones.pjud.cl) verificados; publica concursos cada viernes; incluye normativa para personas con discapacidad, pero no equivale a cuota Ley 21.015; no se verificó vacante TI.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original Notion 2d; no vacante verificada; sitio no accesible por transporte en revisión; no inventar contacto. \\|\\| Auditoría 2026-12-03: página oficial 'Trabaje con nosotros' y sistema [postulaciones.pjud.cl](http://postulaciones.pjud.cl) verificados; publica concursos cada viernes; incluye normativa para personas con discapacidad, pero no equivale a cuota Ley 21.015; no se verificó vacante TI. | Revisión 2026-12-19: URL pública registrada (https://www.pjud.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.pjud.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 191,
@@ -4774,8 +5130,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar Sacyr People y el filtro TIC; evaluar Analista de Sistemas Back Office en RM; no asumir O'Higgins, modalidad ni seniority.",
-    "Notas": "Original Notion 2b/2c/2d: Sacyr España; Ruta de la Fruta; aviso Técnico ITS 2024 cerrado; recluta Ley 21.015; postulación espontánea. No revalidar Ley inclusión sin página oficial. \\|\\| Auditoría 2026-12-03: portal Sacyr People verificado; 45 vacantes Chile al momento de la revisión, incluida 'Analista de Sistemas Back Office (R.M)' y filtro TIC. Un aviso oficial declara: 'Todas nuestras búsquedas se enmarcan bajo la Ley N°21.015'. No implica que el cargo TI esté en O'Higgins ni que sea junior. Sacyr Concesiones es la sociedad concesionaria; no confundir con Sacyr S.A. (matriz) ni con otras filiales. El portal Sacyr People agrupa las vacantes del grupo en Chile.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original Notion 2b/2c/2d: Sacyr España; Ruta de la Fruta; aviso Técnico ITS 2024 cerrado; recluta Ley 21.015; postulación espontánea. No revalidar Ley inclusión sin página oficial. \\|\\| Auditoría 2026-12-03: portal Sacyr People verificado; 45 vacantes Chile al momento de la revisión, incluida 'Analista de Sistemas Back Office (R.M)' y filtro TIC. Un aviso oficial declara: 'Todas nuestras búsquedas se enmarcan bajo la Ley N°21.015'. No implica que el cargo TI esté en O'Higgins ni que sea junior. Sacyr Concesiones es la sociedad concesionaria; no confundir con Sacyr S.A. (matriz) ni con otras filiales. El portal Sacyr People agrupa las vacantes del grupo en Chile. | Revisión 2026-12-19: URL pública registrada (https://www.sacyr.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sacyr.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 192,
@@ -4799,8 +5157,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Oferta activa reabierta 2026-12-03: Práctica Mesa Soporte TI; presencial San Fernando; seguro escolar excluyente; residencia San Fernando/alrededores; ingreso enero/febrero; soporte remoto+presencial. Verificar si el usuario no estudia antes de postular.",
-    "Notas": "Original + BNE; verificar estado actual.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original + BNE; verificar estado actual. | Revisión 2026-12-19: URL pública registrada (https://copeval.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://copeval.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 193,
@@ -4824,8 +5184,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Revisar página oficial y postular a vacante TI/ITS; si no hay, usar formulario de contacto solo si está habilitado.",
-    "Notas": "VíasChile es el empleador/operador; no confundir con Abertis (accionista) ni Copsa (asociación de concesionarias). Concesiones: Autopista Central, Autopista Los Andes, Autopista Los Libertadores y Autopista Nueva Aconcagua (confirmar razón social por aviso). Página oficial revisada 3-dic-2026; no listado TI estático.",
-    "Última revisión": "2026-12-03"
+    "Notas": "VíasChile es el empleador/operador; no confundir con Abertis (accionista) ni Copsa (asociación de concesionarias). Concesiones: Autopista Central, Autopista Los Andes, Autopista Los Libertadores y Autopista Nueva Aconcagua (confirmar razón social por aviso). Página oficial revisada 3-dic-2026; no listado TI estático. | Revisión 2026-12-19: URL pública registrada (https://www.viaschile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.viaschile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 194,
@@ -4849,8 +5211,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No",
     "Próximo paso": "Investigado 2026-12-03: INGENIERO(A) EN REDES RANCAGUA muestra OFERTA CERRADA. No postular. Compañía sigue publicando otras vacantes.",
-    "Notas": "Resultado web; no hay señal recruiting inclusivo verificada.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Resultado web; no hay señal recruiting inclusivo verificada. | Revisión 2026-12-19: URL pública registrada (https://xinerlink.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://xinerlink.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 195,
@@ -4874,8 +5238,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Contactar; no hay vacante vista",
-    "Notas": "Verificado página propia; no dice RRHH ni Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Verificado página propia; no dice RRHH ni Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://www.granser-ti.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.granser-ti.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 196,
@@ -4899,8 +5265,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "KAM TI no postular; revisar NOC Curicó separadamente; no usar contacto comercial como RRHH.",
-    "Notas": "Hay vacante KAM TI; no necesariamente match junior técnico.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Hay vacante KAM TI; no necesariamente match junior técnico. | Revisión 2026-12-19: URL pública registrada (https://tibox.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://tibox.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 197,
@@ -4924,8 +5292,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar Empleos Públicos y el sitio del CFT; si se envía CV espontáneo, no afirmar Ley 21.015 sin bases.",
-    "Notas": "Original caso Asistente TIC cerrado; revisar empleospublicos + postular CV espontáneo. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque no se localizó publicación oficial que declare Ley 21.015 o ajustes; no hay vacante TI activa verificada.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original caso Asistente TIC cerrado; revisar empleospublicos + postular CV espontáneo. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque no se localizó publicación oficial que declare Ley 21.015 o ajustes; no hay vacante TI activa verificada. | Revisión 2026-12-19: URL pública registrada (https://cftohiggins.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cftohiggins.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 198,
@@ -4949,8 +5319,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: no usar LinkedIn para scrapear; verificar vacante en portal oficial; página corporativa oficial no confirma el caso.",
-    "Notas": "Resultado web LinkedIn; no scrapear; verificar oferta.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Resultado web LinkedIn; no scrapear; verificar oferta. | Revisión 2026-12-19: URL pública registrada (https://www.softtek.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.softtek.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 199,
@@ -4974,8 +5346,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Investigado 2026-12-03: soporte remoto + visitas; 346 comunas O'Higgins incluida; no hay vacante laboral; no marcar Ley inclusión.",
-    "Notas": "Verificado; cobertura 346 comunas; no dice Ley 21.015.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Verificado; cobertura 346 comunas; no dice Ley 21.015. | Revisión 2026-12-19: URL pública registrada (https://servitic.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://servitic.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 200,
@@ -4999,8 +5373,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: sitio responde 'Please wait while your request is being verified'; no vacante confirmada; no saltar verificación.",
-    "Notas": "Resultado web; página muestra verificación; no inventar contacto.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Resultado web; página muestra verificación; no inventar contacto. | Revisión 2026-12-19: URL pública registrada (https://idatachile.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://idatachile.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 201,
@@ -5024,8 +5400,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar Empleos Públicos y oficina de partes; no inventar vacante ni Ley 21.015.",
-    "Notas": "Original + empleospublicos/trabajaenelestado; verificar página empresa. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque no se localizó publicación oficial que declare Ley 21.015 o ajustes; sitio oficial no accesible por transporte, no convertir en cierre.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original + empleospublicos/trabajaenelestado; verificar página empresa. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque no se localizó publicación oficial que declare Ley 21.015 o ajustes; sitio oficial no accesible por transporte, no convertir en cierre. | Revisión 2026-12-19: URL pública registrada (https://www.slepcolchagua.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.slepcolchagua.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 202,
@@ -5049,8 +5427,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Investigado 2026-12-03: no hay sección vacantes; no marcar postulación espontánea RRHH; contacto comercial separado.",
-    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (NexGen). No verificar Ley inclusión sin fuente.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (NexGen). No verificar Ley inclusión sin fuente. | Revisión 2026-12-19: URL pública registrada (https://nexgensoftware.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://nexgensoftware.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 203,
@@ -5074,8 +5454,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Investigado 2026-12-03: soporte no lista vacante; no marcar postulación espontánea; contacto operativo para consultar separado.",
-    "Notas": "Verificado página propia; base Rancagua; terreno O'Higgins + remoto sitio. No dice Licencia B. No explicita postulación laboral espontánea.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Verificado página propia; base Rancagua; terreno O'Higgins + remoto sitio. No dice Licencia B. No explicita postulación laboral espontánea. | Revisión 2026-12-19: URL pública registrada (https://gloviksolutions.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://gloviksolutions.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 204,
@@ -5099,8 +5481,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: página de empleo no renderiza contenido; no inferir vacante TI local ni inclusión.",
-    "Notas": "Original advierte TI corporativo; no inferir vacante local.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original advierte TI corporativo; no inferir vacante local. | Revisión 2026-12-19: URL pública registrada (https://www.essbio.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.essbio.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 205,
@@ -5124,8 +5508,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar [cge.trabajando.cl](http://cge.trabajando.cl) y buscar publicación que declare Ley 21.015; no asumir modalidad ni vacante.",
-    "Notas": "Original dice Ley 21.015 en una sección; no inferir vacante. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque la nota no enlaza una publicación oficial verificable; página oficial redirige a [cge.trabajando.cl](http://cge.trabajando.cl); no hay vacante TI confirmada.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original dice Ley 21.015 en una sección; no inferir vacante. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque la nota no enlaza una publicación oficial verificable; página oficial redirige a [cge.trabajando.cl](http://cge.trabajando.cl); no hay vacante TI confirmada. | Revisión 2026-12-19: URL pública registrada (https://www.cge.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.cge.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 206,
@@ -5149,8 +5535,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: sitio no accesible por transporte; no hay vacante verificada; no inventar contacto.",
-    "Notas": "Resultado web; página propia no revalidada por transporte; no inventar contacto.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Resultado web; página propia no revalidada por transporte; no inventar contacto. | Revisión 2026-12-19: URL pública registrada (https://www.mozar.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.mozar.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 207,
@@ -5174,8 +5562,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Investigado 2026-12-03: no hay vacante; soporte TI no listado; no marcar postulación espontánea; contacto comercial separado.",
-    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (Ecopro). No verificar Ley inclusión sin fuente.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (Ecopro). No verificar Ley inclusión sin fuente. | Revisión 2026-12-19: URL pública registrada (https://ecoproservicios.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://ecoproservicios.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 208,
@@ -5199,8 +5589,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar Concurso Público, PDF de bases y Oficina de Inclusión; no asumir vacante TI ni Ley 21.015.",
-    "Notas": "Municipalidad local de Chimbarongo. Alcance comunal; no multi-sede. Revisado 2026-12-16 (clasificación por tipo de institución).",
-    "Última revisión": "2026-12-16"
+    "Notas": "Municipalidad local de Chimbarongo. Alcance comunal; no multi-sede. Revisado 2026-12-16 (clasificación por tipo de institución). | Revisión 2026-12-19: URL pública registrada (https://municipalidadchimbarongo.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://municipalidadchimbarongo.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 209,
@@ -5224,8 +5616,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: portal dice Posiciones abiertas pero no carga ofertas estáticas; no confirmar vacante.",
-    "Notas": "Resultado web; verificar región/link.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Resultado web; verificar región/link. | Revisión 2026-12-19: URL pública registrada (https://itcontigo.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://itcontigo.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 210,
@@ -5249,8 +5643,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Oferta reabierta 2026-12-03; match parcial por requisitos IoT; no marcar Ley inclusión.",
-    "Notas": "Resultado web; verificar título/link actual.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Resultado web; verificar título/link actual. | Revisión 2026-12-19: URL pública registrada (https://ag365.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://ag365.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 211,
@@ -5274,8 +5670,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Investigado 2026-12-03; página propia remite a Stefanini LATAM; verificar oferta viva en canal oficial.",
-    "Notas": "Original + portal; vacante local POS residencia Rancagua.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original + portal; vacante local POS residencia Rancagua. | Revisión 2026-12-19: URL pública registrada (https://stefanini.com/es). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://stefanini.com/es",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 212,
@@ -5299,8 +5697,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: link soporte Rancagua no accesible por transporte; no inferir vacante.",
-    "Notas": "Tu original + resultado web; página propia no revalidada por transporte; verificar link vacante. No usar link de otra empresa.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Tu original + resultado web; página propia no revalidada por transporte; verificar link vacante. No usar link de otra empresa. | Revisión 2026-12-19: URL pública registrada (https://shendatasolutions.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://shendatasolutions.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 213,
@@ -5324,8 +5724,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "No",
     "Próximo paso": "No postular como vacante activa; si sigue relevante, enviar CV espontáneo y preguntar por republicación/ajustes; no inventar contacto RRHH.",
-    "Notas": "ID oferta 3895593. Fuente original ya conocida + anuncio pegado. ANUNCIO EXPIRADO/DESACTIVADO. Categoría Otros; duración obra/faena; full-time; Ley N°21.015 + ajustes razonables. Funciones: soporte N1 Windows; perfiles dominio; apps corporativas; hardware/formato; Outlook; impresoras/Bixolon; red N1; escalamiento proveedores; documentación; turnos/fines; soporte fuera jornada. Requisitos: técnico informática/telecomunicaciones/afín; Windows/dominio; apps FortiClient/OCS; hardware; Outlook; impresión; escalamiento; red N1; NOC; cert Fortinet NSE1-2 no excluyente; agro/frutícola deseable; Unitec deseable; presencial planta. Ofrece capacitación; no salario. Link vacante expirado. Original Notion también señala postulación espontánea. \\|\\| Auditoría 2026-12-03: se mantiene Ley inclusión = Sí por evidencia textual explícita del aviso (Ley N°21.015 + ajustes razonables), aunque la vacante está expirada. No postular como activa.",
-    "Última revisión": "2026-12-03"
+    "Notas": "ID oferta 3895593. Fuente original ya conocida + anuncio pegado. ANUNCIO EXPIRADO/DESACTIVADO. Categoría Otros; duración obra/faena; full-time; Ley N°21.015 + ajustes razonables. Funciones: soporte N1 Windows; perfiles dominio; apps corporativas; hardware/formato; Outlook; impresoras/Bixolon; red N1; escalamiento proveedores; documentación; turnos/fines; soporte fuera jornada. Requisitos: técnico informática/telecomunicaciones/afín; Windows/dominio; apps FortiClient/OCS; hardware; Outlook; impresión; escalamiento; red N1; NOC; cert Fortinet NSE1-2 no excluyente; agro/frutícola deseable; Unitec deseable; presencial planta. Ofrece capacitación; no salario. Link vacante expirado. Original Notion también señala postulación espontánea. \\|\\| Auditoría 2026-12-03: se mantiene Ley inclusión = Sí por evidencia textual explícita del aviso (Ley N°21.015 + ajustes razonables), aunque la vacante está expirada. No postular como activa. | Revisión 2026-12-19: URL pública registrada (https://www.rancocherries.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.rancocherries.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 214,
@@ -5349,8 +5751,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [empleos.codelco.cl](http://empleos.codelco.cl) y Codelco Inclusivo; buscar cargos de entrada/Staff TI en El Teniente; no asumir vacante ni Ley 21.015.",
-    "Notas": "Original señala Nuevos Talentos; verificar título excluyente y vacantes. \\|\\| Auditoría 2026-12-03: portal [empleos.codelco.cl](http://empleos.codelco.cl) accesible y con secciones de Operaciones, Proyectos, Cargos de Entrada, Mantenimiento y Staff, además de 'Codelco Inclusivo'. El listado carga dinámicamente y no permitió confirmar vacante TI en El Teniente. No convertir ausencia de listado en cierre.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original señala Nuevos Talentos; verificar título excluyente y vacantes. \\|\\| Auditoría 2026-12-03: portal [empleos.codelco.cl](http://empleos.codelco.cl) accesible y con secciones de Operaciones, Proyectos, Cargos de Entrada, Mantenimiento y Staff, además de 'Codelco Inclusivo'. El listado carga dinámicamente y no permitió confirmar vacante TI en El Teniente. No convertir ausencia de listado en cierre. | Revisión 2026-12-19: URL pública registrada (https://www.codelco.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.codelco.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 215,
@@ -5374,8 +5778,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No vacante vista",
     "Próximo paso": "Investigado 2026-12-03: soporte remoto+presencial; no vacante laboral; no hay RRHH verificado; correo protegido no revelado; contactar separado; no marcar postulación espontánea.",
-    "Notas": "Verificado; no se ve correo por protección; no inferir postulación espontánea RRHH.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Verificado; no se ve correo por protección; no inferir postulación espontánea RRHH. | Revisión 2026-12-19: URL pública registrada (https://kombi.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://kombi.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 216,
@@ -5399,8 +5805,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [trabajos.agrosuper.cl](http://trabajos.agrosuper.cl) y la oferta GetOnBoard; verificar vigencia y condiciones antes de postular.",
-    "Notas": "Original dice inclusión; verificar oferta viva. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque la nota original no enlaza publicación oficial; portal [trabajos.agrosuper.cl](http://trabajos.agrosuper.cl) verificado; oferta GetOnBoard preservada; no asumir vacante viva.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original dice inclusión; verificar oferta viva. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado porque la nota original no enlaza publicación oficial; portal [trabajos.agrosuper.cl](http://trabajos.agrosuper.cl) verificado; oferta GetOnBoard preservada; no asumir vacante viva. | Revisión 2026-12-19: URL pública registrada (https://www.agrosuper.cl/personas/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.agrosuper.cl/personas/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 217,
@@ -5424,8 +5832,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar [trabajaenentel.com](http://trabajaenentel.com); hay roles de mesa de ayuda TI híbridos en Huechuraba, no en O'Higgins.",
-    "Notas": "Original; no inferir remoto. \\|\\| Auditoría 2026-12-03: portal [trabajaenentel.com/chile](http://trabajaenentel.com/chile) verificado; Indeed muestra decenas de empleos, incluidos roles de mesa de ayuda TI híbridos en Huechuraba; no se verificó Ley 21.015 ni vacante en O'Higgins.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Original; no inferir remoto. \\|\\| Auditoría 2026-12-03: portal [trabajaenentel.com/chile](http://trabajaenentel.com/chile) verificado; Indeed muestra decenas de empleos, incluidos roles de mesa de ayuda TI híbridos en Huechuraba; no se verificó Ley 21.015 ni vacante en O'Higgins. | Revisión 2026-12-19: URL pública registrada (https://www.entel.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.entel.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 218,
@@ -5449,8 +5859,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: sitio no accesible por transporte; no vacante verificada; no inventar contacto.",
-    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (BIT). No verificar Ley inclusión sin fuente.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (BIT). No verificar Ley inclusión sin fuente. | Revisión 2026-12-19: URL pública registrada (https://www.bitchile.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bitchile.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 219,
@@ -5474,8 +5886,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revalidar la publicación 3929127 y la página de XR3; no asumir Ley 21.015 ni vehículo propio.",
-    "Notas": "XR3 recluta para proyectos de telecomunicaciones (Claro/VTR). Ubicación depende del proyecto/vacante; no asumir sede única. Vacante observada en San Fernando.",
-    "Última revisión": "2026-12-16"
+    "Notas": "XR3 recluta para proyectos de telecomunicaciones (Claro/VTR). Ubicación depende del proyecto/vacante; no asumir sede única. Vacante observada en San Fernando. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=Reclutamiento+XR3). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 220,
@@ -5499,8 +5912,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: enlace previo 404; portal oficial Carreras + Únete a SONDA; no vacante TI confirmada.",
-    "Notas": "Portal empresa; no inferir vacante.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Portal empresa; no inferir vacante. | Revisión 2026-12-19: URL pública registrada (https://www.sonda.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sonda.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 221,
@@ -5524,8 +5939,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Investigado 2026-12-03: sitio no accesible por transporte; no vacante verificada; no inventar contacto.",
-    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (Blue Control). No verificar Ley inclusión sin fuente.",
-    "Última revisión": "2026-12-03"
+    "Notas": "Página empleo no separada verificada; usando página empresa/contacto (Blue Control). No verificar Ley inclusión sin fuente. | Revisión 2026-12-19: URL pública registrada (https://www.bluecontrol.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bluecontrol.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 222,
@@ -5549,8 +5966,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": true,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes ITS/TI y rutas; no asumir O'Higgins, modalidad ni Ley 21.015.",
-    "Notas": "ISA Vías es la marca actual de Intervial Chile; no es la matriz. Postula para matriz y sociedades concesionarias: Ruta del Maipo, Ruta del Loa, Ruta de la Araucanía, Ruta de los Ríos y Ruta Orbital Sur (confirmar entidad legal por aviso). Página oficial con vacantes RM/Los Lagos al 3-dic-2026; no hay vacante TI O'Higgins confirmada. No usar moldes cerrados como oferta viva.",
-    "Última revisión": "2026-12-03"
+    "Notas": "ISA Vías es la marca actual de Intervial Chile; no es la matriz. Postula para matriz y sociedades concesionarias: Ruta del Maipo, Ruta del Loa, Ruta de la Araucanía, Ruta de los Ríos y Ruta Orbital Sur (confirmar entidad legal por aviso). Página oficial con vacantes RM/Los Lagos al 3-dic-2026; no hay vacante TI O'Higgins confirmada. No usar moldes cerrados como oferta viva. | Revisión 2026-12-19: URL pública registrada (https://chile.isavias.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://chile.isavias.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 223,
@@ -5574,8 +5993,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacante verificada y confirmar requisitos reales antes de postular.",
-    "Notas": "Empresa vista en DuocLaboral. Datos no verificados más allá de la publicación.",
-    "Última revisión": "2026-12-12"
+    "Notas": "Empresa vista en DuocLaboral. Datos no verificados más allá de la publicación. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajar-en-cmg3-cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 224,
@@ -5599,8 +6019,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacante verificada; postular solo si calce real.",
-    "Notas": "Empresa vista en DuocLaboral. Correo de postulación publicado en aviso verificado.",
-    "Última revisión": "2026-12-12"
+    "Notas": "Empresa vista en DuocLaboral. Correo de postulación publicado en aviso verificado. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajar-en-pikin-spa). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 225,
@@ -5651,8 +6072,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacante trainee y confirmar elegibilidad (egresado/estudiante último año) antes de postular manualmente.",
-    "Notas": "Empresa agregada por vacante GetOnBoard verificada.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Empresa agregada por vacante GetOnBoard verificada. | Revisión 2026-12-19: URL pública registrada (https://www.iconstruye.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.iconstruye.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 227,
@@ -5704,8 +6127,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y calce antes de postular.",
-    "Notas": "Consultora con área tecnología. Verificada por aviso DuocLaboral 2026-12-13.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Consultora con área tecnología. Verificada por aviso DuocLaboral 2026-12-13. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajar-en-handl-auditores-consultores). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 229,
@@ -5729,8 +6153,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y calce antes de postular.",
-    "Notas": "Empresa TI/soporte. Modalidad remota con asistencia 1 vez/semana a oficina Providencia (según aviso). Verificada 2026-12-13.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Empresa TI/soporte. Modalidad remota con asistencia 1 vez/semana a oficina Providencia (según aviso). Verificada 2026-12-13. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajar-en-value-site). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 230,
@@ -5754,8 +6179,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y calce antes de postular.",
-    "Notas": "Consultora de formación/consultoría. Verificada por aviso DuocLaboral 2026-12-13. Correo de postulación publicado en aviso Duoc 2026-12-13.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Consultora de formación/consultoría. Verificada por aviso DuocLaboral 2026-12-13. Correo de postulación publicado en aviso Duoc 2026-12-13. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajar-en-latamnova). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 231,
@@ -5779,8 +6205,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y calce antes de postular.",
-    "Notas": "Comunidad/plataforma de expertos IA LATAM. Trabajo independiente con plataformas externas, no relación laboral directa con LAIX según aviso. Verificada 2026-12-13.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Comunidad/plataforma de expertos IA LATAM. Trabajo independiente con plataformas externas, no relación laboral directa con LAIX según aviso. Verificada 2026-12-13. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajar-en-datamate). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 232,
@@ -5804,8 +6231,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y calce antes de postular.",
-    "Notas": "Empresa consultora/reclutamiento visible en ChileTrabajos. Verificada por aviso 2026-12-13.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Empresa consultora/reclutamiento visible en ChileTrabajos. Verificada por aviso 2026-12-13. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=Valor+%C3%9Anico). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 233,
@@ -5829,8 +6257,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y calce antes de postular.",
-    "Notas": "Empresa fintech regional pagos. Verificada por aviso GetOnBoard 2026-12-13.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Empresa fintech regional pagos. Verificada por aviso GetOnBoard 2026-12-13. | Revisión 2026-12-19: URL pública registrada (https://www.getonbrd.com/companies/pronto-paga-latam). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 234,
@@ -5854,8 +6283,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y calce antes de postular.",
-    "Notas": "Empresa de productos digitales/software. Verificada por aviso ChileTrabajos 2026-12-13.",
-    "Última revisión": "2026-12-13"
+    "Notas": "Empresa de productos digitales/software. Verificada por aviso ChileTrabajos 2026-12-13. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=LEXEL+Group+SpA). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 235,
@@ -5879,8 +6309,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas en Trabajando.cl y postular manualmente si calza.",
-    "Notas": "Consultora TI. Vacantes verificadas en Trabajando.cl 2026-12-15 (proyecto licitación sector público, ingreso estimado 2027-01-01).",
-    "Última revisión": "2026-12-15"
+    "Notas": "Consultora TI. Vacantes verificadas en Trabajando.cl 2026-12-15 (proyecto licitación sector público, ingreso estimado 2027-01-01). | Revisión 2026-12-19: URL pública registrada (https://www.trabajando.cl/trabajos-valio-spa-16998). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 236,
@@ -5904,8 +6335,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y verificar empleador real antes de etiquetar Ley inclusión.",
-    "Notas": "Consultora/intermediación inclusión. Avisos mencionan Ley 21.015; empleador real por oferta debe verificarse.",
-    "Última revisión": "2026-12-15"
+    "Notas": "Consultora/intermediación inclusión. Avisos mencionan Ley 21.015; empleador real por oferta debe verificarse. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=inclusi%C3%B3n+Activa). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 237,
@@ -5929,8 +6361,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes activas y verificar empleador real antes de etiquetar Ley inclusión.",
-    "Notas": "Fundación/intermediación inclusión. Avisos mencionan programa inclusión/Ley 21.015; empleador real por oferta debe verificarse.",
-    "Última revisión": "2026-12-15"
+    "Notas": "Fundación/intermediación inclusión. Avisos mencionan programa inclusión/Ley 21.015; empleador real por oferta debe verificarse. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=Fundaci%C3%B3n+Triangular+Inclusiva). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 238,
@@ -5954,8 +6387,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar aviso verificado; empresa confidencial.",
-    "Notas": "Empresa confidencial en Computrabajo. Verificar identidad al avanzar.",
-    "Última revisión": "2026-12-15"
+    "Notas": "Empresa confidencial en Computrabajo. Verificar identidad al avanzar. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 239,
@@ -6006,8 +6440,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes remotas/admin y verificar calce.",
-    "Notas": "Empresas SB (holding/retail). Aviso observado en Santiago; operación puede ser multi-sede. Confirmar ubicación por vacante oficial.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Empresas SB (holding/retail). Aviso observado en Santiago; operación puede ser multi-sede. Confirmar ubicación por vacante oficial. | Revisión 2026-12-19: URL pública registrada (https://empleaxchile.cl/trabajar-en-empresas-sb-salcobrand). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://empleaxchile.cl/trabajar-en-empresas-sb-salcobrand",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "id": 241,
@@ -6023,8 +6459,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://empleaxchile.cl/trabajar-en-datamate",
-    "Notas": "Empresa/plataforma en Emplea X Chile (Datamate). Trabajo freelance remoto para proyectos de entrenamiento/evaluación IA. Postulación por formulario/plataforma. Usuario no ha postulado (2026-12-15).",
-    "Ley inclusión": "No verificado"
+    "Notas": "Empresa/plataforma en Emplea X Chile (Datamate). Trabajo freelance remoto para proyectos de entrenamiento/evaluación IA. Postulación por formulario/plataforma. Usuario no ha postulado (2026-12-15). | Revisión 2026-12-19: URL pública registrada (https://empleaxchile.cl/trabajar-en-datamate). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://empleaxchile.cl/trabajar-en-datamate",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 242,
@@ -6040,8 +6479,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.mmasesorias.cl/",
-    "Notas": "Empresa de RRHH/outsourcing TI. Oferta para cliente bancario (no identificado).",
-    "Ley inclusión": "No verificado"
+    "Notas": "Empresa de RRHH/outsourcing TI. Oferta para cliente bancario (no identificado). | Revisión 2026-12-19: URL pública registrada (https://www.mmasesorias.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://www.mmasesorias.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 243,
@@ -6057,8 +6499,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://adischile.cl/",
-    "Notas": "Empresa tecnológica (Providencia). Oferta vista en Duoclaboral.",
-    "Ley inclusión": "No verificado"
+    "Notas": "Empresa tecnológica (Providencia). Oferta vista en Duoclaboral. | Revisión 2026-12-19: URL pública registrada (https://adischile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://adischile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 244,
@@ -6074,8 +6519,10 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Ingeniería+R%26G+SpA",
-    "Notas": "Oferta por proyecto web remoto en ChileTrabajos.",
-    "Ley inclusión": "No verificado"
+    "Notas": "Oferta por proyecto web remoto en ChileTrabajos. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=Ingeniería+R%26G+SpA). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 245,
@@ -6091,8 +6538,10 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Consistor+Chile",
-    "Notas": "Empresa de desarrollo de software. Ofertas remotas verificadas en ChileTrabajos (3888886, 1774911).",
-    "Ley inclusión": "No verificado"
+    "Notas": "Empresa de desarrollo de software. Ofertas remotas verificadas en ChileTrabajos (3888886, 1774911). | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=Consistor+Chile). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 246,
@@ -6108,8 +6557,10 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=YouPass",
-    "Notas": "App en crecimiento. Oferta soporte/capacitación remota en ChileTrabajos 3942697 (2026-12-15).",
-    "Ley inclusión": "No verificado"
+    "Notas": "App en crecimiento. Oferta soporte/capacitación remota en ChileTrabajos 3942697 (2026-12-15). | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=YouPass). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 247,
@@ -6125,8 +6576,10 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Easy+Control",
-    "Notas": "Empresa de software/equipamiento para retail. Ofertas soporte técnico en ChileTrabajos.",
-    "Ley inclusión": "No verificado"
+    "Notas": "Empresa de software/equipamiento para retail. Ofertas soporte técnico en ChileTrabajos. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/encuentra-un-empleo?8=Easy+Control). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 248,
@@ -6142,8 +6595,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.laborum.cl/perfiles/empresa_datco-chile-s-a_13331957.html",
-    "Notas": "Empresa TI. Oferta mesa de ayuda remota en Laborum (1118515943).",
-    "Ley inclusión": "No verificado"
+    "Notas": "Empresa TI. Oferta mesa de ayuda remota en Laborum (1118515943). | Revisión 2026-12-19: URL pública registrada (https://www.laborum.cl/perfiles/empresa_datco-chile-s-a_13331957.html). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://www.laborum.cl/perfiles/empresa_datco-chile-s-a_13331957.html",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 249,
@@ -6159,8 +6615,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-tecnico-en-informatica-soporte-ti-3935935",
-    "Notas": "Aviso ChileTrabajos soporte TI San Fernando. Empresa no identificada públicamente.",
-    "Ley inclusión": "No verificado"
+    "Notas": "Aviso ChileTrabajos soporte TI San Fernando. Empresa no identificada públicamente. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/trabajo/oferta-laboral-tecnico-en-informatica-soporte-ti-3935935). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://www.chiletrabajos.cl/trabajo/oferta-laboral-tecnico-en-informatica-soporte-ti-3935935",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 250,
@@ -6176,8 +6635,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.bne.cl/",
-    "Notas": "Publica ofertas técnicas/telecom en BNE.",
-    "Ley inclusión": "No verificado"
+    "Notas": "Publica ofertas técnicas/telecom en BNE. | Revisión 2026-12-19: URL pública registrada (https://www.bne.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://www.bne.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 251,
@@ -6193,8 +6655,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://job-boards.greenhouse.io/sezzle",
-    "Notas": "Fintech BNPL. Ofertas remotas globales/LATAM en Greenhouse.",
-    "Ley inclusión": "No verificado"
+    "Notas": "Fintech BNPL. Ofertas remotas globales/LATAM en Greenhouse. | Revisión 2026-12-19: URL pública registrada (https://job-boards.greenhouse.io/sezzle). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://job-boards.greenhouse.io/sezzle",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 252,
@@ -6210,8 +6675,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://remoty.work/jobs/166616",
-    "Notas": "Oferta soporte TI jr remoto; inclusión laboral declarada en aviso.",
-    "Ley inclusión": "Declarada en aviso (no verificada)"
+    "Notas": "Oferta soporte TI jr remoto; inclusión laboral declarada en aviso. | Revisión 2026-12-19: URL pública registrada (https://remoty.work/jobs/166616). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "Declarada en aviso (no verificada)",
+    "Sitio web": "https://remoty.work/jobs/166616",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 253,
@@ -6227,8 +6695,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://creaempleo.cl/trabajar-en-gocar-ltda-cl/trabajos/tecnico-microinformatico-libertador-bernardo-o-higgins/993023",
-    "Notas": "Soporte/microinformática en O'Higgins (verificar detalle en URL).",
-    "Ley inclusión": "No verificado"
+    "Notas": "Soporte/microinformática en O'Higgins (verificar detalle en URL). | Revisión 2026-12-19: URL pública registrada (https://creaempleo.cl/trabajar-en-gocar-ltda-cl/trabajos/tecnico-microinformatico-libertador-bernardo-o-higgins/993023). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://creaempleo.cl/trabajar-en-gocar-ltda-cl/trabajos/tecnico-microinformatico-libertador-bernardo-o-higgins/993023",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 254,
@@ -6244,8 +6715,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.chiletrabajos.cl/",
-    "Notas": "Mesa de ayuda técnica remota nocturna; aviso ChileTrabajos.",
-    "Ley inclusión": "Declarada en aviso (no verificada)"
+    "Notas": "Mesa de ayuda técnica remota nocturna; aviso ChileTrabajos. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "Declarada en aviso (no verificada)",
+    "Sitio web": "https://www.chiletrabajos.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "id": 255,
@@ -6261,8 +6735,11 @@ window.EMPLEO_COMPANIES = [
     "Teléfono": "No verificado",
     "Contacto 2": "No verificado",
     "Fuente URL": "https://www.xtrememining.cl/trabaja-con-nosotros",
-    "Notas": "Oferta TI soporte en Incluye Laboral (detalle proporcionado por usuario).",
-    "Ley inclusión": "No verificado"
+    "Notas": "Oferta TI soporte en Incluye Laboral (detalle proporcionado por usuario). | Revisión 2026-12-19: URL pública registrada (https://www.xtrememining.cl/trabaja-con-nosotros). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Ley inclusión": "No verificado",
+    "Sitio web": "https://www.xtrememining.cl/trabaja-con-nosotros",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 256,
@@ -6286,8 +6763,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes vigentes y confirmar requisitos/ubicación antes de postular.",
-    "Notas": "Empresa de servicios TI/OT/redes para minería. Fuente vacante ChileTrabajos 2026-12-16.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Empresa de servicios TI/OT/redes para minería. Fuente vacante ChileTrabajos 2026-12-16. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 257,
@@ -6311,8 +6789,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes QA/dev y confirmar vigencia/requisitos.",
-    "Notas": "Empresa software cloud con vacantes QA en GetOnBoard. Revisado 2026-12-16.",
-    "Última revisión": "2026-12-16"
+    "Notas": "Empresa software cloud con vacantes QA en GetOnBoard. Revisado 2026-12-16. | Revisión 2026-12-19: URL pública registrada (https://www.getonbrd.com/companies/tcit). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 258,
@@ -6324,7 +6803,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "N/A",
     "Fuente": "beBee",
     "Fuente URL": "https://bebee.com/cl/jobs/analista-qa-junior-akzio-santiago--ss-cl-13eb4i9",
-    "Notas": "Empresa vista en aviso Analista QA Junior (beBee). Verificar nombre legal/sitio oficial antes de contacto."
+    "Notas": "Empresa vista en aviso Analista QA Junior (beBee). Verificar nombre legal/sitio oficial antes de contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 259,
@@ -6335,8 +6816,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "N/A",
     "Fuente": "ChileTrabajos",
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Supermercados+Cugat",
-    "Notas": "Aviso técnico de mantención San Fernando. Verificar empleador legal/sucursales.",
-    "Empresa": "Supermercados Cugat"
+    "Notas": "Aviso técnico de mantención San Fernando. Verificar empleador legal/sucursales. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Empresa": "Supermercados Cugat",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 260,
@@ -6347,8 +6830,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "N/A",
     "Fuente": "ChileTrabajos",
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=TECNOLOGIA+Y+SEGURIDAD+SBS+LATAM+SPA",
-    "Notas": "Aviso técnico instalador cámaras/GPS Curicó. Verificar empleador legal/sitio.",
-    "Empresa": "Tecnología y Seguridad SBS Latam SpA"
+    "Notas": "Aviso técnico instalador cámaras/GPS Curicó. Verificar empleador legal/sitio. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Empresa": "Tecnología y Seguridad SBS Latam SpA",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 261,
@@ -6359,8 +6844,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "N/A",
     "Fuente": "ChileTrabajos",
     "Fuente URL": "https://www.chiletrabajos.cl/encuentra-un-empleo?8=Tecnologias+en+seguridad+Ltda",
-    "Notas": "Aviso monitor CCTV Curicó. Verificar empleador legal.",
-    "Empresa": "Tecnologías en Seguridad Ltda"
+    "Notas": "Aviso monitor CCTV Curicó. Verificar empleador legal. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Empresa": "Tecnologías en Seguridad Ltda",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 262,
@@ -6372,7 +6859,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "N/A",
     "Fuente": "Computrabajo",
     "Fuente URL": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-guardia-de-seguridad-para-peor-es-nada-600000-bono-liquido-50000-4x4-rotativo-8-a-20-y-20-a-8-en-chimbarongo-1721FFA63D24482D61373E686DCF3405",
-    "Notas": "Aviso guardia seguridad Peor es Nada/Chimbarongo. Verificar empleador legal/sucursal."
+    "Notas": "Aviso guardia seguridad Peor es Nada/Chimbarongo. Verificar empleador legal/sucursal. | Revisión 2026-12-19: URL pública registrada (https://cl.computrabajo.com/grupoeulen). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://cl.computrabajo.com/grupoeulen",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 263,
@@ -6385,7 +6875,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Empleador local mencionado por usuario; monitorear soporte TI/mantención/temporada. Verificar portal de empleo/contacto."
+    "Notas": "Empleador local mencionado por usuario; monitorear soporte TI/mantención/temporada. Verificar portal de empleo/contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 264,
@@ -6398,7 +6890,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Empleador local mencionado por usuario; bodegas/frigorífico/operación. Verificar vacantes y contacto."
+    "Notas": "Empleador local mencionado por usuario; bodegas/frigorífico/operación. Verificar vacantes y contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 265,
@@ -6411,7 +6905,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Empleador local mencionado por usuario. Verificar datos de contacto/portal."
+    "Notas": "Empleador local mencionado por usuario. Verificar datos de contacto/portal. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 266,
@@ -6424,7 +6920,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Viña local mencionada por usuario. Monitorear mantención/soporte TI/operaciones."
+    "Notas": "Viña local mencionada por usuario. Monitorear mantención/soporte TI/operaciones. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 267,
@@ -6437,7 +6935,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Operación hidroeléctrica local mencionada por usuario. Verificar operador/contratistas y vacantes."
+    "Notas": "Operación hidroeléctrica local mencionada por usuario. Verificar operador/contratistas y vacantes. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 268,
@@ -6450,7 +6950,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Maestranza local mencionada por usuario. Posible calce eléctrico/mantención; verificar contacto."
+    "Notas": "Maestranza local mencionada por usuario. Posible calce eléctrico/mantención; verificar contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 269,
@@ -6463,7 +6965,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Mencionada por usuario como operación en comuna; verificar presencia real y tipo de roles."
+    "Notas": "Mencionada por usuario como operación en comuna; verificar presencia real y tipo de roles. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 270,
@@ -6476,7 +6980,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Canal de empleo local",
     "Fuente": "Municipalidad de Chimbarongo",
     "Fuente URL": "https://municipalidadchimbarongo.cl/",
-    "Notas": "Canal local para vacantes y programas (Ley 21.015/cupos). Verificar correo/teléfono y ofertas vigentes antes de contacto."
+    "Notas": "Canal local para vacantes y programas (Ley 21.015/cupos). Verificar correo/teléfono y ofertas vigentes antes de contacto. | Revisión 2026-12-19: URL pública registrada (https://municipalidadchimbarongo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://municipalidadchimbarongo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 271,
@@ -6489,7 +6996,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Local en apertura mencionado por usuario. Roles operativos; verificar vacantes activas."
+    "Notas": "Local en apertura mencionado por usuario. Roles operativos; verificar vacantes activas. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 272,
@@ -6502,7 +7011,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo",
     "Fuente": "Investigación local",
     "Fuente URL": "https://www.verisure.cl/",
-    "Notas": "Mencionada por vacante vendedor terreno Chimbarongo. Verificar oferta específica/URL."
+    "Notas": "Mencionada por vacante vendedor terreno Chimbarongo. Verificar oferta específica/URL. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 273,
@@ -6515,7 +7026,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Mencionada por ofertas de supermercado en Chimbarongo. Verificar empleador legal y avisos."
+    "Notas": "Mencionada por ofertas de supermercado en Chimbarongo. Verificar empleador legal y avisos. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 274,
@@ -6528,7 +7041,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "ChileTrabajos",
     "Fuente URL": "https://www.chiletrabajos.cl/trabajo/inspector-de-calidad-chimbarongo-3937900",
-    "Notas": "Inspector de Calidad Chimbarongo (3937900) activo pero no calce perfil Daniel (agrícola/calidad frutas). Monitorear otros roles."
+    "Notas": "Inspector de Calidad Chimbarongo (3937900) activo pero no calce perfil Daniel (agrícola/calidad frutas). Monitorear otros roles. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 275,
@@ -6541,7 +7056,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://grupolosolmos.cl/",
-    "Notas": "Empresa grande (251-500 trabajadores según referencia usuario). Monitorear soporte TI/mantención/temporada."
+    "Notas": "Empresa grande (251-500 trabajadores según referencia usuario). Monitorear soporte TI/mantención/temporada. | Revisión 2026-12-19: URL pública registrada (https://grupolosolmos.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://grupolosolmos.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 276,
@@ -6554,7 +7072,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://arrocerasanfernando.cl/pages/nuestras-plantas",
-    "Notas": "Planta en Chimbarongo. Monitorear mantención/soporte TI/operaciones."
+    "Notas": "Planta en Chimbarongo. Monitorear mantención/soporte TI/operaciones. | Revisión 2026-12-19: URL pública registrada (https://arrocerasanfernando.cl/pages/nuestras-plantas). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://arrocerasanfernando.cl/pages/nuestras-plantas",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 277,
@@ -6567,7 +7088,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://www.lacteostinguiririca.cl/",
-    "Notas": "Planta local. Monitorear soporte TI/redes/mantención eléctrica."
+    "Notas": "Planta local. Monitorear soporte TI/redes/mantención eléctrica. | Revisión 2026-12-19: URL pública registrada (https://www.lacteostinguiririca.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://www.lacteostinguiririca.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 278,
@@ -6580,7 +7104,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://agricolasantaximena.cl/contacto/",
-    "Notas": "Empresa agrícola local. Verificar vacantes/soporte TI."
+    "Notas": "Empresa agrícola local. Verificar vacantes/soporte TI. | Revisión 2026-12-19: URL pública registrada (https://agricolasantaximena.cl/contacto/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://agricolasantaximena.cl/contacto/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 279,
@@ -6593,7 +7120,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://www.aridostinguiririca.cl/",
-    "Notas": "Planta de áridos y arriendo maquinaria. Posible calce mantención/electricidad/soporte."
+    "Notas": "Planta de áridos y arriendo maquinaria. Posible calce mantención/electricidad/soporte. | Revisión 2026-12-19: URL pública registrada (https://www.aridostinguiririca.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://www.aridostinguiririca.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 280,
@@ -6606,7 +7136,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Mencionada por usuario. Verificar operación y necesidades TI/mantención."
+    "Notas": "Mencionada por usuario. Verificar operación y necesidades TI/mantención. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 281,
@@ -6619,7 +7151,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://www.tichnet.cl/",
-    "Notas": "Proveedor local internet/cable. Contacto público en web: Cablechimbarongo@gamacon.cl, (72) 278 37 66 (dato público; confirmar antes de usar). Alto calce soporte redes/cableado/PC."
+    "Notas": "Proveedor local internet/cable. Contacto público en web: Cablechimbarongo@gamacon.cl, (72) 278 37 66 (dato público; confirmar antes de usar). Alto calce soporte redes/cableado/PC. | Revisión 2026-12-19: URL pública registrada (https://www.tichnet.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://www.tichnet.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 282,
@@ -6632,7 +7167,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "COTEL",
     "Fuente URL": "https://cotel.cl/dn-servicios-de-la-region-de-ohiggins-se-integra-a-cotel-para-fortalecer-la-conectividad-en-zonas-rurales/",
-    "Notas": "Opera en Chimbarongo y zona rural. Alto calce redes/fibra/soporte terreno."
+    "Notas": "Opera en Chimbarongo y zona rural. Alto calce redes/fibra/soporte terreno. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 283,
@@ -6645,7 +7182,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://managercom.wixsite.com/managercom",
-    "Notas": "Servicio técnico local desde 2007 (según web). Muy afín a perfil soporte PC/redes."
+    "Notas": "Servicio técnico local desde 2007 (según web). Muy afín a perfil soporte PC/redes. | Revisión 2026-12-19: URL pública registrada (https://managercom.wixsite.com/managercom). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://managercom.wixsite.com/managercom",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 284,
@@ -6658,7 +7198,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Empresa de transporte local mencionada por usuario. Verificar contacto/roles TI/administrativos."
+    "Notas": "Empresa de transporte local mencionada por usuario. Verificar contacto/roles TI/administrativos. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 285,
@@ -6671,7 +7213,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras. Verificar contacto."
+    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras. Verificar contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 286,
@@ -6684,7 +7228,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "ImagenSalud",
     "Fuente URL": "https://imagensalud.cl/sucursales/chimbarongo",
-    "Notas": "Centro imagenología; depende de equipos computacionales/red/soporte técnico."
+    "Notas": "Centro imagenología; depende de equipos computacionales/red/soporte técnico. | Revisión 2026-12-19: URL pública registrada (https://imagensalud.cl/sucursales/chimbarongo). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://imagensalud.cl/sucursales/chimbarongo",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 287,
@@ -6697,7 +7244,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Labotest",
     "Fuente URL": "https://labotest.cl/",
-    "Notas": "Laboratorio local. Contacto público en web/listado: chimbarongo@labotest.cl, 72 278 2554 (confirmar antes de usar). Posible soporte TI/equipos."
+    "Notas": "Laboratorio local. Contacto público en web/listado: chimbarongo@labotest.cl, 72 278 2554 (confirmar antes de usar). Posible soporte TI/equipos. | Revisión 2026-12-19: URL pública registrada (https://labotest.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://labotest.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 288,
@@ -6710,7 +7260,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://distribuidorabaratisimo.cl/nosotros/",
-    "Notas": "Distribuidora local. Posible necesidad admin/soporte PC."
+    "Notas": "Distribuidora local. Posible necesidad admin/soporte PC. | Revisión 2026-12-19: URL pública registrada (https://distribuidorabaratisimo.cl/nosotros/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://distribuidorabaratisimo.cl/nosotros/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 289,
@@ -6723,7 +7276,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Comercio local. Posible necesidad soporte PC/redes."
+    "Notas": "Comercio local. Posible necesidad soporte PC/redes. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 290,
@@ -6736,7 +7291,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Comercio local mencionado por usuario."
+    "Notas": "Comercio local mencionado por usuario. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 291,
@@ -6749,7 +7306,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Comercio local mencionado por usuario."
+    "Notas": "Comercio local mencionado por usuario. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 292,
@@ -6762,7 +7321,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "https://institutochimbaron.wixsite.com/inchi",
-    "Notas": "Colegio TP local. Posible necesidad soporte TI/redes/laboratorio PC."
+    "Notas": "Colegio TP local. Posible necesidad soporte TI/redes/laboratorio PC. | Revisión 2026-12-19: URL pública registrada (https://institutochimbaron.wixsite.com/inchi). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://institutochimbaron.wixsite.com/inchi",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 293,
@@ -6775,7 +7337,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras."
+    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 294,
@@ -6788,7 +7352,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras."
+    "Notas": "Pyme local; posible necesidad soporte PC/redes/impresoras. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 295,
@@ -6801,7 +7367,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Sucursal local cadena; verificar empleador/contacto local."
+    "Notas": "Sucursal local cadena; verificar empleador/contacto local. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 296,
@@ -6814,7 +7382,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Distribuidor local gas. Posible necesidad soporte TI/admin."
+    "Notas": "Distribuidor local gas. Posible necesidad soporte TI/admin. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 297,
@@ -6827,7 +7397,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Distribuidor local gas mencionado por usuario."
+    "Notas": "Distribuidor local gas mencionado por usuario. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 298,
@@ -6840,7 +7412,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Empresa local construcción. Posible soporte PC/redes/administración."
+    "Notas": "Empresa local construcción. Posible soporte PC/redes/administración. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 299,
@@ -6853,7 +7427,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Mencionada por usuario. Verificar rubro/contacto."
+    "Notas": "Mencionada por usuario. Verificar rubro/contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 300,
@@ -6866,7 +7442,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Mencionada por usuario. Verificar contacto."
+    "Notas": "Mencionada por usuario. Verificar contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 301,
@@ -6879,7 +7457,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Mencionada por usuario. Verificar contacto."
+    "Notas": "Mencionada por usuario. Verificar contacto. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 302,
@@ -6892,7 +7472,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Contratista/maestranza local. Posible calce mantención/electricidad."
+    "Notas": "Contratista/maestranza local. Posible calce mantención/electricidad. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 303,
@@ -6905,7 +7487,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Sitio oficial notaría",
     "Fuente URL": "https://notariacamiruaga.cl/",
-    "Notas": "Contacto público: (72) 278 1357, terceranotariachimbarongo@gmail.com (confirmar antes de usar). Necesidad típica: PC/redes/impresoras/respaldos."
+    "Notas": "Contacto público: (72) 278 1357, terceranotariachimbarongo@gmail.com (confirmar antes de usar). Necesidad típica: PC/redes/impresoras/respaldos. | Revisión 2026-12-19: URL pública registrada (https://notariacamiruaga.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://notariacamiruaga.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 304,
@@ -6918,7 +7503,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Contacto público mencionado: contacto@tyrol.cl (confirmar). Posible soporte TI/POS/redes/cámaras."
+    "Notas": "Contacto público mencionado: contacto@tyrol.cl (confirmar). Posible soporte TI/POS/redes/cámaras. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 305,
@@ -6931,7 +7518,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Contacto público mencionado: info@puertomanzano.cl (confirmar)."
+    "Notas": "Contacto público mencionado: info@puertomanzano.cl (confirmar). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 306,
@@ -6944,7 +7533,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Contacto público mencionado: contacto@casablanca-eventos.cl (confirmar)."
+    "Notas": "Contacto público mencionado: contacto@casablanca-eventos.cl (confirmar). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 307,
@@ -6957,7 +7548,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Restaurante local. Posible soporte POS/redes/WiFi."
+    "Notas": "Restaurante local. Posible soporte POS/redes/WiFi. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 308,
@@ -6970,7 +7563,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Restaurante local."
+    "Notas": "Restaurante local. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 309,
@@ -6983,7 +7578,9 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Empresa objetivo local",
     "Fuente": "Investigación local",
     "Fuente URL": "No verificado",
-    "Notas": "Taller de mimbre local; posible necesidad web/catálogo digital/redes/soporte PC/cámaras."
+    "Notas": "Taller de mimbre local; posible necesidad web/catálogo digital/redes/soporte PC/cámaras. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 310,
@@ -6995,7 +7592,10 @@ window.EMPLEO_COMPANIES = [
     "Relación": "Lead",
     "Fuente": "ChileTrabajos",
     "Fuente URL": "https://www.chiletrabajos.cl/trabajo/analista-de-soporte-ti-3927140",
-    "Notas": "Aviso publicado también como Constructora Calán en Trabajando (6158596). Verificar razón social/empleador real."
+    "Notas": "Aviso publicado también como Constructora Calán en Trabajando (6158596). Verificar razón social/empleador real. | Revisión 2026-12-19: URL pública registrada (https://www.galilea.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Sitio web": "https://www.galilea.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)",
+    "Última revisión": "2026-12-19"
   },
   {
     "Nº empresa": 311,
@@ -7019,8 +7619,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=duoc). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=duoc). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=0",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 312,
@@ -7044,8 +7646,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=duoc). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=duoc). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=1",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 313,
@@ -7069,8 +7673,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=duoc). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=duoc). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=2). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://duoclaboral.cl/trabajo/trabajos-en-chile?Search[jobOfferType]=2",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 314,
@@ -7094,8 +7700,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.3mchile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.3mchile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 315,
@@ -7119,8 +7727,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=workday3m). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=workday3m). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://3m.wd1.myworkdayjobs.com/Search). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://3m.wd1.myworkdayjobs.com/Search",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 316,
@@ -7144,8 +7754,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.descubreme.cl/quiero-trabajar/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.descubreme.cl/quiero-trabajar/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 317,
@@ -7169,8 +7781,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=chiletrabajos). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=chiletrabajos). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.chiletrabajos.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.chiletrabajos.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 318,
@@ -7194,8 +7808,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.laborum.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.laborum.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 319,
@@ -7219,8 +7835,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://cl.computrabajo.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cl.computrabajo.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 320,
@@ -7244,8 +7862,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=getonboard). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=getonboard). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.getonbrd.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.getonbrd.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 321,
@@ -7269,8 +7889,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://chile.empleosinclusivos.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://chile.empleosinclusivos.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 322,
@@ -7294,8 +7916,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.empleosnexo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.empleosnexo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 323,
@@ -7319,8 +7943,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.senadis.gob.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.senadis.gob.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 324,
@@ -7344,8 +7970,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.reinchile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.reinchile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 325,
@@ -7369,8 +7997,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.fundalurp.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.fundalurp.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 326,
@@ -7394,8 +8024,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://incluyeme.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://incluyeme.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 327,
@@ -7419,8 +8051,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.jobsora.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.jobsora.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 328,
@@ -7444,8 +8078,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://pwc.hiringroom.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://pwc.hiringroom.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 329,
@@ -7469,8 +8105,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.bne.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bne.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 330,
@@ -7494,8 +8132,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.empleospublicos.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.empleospublicos.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 331,
@@ -7519,8 +8159,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.trabajaenelgobierno.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.trabajaenelgobierno.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 332,
@@ -7544,8 +8186,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.corfo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.corfo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 333,
@@ -7569,8 +8213,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.sence.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sence.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 334,
@@ -7594,8 +8240,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=remotive). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=remotive). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://remotive.com/api/remote-jobs?limit=100). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://remotive.com/api/remote-jobs?limit=100",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 335,
@@ -7619,8 +8267,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=jobicy). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=jobicy). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=latam",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 336,
@@ -7644,8 +8294,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://weworkremotely.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://weworkremotely.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 337,
@@ -7669,8 +8321,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=http). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://hirelatam.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://hirelatam.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 338,
@@ -7694,8 +8348,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=remoteok). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=remoteok). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://remoteok.com/api). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://remoteok.com/api",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 339,
@@ -7719,8 +8375,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=arbeitnow). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=arbeitnow). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.arbeitnow.com/api/job-board-api). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.arbeitnow.com/api/job-board-api",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 340,
@@ -7744,8 +8402,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.trabajoydiscapacidad.gob.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.trabajoydiscapacidad.gob.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 341,
@@ -7769,8 +8429,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://radarlaboralohiggins.netlify.app/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://radarlaboralohiggins.netlify.app/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 342,
@@ -7794,8 +8456,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.subtrab.gob.cl/radarlaboral/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.subtrab.gob.cl/radarlaboral/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 343,
@@ -7819,8 +8483,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.subtrab.gob.cl/empleo360/#como-funciona). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.subtrab.gob.cl/empleo360/#como-funciona",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 344,
@@ -7844,8 +8510,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://ms.bne.cl/ley-de-inclusion-laboral). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://ms.bne.cl/ley-de-inclusion-laboral",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 345,
@@ -7869,8 +8537,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No",
     "Próximo paso": "Referencia normativa/fiscalización; no usar como bolsa.",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.dt.gob.cl/portal/1628/w3-propertyvalue-191868.html",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 346,
@@ -7894,8 +8564,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://incluyelaboral.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://incluyelaboral.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 347,
@@ -7919,8 +8591,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://fundacioncontrabajo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundacioncontrabajo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 348,
@@ -7944,8 +8618,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.incluyemechile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.incluyemechile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 349,
@@ -7969,8 +8645,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesEdit.html?id=66&paramRequest=1890). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesEdit.html?id=66&paramRequest=1890",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 350,
@@ -7994,8 +8672,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://chilevalora.gob.cl/archivo/noticias/ley-21-275-chilevalora-reitera-llamado-a-certificar-competencias-de-gestores-as-de-inclusion-laboral). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://chilevalora.gob.cl/archivo/noticias/ley-21-275-chilevalora-reitera-llamado-a-certificar-competencias-de-gestores-as-de-inclusion-laboral",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 351,
@@ -8019,8 +8699,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://senadis.gob.cl/descarga/i/6973/documento). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://senadis.gob.cl/descarga/i/6973/documento",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 352,
@@ -8044,8 +8726,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=inclusion-de-personas-en-situacion-de-discapacidad-al-mundo-laboral",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 353,
@@ -8069,8 +8753,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.trabajoydiscapacidad.gob.cl/comunicacion-electronica/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 354,
@@ -8094,8 +8780,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No",
     "Próximo paso": "Referencia normativa/fiscalización; no usar como bolsa.",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://suac.dt.gob.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://suac.dt.gob.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 355,
@@ -8119,8 +8807,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://portal.chileatiende.gob.cl/fichas/75317/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://portal.chileatiende.gob.cl/fichas/75317/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 356,
@@ -8144,8 +8834,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.bne.gob.cl/ley-de-inclusion-laboral). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 357,
@@ -8169,8 +8861,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://dt.gob.cl/portal/1629/articles-129245_archivo_01.pdf",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 358,
@@ -8194,8 +8888,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesList.html?limpiarFiltros). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/perfilesList.html?limpiarFiltros",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 359,
@@ -8219,8 +8915,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://certificacion.chilevalora.gob.cl/ChileValora-publica/centrosList.html?limpiarFiltros). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/centrosList.html?limpiarFiltros",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 360,
@@ -8244,8 +8942,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://certificacion.chilevalora.gob.cl/ChileValora-publica/evaluadoresList.html?limpiarFiltros",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 361,
@@ -8269,8 +8969,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.trabajando.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.trabajando.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 362,
@@ -8294,8 +8996,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://trabajopublico.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://trabajopublico.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 363,
@@ -8319,8 +9023,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bne.cl/buscar-empleo?profesion=remoto&aceptarDiscapacidad=true",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 364,
@@ -8344,8 +9050,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://cl.indeed.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 365,
@@ -8369,8 +9076,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.opcionempleo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.opcionempleo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 366,
@@ -8394,8 +9103,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://torre.ai/search/jobs). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://torre.ai/search/jobs",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 367,
@@ -8419,8 +9130,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://omilempleos.infolicencia.cl/rancagua). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://omilempleos.infolicencia.cl/rancagua",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 368,
@@ -8444,8 +9157,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://munirancagua.gob.cl/ofertas-laborales). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://munirancagua.gob.cl/ofertas-laborales",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 369,
@@ -8469,8 +9184,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://sence.gob.cl/personas/discapacidad). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://sence.gob.cl/personas/discapacidad",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 370,
@@ -8494,8 +9211,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://empleaxchile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://empleaxchile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 371,
@@ -8519,8 +9238,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://fundaciontacal.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundaciontacal.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 372,
@@ -8544,8 +9265,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://avanzainclusion.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://avanzainclusion.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 373,
@@ -8569,8 +9292,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://fundacionemplea.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundacionemplea.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 374,
@@ -8594,8 +9319,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://linktr.ee/empleafundacion). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://linktr.ee/empleafundacion",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 375,
@@ -8619,8 +9346,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://remotoslatam.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://remotoslatam.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 376,
@@ -8644,8 +9373,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://remotejobs.lat/es). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://remotejobs.lat/es",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 377,
@@ -8669,8 +9400,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.adecco.com/es-cl/busco-trabajo). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.adecco.com/es-cl/busco-trabajo",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 378,
@@ -8694,8 +9427,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://muevete.falabella.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://muevete.falabella.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 379,
@@ -8719,8 +9454,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://cl.jooble.org/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cl.jooble.org/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 380,
@@ -8744,8 +9481,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.subtrab.gob.cl/enadi/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.subtrab.gob.cl/enadi/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 381,
@@ -8769,8 +9508,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://wellfound.com/jobs). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://wellfound.com/jobs",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 382,
@@ -8794,8 +9535,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.weremoto.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.weremoto.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 383,
@@ -8819,8 +9562,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://trabajoremotochile.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://trabajoremotochile.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 384,
@@ -8844,8 +9589,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.glassdoor.cl/Empleo/index.htm). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.glassdoor.cl/Empleo/index.htm",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 385,
@@ -8869,8 +9616,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.upwork.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.upwork.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 386,
@@ -8894,8 +9643,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.getmanfred.com/ofertas-empleo). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.getmanfred.com/ofertas-empleo",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 387,
@@ -8919,8 +9670,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://arc.dev/remote-jobs). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://arc.dev/remote-jobs",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 388,
@@ -8944,8 +9697,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.firstjob.me/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.firstjob.me/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 389,
@@ -8969,8 +9724,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://munirancagua.gob.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://munirancagua.gob.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 390,
@@ -8994,8 +9751,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=false). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.instagram.com/omilrancagua/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.instagram.com/omilrancagua/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 391,
@@ -9019,8 +9778,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://wazu.buk.cl/trabaja-con-nosotros). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://wazu.buk.cl/trabaja-con-nosotros",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 392,
@@ -9044,8 +9805,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://empleoinclusivo.cl/PublicacionEmpleo). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://empleoinclusivo.cl/PublicacionEmpleo",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 393,
@@ -9069,8 +9832,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://trabajosinclusivos.reqlut.com/trabajo/trabajos-en-chile). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://trabajosinclusivos.reqlut.com/trabajo/trabajos-en-chile",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 394,
@@ -9094,8 +9859,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://talento-inclusivo.kosmoinclusion.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://talento-inclusivo.kosmoinclusion.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 395,
@@ -9119,8 +9886,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": "No verificado",
     "Publica vacantes": "Sí",
     "Próximo paso": "Monitorear fuente",
-    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente registrada en data/sources.json (scan=No verificado). Registro automático para mapeo; no es vacante. | Revisión 2026-12-19: URL pública registrada (https://www.google.com/about/careers/applications/jobs/results/?location=Chile). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.google.com/about/careers/applications/jobs/results/?location=Chile",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 396,
@@ -9144,8 +9913,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Intermediación gratuita para PcD mayores 18 con credencial/pensión invalidez; donatario Ley 21.015. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Intermediación gratuita para PcD mayores 18 con credencial/pensión invalidez; donatario Ley 21.015. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://avanzainclusion.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://avanzainclusion.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 397,
@@ -9169,8 +9940,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Capacitación, pre-contrato, certificación Gestor de Inclusión (ChileValora/SENCE). Trayectoria desde 1985. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Capacitación, pre-contrato, certificación Gestor de Inclusión (ChileValora/SENCE). Trayectoria desde 1985. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://fundaciontacal.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundaciontacal.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 398,
@@ -9194,8 +9967,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Apoyo sin costo focalizado en RM; enfoque género/interseccionalidad. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Apoyo sin costo focalizado en RM; enfoque género/interseccionalidad. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://espacio-inclusivo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://espacio-inclusivo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 399,
@@ -9219,8 +9994,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Canal estatal. Portal oficial intermediación; registro PcD asociado Ley 21.015; canal para acreditar falta de postulantes (30 días). Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Canal estatal. Portal oficial intermediación; registro PcD asociado Ley 21.015; canal para acreditar falta de postulantes (30 días). Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.bne.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bne.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 400,
@@ -9244,8 +10021,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No",
     "Próximo paso": "Referencia normativa/fiscalización; no usar como bolsa.",
-    "Notas": "Canal estatal. Fiscaliza cuota, recibe registro contratos/comunicación electrónica; denuncias discriminación. No es bolsa. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Canal estatal. Fiscaliza cuota, recibe registro contratos/comunicación electrónica; denuncias discriminación. No es bolsa. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.dt.gob.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.dt.gob.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 401,
@@ -9269,8 +10048,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Contactar/revisar manualmente para vacantes TI/soporte/junior en Chimbarongo/O’Higgins; canal útil para inclusión laboral.",
-    "Notas": "Canal municipal. Intermediación laboral dependiente/independiente, ayudas técnicas (según disponibilidad), gestión RND, apoyo cuidadoras, asesoría organizaciones. Contacto público: Javiera Carrera 604, +56 72 2283 966 (teléfono fijo/casa; no WhatsApp), bgaray@municipalidadchimbarongo.cl, lun-vie 08:30-14:00. Fuente: web municipal (pegado por usuario 2026-12-17).",
-    "Última revisión": "2026-12-17"
+    "Notas": "Canal municipal. Intermediación laboral dependiente/independiente, ayudas técnicas (según disponibilidad), gestión RND, apoyo cuidadoras, asesoría organizaciones. Contacto público: Javiera Carrera 604, +56 72 2283 966 (teléfono fijo/casa; no WhatsApp), bgaray@municipalidadchimbarongo.cl, lun-vie 08:30-14:00. Fuente: web municipal (pegado por usuario 2026-12-17). | Revisión 2026-12-19: URL pública registrada (https://municipalidadchimbarongo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://municipalidadchimbarongo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 402,
@@ -9294,8 +10075,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Conecta PcD y mayores 55 con empresas Ley 21.015. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Conecta PcD y mayores 55 con empresas Ley 21.015. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://incluyelaboral.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://incluyelaboral.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 403,
@@ -9319,8 +10102,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Vinculada a IncluyeLaboral; espacio virtual accesible. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Vinculada a IncluyeLaboral; espacio virtual accesible. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://expoinclusion.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://expoinclusion.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 404,
@@ -9344,8 +10129,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Portal empleo. Portal general; revisar ofertas etiquetadas Ley 21.015/inclusión. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Portal empleo. Portal general; revisar ofertas etiquetadas Ley 21.015/inclusión. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.trabajando.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.trabajando.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 405,
@@ -9369,8 +10156,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Reclutamiento/selección inclusiva, APT, diagnóstico inclusión. Postulaciones PcD pueden estar suspendidas (verificar). Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Reclutamiento/selección inclusiva, APT, diagnóstico inclusión. Postulaciones PcD pueden estar suspendidas (verificar). Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://fundacioncontrabajo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundacioncontrabajo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 406,
@@ -9394,8 +10183,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Formación e inclusión sociolaboral PcD; presencia RM/Valparaíso/Coquimbo/Los Lagos/O'Higgins (Rancagua). Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Formación e inclusión sociolaboral PcD; presencia RM/Valparaíso/Coquimbo/Los Lagos/O'Higgins (Rancagua). Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://rondachile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://rondachile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 407,
@@ -9419,8 +10210,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Habilitación laboral, formación técnica, intermediación y acompañamiento adaptación. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Habilitación laboral, formación técnica, intermediación y acompañamiento adaptación. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://fundacionemplea.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundacionemplea.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 408,
@@ -9444,8 +10237,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Centro de Apoyo al Empleo vinculado a Nexo Inclusivo. Donatario Ley 21.015 (verificar registro). Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Centro de Apoyo al Empleo vinculado a Nexo Inclusivo. Donatario Ley 21.015 (verificar registro). Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://fundacionneoinclusion.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundacionneoinclusion.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 409,
@@ -9469,8 +10264,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Inclusión laboral y tránsito a vida independiente; foco discapacidad intelectual. Contacto público: contacto@fchd.cl, La Cisterna. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Inclusión laboral y tránsito a vida independiente; foco discapacidad intelectual. Contacto público: contacto@fchd.cl, La Cisterna. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://comunidadinclusion.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://comunidadinclusion.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 410,
@@ -9494,8 +10291,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Modelo servicios circulares, inclusión laboral y acompañamiento normativo. Presencia RM y Antofagasta. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Modelo servicios circulares, inclusión laboral y acompañamiento normativo. Presencia RM y Antofagasta. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://kyklos.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://kyklos.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 411,
@@ -9519,8 +10318,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Provisión talento inclusivo, diagnóstico ISO 30415, cumplimiento normativo (empresas 100+). Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Provisión talento inclusivo, diagnóstico ISO 30415, cumplimiento normativo (empresas 100+). Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://inclulab.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://inclulab.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 412,
@@ -9544,8 +10345,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Apoyo cumplimiento Leyes 21.015 y 21.275; donatario (verificar). Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Apoyo cumplimiento Leyes 21.015 y 21.275; donatario (verificar). Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://cpued.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cpued.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 413,
@@ -9569,8 +10372,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Intermediación gratuita, APT físico/digital, seguimiento, Ágora Chile, PAIL con SENADIS. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Intermediación gratuita, APT físico/digital, seguimiento, Ágora Chile, PAIL con SENADIS. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://fundacionluz.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fundacionluz.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 414,
@@ -9594,8 +10399,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Apoyo vocacional/laboral a usuarios red; rehabilitación. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Apoyo vocacional/laboral a usuarios red; rehabilitación. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.teleton.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.teleton.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 415,
@@ -9619,8 +10426,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Recibe CV PcD cognitiva mayores 18 autónomos. Contacto público: contacto@descubreme.cl. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Recibe CV PcD cognitiva mayores 18 autónomos. Contacto público: contacto@descubreme.cl. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://descubreme.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://descubreme.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 416,
@@ -9644,8 +10453,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Programas ocupacionales/laborales en Chile; modelo Empleo con Apoyo (EcA). Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Programas ocupacionales/laborales en Chile; modelo Empleo con Apoyo (EcA). Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://coanil.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://coanil.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 417,
@@ -9669,8 +10480,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Inclusión educativa, autonomía y capacitación. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Inclusión educativa, autonomía y capacitación. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://complementa.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://complementa.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 418,
@@ -9694,8 +10507,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Promueve inclusión, autonomía y capacitación. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Promueve inclusión, autonomía y capacitación. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://down21-chile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://down21-chile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 419,
@@ -9719,8 +10534,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Evalúa/forma/inserta personas autistas y neurodivergentes. Confirmar convocatorias en Chile. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Evalúa/forma/inserta personas autistas y neurodivergentes. Confirmar convocatorias en Chile. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://specialisterne.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://specialisterne.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 420,
@@ -9744,8 +10561,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Formación continua especializada en autismo y neurodiversidad en el trabajo. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Formación continua especializada en autismo y neurodiversidad en el trabajo. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://cedeti.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cedeti.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 421,
@@ -9769,8 +10588,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Integración social y laboral personas con discapacidad mental/psicosocial. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Integración social y laboral personas con discapacidad mental/psicosocial. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://hogardecristo.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://hogardecristo.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 422,
@@ -9794,8 +10615,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Empoderamiento/orientación derechos mujeres sordas, Lengua de Señas, Centro Mujer Sorda. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Empoderamiento/orientación derechos mujeres sordas, Lengua de Señas, Centro Mujer Sorda. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://fnzchile.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://fnzchile.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 423,
@@ -9819,8 +10642,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Canal estatal. Vía oficial para postular a cargos del Estado; permite informar discapacidad/ajustes. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Canal estatal. Vía oficial para postular a cargos del Estado; permite informar discapacidad/ajustes. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.empleospublicos.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.empleospublicos.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 424,
@@ -9844,8 +10669,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Portal/Agregador. Agregador con ofertas que mencionan Ley 21.015; revisar manualmente.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Portal/Agregador. Agregador con ofertas que mencionan Ley 21.015; revisar manualmente. | Revisión 2026-12-19: URL pública registrada (https://cl.talent.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cl.talent.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 425,
@@ -9869,8 +10696,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Portal/Agregador. Agregador con filtros inclusivos/discapacidad/remoto; revisar manualmente.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Portal/Agregador. Agregador con filtros inclusivos/discapacidad/remoto; revisar manualmente. | Revisión 2026-12-19: URL pública registrada (https://cl.trabajo.org). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cl.trabajo.org",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 426,
@@ -9894,8 +10723,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Portal/Agregador. Portal con ofertas declaradas bajo Ley 21.015; revisar manualmente.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Portal/Agregador. Portal con ofertas declaradas bajo Ley 21.015; revisar manualmente. | Revisión 2026-12-19: URL pública registrada (https://www.buscojobs.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.buscojobs.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 427,
@@ -9919,8 +10750,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fuente/canal inclusión. Consultora DEI; canal de postulación perfiles técnicos/profesionales con discapacidad. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Fuente/canal inclusión. Consultora DEI; canal de postulación perfiles técnicos/profesionales con discapacidad. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.inclusivaconsultores.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.inclusivaconsultores.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 428,
@@ -9944,8 +10777,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Portal empleo. Portal sector educativo; sección vacantes inclusivas. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Portal empleo. Portal sector educativo; sección vacantes inclusivas. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.edutalent.cl). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.edutalent.cl",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 429,
@@ -9969,8 +10804,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Portal empleo. Portal remoto; etiqueta algunas posiciones como vacante inclusiva. Fuente: usuario 2026-12-17.",
-    "Última revisión": "2026-12-17"
+    "Notas": "Portal empleo. Portal remoto; etiqueta algunas posiciones como vacante inclusiva. Fuente: usuario 2026-12-17. | Revisión 2026-12-19: URL pública registrada (https://www.latojobs.com). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.latojobs.com",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 430,
@@ -9994,8 +10831,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Ex SQM Litio. Referente inclusión (reporte usuario). Verificar vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Ex SQM Litio. Referente inclusión (reporte usuario). Verificar vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://novandino.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://novandino.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 431,
@@ -10019,8 +10858,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. NCh 3262 (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. NCh 3262 (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://inchalam.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://inchalam.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 432,
@@ -10044,8 +10885,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.elabra.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.elabra.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 433,
@@ -10069,8 +10912,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Proveedor minero; reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Proveedor minero; reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.veltis.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.veltis.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 434,
@@ -10094,8 +10939,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.glencore.cl/lomas-bayas). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.glencore.cl/lomas-bayas",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 435,
@@ -10119,8 +10966,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.kinross.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.kinross.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 436,
@@ -10144,8 +10993,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Sello/gestión inclusión reportada por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Sello/gestión inclusión reportada por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.antofagasta.co.uk/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.antofagasta.co.uk/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 437,
@@ -10169,8 +11020,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Premio Miradas Compartidas 2026 (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Premio Miradas Compartidas 2026 (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.mutual.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.mutual.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 438,
@@ -10194,8 +11047,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Premio comunicación inclusiva reportado por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Premio comunicación inclusiva reportado por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.bupa.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.bupa.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 439,
@@ -10219,8 +11074,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.sigma.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sigma.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 440,
@@ -10244,8 +11101,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.mpm.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.mpm.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 441,
@@ -10269,8 +11128,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes TI. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes TI. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.dbs.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.dbs.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 442,
@@ -10294,8 +11155,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Reporte inclusión (usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.indumotora.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.indumotora.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 443,
@@ -10319,8 +11182,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Premio capacitación inclusión reportado por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Premio capacitación inclusión reportado por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.sportlife.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.sportlife.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 444,
@@ -10344,8 +11209,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Mejora notoria ReIN reportada por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Mejora notoria ReIN reportada por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://cl.sodexo.com/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://cl.sodexo.com/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 445,
@@ -10369,8 +11236,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.engie.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.engie.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 446,
@@ -10394,8 +11263,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.tricot.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.tricot.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 447,
@@ -10419,8 +11290,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://empresasabc.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://empresasabc.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 448,
@@ -10444,8 +11317,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Mención inclusión en memorias (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://tecnofast.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://tecnofast.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 449,
@@ -10469,8 +11344,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa social inclusión. Inclusión laboral juvenil PcD (programa SOFÍA). Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa social inclusión. Inclusión laboral juvenil PcD (programa SOFÍA). Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://sofan.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://sofan.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 450,
@@ -10494,8 +11371,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa social inclusión. Empresa social de personas con discapacidad. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa social inclusión. Empresa social de personas con discapacidad. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://armamater.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://armamater.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 451,
@@ -10519,8 +11398,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa social inclusión. Empleos en eventos para personas con discapacidad. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa social inclusión. Empleos en eventos para personas con discapacidad. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://agenciainclusiva.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://agenciainclusiva.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 452,
@@ -10544,8 +11425,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Consultora inclusión. Asesoría accesibilidad/Ley 21.015. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Consultora inclusión. Asesoría accesibilidad/Ley 21.015. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.masinclusion.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.masinclusion.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 453,
@@ -10569,8 +11452,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Organización inclusión. Neurodivergencia y cultura; Zero Project Award 2026 (reportado por usuario). Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Organización inclusión. Neurodivergencia y cultura; Zero Project Award 2026 (reportado por usuario). Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.antilen.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.antilen.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 454,
@@ -10594,8 +11479,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Consultora inclusión. Neuroinclusión/autismo en empresas. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Consultora inclusión. Neuroinclusión/autismo en empresas. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://bconnect.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://bconnect.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 455,
@@ -10619,8 +11506,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Organización inclusión. Empleo protegido/desarrollo integral personas con autismo. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Organización inclusión. Empleo protegido/desarrollo integral personas con autismo. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://aspaut.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://aspaut.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 456,
@@ -10644,8 +11533,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Manual buenas prácticas inclusión PcD (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Manual buenas prácticas inclusión PcD (reportado por usuario). Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.ilko.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.ilko.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 457,
@@ -10669,8 +11560,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Empresa referente inclusión. Sellos inclusión/género reportados por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa referente inclusión. Sellos inclusión/género reportados por usuario. Verificar evidencia/vacantes. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://workmate.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://workmate.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 458,
@@ -10694,8 +11587,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fundación empleabilidad. Formación oficios para mujeres/madres; inserción sociolaboral. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Fundación empleabilidad. Formación oficios para mujeres/madres; inserción sociolaboral. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://www.fundacionsoymas.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://www.fundacionsoymas.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 459,
@@ -10719,8 +11614,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Fundación empleabilidad. Inserción sociolaboral; alianzas empresas. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Fundación empleabilidad. Inserción sociolaboral; alianzas empresas. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://proyectob.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://proyectob.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 460,
@@ -10744,8 +11641,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Organización inclusión. Turismo accesible/formación especializada. Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Organización inclusión. Turismo accesible/formación especializada. Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://destinosinclusivos.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://destinosinclusivos.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 461,
@@ -10769,8 +11668,10 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "No verificado",
     "Próximo paso": "Revisar manualmente vacantes TI/soporte/junior y registrar con evidencia.",
-    "Notas": "Organización empleabilidad. Modelo intermediación laboral personas mayores (SENCE, reportado por usuario). Fuente: usuario 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Organización empleabilidad. Modelo intermediación laboral personas mayores (SENCE, reportado por usuario). Fuente: usuario 2026-12-18. | Revisión 2026-12-19: URL pública registrada (https://asimet.cl/). Pendiente verificación profunda de rubro/tamaño/contacto por evidencia.",
+    "Última revisión": "2026-12-19",
+    "Sitio web": "https://asimet.cl/",
+    "Estado verificación": "Revisado (URL pública registrada; pendiente enriquecimiento profundo 2026-12-19)"
   },
   {
     "Nº empresa": 462,
@@ -10794,8 +11695,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacante 166 y confirmar postulación manual si calza.",
-    "Notas": "Correo de postulación publicado en aviso ChileTrabajos ID 3645755 (revisado 2026-12-18).",
-    "Última revisión": "2026-12-18"
+    "Notas": "Correo de postulación publicado en aviso ChileTrabajos ID 3645755 (revisado 2026-12-18). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 463,
@@ -10819,8 +11721,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Solo referencia (senior/no calce).",
-    "Notas": "Empresa confidencial en aviso ChileTrabajos ID 3949712 (revisado 2026-12-18).",
-    "Última revisión": "2026-12-18"
+    "Notas": "Empresa confidencial en aviso ChileTrabajos ID 3949712 (revisado 2026-12-18). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 464,
@@ -10844,8 +11747,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar fit (pide 2-5 años) y postular manualmente si corresponde.",
-    "Notas": "Vacante QA junior revisada por browser 2026-12-18 (DuocLaboral).",
-    "Última revisión": "2026-12-18"
+    "Notas": "Vacante QA junior revisada por browser 2026-12-18 (DuocLaboral). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 465,
@@ -10869,8 +11773,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacantes O'Higgins publicadas por la consultora.",
-    "Notas": "Consultora RRHH; vacantes revisadas por browser 2026-12-18 (DuocLaboral).",
-    "Última revisión": "2026-12-18"
+    "Notas": "Consultora RRHH; vacantes revisadas por browser 2026-12-18 (DuocLaboral). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 466,
@@ -10894,8 +11799,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacante calidad/logística.",
-    "Notas": "Revisado browser 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Revisado browser 2026-12-18. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 467,
@@ -10919,8 +11825,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacante administrativa.",
-    "Notas": "Aviso revisado browser 2026-12-18 menciona Ley 21.015.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Aviso revisado browser 2026-12-18 menciona Ley 21.015. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 468,
@@ -10944,8 +11851,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar vacante SRE Jr remota y calce (on-call/stack).",
-    "Notas": "Corporación multinacional bebidas/alimentos (según GetOnBrd). Vacante SRE Jr revisada por browser 2026-12-18.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Corporación multinacional bebidas/alimentos (según GetOnBrd). Vacante SRE Jr revisada por browser 2026-12-18. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 469,
@@ -10969,8 +11877,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar postulación por ChileTrabajos.",
-    "Notas": "Revisado browser 2026-12-18 (ChileTrabajos 3951527).",
-    "Última revisión": "2026-12-18"
+    "Notas": "Revisado browser 2026-12-18 (ChileTrabajos 3951527). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 470,
@@ -10994,8 +11903,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": false,
     "Publica vacantes": "Sí",
     "Próximo paso": "Revisar calce (Odoo excluyente).",
-    "Notas": "Revisado browser 2026-12-18 (ChileTrabajos 3908256). Ficha muestra etiqueta Ley inclusión.",
-    "Última revisión": "2026-12-18"
+    "Notas": "Revisado browser 2026-12-18 (ChileTrabajos 3908256). Ficha muestra etiqueta Ley inclusión. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 471,
@@ -11019,8 +11929,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": 0,
     "Publica vacantes": "No verificado",
     "Próximo paso": "No verificado",
-    "Notas": "Agregada por vacante #177 Empleos Públicos (Ingeniero de Redes y Sistemas). Verificación limitada a ficha pública.",
-    "Última revisión": "No verificado"
+    "Notas": "Agregada por vacante #177 Empleos Públicos (Ingeniero de Redes y Sistemas). Verificación limitada a ficha pública. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 472,
@@ -11044,8 +11955,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": 0,
     "Publica vacantes": "No verificado",
     "Próximo paso": "No verificado",
-    "Notas": "Agregada por vacante #178 (Usercode, IA/hiperautomatización junior remoto Chile). Verificación limitada a ficha pública GetOnBrd.",
-    "Última revisión": "No verificado"
+    "Notas": "Agregada por vacante #178 (Usercode, IA/hiperautomatización junior remoto Chile). Verificación limitada a ficha pública GetOnBrd. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 473,
@@ -11069,8 +11981,9 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": 0,
     "Publica vacantes": "No verificado",
     "Próximo paso": "No verificado",
-    "Notas": "Agregada por vacante ChileTrabajos 3888442.",
-    "Última revisión": "No verificado"
+    "Notas": "Agregada por vacante ChileTrabajos 3888442. | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   },
   {
     "Nº empresa": 474,
@@ -11094,7 +12007,8 @@ window.EMPLEO_COMPANIES = [
     "Postulación espontánea": 0,
     "Publica vacantes": "No verificado",
     "Próximo paso": "No verificado",
-    "Notas": "Agregada por vacante ChileTrabajos 3948691 (soporte N2 O'Higgins).",
-    "Última revisión": "No verificado"
+    "Notas": "Agregada por vacante ChileTrabajos 3948691 (soporte N2 O'Higgins). | Revisión 2026-12-19: sin URL/sitio público confirmado.",
+    "Última revisión": "2026-12-19",
+    "Estado verificación": "No verificado (sin URL pública confirmada en revisión 2026-12-19)"
   }
 ];
