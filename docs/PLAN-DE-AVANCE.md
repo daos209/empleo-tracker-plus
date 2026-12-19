@@ -474,6 +474,8 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 
 | V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | En curso | 75% | V6-5a hecho: tabla candidatos muestra Match/Ranking/Salario/Ley. V6-5c: match/ranking preliminar por búsqueda/perfil (etiquetado). V6-5b parcial: Remotive ya mapea salary/location/type/date; GetOnBrd corregido para guardar Publicado/link/tags/salario en campos esperados. Pendiente revisar otros adaptadores. V6-5d: Ley inclusión sigue No verificado sin evidencia completa. |
 
+| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | Pendiente | 0% | Lotes automatizados con agentes sin conflictos (un lote/área a la vez, dueño por archivo). Lote A (Investigador): validar fuente/URL/vigencia/evidencia (navegador manual-asistido, sin bypass). Lote B (Programador): normalizar/deduplicar/promover a `jobs.json` solo con evidencia. Lote C (Verificador): QA/build/tests/reglas y veredicto. Coordinador gatea alcance y push (aceptación explícita). Sin inventar datos ni auto-postular/contactar. |
+
 Guardrails v1.6:
 - No auto-postular, no contactar, no bypass.
 - Sin loops de “mejora infinita”: máximo 3 corridas diarias programadas + mejoras solo por tarea confirmada.
