@@ -830,7 +830,7 @@ function filteredCandidates() {
 
 function prelimMatchForCandidate(candidate, terms) {
   const q = norm($('global-search')?.value || $('candidate-search')?.value || '');
-  const activeTerms = terms && terms.length ? terms : tokenizeTerms(q);
+  const activeTerms = terms && terms.length ? terms : String(q||'').toLowerCase().trim().split(/\s+/).filter(Boolean);
   if (!activeTerms.length && !profileState.location && !profileState.modality) {
     return { match: safe(candidate['Match con perfil']), ranking: safe(candidate.Ranking), note: '' };
   }

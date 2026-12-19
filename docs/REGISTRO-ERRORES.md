@@ -42,3 +42,9 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Archivos relacionados:** `data/jobs.json`, `tests/project.test.mjs`
 - **Commit/PR:** (sin commit; revertido local)
 - **Estado:** cerrado
+
+## 2026-12-19 - Nuevos hallazgos no mostraba candidatos (ReferenceError)
+- **Síntoma:** la tabla "Nuevos hallazgos" no mostraba trabajos.
+- **Causa raíz:** en `prelimMatchForCandidate()` se llamó `tokenizeTerms()` (no existe en `app.js`), provocando `ReferenceError` y cortando el render de candidatos.
+- **Fix:** reemplazado por split local (`String(q).toLowerCase().trim().split(/\s+/)`).
+- **Prevención:** al agregar helpers nuevos, verificar que existan en `app.js`; probar en navegador la pestaña Nuevos hallazgos; considerar test DOM/smoke para `renderCandidates()`.
