@@ -161,6 +161,8 @@ small.warn { color:var(--warn); font-weight:600; }
 
 /* V6-3b mobile polish */
 @media (max-width:980px) {
+  body { overflow-x:hidden; }
+  main { padding:.5rem; }
   .global-search-bar .filters-actions { flex-direction:column; align-items:stretch; }
   .global-search-bar .filters-actions button { width:100%; min-height:44px; }
   .subtabs { gap:.4rem; }
@@ -170,5 +172,9 @@ small.warn { color:var(--warn); font-weight:600; }
   nav { display:flex; flex-wrap:wrap; gap:.4rem; }
   nav .tab { flex:1 1 calc(50% - .4rem); text-align:center; min-height:44px; }
   .filters input,.filters select,.filters textarea { min-height:44px; }
-  .table-wrap td { font-size:.92rem; }
+  #vacantes table, .table-wrap table { min-width:0 !important; width:100% !important; }
+  #vacantes th:nth-child(n), #vacantes td:nth-child(n),
+  #vacantes td[data-label="Cargo"], #vacantes td[data-label="Empresa"], #vacantes td[data-label="Ubicación"] { min-width:0 !important; width:auto !important; white-space:normal !important; }
+  .table-wrap td { font-size:.92rem; overflow-wrap:anywhere; word-break:break-word; }
+  .table-wrap td.num { text-align:left; }
 }

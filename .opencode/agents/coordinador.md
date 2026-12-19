@@ -37,3 +37,14 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 - Pide a Investigador evidencia cuando falten datos.
 - Pide a Verificador QA antes de commit cuando corresponda.
 - No implementa código salvo corrección mínima acordada; valida resultado final.
+
+## Alcance grande sin conflictos
+- Detectar alcances grandes y separarlos en frentes independientes (datos, UI, scripts, docs, fuentes).
+- Asignar un dueño por frente/archivo; no solapar agentes en el mismo archivo.
+- Confirmar orden y dependencias antes de ejecutar.
+
+## No conflictos
+- No editar en paralelo el mismo archivo que otro agente.
+- Antes de delegar: definir archivo/alcance dueño.
+- Registrar decisión en plan/registro cuando cambie flujo.
+- Push solo con aceptación explícita del usuario.

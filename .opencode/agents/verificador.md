@@ -25,3 +25,8 @@ Revisar cambios antes de commit/push para reducir errores, redundancia y regresi
 - Recibe del Coordinador el alcance a revisar.
 - Devuelve hallazgos y recomendación (corregir antes de commit / listo para commit).
 - Si hay correcciones, las ejecuta Programador o Investigador según corresponda.
+
+## No conflictos
+- QA no reescribe funcionalidad sin coordinación; reporta hallazgos.
+- Si hace corrección menor, declararla en resumen.
+- No push sin aceptación explícita del usuario.

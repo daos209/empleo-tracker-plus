@@ -38,7 +38,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 - `node scripts/daily-job-search.mjs` (reporte diario, sin postular)
 
 ## Automatización (segura)
-- `.github/workflows/daily-search.yml`: búsqueda programada (3 veces al día, UTC) + manual en GitHub Actions, artifact `reports/daily/`, sin commit/push automático ni postulación.
+- `.github/workflows/daily-search.yml`: búsqueda programada (UTC `12:00`, `18:00`, `23:00` = aprox. 09:00 / 15:00 / 20:00 Chile en diciembre, UTC-3) + manual (`workflow_dispatch`). Publica artifact `reports/daily/`; **sin commit/push automático ni postulación/contacto**.
 - Guardrail: no omitir empleos en reportes; no loops de mejora infinita.
 
 ## Evidencia / reportes
@@ -49,16 +49,31 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 - `docs/PLAN-DE-AVANCE.md`: plan y estado por tareas.
 - `docs/ESTADO.md`: estado del proyecto.
 
-## Roles (.opencode/agents/)
-- **Coordinador**: alcance/prioridad/confirmaciones/gates.
-- **Planificador**: tareas pequeñas con % y criterio de listo.
-- **Investigador**: evidencia/fuentes/URLs/TOS/cierres.
-- **Programador**: implementación/cambios/tests.
-- **Verificador (QA)**: revisión pre-commit/push (`Apto/No apto`).
+## Roles (.opencode/agents/) y responsabilidad
+- **Coordinador**: define alcance/prioridad, pide confirmaciones, evita conflictos, y gatea commit/push (solo con aceptación explícita del usuario). También identifica alcances grandes y los divide en lotes sin solapamiento.
+- **Planificador**: parte el trabajo en tareas pequeñas con % y criterio de listo; también detecta alcances grandes que se puedan ejecutar sin conflictos (por archivo/área/owner) y propone orden seguro.
+- **Investigador**: dueño de evidencia/fuentes/URLs/TOS/cierres. No inventa datos ni hace bypass.
+- **Programador**: implementa cambios confirmados (código/datos/docs), corre build/tests, no hace push sin aceptación.
+- **Verificador (QA)**: revisión pre-push (reglas, datos, build/tests, diff) y veredicto `Apto/No apto para push`.
+
+## No conflictos (regla operativa)
+- **Un cambio a la vez por área**: no editar el mismo archivo en paralelo entre agentes.
+- **Fuente de verdad**: datos en `data/*.json` (generados `data/*.js` solo por build); plan en `docs/PLAN-DE-AVANCE.md`; estado en `docs/ESTADO.md`.
+- **Antes de editar**: revisar `git status` y el plan/registro relevante.
+- **Quién edita qué**:
+  - Evidencia/fuentes/URLs: Investigador (o Coordinador si es carga manual confirmada).
+  - Código/UI/scripts/tests: Programador.
+  - Plan/estado/decisiones: Coordinador/Planificador.
+  - QA/veredicto: Verificador (no mezcla con implementación salvo corrección menor acordada).
+- **Registro obligatorio**:
+  - Error/regresión => `docs/REGISTRO-ERRORES.md` (causa + prevención).
+  - Decisión operativa/TOS/flujo => `docs/PLAN-DE-AVANCE.md` (o doc específico).
+  - Herramientas MCP nuevas => `docs/HERRAMIENTAS-MCP.md`.
+- **Push**: solo con aceptación explícita del usuario (`acepto`). Si hay rechazo, no push.
 
 ## Flujo recomendado
-1. Definir alcance pequeño (Coordinador/Planificador).
-2. Verificar evidencia (Investigador).
+1. Definir alcance pequeño (Coordinador/Planificador). Si el alcance es grande, dividirlo en lotes sin conflictos (por archivo/área/dueño) y marcar qué se puede paralelizar.
+2. Verificar evidencia (Investigador) cuando aplique.
 3. Implementar (Programador).
 4. QA + resumen (Verificador).
 5. Pedir aceptación antes de commit/push.

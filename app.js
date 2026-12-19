@@ -858,6 +858,31 @@ function prelimMatchForCandidate(candidate, terms) {
   if (score >= 1) return { match: 'Bajo (prelim.)', ranking: 'D (prelim.)', note: 'Preliminar por búsqueda' };
   return { match: 'No evaluado', ranking: 'No verificado', note: '' };
 }
+
+function updateSubtabCounts() {
+  const vBtn = document.querySelector('.subtab[data-subtab="verificadas"]');
+  const nBtn = document.querySelector('.subtab[data-subtab="nuevos"]');
+  let jobsCount = 0;
+  let candCount = 0;
+  if (vBtn) {
+    const jobsEmpty = $('empty') && !$('empty').hidden;
+    jobsCount = jobsEmpty ? 0 : document.querySelectorAll('#jobs-body tr').length;
+    vBtn.textContent = `Verificadas (${jobsCount})`;
+  }
+  if (nBtn) {
+    const candEmpty = !!document.querySelector('#candidate-list .empty');
+    candCount = candEmpty ? 0 : document.querySelectorAll('#candidate-list tr').length;
+    nBtn.textContent = `Nuevos hallazgos (${candCount})`;
+  }
+  const sum = $('global-search-summary');
+  if (sum) {
+    const q = String($('global-search')?.value || $('search')?.value || $('candidate-search')?.value || '').trim();
+    const cat = $('global-category');
+    const catLabel = cat && cat.value && cat.value !== '__other__' ? (cat.options[cat.selectedIndex]?.text || '') : '';
+    const label = q || catLabel || 'Todas las categorías';
+    sum.textContent = `${label}: ${jobsCount} vacantes verificadas / ${candCount} nuevos hallazgos.`;
+  }
+}
 function renderCandidates() {
   if (!$('candidate-list')) return;
   const { list, combined, today, terms } = filteredCandidates();
@@ -1431,13 +1456,22 @@ document.addEventListener('click', (event) => { const detail = event.target.clos
     applyGlobalSearch();
   });
   $('global-search-clear')?.addEventListener('click', () => {
+    $('filters')?.reset();
     if ($('global-search')) $('global-search').value = '';
     if ($('global-category')) $('global-category').value = '';
     if ($('search')) $('search').value = '';
     if ($('candidate-search')) $('candidate-search').value = '';
     render();
     renderCandidates();
-    applyGlobalSearch();
+    updateSubtabCounts();
+  });
+  $('search')?.addEventListener('input', () => {
+    const v = $('search')?.value || '';
+    const g = $('global-search');
+    if (g && document.activeElement === $('search')) g.value = v;
+    if ($('candidate-search') && document.activeElement === $('search')) $('candidate-search').value = v;
+    renderCandidates();
+    updateSubtabCounts();
   });
 $('candidate-only-new').addEventListener('change', renderCandidates);
   $('candidate-list')?.addEventListener('click', (e) => {
@@ -1489,11 +1523,16 @@ $('profile-see-jobs').addEventListener('click', () => {
   saveProfile();
   const term = profileTerms()[0] || '';
   $('filters').reset();
-  if (term) $('search').value = term;
+  if (term) {
+    $('search').value = term;
+    if ($('global-search')) $('global-search').value = term;
+    if ($('candidate-search')) $('candidate-search').value = term;
+  }
   renderJobs();
+  renderCandidates();
   switchTab('vacantes');
-  updateProfileStatus(term ? `Buscando “${term}” en vacantes verificadas.` : 'Define una carrera o cargo para buscar en vacantes verificadas.');
-  showToast(term ? `Buscando “${term}” en vacantes verificadas. No es una búsqueda completa de todas las carreras.` : 'Define una carrera o cargo primero.');
+  updateProfileStatus(term ? `Buscando "${term}" en vacantes verificadas y nuevos hallazgos.` : 'Define una carrera o cargo para buscar en vacantes verificadas.');
+  showToast(term ? `Buscando "${term}" en ambos listados. Los candidatos siguen siendo sin verificar.` : 'Define una carrera o cargo primero.');
 });
 $('profile-apply').addEventListener('change', () => {
   saveProfile();

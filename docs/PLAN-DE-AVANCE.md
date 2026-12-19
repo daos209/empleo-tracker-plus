@@ -469,8 +469,8 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 |---|---|---:|---:|---|
 | V6-1 | GitHub Actions búsqueda diaria (sin PC) | Hecho | 100% | Workflow programado 3 veces al día + manual ejecuta búsqueda segura y publica artifact en `reports/daily/`. Sin commit/push automático, sin postulación/contacto. No omite empleos (incluye todos los hallazgos, marcando score/URL). |
 | V6-2 | Mejoras pequeñas (opcional) | Pendiente | 0% | Solo con confirmación explícita; 1 mejora por vez; sin auto-edición repo ni loops de agentes. |
-| V6-3 | UI móvil + ayuda arriba | En curso | 60% | V6-3a hecho (ayuda arriba). V6-3b hecho: pulido móvil (botones/filtros/subtabs/tabs más táctiles, tabla candidatos con data-labels). Pendiente: ajuste fino visual final. |
-| V6-4 | Búsqueda unificada Vacantes + Nuevos hallazgos | En curso | 70% | Hecho: barra/categoría común filtra ambos subtabs; tabla Nuevos hallazgos alineada visualmente; contadores por subtab. Pendiente: pulir UX móvil y sincronización fina con filtros existentes. |
+| V6-3 | UI móvil + ayuda arriba | En curso | 85% | V6-3a hecho (ayuda arriba). V6-3b hecho: pulido móvil + fix ancho tabla en celular (override min-width por especificidad). Pendiente: validación visual final en dispositivo. |
+| V6-4 | Búsqueda unificada Vacantes + Nuevos hallazgos | Hecho | 100% | Barra/categoría común filtra ambos subtabs; tabla Nuevos hallazgos alineada; contadores; sincronización Vacantes/global/Nuevos hallazgos; perfil aplica a ambos; resumen de resultados y limpiar deja vista inicial. |
 
 | V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | En curso | 60% | V6-5a hecho: tabla candidatos muestra Match/Ranking/Salario/Ley. V6-5c: match/ranking preliminar calculado por búsqueda/perfil de la persona (etiquetado preliminar). Categorías rápidas mejoradas (menos y más claras: TI, Educación, Salud, Agricultura, Público, etc.). V6-5b pendiente: mapear campos públicos en pipeline de ingesta. V6-5d: Ley inclusión sigue No verificado sin evidencia completa. |
 

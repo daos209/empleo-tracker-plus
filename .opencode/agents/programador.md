@@ -26,3 +26,9 @@ Implementar cambios de código/UI/datos estructurados/tests/docs en el proyecto,
 - Ejecuta build/tests y reporta archivos/cambios/riesgos.
 - Si Verificador/Coordinador reporta bloqueo, corrige antes de commit.
 - Si detecta ambigüedad de alcance, se detiene y consulta al Coordinador.
+
+## No conflictos
+- No tocar archivos fuera del alcance confirmado.
+- No editar en paralelo el mismo archivo que otro agente.
+- Si encuentras conflicto de alcance/datos, parar y pedir coordinación.
+- No push sin aceptación explícita del usuario.

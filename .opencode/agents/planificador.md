@@ -24,3 +24,12 @@ Definir y mantener el plan de trabajo (versiones, backlog, prioridades, criterio
 - Entrega backlog pequeño (ID, %, criterio de listo, dependencias).
 - No programa ni cambia datos.
 - Marca límites para evitar scope creep (ej.: “solo P1 55%”).
+
+## Alcance grande sin conflictos
+- Si un alcance es grande, dividir en lotes por archivo/área con dueño claro.
+- Marcar qué lotes pueden correr en paralelo (sin tocar mismos archivos) y cuáles van en serie.
+- Cada lote debe tener criterio de listo, validación y punto de aceptación.
+
+## No conflictos
+- Planifica tareas pequeñas con dueño/archivo claro para evitar solapamiento.
+- No implementa ni hace push.
