@@ -18,6 +18,7 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 - Pedir QA al Verificador antes de commit cuando haya cambios de UI/datos/docs sensibles; asegurar build/tests/security-check cuando aplique.
 - Antes de push: mostrar resumen (archivos, validaciones, riesgos) y pedir aceptación/rechazo explícito del usuario. Si hay rechazo, no hacer push.
 - Mantener trazabilidad: qué se verificó, qué cambió, qué quedó pendiente.
+- Si hubo error/regresión, asegurar registro y prevención en `docs/REGISTRO-ERRORES.md` antes de cerrar.
 
 ## Reglas obligatorias
 - No auto-postular, no contactar, no enviar mensajes.
