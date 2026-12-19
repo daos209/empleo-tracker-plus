@@ -469,12 +469,12 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 |---|---|---:|---:|---|
 | V6-1 | GitHub Actions búsqueda diaria (sin PC) | Hecho | 100% | Workflow programado 3 veces al día + manual ejecuta búsqueda segura y publica artifact en `reports/daily/`. Sin commit/push automático, sin postulación/contacto. No omite empleos (incluye todos los hallazgos, marcando score/URL). |
 | V6-2 | Mejoras pequeñas (opcional) | Pendiente | 0% | Solo con confirmación explícita; 1 mejora por vez; sin auto-edición repo ni loops de agentes. |
-| V6-3 | UI móvil + ayuda arriba | En curso | 85% | V6-3a hecho (ayuda arriba). V6-3b hecho: pulido móvil + fix ancho tabla en celular (override min-width por especificidad). Pendiente: validación visual final en dispositivo. |
+| V6-3 | UI móvil + ayuda arriba | Hecho | 100% | V6-3a ayuda arriba. V6-3b pulido móvil + fix ancho tabla en celular. Validación visual móvil confirmada por usuario (2026-12-19). |
 | V6-4 | Búsqueda unificada Vacantes + Nuevos hallazgos | Hecho | 100% | Barra/categoría común filtra ambos subtabs; tabla Nuevos hallazgos alineada; contadores; sincronización Vacantes/global/Nuevos hallazgos; perfil aplica a ambos; resumen de resultados y limpiar deja vista inicial. |
 
 | V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | Hecho | 100% | V6-5a/c/d hechos. V6-5b validado contra APIs públicas (Remotive/Jobicy/RemoteOK/Arbeitnow) y adaptadores principales corregidos (GetOnBrd/ChileTrabajos/Duoc/normalizeModality). Monitoreo de nuevos adaptadores pasa a V6-7. |
 
-| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | En curso | 92% | V6-6a hecho (UI/cola local). V6-6b hecho: lotes A1-A40 completados (evidencia inicial). Revisión profunda Maquintel junior (A4) en `reports/v6-6b-loteA4-maquintel.md`. V6-6c hecho: promovida #187 MQO Consulting SPA / Desarrollador(a) y Soporte TI Junior (confirmada). V6-6d QA OK. Pendiente: promoción solo con confirmación por vacante. |
+| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | Hecho | 100% | V6-6a cola local/UI. V6-6b lotes A1-A40 completados (evidencia inicial). V6-6c promociones solo con confirmación: #187 MQO (soporte/dev TI junior) y #188 Maquintel (junior software/robótica). V6-6d QA OK. Promociones futuras quedan bajo demanda con evidencia + confirmación. |
 
 | V6-7 | Automatización + expansión de fuentes (agentes sin conflictos) | Pendiente | 0% | Lotes por rol: (A) Automatización/Operador (Programador+Coordinador) revisa runs/schedule/artifacts y corrige fallos; (B) Investigador busca/valida nuevas páginas/APIs/RSS públicas y TOS; (C) Programador integra adaptadores por fuente aprobada; (D) Verificador QA. Un lote/fuente a la vez, sin bypass ni auto-postulación. |
 
