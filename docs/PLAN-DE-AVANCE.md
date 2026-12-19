@@ -441,3 +441,19 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 - `main` actualizado: 178 vacantes / 472 empresas / 18 contactos / 450 candidatos / 118 fuentes.
 - Extra confirmado: #178 Usercode SpA (IA/hiperautomatización junior, remoto Chile) agregada con evidencia GetOnBrd.
 - Regla operativa confirmada por usuario: si no se encuentra oferta en revisión directa/fuente y no hay ficha revisable, se puede cerrar por override documentado; si reaparece, reabrir.
+
+## Plan v1.5 (en curso)
+
+| ID | Tarea | Estado | % | Criterio de listo |
+|---|---|---:|---:|---|
+| V5-1 | Revisión puntual O'Higgins/soporte TI (2 pasadas) | Hecho | 100% | #179-#182 agregadas con evidencia. #180 corregida URL real (3888442). #181 era duplicado de #131 (conservada como descartada). |
+| V5-2 | Triage candidatos top (O'Higgins/TI-junior/remoto Chile) | Hecho | 100% | Sin nuevos accionables (1 falso positivo, 1 duplicado #173). |
+| V5-3 | Revalidación por señal (sin bypass) | Hecho | 100% | Sin cierres pendientes; 2 falsos positivos por parseo fecha (#120/#121) corregidos. |
+| V5-4 | UI aviso fecha cierre (factual) | Hecho | 100% | Muestra "Cierra..." / "Fecha cierre pasada (revisar)"; no autocierra. |
+| V5-UI | Simplificación UI P1 | Hecho | 100% | Modo simple/avanzado, menos botones, barra acciones. |
+| V5-D1 | Detalle/sueldo por lotes (evidencia) | En curso | 40% | Lotes 1-3: #23 #28 #29 #45 #91 #94 #119 #120 #121 #123 #139 #143 #148 #149 #150 #151 #152 #155 #156 #163 #168 #175 #179 enriquecidas; #168 corregida (LinkedIn 404 -> ChileTrabajos 3923474) usando browser/websearch. Sin inventar sueldos. |
+| V5-R1 | Regla anti-falso-cierre | Hecho | 100% | Antes de cerrar por "No encontrada en revisión", buscar cargo+empresa en otras fuentes. LinkedIn: usar navegador (sesión manual-asistida), no scraping/webfetch directo. |
+
+Notas v1.5:
+- Tracker actual: 182 vacantes / 474 empresas / 18 contactos / 450 candidatos / 118 fuentes.
+- ~54 vacantes abiertas siguen sin sueldo numérico (muchas sin monto publicado; otras en fuentes con login/captcha).
