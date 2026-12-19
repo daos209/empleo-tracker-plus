@@ -459,6 +459,9 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V5-R1 | Regla anti-falso-cierre | Hecho | 100% | Antes de cerrar por "No encontrada en revisión", buscar cargo+empresa en otras fuentes. LinkedIn: usar navegador (sesión manual-asistida), no scraping/webfetch directo. |
 | V5-UI P2 | Tabla/badges más compactos | Hecho | 100% | CSS compactado (tabla/acciones/badges más densos) sin tocar datos/lógica. |
 | V5-5 | Nuevas fuentes seguras | Hecho | 100% | Agregada fuente oficial pública: BNE Listado OMIL (directorio). BNE/EmpleosPúblicos ya existían; sin scraping/bypass. |
+| V5-E1 | Empresas: revisión/enriquecimiento | Pendiente | 0% | Lotes pequeños con evidencia: completar datos faltantes, normalizar nombres/duplicados (sin borrar), vincular vacantes. |
+| V5-E2 | Páginas/fuentes de trabajo: revisión | Pendiente | 0% | Revisar y depurar fuentes de empleo (acceso/TOS/duplicados), priorizando seguras y útiles para Chile remoto/O'Higgins. |
+| V5-E3 | Páginas/fuentes de inclusión laboral: revisión | Pendiente | 0% | Revisar y ampliar fuentes/canales de inclusión con evidencia (sin confundir mención con cumplimiento Ley 21.015). |
 
 Notas v1.5:
 - Tracker actual: 182 vacantes / 474 empresas / 18 contactos / 450 candidatos / 118 fuentes.
