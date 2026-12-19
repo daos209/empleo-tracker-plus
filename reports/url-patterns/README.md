@@ -16,6 +16,8 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [Computrabajo](computrabajo.md)
 - [Trabajando.cl](trabajando-cl.md)
 - [Indeed Chile](indeed-cl.md)
+- [LinkedIn (manual)](linkedin.md)
+- [Codelco](codelco.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
