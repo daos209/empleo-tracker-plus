@@ -266,7 +266,10 @@ function filteredJobs() {
     }
     if (!conditionMatch(job, f.condition)) return false;
     if (f['review-state'] && reviewStateOf(job) !== f['review-state']) return false;
-    if ($('hide-closed')?.checked && isClosed(job)) return false;
+    const hideClosed = $('hide-closed')?.checked;
+  const estadoFilter = f.estado;
+  const wantsClosedState = ['Cerrada','Expirada','Descartada'].includes(estadoFilter);
+  if (hideClosed && isClosed(job) && !wantsClosedState) return false;
     return true;
   });
   const salaryNum = (job) => {
