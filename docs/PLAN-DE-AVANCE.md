@@ -460,8 +460,8 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V5-UI P2 | Tabla/badges más compactos | Hecho | 100% | CSS compactado (tabla/acciones/badges más densos) sin tocar datos/lógica. |
 | V5-5 | Nuevas fuentes seguras | Hecho | 100% | Agregada fuente oficial pública: BNE Listado OMIL (directorio). BNE/EmpleosPúblicos ya existían; sin scraping/bypass. |
 | V5-E1 | Empresas: revisión/enriquecimiento | Hecho | 100% | 474/474 con revisión registrada (2026-12-19). Lote profundo con evidencia: 15+ empresas (BC Tecnología, SupportYourApp, Canonical, Mactec, Kibernum, Carozzi, Softys, Euromonitor, SGS, Cencosud, Global66, Principal, USS, ACHS, NTT DATA Chile, etc.). Resto: baseline con URL/estado/nota sin inventar (pendiente enriquecimiento profundo futuro). |
-| V5-E2 | Páginas/fuentes de trabajo: revisión | Pendiente | 0% | Revisar y depurar fuentes de empleo (acceso/TOS/duplicados), priorizando seguras y útiles para Chile remoto/O'Higgins. |
-| V5-E3 | Páginas/fuentes de inclusión laboral: revisión | Pendiente | 0% | Revisar y ampliar fuentes/canales de inclusión con evidencia (sin confundir mención con cumplimiento Ley 21.015). |
+| V5-E2 | Páginas/fuentes de trabajo: revisión | Hecho | 100% | 119 fuentes revisadas (2026-12-19): categoría/acceso/TOS/última revisión registradas. URLs rotas corregidas con navegador (Radar Laboral, Empleo 360, mintrab ley inclusión). Se mantuvieron fuentes bloqueadas/anti-bot marcadas como restringidas/manual. |
+| V5-E3 | Páginas/fuentes de inclusión laboral: revisión | Hecho | 100% | Fuentes de inclusión clasificadas y revisadas (2026-12-19). Corregidas referencias MinTrabajo/Subtrab por navegador; dominios caídos (empleosinclusivos.cl, subdominios antiguos) marcados con evidencia. Sin confundir mención con cumplimiento Ley 21.015. |
 
 Notas v1.5:
 - Tracker actual: 186 vacantes / 474 empresas / 18 contactos / 450 candidatos / 119 fuentes.

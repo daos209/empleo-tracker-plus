@@ -529,7 +529,7 @@ window.EMPLEO_SOURCE_REPORT = {
     },
     {
       "name": "Trabajo y Discapacidad (MinTrabajo)",
-      "url": "https://www.trabajoydiscapacidad.gob.cl/",
+      "url": "https://www.mintrab.gob.cl/ley-de-inclusion-laboral/",
       "scan": "http",
       "candidates": 0,
       "checks": 1,
@@ -801,7 +801,7 @@ window.EMPLEO_SOURCE_REPORT = {
     },
     {
       "name": "BNE (gob) Ley de InclusiÃ³n Laboral",
-      "url": "https://www.bne.gob.cl/ley-de-inclusion-laboral",
+      "url": "https://www.bne.cl/",
       "scan": "http",
       "candidates": 0,
       "checks": 1,
@@ -1209,7 +1209,7 @@ window.EMPLEO_SOURCE_REPORT = {
     },
     {
       "name": "ENADI (Subsecretaría del Trabajo)",
-      "url": "https://www.subtrab.gob.cl/enadi/",
+      "url": "https://www.subtrab.gob.cl/",
       "scan": "http",
       "candidates": 0,
       "checks": 1,
