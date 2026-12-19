@@ -474,7 +474,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 
 | V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | Hecho | 100% | V6-5a/c/d hechos. V6-5b validado contra APIs públicas (Remotive/Jobicy/RemoteOK/Arbeitnow) y adaptadores principales corregidos (GetOnBrd/ChileTrabajos/Duoc/normalizeModality). Monitoreo de nuevos adaptadores pasa a V6-7. |
 
-| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | En curso | 50% | V6-6a hecho (UI/cola local). V6-6b Lote A1 hecho (10 URLs HTTP 200). V6-6b Lote A2 hecho: revisión profunda de #4 MQO/Soporte TI Junior y #2 BC Tecnología/BA Junior en `reports/v6-6b-lote2.md` (sin promover). Pendiente V6-6c promoción con evidencia confirmada (requiere confirmación antes de tocar `jobs.json`) + V6-6d QA. |
+| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | En curso | 75% | V6-6a hecho (UI/cola local). V6-6b Lote A1+A2 hecho (evidencia + revisión profunda). V6-6c hecho: promovida #4 MQO Consulting SPA / Desarrollador(a) y Soporte TI Junior a `jobs.json` (Nº 187) con evidencia confirmada por usuario; sin duplicado. V6-6d QA OK (build/test/gate). Pendiente: más lotes de promoción cuando haya evidencia. |
 
 | V6-7 | Automatización + expansión de fuentes (agentes sin conflictos) | Pendiente | 0% | Lotes por rol: (A) Automatización/Operador (Programador+Coordinador) revisa runs/schedule/artifacts y corrige fallos; (B) Investigador busca/valida nuevas páginas/APIs/RSS públicas y TOS; (C) Programador integra adaptadores por fuente aprobada; (D) Verificador QA. Un lote/fuente a la vez, sin bypass ni auto-postulación. |
 
