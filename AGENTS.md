@@ -37,6 +37,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 - `npm test`
 - `npm run scan` (según script)
 - `node scripts/daily-job-search.mjs` (reporte diario, sin postular)
+- `npm run review:candidates -- --lot=A4 --limit=10` (lote V6-6b: verificación HTTP pública, sin promover)
 
 ## Automatización (segura)
 - `.github/workflows/daily-search.yml`: búsqueda programada (UTC `12:00`, `18:00`, `23:00` = aprox. 09:00 / 15:00 / 20:00 Chile en diciembre, UTC-3) + manual (`workflow_dispatch`). Publica artifact `reports/daily/`; **sin commit/push automático ni postulación/contacto**.
