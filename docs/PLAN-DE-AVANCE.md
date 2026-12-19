@@ -442,6 +442,9 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 - Extra confirmado: #178 Usercode SpA (IA/hiperautomatización junior, remoto Chile) agregada con evidencia GetOnBrd.
 - Regla operativa confirmada por usuario: si no se encuentra oferta en revisión directa/fuente y no hay ficha revisable, se puede cerrar por override documentado; si reaparece, reabrir.
 
+## Notas operativas v1.5
+- 2026-12-19: si webfetch devuelve landing/login/anti-bot y no expone ficha (ej. Duoc/Laborum/Jobsora), registrar intento y usar navegador manual-asistido (Chrome conectado). Si aparece login/captcha, el usuario puede resolverlo manualmente; el agente continúa solo después, sin bypass/automatización. Si no se puede revisar, dejar `No verificado` con evidencia.
+
 ## Plan v1.5 (en curso)
 
 | ID | Tarea | Estado | % | Criterio de listo |
