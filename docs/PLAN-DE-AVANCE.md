@@ -474,7 +474,9 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 
 | V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | En curso | 75% | V6-5a hecho: tabla candidatos muestra Match/Ranking/Salario/Ley. V6-5c: match/ranking preliminar por búsqueda/perfil (etiquetado). V6-5b parcial: Remotive ya mapea salary/location/type/date; GetOnBrd corregido para guardar Publicado/link/tags/salario en campos esperados. Pendiente revisar otros adaptadores. V6-5d: Ley inclusión sigue No verificado sin evidencia completa. |
 
-| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | Pendiente | 0% | Lotes automatizados con agentes sin conflictos (un lote/área a la vez, dueño por archivo). Lote A (Investigador): validar fuente/URL/vigencia/evidencia (navegador manual-asistido, sin bypass). Lote B (Programador): normalizar/deduplicar/promover a `jobs.json` solo con evidencia. Lote C (Verificador): QA/build/tests/reglas y veredicto. Coordinador gatea alcance y push (aceptación explícita). Sin inventar datos ni auto-postular/contactar. |
+| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | En curso | 20% | V6-6a hecho (local/UI): marcar candidato "Para revisar", filtro "Solo para revisar", exportar cola CSV; sin tocar `jobs.json`. Pendiente V6-6b Lote A (Investigador): validar evidencia por lotes. V6-6c Lote B: promover con evidencia confirmada. V6-6d Lote C: QA. |
+
+| V6-7 | Automatización + expansión de fuentes (agentes sin conflictos) | Pendiente | 0% | Lotes por rol: (A) Automatización/Operador (Programador+Coordinador) revisa runs/schedule/artifacts y corrige fallos; (B) Investigador busca/valida nuevas páginas/APIs/RSS públicas y TOS; (C) Programador integra adaptadores por fuente aprobada; (D) Verificador QA. Un lote/fuente a la vez, sin bypass ni auto-postulación. |
 
 Guardrails v1.6:
 - No auto-postular, no contactar, no bypass.

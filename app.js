@@ -787,8 +787,8 @@ function candidateDuplicateInfo(candidate, counts = duplicateCounts()) {
 const CANDIDATE_STATE_KEY = 'empleo-tracker-candidate-state-v1';
 const CANDIDATE_UI_KEY = 'empleo-tracker-candidate-ui-v1';
 function loadCandidateUi(){ try { return JSON.parse(localStorage.getItem(CANDIDATE_UI_KEY)||'{}')||{}; } catch { return {}; } }
-function saveCandidateUi(){ try { localStorage.setItem(CANDIDATE_UI_KEY, JSON.stringify({ onlyNew: !!$('candidate-only-new')?.checked, hideSeen: !!$('candidate-hide-seen')?.checked, dedupeUrl: !!$('candidate-dedupe-url')?.checked })); } catch {} }
-function applyCandidateUi(){ const ui=loadCandidateUi(); if(!$('candidate-only-new')) return; if(typeof ui.onlyNew==='boolean') $('candidate-only-new').checked=ui.onlyNew; if(typeof ui.hideSeen==='boolean') $('candidate-hide-seen').checked=ui.hideSeen; if(typeof ui.dedupeUrl==='boolean') $('candidate-dedupe-url').checked=ui.dedupeUrl; }
+function saveCandidateUi(){ try { localStorage.setItem(CANDIDATE_UI_KEY, JSON.stringify({ onlyNew: !!$('candidate-only-new')?.checked, hideSeen: !!$('candidate-hide-seen')?.checked, onlyReview: !!$('candidate-only-review')?.checked, dedupeUrl: !!$('candidate-dedupe-url')?.checked })); } catch {} }
+function applyCandidateUi(){ const ui=loadCandidateUi(); if(!$('candidate-only-new')) return; if(typeof ui.onlyNew==='boolean') $('candidate-only-new').checked=ui.onlyNew; if(typeof ui.hideSeen==='boolean') $('candidate-hide-seen').checked=ui.hideSeen; if(typeof ui.onlyReview==='boolean' && $('candidate-only-review')) $('candidate-only-review').checked=ui.onlyReview; if(typeof ui.dedupeUrl==='boolean') $('candidate-dedupe-url').checked=ui.dedupeUrl; }
 function loadCandidateState() {
   try { return JSON.parse(localStorage.getItem(CANDIDATE_STATE_KEY) || '{}') || {}; } catch { return {}; }
 }
@@ -802,12 +802,14 @@ function candidateUrlKey(candidate) {
 }
 function isCandidateSeen(candidate) { const k=candidateUrlKey(candidate); return Boolean(k && candidateState[k]?.seen); }
 function isCandidateDiscarded(candidate) { const k=candidateUrlKey(candidate); return Boolean(k && candidateState[k]?.discarded); }
+function isCandidateReview(candidate) { const k=candidateUrlKey(candidate); return Boolean(k && candidateState[k]?.review); }
 function markCandidate(urlKey, patch) { if(!urlKey) return; candidateState[urlKey] = { ...(candidateState[urlKey]||{}), ...patch, updatedAt: new Date().toISOString() }; saveCandidateState(); renderCandidates(); }
 
 function filteredCandidates() {
   const query = norm($('candidate-search')?.value);
   const onlyNew = $('candidate-only-new')?.checked;
   const hideSeen = $('candidate-hide-seen')?.checked;
+  const onlyReview = $('candidate-only-review')?.checked;
   const dedupeUrl = $('candidate-dedupe-url')?.checked;
   const today = new Date().toISOString().slice(0, 10);
   const combined = combinedCandidates();
@@ -819,6 +821,7 @@ function filteredCandidates() {
     const first = candidate['Primera detección'] ?? candidate['Primera detecci��n'];
     if (onlyNew && first !== today) return false;
     if (hideSeen && isCandidateSeen(candidate)) return false;
+    if (onlyReview && !isCandidateReview(candidate)) return false;
     const reviewState = String(candidate?.EstadoRevision || candidate?.VerificacionEstado || '').toLowerCase();
     if (!candidateMatchesProfile(candidate)) return false;
     const haystack = norm([candidate.Cargo, candidate.Empresa, candidate.Fuente, candidate['Categoría'], candidate['Categor��a'], candidate.Tags, candidate['Ubicación'], candidate['Ubicaci��n'], candidate.Modalidad, candidate.Tipo, candidate.Salario, candidate['Link original'], candidate.Notas].join(' '));
@@ -923,11 +926,12 @@ function renderCandidates() {
     const review = safe(candidate['EstadoRevision'] || candidate['Estado revisión'] || candidate['Estado revisi\u00f3n'] || candidate['Estado revisi��n'] || candidate['Estado revisi������n'] || candidate.Estado, 'Sin revisar');
     const seen = isCandidateSeen(candidate);
     const discarded = isCandidateDiscarded(candidate);
+    const reviewQueue = isCandidateReview(candidate);
     const urlKey = esc(candidateUrlKey(candidate));
-    const badges = `${isNew ? ' <span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? ' <span class="type-badge">Mi perfil</span>' : ''}${duplicate.possible ? ` <span class="type-badge duplicate">Posible dup. (${esc(duplicate.count)})</span>` : ''}${seen ? ' <span class="type-badge">Visto</span>' : ''}${discarded ? ' <span class="type-badge">Descartado local</span>' : ''}`;
-    const actions = `${link.startsWith('http') ? `<a class="button-link action-btn" href="${esc(link)}" target="_blank" rel="noopener">Abrir</a>` : ''}<button type="button" class="secondary mini" data-cand-action="seen" data-cand-url="${urlKey}">${seen ? 'No visto' : 'Visto'}</button>`;
+    const badges = `${isNew ? ' <span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? ' <span class="type-badge">Mi perfil</span>' : ''}${duplicate.possible ? ` <span class="type-badge duplicate">Posible dup. (${esc(duplicate.count)})</span>` : ''}${reviewQueue ? ' <span class="type-badge">Para revisar</span>' : ''}${seen ? ' <span class="type-badge">Visto</span>' : ''}${discarded ? ' <span class="type-badge">Descartado local</span>' : ''}`;
+    const actions = `${link.startsWith('http') ? `<a class="button-link action-btn" href="${esc(link)}" target="_blank" rel="noopener">Abrir</a>` : ''}<button type="button" class="secondary mini" data-cand-action="review" data-cand-url="${urlKey}">${reviewQueue ? 'Quitar revisión' : 'Para revisar'}</button><button type="button" class="secondary mini" data-cand-action="seen" data-cand-url="${urlKey}">${seen ? 'No visto' : 'Visto'}</button>`;
     const fecha = safe(candidate.Publicado || candidate['Primera detección'] || candidate['Primera detecci\u00f3n'] || candidate['Primera detecci��n'] || candidate['Primera detecci������n'] || candidate['Última detección'] || candidate['Ultima deteccion']);
-    const estado = discarded ? 'Descartado local' : (seen ? 'Visto (sin verificar)' : 'Candidato (sin verificar)');
+    const estado = discarded ? 'Descartado local' : (reviewQueue ? 'Para revisar (sin verificar)' : (seen ? 'Visto (sin verificar)' : 'Candidato (sin verificar)'));
     const ubicacion = safe(candidate['Ubicación'] ?? candidate['Ubicaci\u00f3n'] ?? candidate['Ubicaci��n'] ?? candidate['Ubicaci������n']);
     const categoria = safe(candidate['Categoría'] ?? candidate['Categor\u00eda'] ?? candidate['Categor��a'] ?? candidate['Categor������a']);
     const salario = safe(candidate.Salario || candidate['Salario '] || candidate.salary);
@@ -943,6 +947,22 @@ function renderCandidates() {
   $('candidate-live-status').textContent = candidateStatusText();
   updateCandidateProfileNote();
   updateProfileStatus();
+}
+
+function exportCandidateQueueCsv() {
+  const { combined } = filteredCandidates();
+  const list = combined.filter(isCandidateReview);
+  const headers = ['Cargo','Empresa','Fuente','Link original','Ubicación','Modalidad','Salario','Fecha','Match con perfil','Ranking','Ley inclusión','Estado revisión local'];
+  const rows = list.map((c) => [
+    c.Cargo, c.Empresa, c.Fuente, c['Link original'],
+    c['Ubicación'] ?? c['Ubicaci��n'] ?? c['Ubicaci������n'],
+    c.Modalidad, c.Salario,
+    c.Publicado || c['Primera detección'] || c['Primera detecci��n'] || c['Primera detecci������n'],
+    c['Match con perfil'], c.Ranking, c['Ley inclusión'] ?? c['Ley inclusi��n'],
+    'Para revisar'
+  ].map(v => v ?? 'No verificado'));
+  downloadText('empleo-tracker-cola-revision-candidatos.csv', '\ufeff' + csv(headers, rows), 'text/csv;charset=utf-8');
+  showToast(`${list.length} candidatos en cola de revisión exportados.`);
 }
 
 function exportCandidatesCsv() {
@@ -1482,15 +1502,18 @@ $('candidate-only-new').addEventListener('change', renderCandidates);
     if (!url) return;
     if (action === 'seen') markCandidate(url, { seen: !candidateState[url]?.seen });
     if (action === 'discard') markCandidate(url, { discarded: !candidateState[url]?.discarded });
+    if (action === 'review') markCandidate(url, { review: !candidateState[url]?.review });
   });
   const onCandUi = () => { saveCandidateUi(); renderCandidates(); };
   $('candidate-only-new')?.removeEventListener?.('change', renderCandidates);
   $('candidate-only-new')?.addEventListener('change', onCandUi);
   $('candidate-hide-seen')?.addEventListener('change', onCandUi);
+  $('candidate-only-review')?.addEventListener('change', onCandUi);
   $('candidate-dedupe-url')?.addEventListener('change', onCandUi);
   $('candidate-clear-local')?.addEventListener('click', () => { candidateState={}; saveCandidateState(); showToast('Estado local de candidatos limpiado (vistos).'); renderCandidates(); });
 $('refresh-candidates').addEventListener('click', refreshCandidates);
 $('export-candidates').addEventListener('click', exportCandidatesCsv);
+  $('export-candidate-queue')?.addEventListener('click', exportCandidateQueueCsv);
   $('export-seguimiento')?.addEventListener('click', exportSeguimientoCsv);
   $('seguimiento-list')?.addEventListener('input', (e)=>{ const n=e.target.closest('[data-seg-next]'); const r=e.target.closest('[data-seg-rem]'); if(n) setSeguimiento(n.getAttribute('data-seg-next'), {next:n.value}); if(r) setSeguimiento(r.getAttribute('data-seg-rem'), {reminder:r.value}); });
 $('run-live-search').addEventListener('click', runLiveSearch);

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=d97b385622">
+  <link rel="stylesheet" href="styles.css?v=6c5ef3a8c3">
 </head>
 <body>
   <script>
@@ -209,6 +209,7 @@
       <div class="toolbar">
         <button id="refresh-candidates" type="button">Actualizar lista programada</button>
         <button id="export-candidates" type="button">Exportar candidatos CSV</button>
+        <button id="export-candidate-queue" type="button">Exportar cola revisión CSV</button>
         <button id="run-live-search" class="primary" type="button">Buscar ahora (en vivo)</button>
         <button id="edit-profile" type="button">Mi búsqueda / carrera</button>
         <a class="button" id="run-full-search" href="https://github.com/daos209/empleo-tracker-plus/actions/workflows/daily-scan.yml" target="_blank" rel="noopener">Ejecutar búsqueda completa en GitHub</a>
@@ -218,6 +219,7 @@
         <label>Buscar candidato <input id="candidate-search" type="search" placeholder="Cargo, empresa, fuente, categoría, ubicación, modalidad"></label>
         <label class="check"><input id="candidate-only-new" type="checkbox"> Solo primera detección hoy</label>
         <label class="check"><input id="candidate-hide-seen" type="checkbox"> Ocultar vistos</label>
+        <label class="check"><input id="candidate-only-review" type="checkbox"> Solo para revisar</label>
         <label class="check"><input id="candidate-dedupe-url" type="checkbox" checked> Deduplicar URL</label>
         <button id="candidate-clear-local" type="button" class="secondary">Limpiar vistos</button>
       </div>
@@ -416,12 +418,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=d97b385622"></script>
-  <script src="data/companies.js?v=d97b385622"></script>
-  <script src="data/contacts.js?v=d97b385622"></script>
-  <script src="data/candidates.js?v=d97b385622"></script>
-  <script src="data/source-report.js?v=d97b385622"></script>
-  <script src="data/status.js?v=d97b385622"></script>
-  <script src="app.js?v=d97b385622"></script>
+  <script src="data/jobs.js?v=6c5ef3a8c3"></script>
+  <script src="data/companies.js?v=6c5ef3a8c3"></script>
+  <script src="data/contacts.js?v=6c5ef3a8c3"></script>
+  <script src="data/candidates.js?v=6c5ef3a8c3"></script>
+  <script src="data/source-report.js?v=6c5ef3a8c3"></script>
+  <script src="data/status.js?v=6c5ef3a8c3"></script>
+  <script src="app.js?v=6c5ef3a8c3"></script>
 </body>
 </html>
