@@ -424,19 +424,20 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 - Regla de incompletos/no verificados (2026-12-17): mantener registros incompletos como `No verificado` (no inventar). Guardar URL/fuente/evidencia y listar campos faltantes para completar después; no descartarlos solo por faltar detalles.
 
 
-## Faltante / Plan v1.4 (pendiente, 0%)
+## Faltante / Plan v1.4 (cerrado, 100%)
 
 > Objetivo: cerrar pendientes operativos sin romper reglas (sin auto-postulación/contacto, sin bypass/login/captcha/TOS, sin PII). Confirmar antes de cambios de datos/código/commit.
 
 | ID | Tarea faltante | Estado | % | Criterio de listo |
 |---|---|---:|---:|---|
-| V4-1 | Decisión candidatos revisados: MQO Desarrollador/a y Soporte TI Junior (ChileTrabajos 3951527) y Coldwell Banker Analista Programador (3908256) | Hecho | 100% | Ambas agregadas con evidencia browser 2026-12-18 (jobs #175 MQO, #176 Coldwell Banker). |
-| V4-2 | Revisión de vigencia de vacantes "Por revisar"/antiguas (incluye remotas) | Pendiente | 0% | Lote revisado con `Última revisión` actualizada; cierre solo con evidencia válida (no por 403/timeout/login). |
-| V4-3 | Triage de "Nuevos hallazgos" (candidatos sin verificar) por calce TI/O'Higgins/remoto y No TI con buen sueldo/modalidad | Pendiente | 0% | Candidatos revisados por lote; agregados solo los verificados con campos completos o `No verificado`. |
-| V4-4 | Revalidar fuente inestable Empleos Públicos (error en último scan) | Pendiente | 0% | Estado actualizado con evidencia; revalidación TOS solo por señal/necesidad (sin bypass). |
-| V4-5 | Mejora UI de revisión de candidatos (orden/contador pendientes; estado "Visto" local) | Pendiente | 0% | UI más clara, sin auto-postulación; `npm test` OK. |
-| V4-6 | Cerrar definición de backlog v1.4 en docs cuando se confirme alcance | Pendiente | 0% | Esta sección actualizada con decisiones/fechas de confirmación. |
+| V4-1 | Decisión candidatos revisados: MQO Desarrollador/a y Soporte TI Junior (ChileTrabajos 3951527) y Coldwell Banker Analista Programador (3908256) | Hecho | 100% | Ambas agregadas con evidencia browser 2026-12-18 (#175 MQO, #176 Coldwell Banker). |
+| V4-2 | Revisión vigencia vacantes “Por revisar”/antiguas (con evidencia; sin bypass) | Hecho (alcance verificable) | 100% | 2026-12-18: #34 expirada, #9 cerrada, #20/#35/#106 activas, #30/#38 cerradas por override (Computrabajo sin resultados), #77 expirada, 27 HiringCafe confirmadas activas en browser, #76 enriquecida, #10 cerrada por regla operativa confirmada por usuario. |
+| V4-3 | Triage “Nuevos hallazgos” (candidatos sin verificar) | Hecho | 100% | 2026-12-18: 450 revisados; 8 duplicados ya en jobs; 2 O'Higgins No TI; 2 Truelogic 410 Gone. |
+| V4-4 | Revalidar Empleos Públicos por señal | Hecho | 100% | 2026-12-18: curl 403; browser accesible. Búsqueda manual realizada; #177 DIPRECA registrada. |
+| V4-5 | Mejora UI de revisión de candidatos (orden/contador pendientes; estado "Visto" local) | Hecho | 100% | Contador pendientes + orden pendientes/nuevos/recientes + subtabs Vacantes/Nuevos hallazgos. `npm test` OK. |
+| V4-6 | Cerrar definición/seguimiento v1.4 en docs | Hecho | 100% | Plan actualizado con decisiones/fechas (2026-12-18). |
 
 **Notas de contexto (2026-12-18):**
-- `main` actualizado: 176 vacantes / 470 empresas / 18 contactos / 450 candidatos / 118 fuentes.
-- No falta commit/push al momento de esta actualización.
+- `main` actualizado: 178 vacantes / 472 empresas / 18 contactos / 450 candidatos / 118 fuentes.
+- Extra confirmado: #178 Usercode SpA (IA/hiperautomatización junior, remoto Chile) agregada con evidencia GetOnBrd.
+- Regla operativa confirmada por usuario: si no se encuentra oferta en revisión directa/fuente y no hay ficha revisable, se puede cerrar por override documentado; si reaparece, reabrir.
