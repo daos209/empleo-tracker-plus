@@ -1378,8 +1378,12 @@ renderCvVersion();
 renderCvTarget();
 render();
 updateProfileStatus();
-const initialTab = location.hash.replace('#', '');
-if (initialTab && document.querySelector(`.tab[data-tab="${initialTab}"]`)) switchTab(initialTab);
+function syncTabFromHash(){
+  const t = (location.hash || '').replace('#','').trim();
+  if (t && document.querySelector(`.tab[data-tab="${t}"]`)) switchTab(t);
+}
+window.addEventListener('hashchange', syncTabFromHash);
+syncTabFromHash();
 
 // `contacts` includes verified employers and inclusion channels; keep source links available in rendered output.
 void contacts;
