@@ -5,6 +5,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 ## Objetivo
 - Empleo Tracker + (Chile + remoto/LATAM): vacantes TI/adyacente/no TI, con evidencia.
 - Prioridad: O'Higgins/Chimbarongo–Rancagua–Curicó y soporte TI/junior (según perfil). También inclusión/no TI.
+- Alcance perfil (registrado): informática/TI puede incluir TI núcleo (soporte/dev/redes), adyacente (admin/sistemas/Excel) y roles con IA/automatización; clasificar por evidencia/funciones reales, no por palabra aislada. Sin PII.
 - No auto-postular, no contactar, no enviar mensajes.
 
 ## Reglas críticas
