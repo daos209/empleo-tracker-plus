@@ -16,6 +16,7 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 - No inventar campos; usar `No verificado` cuando falte evidencia.
 - No exponer PII/secrets.
 - Cierres (Cerrada/Expirada/Descartada): solo con evidencia o override explícito del usuario; conservar registro, Ranking E, % 0.
+- Regla operativa confirmada (2026-12-18): puede aplicarse cierre "No encontrada en revisión" cuando no hay ficha revisable y búsqueda directa en fuente por cargo+empresa no devuelve la oferta; documentar nota+fecha+evidencia. Si reaparece, reabrir. Mantener confirmación antes de cambios/commit/push.
 
 ## Salida esperada
 - Plan corto, estado actual, riesgo/bloqueo, siguiente acción.
