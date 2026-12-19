@@ -122,17 +122,17 @@ async function main() {
   const maxResults = Number(config.output?.maxResults ?? 100);
   const onlyVerified = config.output?.onlyVerified !== false;
 
-  const candidates = enriched.filter(j => j.score >= minScore).slice(0, Math.max(maxResults * 3, maxResults));
+  const candidates = enriched.filter(j => j.score >= minScore);
   const selected = [];
   const seenFinal = new Set();
   for (const j of candidates) {
     const key = norm(j.url && j.url !== "No verificado" ? j.url : `${j.company}|${j.title}`);
-    if (seenFinal.has(key)) continue;
+    if (seenFinal.has(key)) continue; // dedupe only
     const urlStatus = await verifyUrl(j.url);
     const isDead = /^HTTP (404|410| gone)$/i.test(urlStatus) || urlStatus.startsWith("HTTP 404") || urlStatus.startsWith("HTTP 410");
-    if (onlyVerified && isDead) continue;
+    // no omitir empleos: se marcan caídos/no verificados, pero se incluyen
     seenFinal.add(key);
-    selected.push({ ...j, urlStatus });
+    selected.push({ ...j, urlStatus, isDead });
     if (selected.length >= maxResults) break;
   }
 
@@ -145,9 +145,9 @@ async function main() {
   lines.push(`- Modo: ${config.output?.mode || "report_only_no_apply"}`);
   lines.push(`- Fuentes consultadas: ${(config.sources||[]).filter(s=>s.enabled).map(s=>s.type).join(", ") || "ninguna"}`);
   lines.push(`- Hallazgos evaluados: ${enriched.length}`);
-  lines.push(`- Seleccionados (score>=${minScore}, verificados=${onlyVerified}): ${selected.length}`);
+  lines.push(`- Seleccionados (sin omitir; score>=${minScore}, verificados=${onlyVerified}): ${selected.length}`);
   lines.push("");
-  lines.push(`> Nota: reporte automatico de busqueda. No postula ni contacta. LinkedIn/sitios bloqueados quedan para revision manual.`);
+  lines.push(`> Nota: reporte automatico de busqueda. No postula ni contacta. No omite empleos: incluye caídos/no verificados marcados. LinkedIn/sitios bloqueados quedan para revision manual.`);
   lines.push("");
   if (errors.length) {
     lines.push("## Errores de fuente");

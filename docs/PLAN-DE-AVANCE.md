@@ -463,6 +463,18 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V5-E2 | Páginas/fuentes de trabajo: revisión | Hecho | 100% | 119 fuentes revisadas (2026-12-19): categoría/acceso/TOS/última revisión registradas. URLs rotas corregidas con navegador (Radar Laboral, Empleo 360, mintrab ley inclusión). Se mantuvieron fuentes bloqueadas/anti-bot marcadas como restringidas/manual. |
 | V5-E3 | Páginas/fuentes de inclusión laboral: revisión | Hecho | 100% | Fuentes de inclusión clasificadas y revisadas (2026-12-19). Corregidas referencias MinTrabajo/Subtrab por navegador; dominios caídos (empleosinclusivos.cl, subdominios antiguos) marcados con evidencia. Sin confundir mención con cumplimiento Ley 21.015. |
 
+## Plan v1.6 (automatización segura, acotada)
+
+| ID | Tarea | Estado | % | Criterio de listo |
+|---|---|---:|---:|---|
+| V6-1 | GitHub Actions búsqueda diaria (sin PC) | Hecho | 100% | Workflow diario/manual ejecuta búsqueda segura y publica artifact en `reports/daily/`. Sin commit/push automático, sin postulación/contacto. No omite empleos (incluye todos los hallazgos, marcando score/URL). |
+| V6-2 | Mejoras pequeñas (opcional) | Pendiente | 0% | Solo con confirmación explícita; 1 mejora por vez; sin auto-edición repo ni loops de agentes. |
+
+Guardrails v1.6:
+- No auto-postular, no contactar, no bypass.
+- Sin loops de “mejora infinita”: máximo 1 corrida diaria programada + mejoras solo por tarea confirmada.
+- Fuentes solo públicas/permitidas; hallazgos como candidatos/no verificados.
+
 Notas v1.5:
 - Tracker actual: 186 vacantes / 474 empresas / 18 contactos / 450 candidatos / 119 fuentes.
 - Varias vacantes abiertas siguen sin sueldo numérico publicado (algunas solo en fuentes con login/captcha/anti-bot).

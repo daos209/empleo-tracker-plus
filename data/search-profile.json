@@ -1,123 +1,124 @@
 {
-    "name":  "Buscar empleos diarios (manual/auto)",
-    "schedule":  "daily",
-    "windowHours":  24,
-    "sources":  [
-                    {
-                        "url":  "https://www.getonbrd.com/api/v0/categories/programming/jobs?per_page=50\u0026page=1",
-                        "type":  "getonbrd_api",
-                        "enabled":  true
-                    },
-                    {
-                        "url":  "https://www.getonbrd.com/api/v0/categories/data-science-analytics/jobs?per_page=50\u0026page=1",
-                        "type":  "getonbrd_api",
-                        "enabled":  true
-                    },
-                    {
-                        "url":  "https://www.getonbrd.com/api/v0/categories/sysadmin-devops-qa/jobs?per_page=50\u0026page=1",
-                        "type":  "getonbrd_api",
-                        "enabled":  true
-                    },
-                    {
-                        "url":  "https://www.getonbrd.com/api/v0/categories/cybersecurity/jobs?per_page=50\u0026page=1",
-                        "type":  "getonbrd_api",
-                        "enabled":  true
-                    },
-                    {
-                        "url":  "https://www.getonbrd.com/api/v0/categories/customer-support/jobs?per_page=50\u0026page=1",
-                        "type":  "getonbrd_api",
-                        "enabled":  true
-                    },
-                    {
-                        "name":  "LinkedIn",
-                        "reason":  "No automatizar login/scraping; revisar manualmente por alto riesgo de bloqueo",
-                        "type":  "manual_only"
-                    },
-                    {
-                        "name":  "Laborum/Computrabajo",
-                        "reason":  "Paginas dinamicas/bloqueo variable; usar revision manual o URL directa",
-                        "type":  "manual_only"
-                    }
-                ],
-    "filters":  {
-                    "locationPriority":  [
-                                             "Remoto Chile",
-                                             "Remoto LATAM",
-                                             "O\u0027Higgins",
-                                             "Chimbarongo",
-                                             "San Fernando",
-                                             "Rengo",
-                                             "CuricÃƒÆ’Ã‚Â³",
-                                             "Teno"
-                                         ],
-                    "excludeLocationKeywords":  [
-                                                    "Santiago presencial",
-                                                    "hÃƒÆ’Ã‚Â­brido semanal Santiago"
-                                                ],
-                    "modalityPriority":  [
-                                             "remoto",
-                                             "teletrabajo",
-                                             "hibrido esporadico",
-                                             "presencial O\u0027Higgins"
-                                         ],
-                    "maxOnsitePerMonth":  1,
-                    "levels":  [
-                                   "trainee",
-                                   "junior",
-                                   "ley 21.015",
-                                   "inclusion",
-                                   "discapacidad"
-                               ],
-                    "roles":  [
-                                  "soporte ti",
-                                  "mesa de ayuda",
-                                  "helpdesk",
-                                  "analista programador",
-                                  "desarrollador",
-                                  "backend",
-                                  "full stack",
-                                  "qa",
-                                  "back office",
-                                  "atencion al cliente"
-                              ],
-                    "techKeywords":  [
-                                         "laravel",
-                                         "php",
-                                         "mysql",
-                                         "postgresql",
-                                         "sql server",
-                                         "api rest",
-                                         "angular",
-                                         "typescript",
-                                         "javascript",
-                                         "react",
-                                         "python",
-                                         "docker",
-                                         "aws",
-                                         "windows",
-                                         "linux",
-                                         "redes",
-                                         "active directory",
-                                         "ciberseguridad",
-                                         "excel"
-                                     ],
-                    "excludeKeywords":  [
-                                            "senior",
-                                            "lead",
-                                            "jefe",
-                                            "5 aÃƒÆ’Ã‚Â±os",
-                                            "practica profesional no remunerada"
-                                        ],
-                    "trackCompanies":  [
-                                           "Encaja",
-                                           "BC TecnologÃƒÆ’Ã‚Â­a",
-                                           "SISU"
-                                       ]
-                },
-    "output":  {
-                   "reportPath":  "reports/daily/job-search-latest.md",
-                   "mode":  "report_only_no_apply",
-                   "minScore":  1,
-                   "maxResults":  50
-               }
+  "name": "Buscar empleos diarios (manual/auto)",
+  "schedule": "daily",
+  "windowHours": 24,
+  "sources": [
+    {
+      "url": "https://www.getonbrd.com/api/v0/categories/programming/jobs?per_page=50&page=1",
+      "type": "getonbrd_api",
+      "enabled": true
+    },
+    {
+      "url": "https://www.getonbrd.com/api/v0/categories/data-science-analytics/jobs?per_page=50&page=1",
+      "type": "getonbrd_api",
+      "enabled": true
+    },
+    {
+      "url": "https://www.getonbrd.com/api/v0/categories/sysadmin-devops-qa/jobs?per_page=50&page=1",
+      "type": "getonbrd_api",
+      "enabled": true
+    },
+    {
+      "url": "https://www.getonbrd.com/api/v0/categories/cybersecurity/jobs?per_page=50&page=1",
+      "type": "getonbrd_api",
+      "enabled": true
+    },
+    {
+      "url": "https://www.getonbrd.com/api/v0/categories/customer-support/jobs?per_page=50&page=1",
+      "type": "getonbrd_api",
+      "enabled": true
+    },
+    {
+      "name": "LinkedIn",
+      "reason": "No automatizar login/scraping; revisar manualmente por alto riesgo de bloqueo",
+      "type": "manual_only"
+    },
+    {
+      "name": "Laborum/Computrabajo",
+      "reason": "Paginas dinamicas/bloqueo variable; usar revision manual o URL directa",
+      "type": "manual_only"
+    }
+  ],
+  "filters": {
+    "locationPriority": [
+      "Remoto Chile",
+      "Remoto LATAM",
+      "O'Higgins",
+      "Chimbarongo",
+      "San Fernando",
+      "Rengo",
+      "CuricÃƒÆ’Ã‚Â³",
+      "Teno"
+    ],
+    "excludeLocationKeywords": [
+      "Santiago presencial",
+      "hÃƒÆ’Ã‚Â­brido semanal Santiago"
+    ],
+    "modalityPriority": [
+      "remoto",
+      "teletrabajo",
+      "hibrido esporadico",
+      "presencial O'Higgins"
+    ],
+    "maxOnsitePerMonth": 1,
+    "levels": [
+      "trainee",
+      "junior",
+      "ley 21.015",
+      "inclusion",
+      "discapacidad"
+    ],
+    "roles": [
+      "soporte ti",
+      "mesa de ayuda",
+      "helpdesk",
+      "analista programador",
+      "desarrollador",
+      "backend",
+      "full stack",
+      "qa",
+      "back office",
+      "atencion al cliente"
+    ],
+    "techKeywords": [
+      "laravel",
+      "php",
+      "mysql",
+      "postgresql",
+      "sql server",
+      "api rest",
+      "angular",
+      "typescript",
+      "javascript",
+      "react",
+      "python",
+      "docker",
+      "aws",
+      "windows",
+      "linux",
+      "redes",
+      "active directory",
+      "ciberseguridad",
+      "excel"
+    ],
+    "excludeKeywords": [
+      "senior",
+      "lead",
+      "jefe",
+      "5 aÃƒÆ’Ã‚Â±os",
+      "practica profesional no remunerada"
+    ],
+    "trackCompanies": [
+      "Encaja",
+      "BC TecnologÃƒÆ’Ã‚Â­a",
+      "SISU"
+    ]
+  },
+  "output": {
+    "reportPath": "reports/daily/job-search-latest.md",
+    "mode": "report_only_no_apply",
+    "minScore": 0,
+    "maxResults": 500,
+    "onlyVerified": false
+  }
 }

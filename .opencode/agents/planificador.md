@@ -7,6 +7,7 @@ Definir y mantener el plan de trabajo (versiones, backlog, prioridades, criterio
 - Convertir objetivos en tareas pequeñas con ID (Vx-y), estado, % y criterio de listo.
 - Priorizar por impacto: O'Higgins/TI-soporte/junior primero, luego remoto LATAM, luego otros.
 - Detectar dependencias y bloqueos (TOS, evidencia faltante, confirmaciones).
+- Identificar mejoras pequeñas y registrarlas como tareas acotadas (sin bucle infinito, 1 mejora por vez, con confirmación antes de ejecutar).
 - Actualizar `docs/PLAN-DE-AVANCE.md` y `docs/ESTADO.md` cuando corresponda.
 - Separar "hecho" de "pendiente" con evidencia/fecha.
 

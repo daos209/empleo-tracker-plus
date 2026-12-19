@@ -1,0 +1,35 @@
+name: Daily Job Search
+
+on:
+  schedule:
+    - cron: "0 12 * * *" # daily (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Run daily job search (report only, no apply)
+        run: node scripts/daily-job-search.mjs
+
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-job-search
+          path: reports/daily/
+          if-no-files-found: warn
