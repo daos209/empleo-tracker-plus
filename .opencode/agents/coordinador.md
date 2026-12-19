@@ -43,6 +43,9 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 - Asignar un dueño por frente/archivo; no solapar agentes en el mismo archivo.
 - Confirmar orden y dependencias antes de ejecutar.
 
+## URL patterns por fuente
+- Consultar `reports/url-patterns/README.md` (un archivo por fuente) antes de buscar/navegar URLs.
+
 ## No conflictos
 - No editar en paralelo el mismo archivo que otro agente.
 - Antes de delegar: definir archivo/alcance dueño.

@@ -12,7 +12,7 @@ Buscar y verificar vacantes/fuentes con evidencia pública, sin violar TOS.
 
 ## Reglas obligatorias
 - No bypass/login/captcha/anti-bot. No scraping donde TOS lo prohíba.
-- No asumir rutas URL por intuición; cada sitio tiene su estructura. Usar buscador/filtros de la página (navegador manual-asistido cuando haga falta) para obtener la URL real. Si una ruta da 404 o se confirma un patrón útil, registrarlo en `reports/url-patterns.md`.
+- No asumir rutas URL por intuición; cada sitio tiene su estructura. Usar buscador/filtros de la página (navegador manual-asistido cuando haga falta) para obtener la URL real. Si una ruta da 404 o se confirma un patrón útil, registrarlo en `reports/url-patterns/ (índice) + reports/url-patterns.md (puntero)`.
 - No inventar datos; faltantes = `No verificado`.
 - 404/403/timeout/redirect a listado no es cierre por sí solo (salvo evidencia explícita o override confirmado).
 - Regla operativa confirmada (2026-12-18): si la URL no muestra ficha revisable y la búsqueda directa en la fuente por cargo+empresa no devuelve la oferta, se puede marcar **Cerrada (No encontrada en revisión)** con nota+fecha+evidencia. Si reaparece, reabrir. No aplicar cuando el bloqueo es captcha/login/anti-bot sin poder buscar (queda No verificado).

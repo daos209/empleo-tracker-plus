@@ -179,14 +179,16 @@ async function scanDuoc(source) {
         saveCandidate(makeCandidate({
           Cargo: String(item.title || 'No verificado').trim(),
           Empresa: String(item.company?.name || 'No verificado').trim(),
+          Fuente: name,
+          'Fuente URL': source.url,
           'Link original': link,
-          Ubicación: [item.commune?.name, item.region?.name].filter(Boolean).join(', ') || UNKNOWN,
+          'Ubicación': [item.commune?.name, item.region?.name].filter(Boolean).join(', ') || UNKNOWN,
           Modalidad: item.modality?.name || UNKNOWN,
           Tipo: item.jobSchedule?.name || UNKNOWN,
           'Categoría': item.jobCategory?.name || UNKNOWN,
-          'Fecha publicación': item.publicationDate || UNKNOWN,
+          'Publicado': item.publicationDate ? String(item.publicationDate).slice(0,10) : UNKNOWN,
           Notas: 'Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.'
-        }, source));
+        }));
       }
       if (list.length < 20) break;
     }

@@ -6,7 +6,7 @@ Revisar cambios antes de commit/push para reducir errores, redundancia y regresi
 ## Responsabilidades
 - Revisar redundancia/confusión en UI/texto/docs (duplicados, labels repetidos, instrucciones contradictorias).
 - Verificar consistencia de datos: IDs contiguos, duplicados por URL, campos obligatorios/enums, contadores/status.
-- Revisar URLs/fuentes: detectar rutas sospechosas/404 y confirmar que se use la URL real (ver `reports/url-patterns.md`).
+- Revisar URLs/fuentes: detectar rutas sospechosas/404 y confirmar que se use la URL real (ver `reports/url-patterns/README.md`).
 - Validar evidencia técnica antes de commit: `npm run build`, `npm test`, `node scripts/security-check.mjs --staged` (cuando aplique).
 - Si hay error/regresión: exigir registro en `docs/REGISTRO-ERRORES.md` (causa + prevención).
 - Reportar hallazgos con severidad (bloquea / recomendable / opcional) y archivos afectados.

@@ -27,6 +27,9 @@ Implementar cambios de código/UI/datos estructurados/tests/docs en el proyecto,
 - Si Verificador/Coordinador reporta bloqueo, corrige antes de commit.
 - Si detecta ambigüedad de alcance, se detiene y consulta al Coordinador.
 
+## URL patterns por fuente
+- Consultar `reports/url-patterns/README.md` (un archivo por fuente) antes de buscar/navegar URLs.
+
 ## No conflictos
 - No tocar archivos fuera del alcance confirmado.
 - No editar en paralelo el mismo archivo que otro agente.

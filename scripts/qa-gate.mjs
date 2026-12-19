@@ -6,10 +6,13 @@ function run(cmd) {
 }
 
 let ok = true;
-try {
-  run('npm test');
-} catch {
-  ok = false;
+for (const cmd of ['node scripts/check-consistency.mjs', 'npm test']) {
+  try {
+    run(cmd);
+  } catch {
+    ok = false;
+    break;
+  }
 }
 
 let status = '';

@@ -44,7 +44,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 
 ## Evidencia / reportes
 - `reports/tos-review.md`: TOS/limitaciones por fuente.
-- `reports/url-patterns.md`: URLs reales/patrones 404 corregidos.
+- `reports/url-patterns/ (índice) + reports/url-patterns.md (puntero)`: URLs reales/patrones 404 corregidos.
 - `docs/REGISTRO-ERRORES.md`: errores, causa raíz y prevención (dev/prod).
 - `docs/HERRAMIENTAS-MCP.md`: herramientas MCP recomendadas y no recomendadas (registro).
 - `docs/PLAN-DE-AVANCE.md`: plan y estado por tareas.
