@@ -807,7 +807,6 @@ function filteredCandidates() {
     if (onlyNew && first !== today) return false;
     if (hideSeen && isCandidateSeen(candidate)) return false;
     const reviewState = String(candidate?.EstadoRevision || candidate?.VerificacionEstado || '').toLowerCase();
-    if (hideDiscarded && (isCandidateDiscarded(candidate) || reviewState.startsWith('descartado'))) return false;
     if (!candidateMatchesProfile(candidate)) return false;
     const haystack = norm([candidate.Cargo, candidate.Empresa, candidate.Fuente, candidate['Categoría'], candidate['Categor��a'], candidate.Tags, candidate['Ubicación'], candidate['Ubicaci��n'], candidate.Modalidad, candidate.Tipo, candidate.Salario, candidate['Link original'], candidate.Notas].join(' '));
     return !query || haystack.includes(query);
