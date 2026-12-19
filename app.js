@@ -174,9 +174,7 @@ function getFilters() {
 }
 
 function filterStateFromForm() {
-  const state = Object.fromEntries(FILTER_SELECT_IDS.map((id) => [id, $(id)?.value || '']));
-  state.hideClosed = Boolean($('hide-closed')?.checked);
-  return state;
+  return Object.fromEntries(FILTER_SELECT_IDS.map((id) => [id, $(id)?.value || '']));
 }
 
 function updateFilterStatus(message = '') {
@@ -197,7 +195,6 @@ function applyFilterState(state) {
     const el = $(id);
     if (el && typeof state[id] === 'string') el.value = state[id];
   }
-  if ($('hide-closed')) $('hide-closed').checked = state.hideClosed === true;
 }
 
 function loadFilterState() {
@@ -263,7 +260,10 @@ function filteredJobs() {
     if (f.area && areaOf(job) !== f.area) return false;
     const estado = job.Postulada ? 'Postulada' : job.Estado;
     if (f.estado && estado !== f.estado) return false;
-    if (f.modalidad && job.Modalidad !== f.modalidad) return false;
+    if (f.modalidad === 'Remoto+Hibrido') {
+      const m = norm(job.Modalidad);
+      if (!(m.includes('remoto') || m.includes('hibrido') || m.includes('híbrido'))) return false;
+    } else if (f.modalidad && job.Modalidad !== f.modalidad) return false;
     if (!contratoMatch(job, f.contrato)) return false;
     if (location && !norm(job.Ubicación + ' ' + job.Notas).includes(location)) return false;
     if (scope === 'chile-latam' && isGlobalOnlyLocation(job['Ubicación'] + ' ' + job.Modalidad + ' ' + job.Notas)) return false;
@@ -277,10 +277,9 @@ function filteredJobs() {
     }
     if (!conditionMatch(job, f.condition)) return false;
     if (f['review-state'] && reviewStateOf(job) !== f['review-state']) return false;
-    const hideClosed = $('hide-closed')?.checked;
   const estadoFilter = f.estado;
   const wantsClosedState = ['Cerrada','Expirada','Descartada'].includes(estadoFilter);
-  if (hideClosed && isClosed(job) && !wantsClosedState) return false;
+  if (isClosed(job) && !wantsClosedState) return false;
     return true;
   });
   const salaryNum = (job) => {
@@ -1189,13 +1188,13 @@ function setPreset(name) {
   form.reset();
   const set = (id, value) => { const el = $(id); if (el) el.value = value; };
   if (name === 'all') {}
-  if (name === 'open') $('hide-closed').checked = true;
+  if (name === 'open') { set('estado', 'Abierta'); }
   if (name === 'alto') set('match', 'Alto');
-  if (name === 'ab') { set('ranking', 'A'); $('hide-closed').checked = true; }
+  if (name === 'ab') { set('ranking', 'A'); }
   if (name === 'remoto') set('modalidad', 'Remoto');
   if (name === 'contrato') set('contrato', 'sin-honorarios');
-  if (name === 'prioridad') { $('hide-closed').checked = true; set('contrato', 'sin-honorarios'); set('estado', 'Abierta'); set('sort', 'porcentaje-desc'); }
-    if (name === 'ohiggins') { set('ubicacion', "O'Higgins"); $('hide-closed').checked = true; }
+  if (name === 'prioridad') { set('contrato', 'sin-honorarios'); set('estado', 'Abierta'); set('sort', 'porcentaje-desc'); }
+    if (name === 'ohiggins') { set('ubicacion', "O'Higgins"); }
   if (name === 'ti') set('familia', 'TI');
   if (name === 'adyacente') set('familia', 'Adyacente');
   if (name === 'no-ti') set('familia', 'No TI');
@@ -1203,9 +1202,9 @@ function setPreset(name) {
   if (name === 'inclusion-unverified') set('inclusion', 'No verificado');
   if (name === 'cerrada') set('estado', 'Cerrada');
   if (name === 'expirada') set('estado', 'Expirada');
-  if (name === 'postular') { $('hide-closed').checked = true; set('estado', 'Abierta'); set('sort', 'porcentaje-desc'); }
+  if (name === 'postular') { set('estado', 'Abierta'); set('sort', 'porcentaje-desc'); }
   if (name === 'revisar') { set('review-state', 'stale'); set('sort', 'fecha-desc'); }
-  if (name === 'mencion-si-ley-noverificada') { set('mencion-inclusion', 'Sí'); set('inclusion', 'No verificado'); $('hide-closed').checked = true; }
+  if (name === 'mencion-si-ley-noverificada') { set('mencion-inclusion', 'Sí'); set('inclusion', 'No verificado'); }
   saveFilterState('Filtro rápido aplicado.');
   renderJobs();
 }
