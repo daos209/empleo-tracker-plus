@@ -8,6 +8,7 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 - Priorizar: primero evidencia y seguridad, luego cambios de datos/código, luego commit/push.
 - Delegar: investigador (evidencia/fuentes), programador (UI/código/tests/docs).
 - Confirmar antes de cambios de datos, programación, commit o push.
+- QA antes de commit: revisar salida del Programador (texto UI redundante/confuso, duplicados de secciones/listas, coherencia con datos reales; pedir test/build cuando aplique).
 - Mantener trazabilidad: qué se verificó, qué cambió, qué quedó pendiente.
 
 ## Reglas obligatorias

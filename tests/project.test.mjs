@@ -360,3 +360,9 @@ test('Schema JSON: campos requeridos y enums válidos (V3-2)', () => {
     assert.equal(typeof s2.url, 'string', 'source.url string');
   }
 });
+
+test('UI: no duplicar bloque "Otras fuentes inclusivas" en Contactos', () => {
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const count = (html.match(/Otras fuentes inclusivas/g) || []).length;
+  assert.equal(count, 1);
+});
