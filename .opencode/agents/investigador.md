@@ -15,6 +15,7 @@ Buscar y verificar vacantes/fuentes con evidencia pública, sin violar TOS.
 - No inventar datos; faltantes = `No verificado`.
 - 404/403/timeout/redirect a listado no es cierre por sí solo (salvo evidencia explícita o override confirmado).
 - Regla operativa confirmada (2026-12-18): si la URL no muestra ficha revisable y la búsqueda directa en la fuente por cargo+empresa no devuelve la oferta, se puede marcar **Cerrada (No encontrada en revisión)** con nota+fecha+evidencia. Si reaparece, reabrir. No aplicar cuando el bloqueo es captcha/login/anti-bot sin poder buscar (queda No verificado).
+- Antes de cerrar por "No encontrada en revisión", si solo un link está caído (ej. LinkedIn 404) buscar la misma oferta por cargo+empresa en otras fuentes públicas (ChileTrabajos/portal empresa/GetOnBrd/browser). Para LinkedIn usar navegador (sesión manual-asistida), no scraping/webfetch directo. Solo cerrar cuando no haya ficha revisable en la fuente original ni oferta equivalente encontrada en fuentes públicas revisadas; dejar evidencia de las búsquedas.
 - `Ley inclusión=Sí` solo con evidencia completa (empleador/tamaño/norma/obligación/credencial vigente).
 - No PII ni datos sensibles.
 
