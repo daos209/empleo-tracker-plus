@@ -458,6 +458,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V5-D1 | Detalle/sueldo por lotes (evidencia) | Hecho | 100% | Lotes 1-12: enriquecidas/revisadas/bloqueadas 59+ IDs (incl. #112 enriquecida por navegador; #41/#138 enriquecidas; #130 #113 #114 #115 #169 #170 #172 no encontradas en Duoc por navegador, cerradas con evidencia; #106 anti-bot Jobsora; #146 login IncluyeLaboral). #35 con salario publicado (boleta $1.000.000 líq, 1 mes). Sin inventar sueldos. |
 | V5-R1 | Regla anti-falso-cierre | Hecho | 100% | Antes de cerrar por "No encontrada en revisión", buscar cargo+empresa en otras fuentes. LinkedIn: usar navegador (sesión manual-asistida), no scraping/webfetch directo. |
 | V5-UI P2 | Tabla/badges más compactos | Hecho | 100% | CSS compactado (tabla/acciones/badges más densos) sin tocar datos/lógica. |
+| V5-5 | Nuevas fuentes seguras | Hecho | 100% | Agregada fuente oficial pública: BNE Listado OMIL (directorio). BNE/EmpleosPúblicos ya existían; sin scraping/bypass. |
 
 Notas v1.5:
 - Tracker actual: 182 vacantes / 474 empresas / 18 contactos / 450 candidatos / 118 fuentes.

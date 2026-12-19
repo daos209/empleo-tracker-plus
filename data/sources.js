@@ -711,5 +711,12 @@ window.EMPLEO_SOURCES = [
     "scan": false,
     "query": "",
     "note": "Revisión browser 2026-12-18: portal con vacantes inclusivas (ej. HR Assistant, Asesor de Compras). Manual/intake."
+  },
+  {
+    "name": "BNE Listado OMIL (oficial)",
+    "url": "https://www.bne.cl/listado-omil",
+    "scan": false,
+    "query": "Directorio oficial OMIL por comuna/región (incluye O'Higgins)",
+    "note": "Fuente oficial pública BNE/SENCE. Útil para contacto OMIL y vacantes locales; revisión manual. 2026-12-19."
   }
 ];
