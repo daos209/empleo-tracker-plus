@@ -474,7 +474,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 
 | V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | Hecho | 100% | V6-5a/c/d hechos. V6-5b validado contra APIs públicas (Remotive/Jobicy/RemoteOK/Arbeitnow) y adaptadores principales corregidos (GetOnBrd/ChileTrabajos/Duoc/normalizeModality). Monitoreo de nuevos adaptadores pasa a V6-7. |
 
-| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | En curso | 85% | V6-6a hecho (UI/cola local). V6-6b Lote A1+A2+A3+A4 hecho (evidencia; A4 generado por `npm run review:candidates`). V6-6c hecho: promovida #187 MQO Consulting SPA / Desarrollador(a) y Soporte TI Junior con evidencia confirmada; sin duplicado. V6-6d QA OK. Pendiente: revisión profunda/promoción de candidatos relevantes (ej. Maquintel junior #A4-5) con confirmación. |
+| V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | En curso | 92% | V6-6a hecho (UI/cola local). V6-6b hecho: lotes A1-A40 completados (evidencia inicial). Revisión profunda Maquintel junior (A4) en `reports/v6-6b-loteA4-maquintel.md`. V6-6c hecho: promovida #187 MQO Consulting SPA / Desarrollador(a) y Soporte TI Junior (confirmada). V6-6d QA OK. Pendiente: promoción solo con confirmación por vacante. |
 
 | V6-7 | Automatización + expansión de fuentes (agentes sin conflictos) | Pendiente | 0% | Lotes por rol: (A) Automatización/Operador (Programador+Coordinador) revisa runs/schedule/artifacts y corrige fallos; (B) Investigador busca/valida nuevas páginas/APIs/RSS públicas y TOS; (C) Programador integra adaptadores por fuente aprobada; (D) Verificador QA. Un lote/fuente a la vez, sin bypass ni auto-postulación. |
 
