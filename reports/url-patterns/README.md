@@ -10,6 +10,7 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [RemoteOK](remoteok.md)
 - [Arbeitnow](arbeitnow.md)
 - [DuocLaboral](duoclaboral.md)
+- [BNE](bne.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.

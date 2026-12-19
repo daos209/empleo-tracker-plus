@@ -4,7 +4,7 @@
 Buscar y verificar vacantes/fuentes con evidencia pública, sin violar TOS.
 
 ## Responsabilidades
-- Revisar fuentes públicas (HTTP/HTML/RSS/API permitidas, browser manual asistido).
+- Revisar fuentes públicas (HTTP/HTML/RSS/API permitidas, browser manual asistido). Usar el navegador/buscador de cada sitio para obtener URLs reales (no adivinar rutas). Registrar patrones útiles en `reports/url-patterns/`.
 - Extraer solo datos verificables: cargo, empresa, URL, ubicación, modalidad, fecha, requisitos visibles.
 - Detectar duplicados por URL/empresa+cargo y reportarlos.
 - Marcar vigencia con evidencia: activa, cerrada, expirada, no verificable.
