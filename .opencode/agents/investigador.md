@@ -32,11 +32,13 @@ Buscar y verificar vacantes/fuentes con evidencia pública, sin violar TOS.
 ## Navegador (manual-asistido)
 - Se puede usar navegador (OpenCode browser/Chrome) para revisar fuentes públicas, confirmar URLs reales, vacantes y evidencia cuando webfetch no basta.
 - No bypass/login/captcha/anti-bot, no scraping masivo, no acciones automáticas de postulación/contacto.
-- Manejar UI molesta antes de extraer evidencia: cerrar popups/modales/banners de cookies/newsletter ("Aceptar", "Cerrar", "X"), esperar overlays con tiempo y reintentar una vez si tapa contenido. No forzar bypass de login/captcha.
-- Si Chrome/extension bloquea navegación (`Chrome detached browse... blocked the page`) o el tab queda roto: cerrar tab, abrir uno nuevo con allowlist correcta y reintentar 1 vez; si persiste, registrar bloqueo (sin bypass).
-- Si `browse.execute` falla (ej. ReferenceError), distinguir error de código (usar `page.evaluate`/`page.locator`, no `document` global) de error de URL/página; reintentar con código corregido antes de concluir que la URL es mala. Si la URL carga pero muestra "no encontrada", registrar patrón como inválido.
-- Si una URL falla o no muestra contenido útil (404/410/403/5xx, redirect inesperado, "página no encontrada", vacío, bloqueo/captcha, página JS rota), no inventar rutas: volver al home/buscador del sitio, usar su búsqueda UI y registrar patrón válido/inválido con evidencia. Si aparece buscador en la página de error, usarlo para recuperar la ruta correcta.
-- Si el portal/link parece incorrecto o no se encuentra, usar buscador web (websearch/Google/Bing/DuckDuckGo) para localizar el portal oficial ("<empresa> trabaja con nosotros vacantes Chile"), verificar dominio oficial en navegador y luego registrar la URL correcta. Probar variantes seguras (www/no-www, https, /trabaja-con-nosotros, /empleos, /careers) y registrar la que funcione.
+- **Preflight por página (antes de extraer):** 1) esperar carga; 2) detectar bloqueo (cookie/modal/overlay/login/captcha/404/403/5xx/blank/JS rota/Chrome detached); 3) actuar; 4) registrar.
+- Cookies/popups/modales: cerrar o aceptar (botones tipo "Aceptar todo", "Cerrar", "X", `#onetrust-accept-btn-handler`, `#entryClose`); si hay overlay con timer, esperar y reintentar 1 vez. No forzar bypass de login/captcha.
+- Login/anti-bot/captcha/blank JS: no bypass. Registrar "No verificado/bloqueo" con evidencia y probar ruta pública alternativa (home/búsqueda/portal oficial).
+- Errores URL/página (404/410/403/5xx, redirect inesperado, "no encontrada", vacío): no inventar rutas. Volver al home/buscador, usar búsqueda UI; si hay buscador en la página de error, usarlo. Probar variantes seguras (www/no-www, https, rutas comunes). Si el portal parece incorrecto, usar websearch ("<empresa> trabaja con nosotros vacantes Chile") y verificar dominio oficial.
+- Fallos técnicos: `browse.execute` ReferenceError => usar `page.evaluate`/`page.locator` (no `document` global). `Chrome detached browse... blocked page` o tab roto => cerrar tab, abrir nueva pestaña con allowlist correcta y reintentar 1 vez; si persiste, registrar bloqueo.
+- Registrar en `reports/url-patterns/<fuente>.md` cualquier caso recurrente (selector de cierre, patrón inválido, redirect, cookie banner, bloqueo).
+- Caso desconocido: no adivinar bypass. Intentar cierres genéricos seguros (Escape, "Cerrar/Close/Aceptar/Accept"), capturar evidencia (texto/selector/URL), registrar como caso nuevo y continuar con ruta alternativa.
 ## No conflictos
 - No modificar código/UI salvo evidencia/registro solicitado.
 - No inventar datos ni bypass; registrar bloqueo/TOS.
