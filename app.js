@@ -1184,6 +1184,7 @@ function setPreset(name) {
   if (name === 'remoto') set('modalidad', 'Remoto');
   if (name === 'contrato') set('contrato', 'sin-honorarios');
   if (name === 'prioridad') { $('hide-closed').checked = true; set('contrato', 'sin-honorarios'); set('estado', 'Abierta'); set('sort', 'porcentaje-desc'); }
+    if (name === 'ohiggins') { set('ubicacion', "O'Higgins"); $('hide-closed').checked = true; }
   if (name === 'ti') set('familia', 'TI');
   if (name === 'adyacente') set('familia', 'Adyacente');
   if (name === 'no-ti') set('familia', 'No TI');
@@ -1314,6 +1315,24 @@ tabsNav?.addEventListener('keydown', (event) => {
   tabs[next].focus();
   tabs[next].click();
 });
+
+// P1 UI toggles
+const advBtn = $('toggle-advanced-filters');
+const setAdv = (show) => {
+  document.querySelectorAll('[data-advanced="1"]').forEach(el => { el.hidden = !show; });
+  if (advBtn) advBtn.textContent = show ? 'Ocultar filtros avanzados' : 'Mostrar filtros avanzados';
+  if (advBtn) advBtn.setAttribute('aria-expanded', show ? 'true' : 'false');
+};
+setAdv(false);
+if (advBtn) advBtn.addEventListener('click', () => setAdv(advBtn.getAttribute('aria-expanded') !== 'true'));
+const moreBtn = $('toggle-more-presets');
+const moreBox = $('more-presets');
+if (moreBtn && moreBox) moreBtn.addEventListener('click', () => {
+  const show = moreBox.hidden; moreBox.hidden = !show; moreBtn.textContent = show ? 'Menos filtros' : 'Más filtros';
+});
+$('export-jobs-top')?.addEventListener('click', () => $('export-jobs')?.click());
+$('save-filters-top')?.addEventListener('click', () => saveFilterState('Filtros guardados.'));
+$('clear-filters-top')?.addEventListener('click', () => { $('filters')?.reset(); render(); saveFilterState('Filtros limpiados.'); });
 
 // Filters
 const filters = $('filters');

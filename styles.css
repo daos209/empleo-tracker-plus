@@ -146,3 +146,15 @@ small.warn { color:var(--warn); font-weight:600; }
   .subtab{background:#1e293b;color:#e2e8f0;border-color:#475569}
   .subtab.active{background:#e2e8f0;color:#0f172a;border-color:#e2e8f0}
 }
+
+
+/* P1 UI */
+.action-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0;padding:10px 0;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0}
+.action-bar .primary{background:#0f172a;color:#fff;border:1px solid #0f172a}
+.action-bar button{padding:8px 12px;border-radius:8px}
+[data-advanced][hidden]{display:none !important}
+.quick{margin:8px 0}
+@media (prefers-color-scheme: dark){
+  .action-bar{border-color:#334155}
+  .action-bar .primary{background:#e2e8f0;color:#0f172a;border-color:#e2e8f0}
+}
