@@ -44,7 +44,7 @@ const safe = (value, fallback = UNKNOWN) => (value === undefined || value === nu
 function missingJobFields(job){
   const checks=[
     ['Empresa', job.Empresa],['Cargo', job.Cargo],['Ubicación', job['Ubicación']],['Modalidad', job.Modalidad],
-    ['Tipo contrato', job.Tipo],['Fecha publicación', job['Fecha publicación']],['Fecha cierre', job['Fecha cierre']],
+    ['Tipo contrato', job.Tipo],['Fecha publicación', job['Fecha publicación']],['Fecha cierre', job['Fecha cierre'] || job['Fecha expira']],
     ['Salario', job.Salario],['Requisitos', job.Requisitos],['Link original', job['Link original']],['Fuente', job.Fuente]
   ];
   return checks.filter(([,v])=>!isKnown(v)).map(([k])=>k);

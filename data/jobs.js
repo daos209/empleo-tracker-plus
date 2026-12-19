@@ -241,7 +241,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e819b9af1cd8dbd525ada",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-01-26"
   },
   {
     "id": 91,
@@ -302,7 +303,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43034b851e3e81749961cd9838e07485",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-14"
   },
   {
     "id": 31,
@@ -363,7 +365,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81feb3abd7f83f2ec245",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-03"
   },
   {
     "id": 30,
@@ -546,7 +549,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43034b851e3e8149bc2ef97c139e2aa0",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-03"
   },
   {
     "id": 45,
@@ -729,7 +733,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e811292cccbfd45a4ef41",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-01"
   },
   {
     "id": 72,
@@ -1096,7 +1101,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81f9a6f5f15220b99828",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-01-12"
   },
   {
     "id": 22,
@@ -1157,7 +1163,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81049c0dfdbd63539455",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-01-13"
   },
   {
     "id": 95,
@@ -1218,7 +1225,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43034b851e3e81b2bb42f33c67e7aaea",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-01-05"
   },
   {
     "id": 76,
@@ -1588,7 +1596,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43134b851e3e81bf9a60cef710b54a19",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-01-02"
   },
   {
     "id": 98,
@@ -1650,7 +1659,8 @@ window.EMPLEO_JOBS = [
     "Notion URL": "https://app.notion.com/p/43034b851e3e811e99e4f79c53b751d4",
     "Mención inclusión en oferta": "Sí",
     "Norma/ley mencionada": "Ley 21.015",
-    "Expirada": true
+    "Expirada": true,
+    "Fecha cierre": "2027-02-17"
   },
   {
     "id": 106,
@@ -1772,7 +1782,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43034b851e3e8134ae08ff2fa3f13b19",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-16"
   },
   {
     "id": 78,
@@ -2078,7 +2089,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43034b851e3e810a8fc2dd035f06a18d",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-17"
   },
   {
     "id": 100,
@@ -2200,7 +2212,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8113b32eef7ec4e78cb8",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-09"
   },
   {
     "id": 24,
@@ -2261,7 +2274,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8110b744d8ed57ef91f9",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-09"
   },
   {
     "id": 63,
@@ -2383,7 +2397,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81709aeaf5371c2af48f",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2026-12-31"
   },
   {
     "id": 102,
@@ -2444,7 +2459,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/43134b851e3e81b7b169cf74af877971",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-01-02"
   },
   {
     "id": 105,
@@ -2566,7 +2582,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8193a8cfd34c1c1d1f5b",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-16"
   },
   {
     "id": 36,
@@ -2688,7 +2705,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e818f802bc96e98228b0f",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-06"
   },
   {
     "id": 101,
@@ -3238,7 +3256,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e810d8f08cf8470334c94",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-07"
   },
   {
     "id": 4,
@@ -3299,7 +3318,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81388b64db16bbf28c25",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-06"
   },
   {
     "id": 67,
@@ -3483,7 +3503,8 @@ window.EMPLEO_JOBS = [
     "Notion URL": "https://app.notion.com/p/43034b851e3e81579c5ced794c2a13cf",
     "Mención inclusión en oferta": "Sí",
     "Norma/ley mencionada": "Ley 21.015",
-    "Expirada": true
+    "Expirada": true,
+    "Fecha cierre": "2026-12-26"
   },
   {
     "id": 75,
@@ -3666,7 +3687,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e810981c7e1911177dbb2",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-01-23"
   },
   {
     "id": 85,
@@ -4339,7 +4361,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81368d22c73d16be2b46",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-06"
   },
   {
     "id": 70,
@@ -5199,7 +5222,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e814aafd4ee80f4022c4a",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2026-12-13"
   },
   {
     "id": 81,
@@ -5382,7 +5406,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42c34b851e3e81059957e940d2f84847",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-01-03"
   },
   {
     "id": 48,
@@ -5753,7 +5778,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "https://app.notion.com/p/42b34b851e3e8161966bdd464f334291",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-09"
   },
   {
     "id": 7,
@@ -7344,7 +7370,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2026-02-09"
   },
   {
     "id": 121,
@@ -7376,8 +7403,8 @@ window.EMPLEO_JOBS = [
     "Traslado": "No verificado",
     "Alojamiento": "No verificado",
     "Viajes": "No verificado",
-    "Fecha publicación": "2026-12-11 (aprox., 'hace 4 días' al 2026-12-15)",
-    "Fecha expira": "2026-02-09 (aprox., 'finaliza en 56 días' al 2026-12-15)",
+    "Fecha publicación": "2026-12-11",
+    "Fecha expira": "2027-02-09",
     "Última revisión": "2026-12-18",
     "Fuente": "Trabajando.cl",
     "Fuente URL": "https://www.trabajando.cl/",
@@ -7388,7 +7415,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "mesa de ayuda, service desk, soporte terreno, rancagua, o'higgins, nivel 1, nivel 2, glpi, jira, active directory",
     "CV versión": "CV mesa de ayuda/soporte TI; destacar ticketing, AD, Windows/M365, atención usuarios.",
     "Próximo paso": "Confirmar calce (2+ años mesa de ayuda) y postular manualmente si corresponde; considerar ingreso estimado 2027-01 sujeto a adjudicación.",
-    "Notas": "Verificada activa en Trabajando.cl 2026-12-15. 1 vacante. Proyecto sector público O'Higgins, 24 meses (ene 2027-dic 2028), ingreso estimado 2027-01 sujeto a adjudicación de licitación. Revisión 2026-12-18 (Trabajando.cl 6160640, texto accesible): texto completo sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690. Revisión browser 2026-12-18: publicación activa en portal; sin mención explícita de discapacidad/inclusión/ley 21.015 detectada en texto visible.",
+    "Notas": "Verificada activa en Trabajando.cl 2026-12-15. 1 vacante. Proyecto sector público O'Higgins, 24 meses (ene 2027-dic 2028), ingreso estimado 2027-01 sujeto a adjudicación de licitación. Revisión 2026-12-18 (Trabajando.cl 6160640, texto accesible): texto completo sin mención de inclusión/discapacidad/ley 21.015/21.275/21.690. Revisión browser 2026-12-18: publicación activa en portal; sin mención explícita de discapacidad/inclusión/ley 21.015 detectada en texto visible. Fechas actualizadas por evidencia Trabajando.cl 6160640 (visto 2026-12-19): publicada hace 8 días, finaliza en 52 días.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -7405,7 +7432,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-09"
   },
   {
     "id": 122,
@@ -7466,7 +7494,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-09"
   },
   {
     "id": 123,
@@ -7527,7 +7556,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015"
+    "Norma/ley mencionada": "Ley 21.015",
+    "Fecha cierre": "2027-02-28"
   },
   {
     "id": 124,
@@ -7649,7 +7679,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-17"
   },
   {
     "id": 126,
@@ -7710,7 +7741,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-03"
   },
   {
     "id": 127,
@@ -8077,7 +8109,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-21"
   },
   {
     "id": 133,
@@ -8138,7 +8171,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2026-12-20"
   },
   {
     "id": 134,
@@ -8199,7 +8233,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-02"
   },
   {
     "id": 135,
@@ -8260,7 +8295,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-28"
   },
   {
     "id": 136,
@@ -8321,7 +8357,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-20"
   },
   {
     "id": 137,
@@ -8504,7 +8541,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-03"
   },
   {
     "id": 140,
@@ -8565,7 +8603,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2026-12-18"
   },
   {
     "id": 141,
@@ -8810,7 +8849,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-07"
   },
   {
     "id": 145,
@@ -9119,7 +9159,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2026-12-22"
   },
   {
     "id": 150,
@@ -9245,7 +9286,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2027-01-03"
   },
   {
     "id": 152,
@@ -9371,7 +9413,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2027-02-28"
   },
   {
     "id": 154,
@@ -9749,7 +9792,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2027-02-08"
   },
   {
     "id": 160,
@@ -9812,7 +9856,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2027-02-10"
   },
   {
     "id": 161,
@@ -9875,7 +9920,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2027-02-26"
   },
   {
     "id": 162,
@@ -10001,7 +10047,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2027-01-19"
   },
   {
     "id": 164,
@@ -10064,7 +10111,8 @@ window.EMPLEO_JOBS = [
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Fecha cierre": "2027-02-27"
   },
   {
     "id": 165,
@@ -10206,7 +10254,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-03-02"
   },
   {
     "id": 167,
@@ -10267,7 +10316,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-02-28"
   },
   {
     "id": 168,
@@ -10755,7 +10805,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "",
     "Mención inclusión en oferta": "No",
-    "Norma/ley mencionada": "No mencionada"
+    "Norma/ley mencionada": "No mencionada",
+    "Fecha cierre": "2027-03-03"
   },
   {
     "id": 176,
@@ -10816,7 +10867,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "",
     "Mención inclusión en oferta": "Sí",
-    "Norma/ley mencionada": "Ley 21.015 (etiqueta portal, no verificada en texto)"
+    "Norma/ley mencionada": "Ley 21.015 (etiqueta portal, no verificada en texto)",
+    "Fecha cierre": "2027-03-02"
   },
   {
     "id": 177,
@@ -10877,7 +10929,8 @@ window.EMPLEO_JOBS = [
     "En proceso": false,
     "Notion URL": "",
     "Mención inclusión en oferta": "No verificado",
-    "Norma/ley mencionada": "No verificado"
+    "Norma/ley mencionada": "No verificado",
+    "Fecha cierre": "2026-12-24"
   },
   {
     "id": 178,
@@ -11000,7 +11053,8 @@ window.EMPLEO_JOBS = [
     "Notion URL": "No verificado",
     "Mención inclusión en oferta": "Sí",
     "Norma/ley mencionada": "Ley 21.015",
-    "Jornada": "Turnos escalonados lun-jue 08:00-18:30, vie 08:00-17:30"
+    "Jornada": "Turnos escalonados lun-jue 08:00-18:30, vie 08:00-17:30",
+    "Fecha cierre": "2027-03-01"
   },
   {
     "id": 180,
