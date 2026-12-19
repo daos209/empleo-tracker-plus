@@ -13,9 +13,11 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [BNE](bne.md)
 - [EmpleosPublicos](empleospublicos.md)
 - [Laborum](laborum.md)
+- [Computrabajo](computrabajo.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
 - Si 404/bloqueo/captcha: registrar intento y probar ruta raíz o navegador manual-asistido.
 - Antes de cerrar vacante por link caído: buscar cargo+empresa en otras fuentes.
 - No usar bypass/login/captcha/anti-bot.
+- Popups/cookies/modales: cerrar/aceptar banner o 'X' antes de extraer evidencia; si hay overlay con timer, esperar y reintentar una vez. Registrar si aparece uno recurrente.
