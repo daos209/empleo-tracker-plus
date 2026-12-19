@@ -15,6 +15,7 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [Laborum](laborum.md)
 - [Computrabajo](computrabajo.md)
 - [Trabajando.cl](trabajando-cl.md)
+- [Indeed Chile](indeed-cl.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
