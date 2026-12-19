@@ -469,6 +469,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 |---|---|---:|---:|---|
 | V6-1 | GitHub Actions búsqueda diaria (sin PC) | Hecho | 100% | Workflow programado 3 veces al día + manual ejecuta búsqueda segura y publica artifact en `reports/daily/`. Sin commit/push automático, sin postulación/contacto. No omite empleos (incluye todos los hallazgos, marcando score/URL). |
 | V6-2 | Mejoras pequeñas (opcional) | Pendiente | 0% | Solo con confirmación explícita; 1 mejora por vez; sin auto-edición repo ni loops de agentes. |
+| V6-3 | UI móvil + ayuda arriba | En curso | 10% | V6-3a movido "Qué significa cada valor" arriba (antes de tabla). Pendiente: mejoras móvil y ajuste fino. |
 
 Guardrails v1.6:
 - No auto-postular, no contactar, no bypass.

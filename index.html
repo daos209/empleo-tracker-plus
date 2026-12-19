@@ -152,14 +152,6 @@
         <button id="save-filters-top" type="button">Guardar filtros</button>
         <button id="clear-filters-top" type="button" class="secondary">Limpiar</button>
       </div>
-      <div class="table-wrap" tabindex="0">
-        <table>
-          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Familia</th><th>Área</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Inclusión / ley</th><th></th></tr></thead>
-          <tbody id="jobs-body"></tbody>
-        </table>
-      </div>
-      <p id="empty" class="empty" hidden>Sin resultados con estos filtros. Prueba quitar Contrato/Honorarios, ampliar ubicación o usar "Todas (incluye sin etiqueta)". No significa que no exista; no marcar cerrada ni expirada. Prueba otra fuente o método.</p>
-
       <details class="help">
         <summary>Qué significa cada valor</summary>
         <ul>
@@ -173,6 +165,14 @@
           <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
         </ul>
       </details>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Familia</th><th>Área</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Inclusión / ley</th><th></th></tr></thead>
+          <tbody id="jobs-body"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="empty" hidden>Sin resultados con estos filtros. Prueba quitar Contrato/Honorarios, ampliar ubicación o usar "Todas (incluye sin etiqueta)". No significa que no exista; no marcar cerrada ni expirada. Prueba otra fuente o método.</p>
+
         </div>
 
         <div id="subtab-nuevos" class="subpanel" hidden>
