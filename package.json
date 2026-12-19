@@ -20,7 +20,8 @@
     "source-health": "node scripts/source-health-report.mjs",
     "gate": "node scripts/qa-gate.mjs",
     "mobile:check": "node scripts/open-mobile-devtools.mjs",
-    "review:candidates": "node scripts/review-candidates-lote.mjs"
+    "review:candidates": "node scripts/review-candidates-lote.mjs",
+    "review:noverificados": "node scripts/review-noverificados.mjs"
   },
   "keywords": [
     "empleo",
