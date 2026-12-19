@@ -10911,5 +10911,30 @@
     "Próximo paso": "Revisar vacante administrativa.",
     "Notas": "Aviso revisado browser 2026-12-18 menciona Ley 21.015.",
     "Última revisión": "2026-12-18"
+  },
+  {
+    "Nº empresa": 468,
+    "Empresa": "Grupo Mariposa",
+    "Comuna/ciudad": "No verificado",
+    "Región": "No verificado",
+    "Sector": "Bebidas y alimentos / multinacional",
+    "Tamaño": "Grande (15.000+ colaboradores, según GetOnBrd)",
+    "Empleador legal": "Grupo Mariposa",
+    "Marca": "Grupo Mariposa",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "https://www.getonbrd.com",
+    "Página empresa": "No verificado",
+    "Página empleo": "https://www.getonbrd.com",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "Medio",
+    "Modalidad": "Remoto",
+    "Roles TI probables": "SRE, DevOps, soporte/operaciones TI",
+    "Postulación espontánea": false,
+    "Publica vacantes": "Sí",
+    "Próximo paso": "Revisar vacante SRE Jr remota y calce (on-call/stack).",
+    "Notas": "Corporación multinacional bebidas/alimentos (según GetOnBrd). Vacante SRE Jr revisada por browser 2026-12-18.",
+    "Última revisión": "2026-12-18"
   }
 ]
