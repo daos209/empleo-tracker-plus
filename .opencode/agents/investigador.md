@@ -33,6 +33,7 @@ Buscar y verificar vacantes/fuentes con evidencia pública, sin violar TOS.
 - Se puede usar navegador (OpenCode browser/Chrome) para revisar fuentes públicas, confirmar URLs reales, vacantes y evidencia cuando webfetch no basta.
 - No bypass/login/captcha/anti-bot, no scraping masivo, no acciones automáticas de postulación/contacto.
 - Manejar UI molesta antes de extraer evidencia: cerrar popups/modales/banners de cookies/newsletter ("Aceptar", "Cerrar", "X"), esperar overlays con tiempo y reintentar una vez si tapa contenido. No forzar bypass de login/captcha.
+- Si `browse.execute` falla (ej. ReferenceError), distinguir error de código (usar `page.evaluate`/`page.locator`, no `document` global) de error de URL/página; reintentar con código corregido antes de concluir que la URL es mala. Si la URL carga pero muestra "no encontrada", registrar patrón como inválido.
 ## No conflictos
 - No modificar código/UI salvo evidencia/registro solicitado.
 - No inventar datos ni bypass; registrar bloqueo/TOS.
