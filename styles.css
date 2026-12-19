@@ -59,10 +59,15 @@ th,td { text-align:left; vertical-align:top; border-bottom:1px solid var(--line)
 #vacantes th:nth-child(12), #vacantes td:nth-child(12) { min-width:8rem; }
 #vacantes th:nth-child(13), #vacantes td:nth-child(13) { min-width:4.5rem; }
 th { position:sticky; top:0; background:#eef2f6; z-index:1; }
-th.num,td.num { width:3.2rem; min-width:3.2rem; text-align:right; position:sticky; left:0; background:#fff; z-index:2; }
+th.num,td.num { width:3.2rem; min-width:3.2rem; text-align:right; position:sticky; left:0; background:#f8fafc; color:#17202a; z-index:2; font-weight:700; }
+th.num { background:#eef2f7; color:#33475b; z-index:3; }
 th.num { z-index:3; }
 tr.closed { opacity:.62; }
-.actions { min-width:110px; display:flex; flex-direction:column; gap:.3rem; white-space:nowrap; } .actions button,.actions a { font-size:.8rem; }
+.actions { min-width:110px; display:flex; flex-direction:column; gap:.3rem; white-space:nowrap; }
+.actions button,.actions a,.actions .button-link { font-size:.8rem; }
+.actions .action-btn, .actions a.button-link { display:inline-block; padding:.38rem .6rem; border:1px solid var(--line); border-radius:.35rem; background:#eef4fb; color:var(--accent); text-decoration:none; font-weight:700; text-align:center; cursor:pointer; }
+.actions .action-btn:hover, .actions a.button-link:hover { background:#e6f0fa; }
+.mini { padding:.28rem .5rem; font-size:.78rem; }
 td[data-label="Match"], td[data-label="Ranking"], td[data-label="Familia"], td[data-label="Área"], td[data-label="Estado"], td[data-label="Modalidad"], td[data-label="Ley inclusión"] { white-space:nowrap; }
 #vacantes td[data-label="Cargo"], #vacantes td[data-label="Empresa"], #vacantes td[data-label="Ubicación"] { min-width:14rem; }
 
@@ -121,7 +126,7 @@ small.warn { color:var(--warn); font-weight:600; }
   header { background:linear-gradient(135deg,#0b3552 0%, #124a70 45%, #166489 100%); }
   nav,.stat,.filters,.table-wrap,.empty,.help,.message-box,.checklist,footer,button,.button,.button-link,input,select,textarea { background:#171d23; color:var(--ink); }
   nav { background:rgba(23,29,35,.94); }
-  th { background:#222b34; } td.num { background:#171d23; }
+  th { background:#222b34; } th.num,td.num { background:#171d23; color:var(--ink); } th.num { background:#222b34; }
   .notice { background:#172a38; }
   .match-alto,.badge-good { background:#173d2b; }
   .match-medio,.badge-warn,.type-badge.duplicate,.type-badge.source-rendering { background:#3a301b; }
