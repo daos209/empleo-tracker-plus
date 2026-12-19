@@ -19,6 +19,7 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [LinkedIn (manual)](linkedin.md)
 - [Codelco](codelco.md)
 - [Entel](entel.md)
+- [BancoEstado](bancoestado.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
