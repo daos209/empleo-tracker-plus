@@ -690,5 +690,26 @@
     "scan": false,
     "query": "",
     "note": "Revisión browser 2026-12-18: fundación Biobío (discapacidad visual). Contacto público: contacto@coalivi.cl. Canal donación/cumplimiento Ley 21.015; no bolsa de vacantes. Manual."
+  },
+  {
+    "name": "Teletón Trabajando.cl (portal empleos)",
+    "url": "https://teleton.trabajando.cl/",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: portal activo con vacantes reales (8 publicadas). Dominio Trabajando: usar modo manual/intake; respetar TOS."
+  },
+  {
+    "name": "Inclusion Activa - Empleo Inclusivo",
+    "url": "https://inclusionactiva.cl/empleo_inclusivo",
+    "scan": false,
+    "query": "",
+    "note": "Portal empleo inclusivo (revisión 2026-12-18, URL pública accesible). Manual/intake; revisar TOS antes de automatizar."
+  },
+  {
+    "name": "IRV - Portal de Empleos",
+    "url": "https://www.ongirv.com/portal-de-empleos-irv",
+    "scan": false,
+    "query": "",
+    "note": "Revisión browser 2026-12-18: portal con vacantes inclusivas (ej. HR Assistant, Asesor de Compras). Manual/intake."
   }
 ]

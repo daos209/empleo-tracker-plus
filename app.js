@@ -774,8 +774,8 @@ function candidateDuplicateInfo(candidate, counts = duplicateCounts()) {
 const CANDIDATE_STATE_KEY = 'empleo-tracker-candidate-state-v1';
 const CANDIDATE_UI_KEY = 'empleo-tracker-candidate-ui-v1';
 function loadCandidateUi(){ try { return JSON.parse(localStorage.getItem(CANDIDATE_UI_KEY)||'{}')||{}; } catch { return {}; } }
-function saveCandidateUi(){ try { localStorage.setItem(CANDIDATE_UI_KEY, JSON.stringify({ onlyNew: !!$('candidate-only-new')?.checked, hideSeen: !!$('candidate-hide-seen')?.checked, hideDiscarded: !!$('candidate-hide-discarded')?.checked, dedupeUrl: !!$('candidate-dedupe-url')?.checked })); } catch {} }
-function applyCandidateUi(){ const ui=loadCandidateUi(); if(!$('candidate-only-new')) return; if(typeof ui.onlyNew==='boolean') $('candidate-only-new').checked=ui.onlyNew; if(typeof ui.hideSeen==='boolean') $('candidate-hide-seen').checked=ui.hideSeen; if(typeof ui.hideDiscarded==='boolean') $('candidate-hide-discarded').checked=ui.hideDiscarded; if(typeof ui.dedupeUrl==='boolean') $('candidate-dedupe-url').checked=ui.dedupeUrl; }
+function saveCandidateUi(){ try { localStorage.setItem(CANDIDATE_UI_KEY, JSON.stringify({ onlyNew: !!$('candidate-only-new')?.checked, hideSeen: !!$('candidate-hide-seen')?.checked, dedupeUrl: !!$('candidate-dedupe-url')?.checked })); } catch {} }
+function applyCandidateUi(){ const ui=loadCandidateUi(); if(!$('candidate-only-new')) return; if(typeof ui.onlyNew==='boolean') $('candidate-only-new').checked=ui.onlyNew; if(typeof ui.hideSeen==='boolean') $('candidate-hide-seen').checked=ui.hideSeen; if(typeof ui.dedupeUrl==='boolean') $('candidate-dedupe-url').checked=ui.dedupeUrl; }
 function loadCandidateState() {
   try { return JSON.parse(localStorage.getItem(CANDIDATE_STATE_KEY) || '{}') || {}; } catch { return {}; }
 }
@@ -795,7 +795,6 @@ function filteredCandidates() {
   const query = norm($('candidate-search')?.value);
   const onlyNew = $('candidate-only-new')?.checked;
   const hideSeen = $('candidate-hide-seen')?.checked;
-  const hideDiscarded = $('candidate-hide-discarded')?.checked;
   const dedupeUrl = $('candidate-dedupe-url')?.checked;
   const today = new Date().toISOString().slice(0, 10);
   const combined = combinedCandidates();
@@ -833,7 +832,6 @@ function renderCandidates() {
     ['Coincidencias perfil', profileState.apply ? profileMatches : `${profileMatches} (sin aplicar)`],
     ['Posibles duplicados', duplicateVisible],
     ['Vistos (local)', seenCount],
-    ['Descartados (local/datos)', discardedCount],
     ['Programada', scheduledCandidates.length],
     ['En vivo', liveCandidates.length],
     ['Última ejecución', generated]
@@ -848,7 +846,7 @@ function renderCandidates() {
     const discarded = isCandidateDiscarded(candidate);
     const urlKey = esc(candidateUrlKey(candidate));
     const badges = `${isNew ? ' <span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? ' <span class="type-badge">Mi perfil</span>' : ''}${duplicate.possible ? ` <span class="type-badge duplicate">Posible dup. (${esc(duplicate.count)})</span>` : ''}${seen ? ' <span class="type-badge">Visto</span>' : ''}${discarded ? ' <span class="type-badge">Descartado local</span>' : ''}`;
-    const actions = `${link.startsWith('http') ? `<a href="${esc(link)}" target="_blank" rel="noopener">Abrir</a>` : ''} <button type="button" class="secondary mini" data-cand-action="seen" data-cand-url="${urlKey}">${seen ? 'No visto' : 'Visto'}</button> <button type="button" class="secondary mini" data-cand-action="discard" data-cand-url="${urlKey}">${discarded ? 'Restaurar' : 'Descartar'}</button>`;
+    const actions = `${link.startsWith('http') ? `<a href="${esc(link)}" target="_blank" rel="noopener">Abrir</a>` : ''} <button type="button" class="secondary mini" data-cand-action="seen" data-cand-url="${urlKey}">${seen ? 'No visto' : 'Visto'}</button>`;
     return `<tr><td class="num">${i + 1}</td><td><strong>${esc(candidate.Cargo)}</strong>${badges}<small>${esc(safe(candidate['Categoría'] ?? candidate['Categor��a']))}</small></td><td>${esc(candidate.Empresa)}</td><td>${esc(safe(candidate['Ubicación'] ?? candidate['Ubicaci��n']))}</td><td>${esc(safe(candidate.Modalidad))}</td><td>${esc(safe(candidate.Fuente))}</td><td>${esc(safe(candidate.Publicado || candidate['Primera detección'] || candidate['Primera detecci��n']))}</td><td>${esc(review)}${duplicate.possible ? '<small>Posible duplicado</small>' : ''}</td><td class="act">${actions}</td></tr>`;
   }).join('') || '<tr><td colspan="9" class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa "Buscar ahora" o ejecuta la búsqueda completa.</td></tr>';
   $('candidate-live-status').textContent = candidateStatusText();
@@ -1304,9 +1302,8 @@ $('candidate-only-new').addEventListener('change', renderCandidates);
   $('candidate-only-new')?.removeEventListener?.('change', renderCandidates);
   $('candidate-only-new')?.addEventListener('change', onCandUi);
   $('candidate-hide-seen')?.addEventListener('change', onCandUi);
-  $('candidate-hide-discarded')?.addEventListener('change', onCandUi);
   $('candidate-dedupe-url')?.addEventListener('change', onCandUi);
-  $('candidate-clear-local')?.addEventListener('click', () => { candidateState={}; saveCandidateState(); showToast('Estado local de candidatos limpiado (vistos/descartados).'); renderCandidates(); });
+  $('candidate-clear-local')?.addEventListener('click', () => { candidateState={}; saveCandidateState(); showToast('Estado local de candidatos limpiado (vistos).'); renderCandidates(); });
 $('refresh-candidates').addEventListener('click', refreshCandidates);
 $('export-candidates').addEventListener('click', exportCandidatesCsv);
   $('export-seguimiento')?.addEventListener('click', exportSeguimientoCsv);

@@ -230,5 +230,43 @@
     "Requisitos": "Mayor de 18; cualquier tipo de discapacidad; perfil empleable; credencial de discapacidad o pensión de invalidez; registro en la Bolsa Nacional de Empleo.",
     "UsoCorreo": "Contacto del servicio municipal; atención lunes a viernes de 9:00 a 13:30 en Av. Irarrázaval 2434, 2° piso. Revisar requisitos antes de escribir.",
     "Nota": "Canal verificado; no vacante verificada."
+  },
+  {
+    "Nº_empresa": "Canal inclusivo - Teletón O'Higgins",
+    "Empresa": "Teletón O'Higgins (Instituto / ULAB)",
+    "TipoContacto": "Canal inclusivo",
+    "Sector": "Rehabilitación / inclusión laboral",
+    "Región": "O'Higgins / Rancagua",
+    "Correo": "ohiggins@teleton.cl",
+    "ContactoRRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "FuenteURL": "https://www.teleton.cl/institutos-teleton/",
+    "Match": "No evaluado",
+    "LeyInclusion": "No verificado",
+    "ContactoEnviado": false,
+    "UltimaRevision": "2026-12-18",
+    "Ofrece": "Acompañamiento inclusión laboral (ULAB): orientación vocacional, capacitación, intermediación laboral y apoyo a familias/empresas.",
+    "Requisitos": "No verificado (contactar instituto para requisitos y derivación ULAB).",
+    "UsoCorreo": "Contacto institucional publicado. Dirección: Manuel Montt 170, Rancagua. Tel: +56 72 284 9300. Lun-jue 08:00-18:00, vie 08:00-17:00. Revisar antes de escribir.",
+    "Nota": "Canal verificado por browser 2026-12-18 en página oficial de institutos. No vacante verificada."
+  },
+  {
+    "Nº_empresa": "Canal inclusivo - Teletón Santiago",
+    "Empresa": "Teletón Santiago (Instituto / ULAB)",
+    "TipoContacto": "Canal inclusivo",
+    "Sector": "Rehabilitación / inclusión laboral",
+    "Región": "RM / Santiago",
+    "Correo": "santiago@teleton.cl",
+    "ContactoRRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "FuenteURL": "https://www.teleton.cl/institutos-teleton/",
+    "Match": "No evaluado",
+    "LeyInclusion": "No verificado",
+    "ContactoEnviado": false,
+    "UltimaRevision": "2026-12-18",
+    "Ofrece": "Acompañamiento inclusión laboral (ULAB): orientación vocacional, capacitación, intermediación laboral y apoyo a familias/empresas.",
+    "Requisitos": "No verificado (contactar instituto para requisitos y derivación ULAB).",
+    "UsoCorreo": "Contacto institucional publicado. Dirección: Av. Libertador B. O'Higgins 4620. Tel: (+56 2) 2677 2000. Revisar antes de escribir.",
+    "Nota": "Canal verificado por browser 2026-12-18 en página oficial de institutos. No vacante verificada."
   }
 ]

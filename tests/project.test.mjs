@@ -11,10 +11,10 @@ const candidateData = readJson('data/candidates.json');
 const readiness = readJson('data/status.json');
 const closed = ['Cerrada', 'Expirada', 'Descartada'];
 
-test('167 vacantes verificadas, Nº fila contiguo 1-167, sin duplicar Link original', () => {
-  assert.equal(jobs.length, 167);
+test('172 vacantes verificadas, Nº fila contiguo 1-172, sin duplicar Link original', () => {
+  assert.equal(jobs.length, 172);
   const nums = jobs.map((j) => j['Nº fila']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 167 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 172 }, (_, i) => i + 1));
   const links = jobs.map((j) => j['Link original']).filter((x) => x && x !== 'No verificado');
   assert.equal(new Set(links).size, links.length);
   for (const field of ['Cargo','Empresa','Estado','Modalidad','Ubicación','Turnos','Horas','Rotación','Seniority','Tipo','Salario','Fecha publicación','Fecha expira','Última revisión','Fuente','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Renta','Salud','Seguridad','Traslado','Alojamiento','Viajes','Empleador legal','Marca','Fuente URL','Nº empresa']) assert.ok(jobHasField(field), field);
@@ -40,16 +40,16 @@ test('Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-rank
   }
 });
 
-test('463 empresas, N empresa contiguo 1-463', () => {
-  assert.equal(companies.length, 463);
+test('467 empresas, N empresa contiguo 1-467', () => {
+  assert.equal(companies.length, 467);
   const nums = companies.map((c) => c['Nº empresa']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 463 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 467 }, (_, i) => i + 1));
 });
 
-test('Contactos no autoenviados; 7 canales inclusivos verificados con fuente y correo', () => {
+test('Contactos no autoenviados; canales inclusivos verificados con fuente y correo', () => {
   assert.ok(contacts.every((c) => c.ContactoEnviado !== true));
   const channels = contacts.filter((c) => c.TipoContacto === 'Canal inclusivo');
-  assert.equal(channels.length, 7);
+  assert.equal(channels.length, 9);
   const expected = new Map([
     ['Fundación Descúbreme', 'contacto@descubreme.cl'],
     ['Fundación Empleos Inclusivos', 'contacto@empleosinclusivos.com'],
@@ -57,7 +57,9 @@ test('Contactos no autoenviados; 7 canales inclusivos verificados con fuente y c
     ['Fundación Wazú', 'hola@fundacionwazu.cl'],
     ['Fundación Emplea', 'activacionlaboral@fundacionemplea.cl'],
     ['ExpoInclusión / Incluye Laboral', 'contacto@expoinclusion.cl'],
-    ['OMIL Ñuñoa - Inclusión Laboral', 'omil@nunoa.cl']
+    ['OMIL Ñuñoa - Inclusión Laboral', 'omil@nunoa.cl'],
+    ["Teletón O'Higgins (Instituto / ULAB)", 'ohiggins@teleton.cl'],
+    ["Teletón Santiago (Instituto / ULAB)", 'santiago@teleton.cl']
   ]);
   for (const [name, email] of expected) {
     const channel = channels.find((c) => c.Empresa === name);
