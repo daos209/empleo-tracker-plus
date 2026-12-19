@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=6c6e21a407">
+  <link rel="stylesheet" href="styles.css?v=049d915bcf">
 </head>
 <body>
   <script>
@@ -44,7 +44,30 @@
   <main id="contenido" tabindex="-1">
     <section id="vacantes" class="panel active" aria-labelledby="vacantes-title">
       <h2 id="vacantes-title">Vacantes</h2>
-        <div class="subtabs" role="tablist" aria-label="Tipo de vacantes">
+        <div class="filters global-search-bar" aria-label="Búsqueda por cargo o categoría para esta persona">
+      <label>Buscar cargo / categoría (aplica a ambos) <input id="global-search" type="search" placeholder="Ej: soporte TI, contador, enfermería, logística"></label>
+      <label>Categoría rápida
+        <select id="global-category">
+          <option value="">Todas</option>
+          <option value="soporte ti">Soporte TI / Helpdesk</option>
+          <option value="desarrollador software programador">Desarrollo / Software</option>
+          <option value="datos analista bi">Datos / BI / Analista</option>
+          <option value="administrativo asistente secretaria">Administrativo / Asistente</option>
+          <option value="logistica bodega operaciones">Logística / Bodega / Operaciones</option>
+          <option value="ventas comercial ejecutivo">Ventas / Comercial</option>
+          <option value="salud enfermeria tecnico">Salud / Enfermería</option>
+          <option value="educacion docente profesor">Educación / Docente</option>
+          <option value="inclusion discapacidad">Inclusión / Discapacidad</option>
+          <option value="__other__">Otra (escribir arriba)</option>
+        </select>
+      </label>
+      <div class="filters-actions">
+        <button id="global-search-apply" type="button">Buscar en ambos</button>
+        <button id="global-search-clear" type="button" class="secondary">Limpiar búsqueda</button>
+      </div>
+      <p class="muted" id="global-search-note">Filtra Vacantes verificadas y Nuevos hallazgos al mismo tiempo. Los candidatos siguen siendo “sin verificar”.</p>
+    </div>
+    <div class="subtabs" role="tablist" aria-label="Tipo de vacantes">
           <button type="button" class="subtab active" data-subtab="verificadas">Verificadas</button>
           <button type="button" class="subtab" data-subtab="nuevos">Nuevos hallazgos</button>
         </div>
@@ -199,7 +222,7 @@
       <p id="candidate-live-status" class="muted" aria-live="polite"></p>
       <div class="table-wrap" tabindex="0">
         <table>
-          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Ubicación</th><th>Modalidad</th><th>Fuente</th><th>Publicado</th><th>Estado revisión</th><th></th></tr></thead>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Fecha</th><th>Fuente</th><th></th></tr></thead>
           <tbody id="candidate-list"></tbody>
         </table>
       </div>
@@ -390,12 +413,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=6c6e21a407"></script>
-  <script src="data/companies.js?v=6c6e21a407"></script>
-  <script src="data/contacts.js?v=6c6e21a407"></script>
-  <script src="data/candidates.js?v=6c6e21a407"></script>
-  <script src="data/source-report.js?v=6c6e21a407"></script>
-  <script src="data/status.js?v=6c6e21a407"></script>
-  <script src="app.js?v=6c6e21a407"></script>
+  <script src="data/jobs.js?v=049d915bcf"></script>
+  <script src="data/companies.js?v=049d915bcf"></script>
+  <script src="data/contacts.js?v=049d915bcf"></script>
+  <script src="data/candidates.js?v=049d915bcf"></script>
+  <script src="data/source-report.js?v=049d915bcf"></script>
+  <script src="data/status.js?v=049d915bcf"></script>
+  <script src="app.js?v=049d915bcf"></script>
 </body>
 </html>

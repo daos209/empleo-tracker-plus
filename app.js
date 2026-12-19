@@ -861,16 +861,20 @@ function renderCandidates() {
   ].map(([label, value]) => `<div class="stat"><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('');
   $('candidate-list').innerHTML = sortedList.map((candidate, i) => {
     const link = String(candidate['Link original'] || '');
-    const isNew = (candidate['Primera detección'] ?? candidate['Primera detecci��n']) === today;
+    const isNew = (candidate['Primera detección'] ?? candidate['Primera detecci\u00f3n'] ?? candidate['Primera detecci��n'] ?? candidate['Primera detecci������n']) === today;
     const isProfileMatch = profileState.apply && terms.length > 0 && candidateMatchesProfileValues(candidate);
     const duplicate = candidateDuplicateInfo(candidate, duplicateMap);
-    const review = safe(candidate['EstadoRevision'] || candidate['Estado revisión'] || candidate['Estado revisi��n'] || candidate.Estado, 'Sin revisar');
+    const review = safe(candidate['EstadoRevision'] || candidate['Estado revisión'] || candidate['Estado revisi\u00f3n'] || candidate['Estado revisi��n'] || candidate['Estado revisi������n'] || candidate.Estado, 'Sin revisar');
     const seen = isCandidateSeen(candidate);
     const discarded = isCandidateDiscarded(candidate);
     const urlKey = esc(candidateUrlKey(candidate));
     const badges = `${isNew ? ' <span class="type-badge">Nuevo</span>' : ''}${isProfileMatch ? ' <span class="type-badge">Mi perfil</span>' : ''}${duplicate.possible ? ` <span class="type-badge duplicate">Posible dup. (${esc(duplicate.count)})</span>` : ''}${seen ? ' <span class="type-badge">Visto</span>' : ''}${discarded ? ' <span class="type-badge">Descartado local</span>' : ''}`;
     const actions = `${link.startsWith('http') ? `<a class="button-link action-btn" href="${esc(link)}" target="_blank" rel="noopener">Abrir</a>` : ''}<button type="button" class="secondary mini" data-cand-action="seen" data-cand-url="${urlKey}">${seen ? 'No visto' : 'Visto'}</button>`;
-    return `<tr><td class="num">${i + 1}</td><td><strong>${esc(candidate.Cargo)}</strong>${badges}<small>${esc(safe(candidate['Categoría'] ?? candidate['Categor��a']))}</small></td><td>${esc(candidate.Empresa)}</td><td>${esc(safe(candidate['Ubicación'] ?? candidate['Ubicaci��n']))}</td><td>${esc(safe(candidate.Modalidad))}</td><td>${esc(safe(candidate.Fuente))}</td><td>${esc(safe(candidate.Publicado || candidate['Primera detección'] || candidate['Primera detecci��n']))}</td><td>${esc(review)}${duplicate.possible ? '<small>Posible duplicado</small>' : ''}</td><td class="actions">${actions}</td></tr>`;
+    const fecha = safe(candidate.Publicado || candidate['Primera detección'] || candidate['Primera detecci\u00f3n'] || candidate['Primera detecci��n'] || candidate['Primera detecci������n'] || candidate['Última detección'] || candidate['Ultima deteccion']);
+    const estado = discarded ? 'Descartado local' : (seen ? 'Visto (sin verificar)' : 'Candidato (sin verificar)');
+    const ubicacion = safe(candidate['Ubicación'] ?? candidate['Ubicaci\u00f3n'] ?? candidate['Ubicaci��n'] ?? candidate['Ubicaci������n']);
+    const categoria = safe(candidate['Categoría'] ?? candidate['Categor\u00eda'] ?? candidate['Categor��a'] ?? candidate['Categor������a']);
+    return `<tr><td class="num">${i + 1}</td><td><strong>${esc(candidate.Cargo)}</strong>${badges}<small>${esc(categoria)}</small></td><td>${esc(candidate.Empresa)}</td><td data-label="Estado"><span class="badge">${esc(estado)}</span><small>${esc(review)}</small></td><td data-label="Modalidad">${esc(safe(candidate.Modalidad))}</td><td data-label="Ubicación">${esc(ubicacion)}</td><td data-label="Fecha">${esc(fecha)}</td><td data-label="Fuente">${esc(safe(candidate.Fuente))}</td><td class="actions">${actions}</td></tr>`;
   }).join('') || '<tr><td colspan="9" class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa "Buscar ahora" o ejecuta la búsqueda completa.</td></tr>';
   $('candidate-live-status').textContent = candidateStatusText();
   updateCandidateProfileNote();
@@ -1356,8 +1360,46 @@ $('export-jobs').addEventListener('click', exportJobsCsv);
 $('close-dialog').addEventListener('click', () => $('dialog').close());
 $('dialog').addEventListener('click', (event) => { if (event.target === $('dialog')) $('dialog').close(); });
 document.addEventListener('click', (event) => { const detail = event.target.closest('[data-detail]'); if (detail) renderDetail(detail.dataset.detail); });
+  $('candidate-search').addEventListener('input', () => {
+    const g = $('global-search'); if (g && document.activeElement === $('candidate-search')) g.value = $('candidate-search').value;
+    renderCandidates();
+  });
 
-$('candidate-search').addEventListener('input', renderCandidates);
+  function applyGlobalSearch() {
+    const g = $('global-search');
+    const q = String(g?.value || '').trim();
+    if ($('search')) $('search').value = q;
+    if ($('candidate-search')) $('candidate-search').value = q;
+    render();
+    renderCandidates();
+    const jobsCount = document.querySelectorAll('#jobs-body tr').length;
+    const candCount = document.querySelectorAll('#candidate-list tr').length;
+    const jobsEmpty = $('empty') && !$('empty').hidden ? 0 : jobsCount;
+    const candEmpty = document.querySelector('#candidate-list .empty') ? 0 : candCount;
+    const vBtn = document.querySelector('.subtab[data-subtab="verificadas"]');
+    const nBtn = document.querySelector('.subtab[data-subtab="nuevos"]');
+    if (vBtn) vBtn.textContent = `Verificadas (${jobsEmpty})`;
+    if (nBtn) nBtn.textContent = `Nuevos hallazgos (${candEmpty})`;
+  }
+  $('global-search')?.addEventListener('input', applyGlobalSearch);
+  $('global-search-apply')?.addEventListener('click', applyGlobalSearch);
+  $('global-category')?.addEventListener('change', () => {
+    const cat = $('global-category');
+    const g = $('global-search');
+    if (!cat || !g) return;
+    if (cat.value === '__other__') { g.focus(); return; }
+    g.value = cat.value;
+    applyGlobalSearch();
+  });
+  $('global-search-clear')?.addEventListener('click', () => {
+    if ($('global-search')) $('global-search').value = '';
+    if ($('global-category')) $('global-category').value = '';
+    if ($('search')) $('search').value = '';
+    if ($('candidate-search')) $('candidate-search').value = '';
+    render();
+    renderCandidates();
+    applyGlobalSearch();
+  });
 $('candidate-only-new').addEventListener('change', renderCandidates);
   $('candidate-list')?.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-cand-action]');
