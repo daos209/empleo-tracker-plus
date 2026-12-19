@@ -50,4 +50,4 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 - No editar en paralelo el mismo archivo que otro agente.
 - Antes de delegar: definir archivo/alcance dueño.
 - Registrar decisión en plan/registro cuando cambie flujo.
-- Push solo con aceptación explícita del usuario.
+- Push solo con aceptación explícita del usuario (`si`/`acepto`; `no`/`rechazo`).

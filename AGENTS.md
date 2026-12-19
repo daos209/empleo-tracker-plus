@@ -77,4 +77,4 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 2. Verificar evidencia (Investigador) cuando aplique.
 3. Implementar (Programador).
 4. QA + resumen (Verificador).
-5. Pedir aceptación antes de commit/push.
+5. Pedir aceptación antes de commit/push (`si`/`acepto` o `no`/`rechazo`).
