@@ -135,3 +135,14 @@ small.warn { color:var(--warn); font-weight:600; }
   .badge { background:#172a38; color:#9ec7e6; }
   .badge-neutral { background:#222b34; color:var(--muted); }
 }
+
+
+/* subtabs (vacantes) */
+.subtabs{display:flex;gap:8px;margin:8px 0 12px;flex-wrap:wrap}
+.subtab{border:1px solid #cbd5e1;background:#f8fafc;color:#0f172a;padding:8px 12px;border-radius:999px;cursor:pointer;font-weight:600}
+.subtab.active{background:#0f172a;color:#fff;border-color:#0f172a}
+.subpanel[hidden]{display:none !important}
+@media (prefers-color-scheme: dark){
+  .subtab{background:#1e293b;color:#e2e8f0;border-color:#475569}
+  .subtab.active{background:#e2e8f0;color:#0f172a;border-color:#e2e8f0}
+}

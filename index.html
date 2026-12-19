@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=f470058b40">
+  <link rel="stylesheet" href="styles.css?v=dd00d2de72">
 </head>
 <body>
   <script>
@@ -34,7 +34,6 @@
 
   <nav aria-label="Secciones">
     <button type="button" class="tab active" data-tab="vacantes">Vacantes</button>
-    <button type="button" class="tab" data-tab="nuevos">Nuevos</button>
     <button type="button" class="tab" data-tab="seguimiento">Seguimiento</button>
     <button type="button" class="tab" data-tab="perfil">Mi búsqueda</button>
     <button type="button" class="tab" data-tab="empresas">Empresas</button>
@@ -45,6 +44,11 @@
   <main id="contenido" tabindex="-1">
     <section id="vacantes" class="panel active" aria-labelledby="vacantes-title">
       <h2 id="vacantes-title">Vacantes</h2>
+        <div class="subtabs" role="tablist" aria-label="Tipo de vacantes">
+          <button type="button" class="subtab active" data-subtab="verificadas">Verificadas</button>
+          <button type="button" class="subtab" data-subtab="nuevos">Nuevos hallazgos</button>
+        </div>
+        <div id="subtab-verificadas" class="subpanel active">
       <p class="muted">La búsqueda incluye <strong>todas las ofertas y empresas</strong>, estén o no etiquetadas como inclusivas. <strong>Ley inclusión=No verificado</strong> no excluye ni significa que la empresa no contrate personas con discapacidad.</p>
       <div id="stats" class="stats" aria-live="polite"></div>
 
@@ -162,10 +166,10 @@
           <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
         </ul>
       </details>
-    </section>
+        </div>
 
-    <section id="nuevos" class="panel" aria-labelledby="nuevos-title">
-      <h2 id="nuevos-title">Nuevos hallazgos</h2>
+        <div id="subtab-nuevos" class="subpanel" hidden>
+        <h3 id="nuevos-title">Nuevos hallazgos</h3>
       <p class="muted">La búsqueda programada corre sola en GitHub Actions y guarda candidatos nuevos para que los veas al día siguiente. Son <strong>candidatos sin verificar</strong>, no vacantes confirmadas: no se agregan a Vacantes, no reciben match/ranking automático y no se postula por ti.</p>
       <p class="muted">¿Buscas otra carrera, oficio o cargo? Define tu búsqueda en <strong>Mi búsqueda</strong> para filtrar estos candidatos y buscar en vivo con tus propias palabras clave.</p>
       <div id="candidate-stats" class="stats" aria-live="polite"></div>
@@ -342,10 +346,8 @@ Saludos cordiales,
         <li><a href="https://cl.jobsora.com/" target="_blank" rel="noopener">Jobsora</a></li>
         <li><a href="https://www.empleosnexo.cl/" target="_blank" rel="noopener">Empleos Nexo</a></li>
       </ul>
+            </div>
     </section>
-
-    
-
 
     <section id="seguimiento" class="panel" aria-labelledby="seguimiento-title">
       <h2 id="seguimiento-title">Seguimiento</h2>
@@ -382,12 +384,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=f470058b40"></script>
-  <script src="data/companies.js?v=f470058b40"></script>
-  <script src="data/contacts.js?v=f470058b40"></script>
-  <script src="data/candidates.js?v=f470058b40"></script>
-  <script src="data/source-report.js?v=f470058b40"></script>
-  <script src="data/status.js?v=f470058b40"></script>
-  <script src="app.js?v=f470058b40"></script>
+  <script src="data/jobs.js?v=dd00d2de72"></script>
+  <script src="data/companies.js?v=dd00d2de72"></script>
+  <script src="data/contacts.js?v=dd00d2de72"></script>
+  <script src="data/candidates.js?v=dd00d2de72"></script>
+  <script src="data/source-report.js?v=dd00d2de72"></script>
+  <script src="data/status.js?v=dd00d2de72"></script>
+  <script src="app.js?v=dd00d2de72"></script>
 </body>
 </html>

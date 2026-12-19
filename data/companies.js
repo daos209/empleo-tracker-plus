@@ -11011,5 +11011,30 @@ window.EMPLEO_COMPANIES = [
     "Próximo paso": "No verificado",
     "Notas": "Agregada por vacante #177 Empleos Públicos (Ingeniero de Redes y Sistemas). Verificación limitada a ficha pública.",
     "Última revisión": "No verificado"
+  },
+  {
+    "Nº empresa": 472,
+    "Empresa": "Usercode SpA",
+    "Comuna/ciudad": "Santiago (equipo distribuido)",
+    "Región": "Metropolitana / Remoto Chile",
+    "Sector": "Software / TI",
+    "Tamaño": "No verificado",
+    "Empleador legal": "Usercode SpA",
+    "Marca": "Usercode SpA",
+    "Correo": "No verificado",
+    "Contacto RRHH": "No verificado",
+    "WhatsApp": "No verificado",
+    "Fuente URL": "No verificado",
+    "Página empresa": "No verificado",
+    "Página empleo": "No verificado",
+    "Ley inclusión": "No verificado",
+    "Match con perfil": "No verificado",
+    "Modalidad": "No verificado",
+    "Roles TI probables": "No verificado",
+    "Postulación espontánea": 0,
+    "Publica vacantes": "No verificado",
+    "Próximo paso": "No verificado",
+    "Notas": "Agregada por vacante #178 (Usercode, IA/hiperautomatización junior remoto Chile). Verificación limitada a ficha pública GetOnBrd.",
+    "Última revisión": "No verificado"
   }
 ];

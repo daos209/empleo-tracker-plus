@@ -12,9 +12,9 @@ const readiness = readJson('data/status.json');
 const closed = ['Cerrada', 'Expirada', 'Descartada'];
 
 test('176 vacantes verificadas, Nº fila contiguo 1-176, sin duplicar Link original', () => {
-  assert.equal(jobs.length, 177);
+  assert.equal(jobs.length, 178);
   const nums = jobs.map((j) => j['Nº fila']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 177 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 178 }, (_, i) => i + 1));
   const links = jobs.map((j) => j['Link original']).filter((x) => x && x !== 'No verificado');
   assert.equal(new Set(links).size, links.length);
   for (const field of ['Cargo','Empresa','Estado','Modalidad','Ubicación','Turnos','Horas','Rotación','Seniority','Tipo','Salario','Fecha publicación','Fecha expira','Última revisión','Fuente','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Renta','Salud','Seguridad','Traslado','Alojamiento','Viajes','Empleador legal','Marca','Fuente URL','Nº empresa']) assert.ok(jobHasField(field), field);
@@ -40,10 +40,10 @@ test('Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-rank
   }
 });
 
-test('471 empresas, N empresa contiguo 1-471', () => {
-  assert.equal(companies.length, 471);
+test('472 empresas, N empresa contiguo 1-472', () => {
+  assert.equal(companies.length, 472);
   const nums = companies.map((c) => c['Nº empresa']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 471 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 472 }, (_, i) => i + 1));
 });
 
 test('Contactos no autoenviados; canales inclusivos verificados con fuente y correo', () => {
@@ -122,7 +122,8 @@ test('Búsqueda automática diaria + botón manual + candidatos no verificados',
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const app = readFileSync(`${base}/app.js`, 'utf8');
   const workflow = readFileSync(`${base}/.github/workflows/daily-scan.yml`, 'utf8');
-  for (const id of ['nuevos', 'candidate-stats', 'refresh-candidates', 'run-live-search', 'run-full-search', 'candidate-search', 'candidate-only-new', 'candidate-list', 'candidate-live-status']) assert.match(html, new RegExp(`id="${id}"`), id);
+  for (const id of ['candidate-stats', 'refresh-candidates', 'run-live-search', 'run-full-search', 'candidate-search', 'candidate-only-new', 'candidate-list', 'candidate-live-status']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(html, /id="subtab-nuevos"|id="nuevos"|data-subtab="nuevos"/, 'nuevos');
   assert.match(app, /runLiveSearch/);
   assert.match(app, /refreshCandidates/);
   assert.match(app, /EMPLEO_CANDIDATES/);

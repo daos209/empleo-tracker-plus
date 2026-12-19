@@ -827,18 +827,29 @@ function renderCandidates() {
   const duplicateVisible = list.filter((candidate) => candidateDuplicateInfo(candidate, duplicateMap).possible).length;
   const generated = candidateData?.generatedAt ? new Date(candidateData.generatedAt).toLocaleString('es-CL') : 'Sin ejecución';
   const seenCount = combined.filter(isCandidateSeen).length;
+  const pendingCount = Math.max(0, combined.length - seenCount);
   const discardedCount = combined.filter((c)=>isCandidateDiscarded(c) || String(c?.EstadoRevision||'').toLowerCase().startsWith('descartado')).length;
+  const sortedList = [...list].sort((a,b) => {
+    const sa = isCandidateSeen(a) ? 1 : 0;
+    const sb = isCandidateSeen(b) ? 1 : 0;
+    if (sa !== sb) return sa - sb;
+    const na = (a['Primera detecci�n'] === today) ? 0 : 1;
+    const nb = (b['Primera detecci�n'] === today) ? 0 : 1;
+    if (na !== nb) return na - nb;
+    return String(b['�ltima detecci�n'] || '').localeCompare(String(a['�ltima detecci�n'] || ''));
+  });
   $('candidate-stats').innerHTML = [
     ['Candidatos visibles', list.length],
+    ['Pendientes (no vistos)', pendingCount],
+    ['Vistos (local)', seenCount],
     ['Nuevos hoy', newToday],
     ['Coincidencias perfil', profileState.apply ? profileMatches : `${profileMatches} (sin aplicar)`],
     ['Posibles duplicados', duplicateVisible],
-    ['Vistos (local)', seenCount],
     ['Programada', scheduledCandidates.length],
     ['En vivo', liveCandidates.length],
     ['Última ejecución', generated]
   ].map(([label, value]) => `<div class="stat"><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('');
-  $('candidate-list').innerHTML = list.map((candidate, i) => {
+  $('candidate-list').innerHTML = sortedList.map((candidate, i) => {
     const link = String(candidate['Link original'] || '');
     const isNew = (candidate['Primera detección'] ?? candidate['Primera detecci��n']) === today;
     const isProfileMatch = profileState.apply && terms.length > 0 && candidateMatchesProfileValues(candidate);
@@ -1239,25 +1250,53 @@ function markActiveTab(tab) {
   }
 }
 
+function switchSubtab(name) {
+  document.querySelectorAll('.subtab').forEach((btn) => {
+    const on = btn.dataset.subtab === name;
+    btn.classList.toggle('active', on);
+    btn.setAttribute('aria-selected', on ? 'true' : 'false');
+    btn.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('.subpanel').forEach((p) => {
+    const on = p.id === `subtab-${name}`;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  if (name === 'nuevos') renderCandidates();
+}
+
 function switchTab(name) {
-  const tab = document.querySelector(`.tab[data-tab="${name}"]`);
+  let panelName = name;
+  let subtab = null;
+  if (name === 'nuevos') { panelName = 'vacantes'; subtab = 'nuevos'; }
+  if (name === 'vacantes') { subtab = subtab || 'verificadas'; }
+  const tab = document.querySelector(`.tab[data-tab="${panelName}"]`);
   if (!tab) return;
   markActiveTab(tab);
-  document.querySelectorAll('.panel').forEach((panel) => panel.classList.toggle('active', panel.id === name));
+  document.querySelectorAll('.panel').forEach((panel) => panel.classList.toggle('active', panel.id === panelName));
   try { if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`); } catch {}
-  const panel = document.getElementById(name);
+  const panel = document.getElementById(panelName);
   if (panel) panel.scrollIntoView({ block: 'start' });
-  if (name === 'contactos') renderContacts();
-  if (name === 'empresas') renderCompanies();
+  if (subtab) switchSubtab(subtab);
+  if (panelName === 'contactos') renderContacts();
+  if (panelName === 'empresas') renderCompanies();
   if (name === 'nuevos') renderCandidates();
-  if (name === 'diario') renderSourceReport();
-  if (name === 'seguimiento') renderSeguimiento();
-  if (name === 'perfil') updateProfileStatus();
+  if (panelName === 'diario') renderSourceReport();
+  if (panelName === 'seguimiento') renderSeguimiento();
+  if (panelName === 'perfil') updateProfileStatus();
 }
 
 // Tabs
 for (const tab of document.querySelectorAll('.tab')) {
   tab.addEventListener('click', () => switchTab(tab.dataset.tab));
+}
+
+for (const btn of document.querySelectorAll('.subtab')) {
+  btn.addEventListener('click', () => {
+    const name = btn.dataset.subtab;
+    switchSubtab(name);
+    try { history.replaceState(null, '', name === 'nuevos' ? '#nuevos' : '#vacantes'); } catch {}
+  });
 }
 markActiveTab(document.querySelector('.tab.active'));
 const tabsNav = document.querySelector('nav[aria-label="Secciones"]');
@@ -1382,7 +1421,8 @@ render();
 updateProfileStatus();
 function syncTabFromHash(){
   const t = (location.hash || '').replace('#','').trim();
-  if (t && document.querySelector(`.tab[data-tab="${t}"]`)) switchTab(t);
+  if (t === 'nuevos') { switchTab('nuevos'); }
+  else if (t && document.querySelector(`.tab[data-tab="${t}"]`)) switchTab(t);
 }
 window.addEventListener('hashchange', syncTabFromHash);
 syncTabFromHash();
