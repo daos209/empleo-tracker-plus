@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=5b4fce06ed">
+  <link rel="stylesheet" href="styles.css?v=2da403e127">
 </head>
 <body>
   <script>
@@ -70,6 +70,19 @@
       <p class="muted" id="global-search-note">Filtra Vacantes verificadas y Nuevos hallazgos al mismo tiempo. Los candidatos siguen siendo “sin verificar”.</p>
       <p class="muted" id="global-search-summary" aria-live="polite"></p>
     </div>
+      <details class="help">
+        <summary>Qué significa cada valor</summary>
+        <ul>
+          <li><strong>Match con perfil:</strong> Alto / Medio / Bajo / No evaluado; no promesa de contratación.</li>
+          <li><strong>Ranking:</strong> A/B/C/D/E. Cerrada, expirada o descartada ⇒ E. No auto re-ranking.</li>
+          <li><strong>% ajuste (Porcentaje ingreso):</strong> 0–100 heurístico interno (no probabilidad real de contratación). Sirve para ordenar/priorizar; no es garantía. Cerrada/expirada/descartada ⇒ 0.</li>
+          <li><strong>Familia:</strong> TI / Adyacente / No TI / No evaluado.</li>
+          <li><strong>No verificado:</strong> no inventar salario, renta, contacto, salud, seguridad, traslado, alojamiento, viajes, licencia, ajustes, empleador legal, marca, requisitos, fuente, fecha, match ni cierre.</li>
+          <li><strong>Búsqueda amplia:</strong> se incluyen ofertas generales y empresas sin etiqueta de inclusión; la ausencia de etiqueta no excluye. <code>Ley inclusión=No verificado</code> es un dato pendiente, no un “No”.</li>
+          <li><strong>Ley inclusión=Sí:</strong> evidencia + empleador + tamaño + regla + obligación + credencial de discapacidad vigente; Ley N°21.015 art. 157 bis; empleador legal 100+; 1%; medidas alternativas verificadas.</li>
+          <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
+        </ul>
+      </details>
     <div class="subtabs" role="tablist" aria-label="Tipo de vacantes">
           <button type="button" class="subtab active" data-subtab="verificadas">Verificadas</button>
           <button type="button" class="subtab" data-subtab="nuevos">Nuevos hallazgos</button>
@@ -178,19 +191,6 @@
         <button id="save-filters-top" type="button">Guardar filtros</button>
         <button id="clear-filters-top" type="button" class="secondary">Limpiar</button>
       </div>
-      <details class="help">
-        <summary>Qué significa cada valor</summary>
-        <ul>
-          <li><strong>Match con perfil:</strong> Alto / Medio / Bajo / No evaluado; no promesa de contratación.</li>
-          <li><strong>Ranking:</strong> A/B/C/D/E. Cerrada, expirada o descartada ⇒ E. No auto re-ranking.</li>
-          <li><strong>% ajuste (Porcentaje ingreso):</strong> 0–100 heurístico interno (no probabilidad real de contratación). Sirve para ordenar/priorizar; no es garantía. Cerrada/expirada/descartada ⇒ 0.</li>
-          <li><strong>Familia:</strong> TI / Adyacente / No TI / No evaluado.</li>
-          <li><strong>No verificado:</strong> no inventar salario, renta, contacto, salud, seguridad, traslado, alojamiento, viajes, licencia, ajustes, empleador legal, marca, requisitos, fuente, fecha, match ni cierre.</li>
-          <li><strong>Búsqueda amplia:</strong> se incluyen ofertas generales y empresas sin etiqueta de inclusión; la ausencia de etiqueta no excluye. <code>Ley inclusión=No verificado</code> es un dato pendiente, no un “No”.</li>
-          <li><strong>Ley inclusión=Sí:</strong> evidencia + empleador + tamaño + regla + obligación + credencial de discapacidad vigente; Ley N°21.015 art. 157 bis; empleador legal 100+; 1%; medidas alternativas verificadas.</li>
-          <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
-        </ul>
-      </details>
       <div class="table-wrap" tabindex="0">
         <table>
           <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Familia</th><th>Área</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Inclusión / ley</th><th></th></tr></thead>
@@ -418,12 +418,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=5b4fce06ed"></script>
-  <script src="data/companies.js?v=5b4fce06ed"></script>
-  <script src="data/contacts.js?v=5b4fce06ed"></script>
-  <script src="data/candidates.js?v=5b4fce06ed"></script>
-  <script src="data/source-report.js?v=5b4fce06ed"></script>
-  <script src="data/status.js?v=5b4fce06ed"></script>
-  <script src="app.js?v=5b4fce06ed"></script>
+  <script src="data/jobs.js?v=2da403e127"></script>
+  <script src="data/companies.js?v=2da403e127"></script>
+  <script src="data/contacts.js?v=2da403e127"></script>
+  <script src="data/candidates.js?v=2da403e127"></script>
+  <script src="data/source-report.js?v=2da403e127"></script>
+  <script src="data/status.js?v=2da403e127"></script>
+  <script src="app.js?v=2da403e127"></script>
 </body>
 </html>

@@ -164,17 +164,18 @@ small.warn { color:var(--warn); font-weight:600; }
   body { overflow-x:hidden; }
   main { padding:.5rem; }
   .global-search-bar .filters-actions { flex-direction:column; align-items:stretch; }
-  .global-search-bar .filters-actions button { width:100%; min-height:44px; }
-  .subtabs { gap:.4rem; }
-  .subtab { flex:1 1 calc(50% - .4rem); text-align:center; min-height:44px; }
+  .global-search-bar .filters-actions button { width:100%; min-height:48px; }
+  .subtabs { gap:.5rem; }
+  .subtab { flex:1 1 calc(50% - .5rem); text-align:center; min-height:48px; font-size:1rem; }
   .toolbar { flex-direction:column; align-items:stretch; }
-  .toolbar button { width:100%; min-height:44px; }
-  nav { display:flex; flex-wrap:wrap; gap:.4rem; }
-  nav .tab { flex:1 1 calc(50% - .4rem); text-align:center; min-height:44px; }
-  .filters input,.filters select,.filters textarea { min-height:44px; }
+  .toolbar button { width:100%; min-height:48px; }
+  nav { display:flex; flex-wrap:wrap; gap:.5rem; }
+  nav .tab { flex:1 1 calc(50% - .5rem); text-align:center; min-height:48px; padding:.8rem .6rem; font-size:1rem; }
+  .filters input,.filters select,.filters textarea { min-height:48px; font-size:16px; }
   #vacantes table, .table-wrap table { min-width:0 !important; width:100% !important; }
   #vacantes th:nth-child(n), #vacantes td:nth-child(n),
   #vacantes td[data-label="Cargo"], #vacantes td[data-label="Empresa"], #vacantes td[data-label="Ubicación"] { min-width:0 !important; width:auto !important; white-space:normal !important; }
   .table-wrap td { font-size:.92rem; overflow-wrap:anywhere; word-break:break-word; }
   .table-wrap td.num { text-align:left; }
+  .help summary { padding:.8rem; font-size:1rem; }
 }

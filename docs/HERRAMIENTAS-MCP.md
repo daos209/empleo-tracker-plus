@@ -28,3 +28,10 @@ Objetivo: registrar herramientas útiles y también las no recomendadas por ahor
 3. Sin secretos en repo.
 4. Cambio pequeño y reversible.
 5. Confirmación explícita antes de implementar.
+
+## Prueba visual móvil (real)
+- Servidor local: `node scripts/serve.mjs` (http://localhost:4173).
+- Abrir Chrome real con DevTools (automatizado): `npm run mobile:check` (opcional URL: `node scripts/open-mobile-devtools.mjs http://localhost:4173/#nuevos`)
+- En DevTools: `Ctrl+Shift+M` (Toggle device toolbar) para probar viewport móvil.
+- Captura rápida móvil (headless): `chrome --headless=new --window-size=390,844 --screenshot=... http://localhost:4173/`
+- Cerrar servidor al terminar.

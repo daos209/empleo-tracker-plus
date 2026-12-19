@@ -18,7 +18,8 @@
     "sync:plan": "node scripts/sync-plan-progress.mjs",
     "sync:all": "npm run sync:counts && npm run sync:plan",
     "source-health": "node scripts/source-health-report.mjs",
-    "gate": "node scripts/qa-gate.mjs"
+    "gate": "node scripts/qa-gate.mjs",
+    "mobile:check": "node scripts/open-mobile-devtools.mjs"
   },
   "keywords": [
     "empleo",
