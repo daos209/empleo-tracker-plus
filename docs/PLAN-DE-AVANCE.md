@@ -430,7 +430,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 
 | ID | Tarea faltante | Estado | % | Criterio de listo |
 |---|---|---:|---:|---|
-| V4-1 | Decisión candidatos revisados: MQO Desarrollador/a y Soporte TI Junior (ChileTrabajos 3951527) y Coldwell Banker Analista Programador (3908256) | Pendiente | 0% | Decisión confirmada: agregar con evidencia o dejar descartado/no calce documentado (sin borrar historial). |
+| V4-1 | Decisión candidatos revisados: MQO Desarrollador/a y Soporte TI Junior (ChileTrabajos 3951527) y Coldwell Banker Analista Programador (3908256) | Hecho | 100% | Ambas agregadas con evidencia browser 2026-12-18 (jobs #175 MQO, #176 Coldwell Banker). |
 | V4-2 | Revisión de vigencia de vacantes "Por revisar"/antiguas (incluye remotas) | Pendiente | 0% | Lote revisado con `Última revisión` actualizada; cierre solo con evidencia válida (no por 403/timeout/login). |
 | V4-3 | Triage de "Nuevos hallazgos" (candidatos sin verificar) por calce TI/O'Higgins/remoto y No TI con buen sueldo/modalidad | Pendiente | 0% | Candidatos revisados por lote; agregados solo los verificados con campos completos o `No verificado`. |
 | V4-4 | Revalidar fuente inestable Empleos Públicos (error en último scan) | Pendiente | 0% | Estado actualizado con evidencia; revalidación TOS solo por señal/necesidad (sin bypass). |
@@ -438,5 +438,5 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V4-6 | Cerrar definición de backlog v1.4 en docs cuando se confirme alcance | Pendiente | 0% | Esta sección actualizada con decisiones/fechas de confirmación. |
 
 **Notas de contexto (2026-12-18):**
-- `main` sincronizado (`89d3e77`), tracker: 174 vacantes / 468 empresas / 18 contactos / 450 candidatos / 118 fuentes.
+- `main` actualizado: 176 vacantes / 470 empresas / 18 contactos / 450 candidatos / 118 fuentes.
 - No falta commit/push al momento de esta actualización.

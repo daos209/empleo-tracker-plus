@@ -12,13 +12,13 @@ Tracker estático (GitHub Pages) para buscar y dar seguimiento a vacantes verifi
 **Progreso v1.2 (auto):** 100% (10 ítems V2). Detalle en [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md).
 <!-- README_PROGRESS_END -->
 
-- **Vacantes verificadas:** 174
-- **Empresas:** 468
+- **Vacantes verificadas:** 176
+- **Empresas:** 470
 - **Contactos:** 18
 - **Candidatos (sin verificar):** 450
 - **Fuentes:** 118
 - **Tests:** 20/20
-- **Inclusión (mención):** 80 Sí / 94 No / 0 No verificado (decisiones documentadas)
+- **Inclusión (mención):** 81 Sí / 95 No / 0 No verificado (decisiones documentadas)
 
 ## Qué incluye
 
