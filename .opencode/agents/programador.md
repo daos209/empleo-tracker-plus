@@ -23,4 +23,5 @@ Implementar cambios de código/UI/datos estructurados/tests/docs en el proyecto,
 - Recibe tarea aprobada por Coordinador/Planificador.
 - Implementa solo ese alcance (sin agregar features extra).
 - Ejecuta build/tests y reporta archivos/cambios/riesgos.
+- Si Verificador/Coordinador reporta bloqueo, corrige antes de commit.
 - Si detecta ambigüedad de alcance, se detiene y consulta al Coordinador.
