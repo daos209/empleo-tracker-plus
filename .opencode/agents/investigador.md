@@ -29,6 +29,10 @@ Buscar y verificar vacantes/fuentes con evidencia pública, sin violar TOS.
 - No programa, no modifica datos salvo que se le pida explícitamente.
 - Si una fuente no es verificable por TOS/bloqueo, lo reporta sin bypass.
 
+## Navegador (manual-asistido)
+- Se puede usar navegador (OpenCode browser/Chrome) para revisar fuentes públicas, confirmar URLs reales, vacantes y evidencia cuando webfetch no basta.
+- No bypass/login/captcha/anti-bot, no scraping masivo, no acciones automáticas de postulación/contacto.
+
 ## No conflictos
 - No modificar código/UI salvo evidencia/registro solicitado.
 - No inventar datos ni bypass; registrar bloqueo/TOS.

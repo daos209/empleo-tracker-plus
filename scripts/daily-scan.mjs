@@ -311,22 +311,22 @@ async function scanGetOnBoard(source) {
         const keep = country === 'CL' || isLatamOrWorldwide(text) || /chile/i.test(loc);
         if (!keep) continue;
         matches++;
+        const link = a.public_url || (a.slug ? `https://www.getonbrd.com/jobs/${a.slug}` : (job.id ? `https://www.getonbrd.com/jobs/${job.id}` : UNKNOWN));
         saveCandidate(makeCandidate({
           Cargo: title,
           Empresa: company,
           Fuente: source.name,
           'Fuente URL': source.url,
-          'Link original': 'https://www.getonbrd.com/jobs/' + String(job.id || a.slug || ''),
-          Ubicación: loc,
+          'Link original': link,
+          'Ubicación': loc,
           Modalidad: modality,
           Tipo: String(a.employment_type || a.type || UNKNOWN),
           'Categoría': cat,
-          Tags: Array.isArray(a.tags) ? a.tags.slice(0, 16).join(', ') : '',
+          Tags: (Array.isArray(tags) ? tags : []).slice(0, 16).join(', ') || UNKNOWN,
           'Resumen': safeSummary(a.description_headline || a.description || a.functions || ''),
           'Salario': (a.min_salary || a.max_salary) ? [a.min_salary, a.max_salary].filter(Boolean).join('-') + ' ' + (a.salary_currency || '') : UNKNOWN,
-          'Fecha publicación': a.published_at ? String(a.published_at).slice(0,10) : UNKNOWN,
-          Seniority: seniority,
-          'ID oferta': String(job.id || '')
+          'Publicado': a.published_at ? String(a.published_at).slice(0,10) : UNKNOWN,
+          Notas: `Candidato GetOnBoard (${seniority || 'seniority no verificado'}). Verificar original, vigencia, requisitos y condiciones.`
         }));
       }
     }

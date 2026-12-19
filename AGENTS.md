@@ -12,6 +12,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 - No inventar datos: usar `No verificado`.
 - No PII/secrets en repo.
 - No bypass de login/captcha/anti-bot/TOS.
+- Navegador (Chrome/Playwright/MCP browser) se puede usar para revisión manual-asistida de fuentes públicas; no bypass/login/captcha/anti-bot y no scraping masivo.
 - Cierres con evidencia (o override explícito). No borrar historial; vacante cerrada = Ranking E, % 0.
 - Duplicados entre fuentes: vincular, no borrar.
 - Si ocurre un error/regresión: registrar causa y prevención en `docs/REGISTRO-ERRORES.md`.

@@ -472,7 +472,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V6-3 | UI móvil + ayuda arriba | En curso | 85% | V6-3a hecho (ayuda arriba). V6-3b hecho: pulido móvil + fix ancho tabla en celular (override min-width por especificidad). Pendiente: validación visual final en dispositivo. |
 | V6-4 | Búsqueda unificada Vacantes + Nuevos hallazgos | Hecho | 100% | Barra/categoría común filtra ambos subtabs; tabla Nuevos hallazgos alineada; contadores; sincronización Vacantes/global/Nuevos hallazgos; perfil aplica a ambos; resumen de resultados y limpiar deja vista inicial. |
 
-| V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | En curso | 60% | V6-5a hecho: tabla candidatos muestra Match/Ranking/Salario/Ley. V6-5c: match/ranking preliminar calculado por búsqueda/perfil de la persona (etiquetado preliminar). Categorías rápidas mejoradas (menos y más claras: TI, Educación, Salud, Agricultura, Público, etc.). V6-5b pendiente: mapear campos públicos en pipeline de ingesta. V6-5d: Ley inclusión sigue No verificado sin evidencia completa. |
+| V6-5 | Match/Ranking/Salario/Ley en Nuevos hallazgos (evidencia + preliminar) | En curso | 75% | V6-5a hecho: tabla candidatos muestra Match/Ranking/Salario/Ley. V6-5c: match/ranking preliminar por búsqueda/perfil (etiquetado). V6-5b parcial: Remotive ya mapea salary/location/type/date; GetOnBrd corregido para guardar Publicado/link/tags/salario en campos esperados. Pendiente revisar otros adaptadores. V6-5d: Ley inclusión sigue No verificado sin evidencia completa. |
 
 Guardrails v1.6:
 - No auto-postular, no contactar, no bypass.
