@@ -11,6 +11,7 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [Arbeitnow](arbeitnow.md)
 - [DuocLaboral](duoclaboral.md)
 - [BNE](bne.md)
+- [EmpleosPublicos](empleospublicos.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
