@@ -478,7 +478,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 
 | V6-7 | Automatización + expansión de fuentes (agentes sin conflictos) | Pendiente | 0% | Lotes por rol: (A) Automatización/Operador (Programador+Coordinador) revisa runs/schedule/artifacts y corrige fallos; (B) Investigador busca/valida nuevas páginas/APIs/RSS públicas y TOS; (C) Programador integra adaptadores por fuente aprobada; (D) Verificador QA. Un lote/fuente a la vez, sin bypass ni auto-postulación. |
 
-| V6-8 | Automatización del flujo de plan (lotes -> QA -> push con aceptación) | Pendiente | 0% | Automatizar ejecución por ítem del plan en lotes sin conflictos: preparar cambios, correr build/tests/QA, actualizar plan/registro y dejar commit/PR listo. Por defecto push/merge requiere aceptación explícita (`acepto`) para evitar bucles/errores; auto-push solo si se cambia la regla explícitamente. |
+| V6-8 | Automatización del flujo de plan (lotes -> QA -> push con aceptación) | En curso | 25% | V6-8a hecho: `npm run gate` (`scripts/qa-gate.mjs`) ejecuta tests y muestra veredicto + archivos cambiados; no hace commit/push. Pendiente V6-8b resumen/actualización de lote y V6-8c QA gate en GitHub Actions. |
 
 Guardrails v1.6:
 - No auto-postular, no contactar, no bypass.

@@ -17,7 +17,8 @@
     "intake:import": "node scripts/import-intake-links.mjs",
     "sync:plan": "node scripts/sync-plan-progress.mjs",
     "sync:all": "npm run sync:counts && npm run sync:plan",
-    "source-health": "node scripts/source-health-report.mjs"
+    "source-health": "node scripts/source-health-report.mjs",
+    "gate": "node scripts/qa-gate.mjs"
   },
   "keywords": [
     "empleo",
