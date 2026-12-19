@@ -20,6 +20,8 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [Codelco](codelco.md)
 - [Entel](entel.md)
 - [BancoEstado](bancoestado.md)
+- [Arauco](arauco.md)
+- [Walmart Chile](walmart-chile.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
