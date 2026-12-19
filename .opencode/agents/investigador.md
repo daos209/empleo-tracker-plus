@@ -36,7 +36,7 @@ Buscar y verificar vacantes/fuentes con evidencia pública, sin violar TOS.
 - Si Chrome/extension bloquea navegación (`Chrome detached browse... blocked the page`) o el tab queda roto: cerrar tab, abrir uno nuevo con allowlist correcta y reintentar 1 vez; si persiste, registrar bloqueo (sin bypass).
 - Si `browse.execute` falla (ej. ReferenceError), distinguir error de código (usar `page.evaluate`/`page.locator`, no `document` global) de error de URL/página; reintentar con código corregido antes de concluir que la URL es mala. Si la URL carga pero muestra "no encontrada", registrar patrón como inválido.
 - Si una URL falla o no muestra contenido útil (404/410/403/5xx, redirect inesperado, "página no encontrada", vacío, bloqueo/captcha, página JS rota), no inventar rutas: volver al home/buscador del sitio, usar su búsqueda UI y registrar patrón válido/inválido con evidencia. Si aparece buscador en la página de error, usarlo para recuperar la ruta correcta.
-- Si el portal/link parece incorrecto o no se encuentra, usar buscador web (websearch/Google/Bing/DuckDuckGo) para localizar el portal oficial ("<empresa> trabaja con nosotros vacantes Chile"), verificar dominio oficial en navegador y luego registrar la URL correcta.
+- Si el portal/link parece incorrecto o no se encuentra, usar buscador web (websearch/Google/Bing/DuckDuckGo) para localizar el portal oficial ("<empresa> trabaja con nosotros vacantes Chile"), verificar dominio oficial en navegador y luego registrar la URL correcta. Probar variantes seguras (www/no-www, https, /trabaja-con-nosotros, /empleos, /careers) y registrar la que funcione.
 ## No conflictos
 - No modificar código/UI salvo evidencia/registro solicitado.
 - No inventar datos ni bypass; registrar bloqueo/TOS.
