@@ -827,6 +827,37 @@ function filteredCandidates() {
   return { list, combined, today, terms };
 }
 
+
+function prelimMatchForCandidate(candidate, terms) {
+  const q = norm($('global-search')?.value || $('candidate-search')?.value || '');
+  const activeTerms = terms && terms.length ? terms : tokenizeTerms(q);
+  if (!activeTerms.length && !profileState.location && !profileState.modality) {
+    return { match: safe(candidate['Match con perfil']), ranking: safe(candidate.Ranking), note: '' };
+  }
+  const hayCargo = norm(candidate.Cargo);
+  const hayOther = norm([candidate['Categoría'], candidate['Categor��a'], candidate['Categor������a'], candidate.Tags, candidate.Resumen, candidate.Empresa, candidate.Fuente].join(' '));
+  let score = 0;
+  for (const t of activeTerms) {
+    if (!t) continue;
+    if (hayCargo.includes(t)) score += 3;
+    else if (hayOther.includes(t)) score += 1;
+  }
+  const loc = norm(profileState.location);
+  const candLoc = norm([candidate['Ubicación'], candidate['Ubicaci��n'], candidate['Ubicaci������n'], candidate.Modalidad].join(' '));
+  if (loc && candLoc.includes(loc)) score += 1;
+  const mod = norm(profileState.modality);
+  if (mod && norm(candidate.Modalidad).includes(mod)) score += 1;
+  if (!activeTerms.length) {
+    // only location/modality filters active
+    if (score >= 2) return { match: 'Medio (prelim.)', ranking: 'C (prelim.)', note: 'Preliminar por perfil' };
+    if (score >= 1) return { match: 'Bajo (prelim.)', ranking: 'D (prelim.)', note: 'Preliminar por perfil' };
+    return { match: safe(candidate['Match con perfil']), ranking: safe(candidate.Ranking), note: '' };
+  }
+  if (score >= 4) return { match: 'Alto (prelim.)', ranking: 'B (prelim.)', note: 'Preliminar por búsqueda' };
+  if (score >= 2) return { match: 'Medio (prelim.)', ranking: 'C (prelim.)', note: 'Preliminar por búsqueda' };
+  if (score >= 1) return { match: 'Bajo (prelim.)', ranking: 'D (prelim.)', note: 'Preliminar por búsqueda' };
+  return { match: 'No evaluado', ranking: 'No verificado', note: '' };
+}
 function renderCandidates() {
   if (!$('candidate-list')) return;
   const { list, combined, today, terms } = filteredCandidates();
@@ -874,8 +905,16 @@ function renderCandidates() {
     const estado = discarded ? 'Descartado local' : (seen ? 'Visto (sin verificar)' : 'Candidato (sin verificar)');
     const ubicacion = safe(candidate['Ubicación'] ?? candidate['Ubicaci\u00f3n'] ?? candidate['Ubicaci��n'] ?? candidate['Ubicaci������n']);
     const categoria = safe(candidate['Categoría'] ?? candidate['Categor\u00eda'] ?? candidate['Categor��a'] ?? candidate['Categor������a']);
-    return `<tr><td class="num">${i + 1}</td><td><strong>${esc(candidate.Cargo)}</strong>${badges}<small>${esc(categoria)}</small></td><td>${esc(candidate.Empresa)}</td><td data-label="Estado"><span class="badge">${esc(estado)}</span><small>${esc(review)}</small></td><td data-label="Modalidad">${esc(safe(candidate.Modalidad))}</td><td data-label="Ubicación">${esc(ubicacion)}</td><td data-label="Fecha">${esc(fecha)}</td><td data-label="Fuente">${esc(safe(candidate.Fuente))}</td><td class="actions">${actions}</td></tr>`;
-  }).join('') || '<tr><td colspan="9" class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa "Buscar ahora" o ejecuta la búsqueda completa.</td></tr>';
+    const salario = safe(candidate.Salario || candidate['Salario '] || candidate.salary);
+    const ley = safe(candidate['Ley inclusión'] ?? candidate['Ley inclusi\u00f3n'] ?? candidate['Ley inclusi��n'] ?? candidate['Ley inclusi������n']);
+    const matchRaw = safe(candidate['Match con perfil'] ?? candidate.match);
+    const rankingRaw = safe(candidate.Ranking ?? candidate.ranking);
+    const prelimCalc = prelimMatchForCandidate(candidate, terms);
+    const match = (matchRaw === UNKNOWN || matchRaw === 'No evaluado') ? prelimCalc.match : matchRaw;
+    const ranking = (rankingRaw === UNKNOWN || rankingRaw === 'No verificado') ? prelimCalc.ranking : rankingRaw;
+    const prelimNote = (matchRaw === UNKNOWN || matchRaw === 'No evaluado') ? prelimCalc.note : '';
+    return `<tr><td class="num" data-label="Nº">${i + 1}</td><td data-label="Cargo"><strong>${esc(candidate.Cargo)}</strong>${badges}<small>${esc(categoria)}</small></td><td data-label="Empresa">${esc(candidate.Empresa)}</td><td data-label="Match">${esc(match)}${prelimNote ? `<small>${esc(prelimNote)}</small>` : ''}</td><td data-label="Ranking">${esc(ranking)}</td><td data-label="Estado"><span class="badge">${esc(estado)}</span><small>${esc(review)}</small></td><td data-label="Modalidad">${esc(safe(candidate.Modalidad))}</td><td data-label="Ubicación">${esc(ubicacion)}</td><td data-label="Salario">${esc(salario)}</td><td data-label="Inclusión / ley">${esc(ley)}</td><td data-label="Fecha">${esc(fecha)}</td><td data-label="Fuente">${esc(safe(candidate.Fuente))}</td><td class="actions">${actions}</td></tr>`;
+  }).join('') || '<tr><td colspan="13" class="empty">Sin candidatos con estos filtros. No significa que no existan. Prueba con otras palabras, usa "Buscar ahora" o ejecuta la búsqueda completa.</td></tr>';
   $('candidate-live-status').textContent = candidateStatusText();
   updateCandidateProfileNote();
   updateProfileStatus();
