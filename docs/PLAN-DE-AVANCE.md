@@ -422,3 +422,21 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 - Regla TOS por fuente (2026-12-17): antes de automatizar una fuente, revisar sus **Términos y Condiciones/política de uso** (prioridad legal) y también robots/controles técnicos. Si los TOS prohíben scraping/extracción automatizada o requieren login, usar modo manual/intake de URLs y registrar la restricción. Aunque robots/anti-bot se puedan evadir técnicamente, **no se evaden** en este proyecto.
 - Restricción Duoc (2026-12-17): Términos DuocLaboral prohíben herramientas automatizadas de extracción de datos (scraping). Duoc queda en modo manual/intake de URLs; no usar extracción automatizada.
 - Regla de incompletos/no verificados (2026-12-17): mantener registros incompletos como `No verificado` (no inventar). Guardar URL/fuente/evidencia y listar campos faltantes para completar después; no descartarlos solo por faltar detalles.
+
+
+## Faltante / Plan v1.4 (pendiente, 0%)
+
+> Objetivo: cerrar pendientes operativos sin romper reglas (sin auto-postulación/contacto, sin bypass/login/captcha/TOS, sin PII). Confirmar antes de cambios de datos/código/commit.
+
+| ID | Tarea faltante | Estado | % | Criterio de listo |
+|---|---|---:|---:|---|
+| V4-1 | Decisión candidatos revisados: MQO Desarrollador/a y Soporte TI Junior (ChileTrabajos 3951527) y Coldwell Banker Analista Programador (3908256) | Pendiente | 0% | Decisión confirmada: agregar con evidencia o dejar descartado/no calce documentado (sin borrar historial). |
+| V4-2 | Revisión de vigencia de vacantes "Por revisar"/antiguas (incluye remotas) | Pendiente | 0% | Lote revisado con `Última revisión` actualizada; cierre solo con evidencia válida (no por 403/timeout/login). |
+| V4-3 | Triage de "Nuevos hallazgos" (candidatos sin verificar) por calce TI/O'Higgins/remoto y No TI con buen sueldo/modalidad | Pendiente | 0% | Candidatos revisados por lote; agregados solo los verificados con campos completos o `No verificado`. |
+| V4-4 | Revalidar fuente inestable Empleos Públicos (error en último scan) | Pendiente | 0% | Estado actualizado con evidencia; revalidación TOS solo por señal/necesidad (sin bypass). |
+| V4-5 | Mejora UI de revisión de candidatos (orden/contador pendientes; estado "Visto" local) | Pendiente | 0% | UI más clara, sin auto-postulación; `npm test` OK. |
+| V4-6 | Cerrar definición de backlog v1.4 en docs cuando se confirme alcance | Pendiente | 0% | Esta sección actualizada con decisiones/fechas de confirmación. |
+
+**Notas de contexto (2026-12-18):**
+- `main` sincronizado (`89d3e77`), tracker: 174 vacantes / 468 empresas / 18 contactos / 450 candidatos / 118 fuentes.
+- No falta commit/push al momento de esta actualización.
