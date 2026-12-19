@@ -56,6 +56,17 @@ function missingCandidateFields(c){
 const isKnown = (value) => !['', UNKNOWN, 'No publicado', 'No incluido en fila', 'No verificado.', 'No aplica'].includes(String(value || '').trim());
 const textOf = (job) => [job['Nº fila'], job['Nº empresa'], job.Cargo, job.Empresa, job['ID oferta'], job.Ubicación, job.Requisitos, job.Keywords, job.Notas, job['Próximo paso'], job.Salario, job.Renta, job['Licencia requerida'], job.Turnos, job.Rotación, job.Salud, job.Seguridad, job.Traslado, job.Alojamiento, job.Viajes, job['Fuente URL'], job['Link original']].join(' ');
 const isClosed = (job) => job.Cerrada || CLOSED.includes(job.Estado);
+
+function closeDateInfo(job) {
+  const raw = String(job['Fecha cierre'] || job['Fecha expira'] || '').trim();
+  const m = raw.match(/(20\d{2}-\d{2}-\d{2})/);
+  if (!m) return null;
+  const d = new Date(m[1] + 'T00:00:00');
+  if (Number.isNaN(d.getTime())) return null;
+  const today = new Date(); today.setHours(0,0,0,0);
+  const days = Math.round((d - today) / 86400000);
+  return { date: m[1], days, past: days < 0 };
+}
 const pct = (job) => (isClosed(job) ? 0 : Math.max(0, Math.min(100, Number(job['Porcentaje ingreso'] || 0))));
 const matchOf = (job) => safe(job['Match con perfil'], 'No evaluado');
 const rankingOf = (job) => (isClosed(job) ? 'E' : safe(job.Ranking, UNKNOWN));
@@ -309,7 +320,7 @@ function renderJobs() {
   $('jobs-body').innerHTML = result.map((job) => `
     <tr class="${isClosed(job) ? 'closed' : ''}">
       <td class="num" data-label="Nº">${esc(job['Nº fila'])}</td>
-      <td data-label="Cargo"><strong>${esc(job.Cargo)}</strong><small>${esc(safe(job['ID oferta']))}</small>${(() => { const m=missingJobFields(job); return m.length ? `<small class="muted">Faltan: ${esc(m.slice(0,4).join(', '))}${m.length>4?'…':''}</small>` : ''; })()}</td>
+      <td data-label="Cargo"><strong>${esc(job.Cargo)}</strong><small>${esc(safe(job['ID oferta']))}</small>${(() => { const cd=closeDateInfo(job); if(!cd || isClosed(job)) return ''; const label = cd.past ? `Fecha cierre pasada (${cd.date}, revisar)` : `Cierra: ${cd.date} (en ${cd.days} día${cd.days===1?'':'s'})`; const cls = cd.past ? 'badge review-stale' : 'badge badge-neutral'; return `<small><span class="${cls}">${esc(label)}</span></small>`; })()}${(() => { const m=missingJobFields(job); return m.length ? `<small class="muted">Faltan: ${esc(m.slice(0,4).join(', '))}${m.length>4?'…':''}</small>` : ''; })()}</td>
       <td data-label="Empresa">${esc(job.Empresa)}<small>${esc(safe(job['Nº empresa']))}</small></td>
       <td data-label="Match"><span class="badge match-${norm(matchOf(job)).replace(/\s+/g, '-')}">${esc(matchOf(job))}</span></td>
       <td data-label="Ranking"><strong>${esc(rankingOf(job))}</strong></td><td data-label="Familia">${esc(familiaOf(job))}</td><td data-label="Área">${esc(areaOf(job))}</td><td data-label="Estado">${esc(job.Postulada ? 'Postulada' : job.Estado)}${job.Postulada && job['Postulada el'] ? `<small>${esc(job['Postulada el'])}</small>` : ''}<small class="${reviewStateOf(job)==='stale' ? 'warn' : 'muted'}">${esc(reviewLabel(job))}</small></td><td data-label="Modalidad">${esc(job.Modalidad)}${isKnown(job.Tipo) ? `<small>${esc(job.Tipo)}</small>` : ''}</td><td data-label="Ubicación">${esc(job.Ubicación)}</td><td data-label="Salario">${esc(job.Salario)}</td><td data-label="Inclusión / ley"><strong>${esc(safe(job['Norma/ley mencionada'], 'No verificado'))}</strong><small>Mención: ${esc(safe(job['Mención inclusión en oferta'], 'No verificado'))} · Cumplimiento: ${esc(safe(job['Ley inclusión'] ?? job['Ley inclusi�n'], 'No verificado'))}</small></td>
