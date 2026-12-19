@@ -451,7 +451,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V5-3 | Revalidación por señal (sin bypass) | Hecho | 100% | Sin cierres pendientes; 2 falsos positivos por parseo fecha (#120/#121) corregidos. |
 | V5-4 | UI aviso fecha cierre (factual) | Hecho | 100% | Muestra "Cierra..." / "Fecha cierre pasada (revisar)"; no autocierra. |
 | V5-UI | Simplificación UI P1 | Hecho | 100% | Modo simple/avanzado, menos botones, barra acciones. |
-| V5-D1 | Detalle/sueldo por lotes (evidencia) | En curso | 55% | Lotes 1-4: #6 #23 #28 #29 #45 #91 #94 #117 #119 #120 #121 #122 #123 #125 #139 #143 #148 #149 #150 #151 #152 #153 #155 #156 #159 #163 #168 #175 #179 enriquecidas; #168 corregida (LinkedIn 404 -> ChileTrabajos 3923474) usando browser/websearch. Sin inventar sueldos. |
+| V5-D1 | Detalle/sueldo por lotes (evidencia) | En curso | 62% | Lotes 1-5: #5 #6 #23 #28 #29 #45 #47 #91 #94 #95 #102 #103 #105 #117 #118 #119 #120 #121 #122 #123 #125 #139 #143 #148 #149 #150 #151 #152 #153 #155 #156 #159 #163 #165 #168 #175 #178 #179 enriquecidas/revisadas; #47 expirada y #118 cerrada por evidencia de portal; #168 corregida (LinkedIn 404 -> ChileTrabajos 3923474). Sin inventar sueldos. |
 | V5-R1 | Regla anti-falso-cierre | Hecho | 100% | Antes de cerrar por "No encontrada en revisión", buscar cargo+empresa en otras fuentes. LinkedIn: usar navegador (sesión manual-asistida), no scraping/webfetch directo. |
 
 Notas v1.5:
