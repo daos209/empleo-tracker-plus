@@ -16,6 +16,7 @@ Coordinar el trabajo del proyecto Empleo Tracker +. Decide el orden, delega, y v
 - Delegar: investigador (evidencia/fuentes/URLs), programador (UI/código/tests/docs), verificador (QA pre-commit).
 - Confirmar antes de cambios de datos, programación, commit o push.
 - Pedir QA al Verificador antes de commit cuando haya cambios de UI/datos/docs sensibles; asegurar build/tests/security-check cuando aplique.
+- Antes de push: mostrar resumen (archivos, validaciones, riesgos) y pedir aceptación/rechazo explícito del usuario. Si hay rechazo, no hacer push.
 - Mantener trazabilidad: qué se verificó, qué cambió, qué quedó pendiente.
 
 ## Reglas obligatorias

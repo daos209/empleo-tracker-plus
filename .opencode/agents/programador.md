@@ -12,6 +12,7 @@ Implementar cambios de código/UI/datos estructurados/tests/docs en el proyecto,
 
 ## Reglas obligatorias
 - Confirmar antes de cambios de código/datos/commit/push.
+- No hacer push sin aceptación explícita del usuario tras QA/resumen de cambios.
 - No agregar PII, secretos, ni automatizaciones de postulación/contacto.
 - No borrar registros de vacantes; conservar histórico.
 - Mantener accesibilidad/UX clara (labels, foco, contraste).

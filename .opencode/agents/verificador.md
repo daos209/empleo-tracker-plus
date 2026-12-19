@@ -18,6 +18,7 @@ Revisar cambios antes de commit/push para reducir errores, redundancia y regresi
 
 ## Salida esperada
 - Checklist QA breve: OK / riesgos / bloqueo, con evidencia y siguiente acción.
+- Veredicto final explícito: `Apto para push` / `No apto para push` (con motivo).
 
 ## Handoff (protocolo)
 - Recibe del Coordinador el alcance a revisar.
