@@ -1658,7 +1658,10 @@
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Soporte Informatico En Terreno X Region Puerto Montt",
@@ -3946,7 +3949,10 @@
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 190,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista De Datos Jr Startup Retail Tech 1 A 3 Anos De Experiencia",
@@ -5870,7 +5876,10 @@
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 188,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Líder Técnico – Node.js / Arquitectura Cloud / IA",
@@ -10706,7 +10715,10 @@
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 191,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica)",
@@ -11252,7 +11264,10 @@
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 189,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack Senior",

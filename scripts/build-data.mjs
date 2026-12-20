@@ -42,4 +42,5 @@ write('candidates', 'EMPLEO_CANDIDATES', candidateData);
 write('source-report', 'EMPLEO_SOURCE_REPORT', sourceReport);
 write('status', 'EMPLEO_STATUS', status);
 const cacheVersion = updateIndexCacheBust();
-console.log(`${jobs.length} vacantes · ${companies.length} empresas · ${contacts.length} contactos · ${candidateData.candidates?.length || 0} candidatos · ${sourceReport.sources?.length || 0} fuentes · ${status.percentage}% listo (cache v=${cacheVersion})`);
+const pendingCandidates = (candidateData.candidates || []).filter(c => String(c?.EstadoCandidato || '').toLowerCase() !== 'promovido').length;
+console.log(`${jobs.length} vacantes · ${companies.length} empresas · ${contacts.length} contactos · ${pendingCandidates} candidatos nuevos (${candidateData.candidates?.length || 0} historial) · ${sourceReport.sources?.length || 0} fuentes · ${status.percentage}% listo (cache v=${cacheVersion})`);
