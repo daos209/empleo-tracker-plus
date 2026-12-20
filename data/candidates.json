@@ -608,9 +608,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Bodeguero con Residencia en VALDIVIA. Empresa: Empresa en crecimiento. Valdivia, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere experiencia mínima 1 año en cargo; Excel intermedio; licencia B (D deseable); conocimientos sistemas logísticos.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): bodeguero Valdivia (logística), no TI/no O'Higgins."
     },
     {
       "Cargo": "Analista De Threat Hunting",
@@ -750,9 +753,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No encontrada",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Cola B marcó no_encontrada_o_cerrada (HTTP no encontrada). No se pudo verificar detalle en esta pasada.",
+      "EstadoRevision": "descartado_cerrada",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): URL no encontrada/cerrada en verificación de cola B; sin evidencia activa para promover."
     },
     {
       "Cargo": "Conductor De Camion De Carga Osorno",
@@ -776,9 +782,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No encontrada",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Cola B marcó no_encontrada_o_cerrada (HTTP no encontrada). No se pudo verificar detalle en esta pasada.",
+      "EstadoRevision": "descartado_cerrada",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): URL no encontrada/cerrada en verificación de cola B; sin evidencia activa para promover."
     },
     {
       "Cargo": "Conductor De Camion Rancagua",
@@ -831,9 +840,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No encontrada",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Cola B marcó no_encontrada_o_cerrada (HTTP no encontrada). No se pudo verificar detalle en esta pasada.",
+      "EstadoRevision": "descartado_cerrada",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): URL no encontrada/cerrada en verificación de cola B; sin evidencia activa para promover."
     },
     {
       "Cargo": "Operario De Produccion Cortinas Roller",
@@ -2145,9 +2157,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Brazilian Subject Matter Expert in Sports, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol experto deportes Brasil (no TI)."
     },
     {
       "Cargo": "Technical Project Manager",
@@ -2197,9 +2212,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Spanish > Portuguese (BR) Lyric Translation Reviewer, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol traducción/revisión letras Brasil (no TI)."
     },
     {
       "Cargo": "Web Automation Test Engineer",
@@ -2512,9 +2530,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Applied AI Data Scientist (Brazil).",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; Data Scientist Brazil (no Chile/O'Higgins, perfil no junior por título)."
     },
     {
       "Cargo": "Senior Sales Development Representative",
@@ -2732,9 +2753,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Azure Cloud Engineer, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; Azure Cloud Engineer Brazil (no Chile/O'Higgins, perfil no junior por título)."
     },
     {
       "Cargo": "Business Development Lead - Media Buyers (m/f/d)",
@@ -2758,9 +2782,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Business Development Lead - Media Buyers (m/f/d), LATAM/Europe/USA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol business development/media buying (no TI soporte/datos)."
     },
     {
       "Cargo": "AWS Cloud Engineer",
@@ -2784,9 +2811,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: AWS Cloud Engineer, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; AWS Cloud Engineer Brazil (no Chile/O'Higgins, perfil no junior por título)."
     },
     {
       "Cargo": "Customer Growth Advisory Lead",
@@ -3267,9 +3297,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: AI Platform Engineer, Anywhere.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; título indica AI Platform Engineer (perfil senior/ingeniería), no junior soporte/datos."
     },
     {
       "Cargo": "Senior Forward Deployed Engineer",
@@ -4063,9 +4096,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: 1202 - IT Technical Lead .Net, LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; título indica Technical Lead .NET senior (no junior)."
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Antofagasta",
@@ -4350,9 +4386,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: COCINERO - TECNICO GASTRONOMICO. Empresa: 78.300.074-1. Temuco, full-time indefinido. $560.000. Publicada 2026-12-17, expira 2027-03-02. Requiere estudios técnicos/profesionales en gastronomía/cocina; experiencia comprobable; manipulación de alimentos.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): cocinero Temuco; no TI."
     },
     {
       "Cargo": "Se Busca Copero A Para Restaurante En Las Condes",
@@ -4454,9 +4493,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: BODEGUERO MULTIFUNCIONAL Y ATENCIÓN AL CLIENTE. Empresa: comercializadora Importadora y Exportadora. Santiago, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere experiencia en bodega/logística o atención al cliente; manejo básico computador; Excel deseable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): bodega/atención cliente Santiago; no TI."
     },
     {
       "Cargo": "Pizzero Con Experiencia Full Time Nunoa",
@@ -4937,9 +4979,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Accounts Payable Specialist, Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol cuentas por pagar México (no TI)."
     },
     {
       "Cargo": "Account Manager",
@@ -5015,9 +5060,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Wallet Operations Specialist (LATAM Remote), Argentina/Brazil/Mexico.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol operaciones wallet/fintech remoto LATAM (no Chile/O'Higgins, no TI soporte/datos jr). No promovido."
     },
     {
       "Cargo": "Backend (Java) Engineer - 1 Year Contract (Fully Remote)",
@@ -5437,9 +5485,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Audio Transcription Adjudicator V2 - Portuguese (Brazil).",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol transcripción/idiomas Brasil (no TI)."
     },
     {
       "Cargo": "Senior IBM BPM Developer",
@@ -6036,9 +6087,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: CHOFER CLASE B. Empresa: inversiones bantu spa. Santiago (Recoleta), full-time indefinido. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere licencia clase B; mínimo 4 años experiencia como chofer; idealmente rubro alimentos.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): chofer clase B Santiago; no TI."
     },
     {
       "Cargo": "Senior Full-Stack Engineer",
@@ -9607,9 +9661,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX/UI Designer Senior. Empresa: BC Tecnología. Santiago híbrido (Las Condes), full-time Senior. Salario no informado. Publicada 2026-09-17. Requiere mínimo 5 años UX/UI; experiencia AFP/industria financiera excluyente; Figma, Design Systems, research/usabilidad.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): UX/UI designer senior (5+ años, AFP excluyente) híbrido Santiago; no TI soporte/datos jr."
     },
     {
       "Cargo": "Digital Designer (Marketing)",
@@ -11345,9 +11402,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: CHOFER REPARTIDOR - EMPRESA ALIMENTOS Y VITAMINAS PARA PERSONAS. Empresa: GRUPO RH. Santiago La Reina, full-time plazo fijo 3 meses. $700.000 líquidos. Publicada 2026-12-18, expira 2027-03-03. Requiere licencia clase B o superior; experiencia demostrable en reparto; referencias.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): chofer repartidor Santiago; no TI."
     },
     {
       "Cargo": "Kam Imagen Trade Marketing Canal On Trade Bares Y Restaurantes Zona Norte",
