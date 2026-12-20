@@ -1147,7 +1147,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3661488). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Soporte Informático en Terreno – X Región (PUERTO MONTT). Empresa: SLP Soluciones Informáticas SPA. Puerto Montt CL, presencial terreno 100%. Full-time 44h lun-vie. $640.000 líquido. Publicada 2026-12-17, expira 2027-03-02. Requiere título técnico informática/redes o afín; conocimientos reparación impresoras; movilización propia (excluyente); experiencia terreno deseable."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Soporte Informático en Terreno – X Región (PUERTO MONTT). Empresa: SLP Soluciones Informáticas SPA. Puerto Montt CL, presencial terreno 100%. Full-time 44h lun-vie. $640.000 líquido. Publicada 2026-12-17, expira 2027-03-02. Requiere título técnico informática/redes o afín; conocimientos reparación impresoras; movilización propia (excluyente); experiencia terreno deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 207,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Ayudante Faena Mantoverde",
@@ -1280,7 +1283,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: Remote Office Assistant. Empresa: Coalition Technologies. Worldwide remoto, full-time (PT hours). USD 35.3k-52k/año. Rol admin/bookkeeping/billing/data entry/marketing support; requiere comunicación, organización, 40h semana horario PT; deseable Excel/Sheets/QuickBooks."
+      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: Remote Office Assistant. Empresa: Coalition Technologies. Worldwide remoto, full-time (PT hours). USD 35.3k-52k/año. Rol admin/bookkeeping/billing/data entry/marketing support; requiere comunicación, organización, 40h semana horario PT; deseable Excel/Sheets/QuickBooks.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 208,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Inside Sales Contractor",
@@ -1390,7 +1396,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: WordPress Theme & Plugin Developer. Empresa: Steward Web Development. Remoto (Americas/LATAM/Canada/USA timezones), contract 5 meses full-time. USD 57K-67K. Requiere 4+ años construyendo themes/plugins WordPress; OOP; inglés fuerte; disponibilidad solapada con horario US (LA)."
+      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: WordPress Theme & Plugin Developer. Empresa: Steward Web Development. Remoto (Americas/LATAM/Canada/USA timezones), contract 5 meses full-time. USD 57K-67K. Requiere 4+ años construyendo themes/plugins WordPress; OOP; inglés fuerte; disponibilidad solapada con horario US (LA).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 209,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "CX Insights Analyst",
@@ -4509,7 +4518,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Analista de Datos / Data Analyst. Empresa: BC Tecnología. Santiago híbrido. Full-time Semi Senior. Salario no publicado. Publicada 2026-10-06. Requiere experiencia en análisis/ETL/SQL/Python/Power BI/estadística/IA generativa."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Analista de Datos / Data Analyst. Empresa: BC Tecnología. Santiago híbrido. Full-time Semi Senior. Salario no publicado. Publicada 2026-10-06. Requiere experiencia en análisis/ETL/SQL/Python/Power BI/estadística/IA generativa.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 205,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer Semi Senior",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:16:24.408Z",
+  "generatedAt": "2026-12-20T19:23:21.707Z",
   "mode": "apply",
   "inputPath": "reports/promote-drafts/approved.json",
   "totalInput": 5,
@@ -9,38 +9,38 @@
   "results": [
     {
       "status": "applied",
-      "id": 200,
-      "cargo": "Business Analyst Junior / Analista de Procesos",
+      "id": 205,
+      "cargo": "Analista de Datos / Data Analyst",
       "empresa": "BC Tecnología",
-      "url": "https://www.getonbrd.com/jobs/business-analyst-junior-analista-de-procesos-bc-tecnologia-santiago"
+      "url": "https://www.getonbrd.com/jobs/analista-de-datos-data-analyst-bc-tecnologia-santiago"
     },
     {
       "status": "applied",
-      "id": 201,
-      "cargo": "Site Reliability Engineer Jr",
-      "empresa": "Grupo Mariposa",
-      "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote"
+      "id": 206,
+      "cargo": "Data Analyst (Microsoft + IA)",
+      "empresa": "cenac (para DREAMS)",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-analyst-microsoft-ia-cenac-santiago"
     },
     {
       "status": "applied",
-      "id": 202,
-      "cargo": "Business Analyst Junior",
-      "empresa": "BC Tecnología",
-      "url": "https://www.getonbrd.com/jobs/business-analyst-junior-bc-tecnologia-santiago"
+      "id": 207,
+      "cargo": "Técnico Soporte Informático en Terreno - X Región (Puerto Montt)",
+      "empresa": "SLP Soluciones Informáticas SPA",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-soporte-informatico-en-terreno-x-region-puerto-montt-3661488"
     },
     {
       "status": "applied",
-      "id": 203,
-      "cargo": "Product Owner Junior",
-      "empresa": "Grupo Lagos",
-      "url": "https://www.getonbrd.com/jobs/product-owner-grupo-lagos-santiago-b8d8"
+      "id": 208,
+      "cargo": "Remote Office Assistant",
+      "empresa": "Coalition Technologies",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
     },
     {
       "status": "applied",
-      "id": 204,
-      "cargo": "Product Owner Junior",
-      "empresa": "BC Tecnología",
-      "url": "https://www.getonbrd.com/jobs/product-owner-junior-bc-tecnologia-santiago"
+      "id": 209,
+      "cargo": "WordPress Theme & Plugin Developer",
+      "empresa": "Steward Web Development",
+      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
     }
   ],
   "note": "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones."

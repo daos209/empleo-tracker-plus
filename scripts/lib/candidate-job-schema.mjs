@@ -67,7 +67,7 @@ export function blankJobDraft({ today, cargo, empresa, ubicacion, modalidad, fue
     "Carta personalizada": "No",
     Postulada: "No",
     "Postulada el": "",
-    "En proceso": "No",
+    "En proceso": false,
     "Notion URL": "",
     "Mención inclusión en oferta": "No verificado",
     "Norma/ley mencionada": "No verificado",
