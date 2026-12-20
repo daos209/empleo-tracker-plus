@@ -9729,7 +9729,7 @@
     "Ubicación": "Santiago, RM, Chile (remoto)",
     "Estado": "Lead nuevo",
     "Cerrada": false,
-    "Modalidad": "Remoto (100%)",
+    "Modalidad": "Remoto (100%, según BeBee)",
     "Salario": "No verificado",
     "Renta": "No verificado",
     "Turnos": "No verificado",
@@ -9747,7 +9747,7 @@
     "Keywords": "qa,junior,testing,api,scrum,jira,remoto,chile",
     "CV versión": "N/A",
     "Próximo paso": "Verificar fuente original/empresa, contrato, sueldo, fecha y vigencia antes de postular.",
-    "Notas": "Lead desde beBee (agregador; fuente original no confirmada). El aviso menciona acogida a Ley 21.015, pero no hay evidencia completa de verificación Ley inclusión. No se inventan datos faltantes. Revisión lote 2026-12-18: URL accesible/consultada; sin cierre explícito confirmable por extracción simple (JS/dinámica). Se mantiene estado. Ficha beBee/Akzio revisada 2026-12-19: Analista QA Junior, 100% remoto, full-time. Sin salario publicado. Requiere API testing/scrum/casos de prueba/Jira. Menciona Ley 21.015. | CV-fit 2026-12-19: SIRVE / POSTULAR | backend PHP/Laravel/API; remoto/Chile; junior/entry",
+    "Notas": "Lead desde beBee (agregador; fuente original no confirmada). El aviso menciona acogida a Ley 21.015, pero no hay evidencia completa de verificación Ley inclusión. No se inventan datos faltantes. Revisión lote 2026-12-18: URL accesible/consultada; sin cierre explícito confirmable por extracción simple (JS/dinámica). Se mantiene estado. Ficha beBee/Akzio revisada 2026-12-19: Analista QA Junior, 100% remoto, full-time. Sin salario publicado. Requiere API testing/scrum/casos de prueba/Jira. Menciona Ley 21.015. | CV-fit 2026-12-19: SIRVE / POSTULAR | backend PHP/Laravel/API; remoto/Chile; junior/entry | Revisión web 2026-12-20 (BeBee agregador): visto activo, 100% remoto, full-time, Santiago; publicado \"hace ~3 semanas\" (fecha exacta no verificable). Sin salario/fecha expira/fuente original visible.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No",
@@ -9774,7 +9774,10 @@
     "Carta personalizada": "No verificado",
     "Postulada el": null,
     "En proceso": false,
-    "Notion URL": ""
+    "Notion URL": "",
+    "Ubicaci�n": "Santiago, RM (remoto)",
+    "Fecha publicaci�n": "No verificado",
+    "�ltima revisi�n": "2026-12-20"
   },
   {
     "id": 159,
