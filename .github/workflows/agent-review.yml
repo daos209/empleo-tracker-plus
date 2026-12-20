@@ -1,0 +1,49 @@
+name: Agent Review
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 13 * * 1" # semanal lunes 13:15 UTC
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: agent-review
+  cancel-in-progress: false
+
+jobs:
+  agent-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 20
+
+      - name: Build agent review report
+        run: node scripts/agent-review.mjs
+
+      - name: Gate
+        run: npm run gate
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/agent-review
+          delete-branch: true
+          title: "chore(agents): agent review report"
+          commit-message: "chore(agents): update agent review report"
+          body: |
+            Reporte automático de revisión de agentes/workflows (estático, sin secretos).
+
+            - Señala hallazgos y recomendaciones para mejorar agentes.
+            - No cambia lógica de agentes automáticamente.
+            - Requiere revisión y merge manual (aceptación = merge).
+          add-paths: |
+            reports/agent-review/agent-review-latest.json
+            reports/agent-review/agent-review-latest.md
