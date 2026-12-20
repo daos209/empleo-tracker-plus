@@ -1901,9 +1901,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Remotive activa. Cargo: Inside Sales Contractor. Empresa: Credit Wellness, LLC. Remoto worldwide, full-time contractor. 100% comisión (OTE ~USD 25k-35k/año). Verificada hace 7h. Requiere 1 año ventas; llamadas inbound; CRM/Slack/Sheets; horario EST.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ventas internas remoto; no TI."
     },
     {
       "Cargo": "Freelance Writer",
@@ -1927,9 +1930,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Remotive activa. Cargo: Freelance Writer. Empresa: IAPWE. Remoto worldwide, freelance. USD 20/100 palabras. Verificada hace 12h. Requiere redacción, internet confiable, cumplir plazos. Aviso en página sobre posible pago para acceder a tareas.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): redacción freelance; no TI soporte/datos."
     },
     {
       "Cargo": "Freelance Copywriter",
@@ -3083,9 +3089,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior Customer Success Manager. Empresa: Tremendous. Remoto (USA/Canadá/LATAM), full-time. USD 160k-220k/año. Publicada 2026-12-16, cierra 2027-01-16. Requiere 5+ años CSM/Account Mgmt (2+ enterprise); gestión 50-80 cuentas; B2B startup.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): CSM senior comercial; no TI soporte/datos."
     },
     {
       "Cargo": "Accountant II - Mexico remote",
@@ -3268,9 +3277,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Fuse – AI Engineer, People Operations. Empresa: Silver.dev (para Fuse). Remoto LATAM, contract full-time. USD 50k-60k/año. Publicada 2026-12-15, cierra 2027-01-14. Requiere 3+ años ing. software + 1+ año construyendo agentes LLM/automatizaciones en producción; Python/TS/SQL; inglés B2+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): AI Engineer mid/senior (3+ años + LLM prod) remoto LATAM; no junior."
     },
     {
       "Cargo": "Fuse - Forward Deployed Engineer, Business Optimization",
@@ -4636,9 +4648,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable (cerrada)",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy URL devolvió HTTP 410 (listing removido/no disponible). No se pudo verificar detalle del aviso.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): aviso no disponible (HTTP 410) en fuente; sin evidencia activa para promover."
     },
     {
       "Cargo": "Senior Product Manager, Ad Tech",
@@ -5714,9 +5729,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Arbeitnow filtrado por ubicación/remoto; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Arbeitnow activa. Cargo: Account Executive New Business, French Market (based in Barcelona). Empresa: The Knot Worldwide. Barcelona híbrido (2 días oficina), ventas. Salario no informado. Publicada reciente (según listado). Requiere 1+ año ventas B2B; francés nativo e inglés fluido; presencial parcial Barcelona.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ventas B2B en Barcelona (fuera Chile/O'Higgins/remoto útil); no TI."
     },
     {
       "Cargo": "Encargado A Salud Residencia Rva Arica Reemplazo",
@@ -9171,9 +9189,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UI Designer AI First – Cross. Empresa: WiTi. Montevideo/Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-18. Requiere 3+ años diseño UI/producto digital; Figma avanzado; design systems; Agile/Scrum.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): UI designer semi senior (3+ años); no TI soporte/datos."
     },
     {
       "Cargo": "Product Designer Beliv",
@@ -9333,9 +9354,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX/UI Designer. Empresa: Pyxl. Remoto (Sudamérica/EE.UU.), full-time (engagement 6 meses). USD 5000/mes. Publicada 2026-11-02. Requiere inglés excelente; disponibilidad horario US (EST/CST); experiencia eCommerce/D2C/apps; Figma experto; ideal 10+ años.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): UX/UI designer senior remoto (inglés excelente, eCommerce); no TI soporte/datos."
     },
     {
       "Cargo": "Diseñador Digital",
@@ -9443,9 +9467,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX y Design Systems. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-08-19. Requiere dominio avanzado Figma y Design Systems; UX Research/testing; métricas de negocio.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): UX/Design Systems senior; no TI soporte/datos."
     },
     {
       "Cargo": "Product Designer",
@@ -9634,9 +9661,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Digital (App, Loyalty & Delivery). Empresa: WiTi. Santiago híbrido (3 días oficina), full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere trayectoria sólida como PO digital; integraciones/backend; inglés avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner senior digital (inglés avanzado); no junior."
     },
     {
       "Cargo": "Jefe/a de Proyecto TI | Azure",
@@ -9770,9 +9800,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: GeoVictoria. Santiago Providencia híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere 3+ años como PO/PM; roadmap/MVPs; Scrum/Kanban; stakeholders.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner semi senior (3+ años); no soporte/datos jr."
     },
     {
       "Cargo": "Analista Funcional Tecnológico",
@@ -9851,9 +9884,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: Cumplo. Santiago presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-03. Requiere 3-5 años rol similar (ideal fintech); Scrum/Jira; SQL medio-avanzado; arquitectura software.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner (3-5 años) presencial Santiago; no junior soporte/datos."
     },
     {
       "Cargo": "Jefe de Proyectos TI",
@@ -10039,9 +10075,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Technical Product Analyst – Sector Eléctrico. Empresa: Galilei. Santiago híbrido (slug remote, ficha híbrido), full-time Semi Senior. USD 1500-2000/mes. Publicada 2026-11-24. Requiere título Ing. Civil Eléctrica/Industrial/Comercial o afín; SQL/Python o Excel avanzado; levantamiento requerimientos con clientes; deseable mercado eléctrico/BI/APIs.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): analista producto/sector eléctrico semi senior híbrido Santiago (no remoto real); no soporte TI jr ni analista datos jr general."
     },
     {
       "Cargo": "Chief of Staff — IA Agéntica Aplicada a Administración y Fin",
@@ -10201,9 +10240,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (Productos Bancarios e Hipotecarios). Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-09. Requiere 3+ años como BA/PO/Analista Funcional; productos bancarios e hipotecarios; HU/backlog.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner/BA (3+ años) banca hipotecaria; no junior."
     },
     {
       "Cargo": "Practicante Agentes IA",
@@ -10256,9 +10298,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner – Producto Digital. Empresa: Xintec. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere 2+ años como PO o similar; Scrum/Kanban; Jira; procesos finanzas corporativas.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner senior; no junior."
     },
     {
       "Cargo": "Business Analyst (E-commerce & Digital)",
@@ -10311,9 +10356,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (E-commerce & Mobile). Empresa: WiTi. Montevideo/Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-10-26. Requiere 6+ años experiencia total (2+ agile/gestión productos); roadmap/backlog/KPIs.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner senior (6+ años); no junior."
     },
     {
       "Cargo": "Jefe de Proyectos TI – Modernización de Aplicaciones Legacy",
@@ -10467,9 +10515,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Salud. Empresa: Inexoos. Santiago presencial, full-time Senior. USD 1700-2200/mes. Publicada 2026-09-08. Requiere experiencia comprobable sector salud (licencias médicas/SANNA); certificación PO vigente; normativa chilena salud.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner salud senior especializado (excluyentes); no junior."
     },
     {
       "Cargo": "Product Owner Junior",
@@ -10605,9 +10656,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (PO) | Tech Management – Banca Transaccional. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-07-16. Requiere experiencia como PO gestionando productos/iniciativas tecnológicas; banca transaccional; Scrum/Kanban; Jira/Confluence.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner semi senior banca; no junior."
     },
     {
       "Cargo": "PMO Senior",
@@ -10657,9 +10711,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Retail. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-06-24. Requiere 3+ años liderando productos digitales/células ágiles; experiencia PO Senior/PM; roadmap/backlog.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner senior retail (3+ años); no junior."
     },
     {
       "Cargo": "Product Owner",
@@ -10822,9 +10879,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (PO) Agile. Empresa: BC Tecnología. Santiago híbrido, freelance contractor Semi Senior. Salario no informado. Publicada 2026-04-29. Requiere +3 años como PO/Business Analyst o similar; backlog/stakeholders; Scrum/Kanban.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner freelance (3+ años); no junior."
     },
     {
       "Cargo": "Business Analyst Junior",
