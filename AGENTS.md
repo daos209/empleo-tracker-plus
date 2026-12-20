@@ -8,21 +8,25 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 - Alcance perfil (registrado): informática/TI puede incluir TI núcleo (soporte/dev/redes), adyacente (admin/sistemas/Excel) y roles con IA/automatización; clasificar por evidencia/funciones reales, no por palabra aislada. Sin PII.
 - No auto-postular, no contactar, no enviar mensajes.
 
-## Reglas críticas
-- Confirmar antes de cambios de datos/código/commit/push.
-- No inventar datos: usar `No verificado`.
-- No PII/secrets en repo.
-- No bypass de login/captcha/anti-bot/TOS.
-- Navegador (Chrome/Playwright/MCP browser) se puede usar para revisión manual-asistida de fuentes públicas; no bypass/login/captcha/anti-bot y no scraping masivo.
-- Bloqueados (403/JS/anti-bot) en webfetch: intentar verificación con navegador real (`browse`) antes de marcar no accionable; si carga, extraer evidencia y actualizar; si hay login/captcha/parece bloqueo real, no bypass y registrar `No verificado/no accionable` con fecha/evidencia.
-- **Investigador/Mejoras**: puede investigar cosas que desconozca y que puedan servir al proyecto (incl. MCPs, herramientas, o proyectos que convierten sitios web en APIs para extracción de datos), y registrar hallazgos útiles (fuente + fecha + qué aporta + riesgo/TOS) en `docs/` o nota del plan. Solo evaluación/uso permitido: prohibido bypass/login/captcha/anti-bot, scraping masivo o violar TOS. Toda integración/cambio nuevo = lote pequeño + confirmación antes de código/datos/commit/push.
-- V6-7 fuentes: buscar/verificar URL oficial de forma autónoma (web/navegador, sin bypass). Si no se confirma portal oficial/estable, **descartar = no registrar patrón** (no borrar nada) y probar otra fuente; no pedir nombre/URL al usuario salvo que lo pida. Confirmar solo datos/código/commit/push.
-- Lotes: trabajar en lotes pequeños (no todo junto) para agilizar. Avanzar por lotes hasta completar el 100% del alcance; al finalizar mostrar resultado/evidencia completa y pedir aceptación o rechazo antes de commit/push. (Los cambios de datos/código siguen requiriendo confirmación antes de aplicarse.)
-- Nuevos hallazgos -> Vacantes: el agente selecciona automáticamente lotes pequeños por prioridad (O'Higgins/cercano, TI/junior, remoto/híbrido, inclusión como mención/prioridad) y verifica evidencia antes de promover. No promover sin evidencia; cambios de datos/commit/push requieren confirmación.
-- Al promover candidato -> vacante: marcar trazabilidad en `data/candidates.json` (`EstadoCandidato=Promovido`, `PromovidoAVacanteId`, `PromovidoEl`) sin borrar historial; ejecutar `node scripts/mark-promoted-candidates.mjs` o equivalente.
-- Cierres con evidencia (o override explícito). No borrar historial; vacante cerrada = Ranking E, % 0.
-- Duplicados entre fuentes: vincular, no borrar.
-- Si ocurre un error/regresión: registrar causa y prevención en `docs/REGISTRO-ERRORES.md`.
+## Reglas cr?ticas
+
+| Regla | Detalle |
+|---|---|
+| Confirmaci?n obligatoria | Confirmar antes de cambios de datos/c?digo/commit/push. |
+| No inventar | No inventar datos: usar `No verificado`. |
+| Sin PII/secrets | No PII/secrets en repo. |
+| Sin bypass | No bypass de login/captcha/anti-bot/ToS. |
+| Navegador manual-asistido | Chrome/Playwright/MCP browser permitido para revisi?n manual-asistida de fuentes p?blicas; sin bypass/login/captcha/anti-bot y sin scraping masivo. |
+| Bloqueos 403/JS/anti-bot | En webfetch bloqueado, intentar verificaci?n con navegador real (`browse`) antes de marcar no accionable; si carga, extraer evidencia y actualizar; si hay login/captcha/bloqueo real, no bypass y registrar `No verificado/no accionable` con fecha/evidencia. |
+| Investigador/Mejoras | Puede investigar herramientas/MCPs/proyectos ?tiles (incl. sitios->APIs para extracci?n permitida) y registrar hallazgos (fuente+fecha+aporte+riesgo/ToS). Solo uso permitido; integraciones/cambios nuevos = lote peque?o + confirmaci?n. |
+| V6-7 fuentes | Verificar URL oficial de forma aut?noma (web/navegador, sin bypass). Si no se confirma portal oficial/estable: descartar = no registrar patr?n (no borrar nada) y probar otra fuente. No pedir URL al usuario salvo solicitud. |
+| Lotes | Trabajar en lotes peque?os hasta 100%; al finalizar mostrar resultado/evidencia y pedir aceptaci?n/rechazo antes de commit/push. Cambios de datos/c?digo requieren confirmaci?n antes de aplicarse. |
+| Hallazgos -> Vacantes | Selecci?n autom?tica por prioridad (O'Higgins/cercano, TI/junior, remoto/h?brido, inclusi?n menci?n/prioridad) y verificaci?n de evidencia antes de promover. No promover sin evidencia; confirmaci?n para datos/commit/push. |
+| Sin auto-promoci?n | Candidatos no se promueven autom?ticamente a `data/jobs.json`. Promoci?n solo con evidencia revisada + confirmaci?n humana. |
+| Trazabilidad promoci?n | Al promover candidato->vacante, marcar en `data/candidates.json` (`EstadoCandidato=Promovido`, `PromovidoAVacanteId`, `PromovidoEl`) sin borrar historial. |
+| Cierres | Cierres con evidencia (o override expl?cito). No borrar historial; vacante cerrada = Ranking E, % 0. |
+| Duplicados | Vincular, no borrar. |
+| Errores/regresiones | Registrar causa y prevenci?n en `docs/REGISTRO-ERRORES.md`. |
 
 ## Fuente de verdad (datos)
 - `data/jobs.json` (+ `data/jobs.js`): vacantes.
