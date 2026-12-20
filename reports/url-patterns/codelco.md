@@ -1,14 +1,12 @@
-﻿# Codelco (Empleos)
+﻿# Codelco (B32)
 
-- Tipo: portal público de carreras empresa (empleos.codelco.cl)
+- Tipo: portal de carreras empresa (oficial)
 - Uso: revisión manual-asistida. Sin bypass/login/captcha/anti-bot. No scraping masivo.
 
 ## URLs útiles
-- Home: https://empleos.codelco.cl/
-- Búsqueda: https://empleos.codelco.cl/search/?q=<termino>
-  - Ejemplo: https://empleos.codelco.cl/search/?q=soporte
-- Categorías: /go/Operaciones/..., /go/Mantenimiento/..., /go/Staff/..., /go/Cargos-de-Entrada/...
+- Portal empleos: https://empleos.codelco.cl/
 
 ## Notas
-- Portal con cookies/aviso; manejar banner si aparece.
-- Verificar vigencia/ubicación (El Teniente/Rancagua relevante al perfil).
+- Portal oficial público de postulaciones/ofertas de Codelco.
+- Verificar vigencia/ubicación y requisitos antes de usar como evidencia.
+- No integración automática en daily-search (decisión por fuente más adelante).
