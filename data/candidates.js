@@ -10981,7 +10981,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 193,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Lider Tecnico Full Stack Net Java Proyecto 2027",
