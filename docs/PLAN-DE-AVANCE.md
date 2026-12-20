@@ -1,6 +1,6 @@
 # Plan de avance y cierre al 100 %
 
-**Última revisión:** 2026-12-16
+**Última revisión:** 2026-12-20
 **Alcance que se mide:** versión 1.0 del proyecto estático + búsqueda diaria.
 **Regla central:** el avance se mide por criterios cumplidos, no por tiempo ni por cantidad de commits. Un ciclo termina cuando su criterio de aceptación está cumplido o cuando se declara bloqueado/diferido.
 
@@ -476,10 +476,11 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 
 | V6-6 | Flujo "Candidato (sin verificar)" -> revisión -> vacante verificada | Hecho | 100% | V6-6a cola local/UI. V6-6b lotes A1-A40 completados (evidencia inicial). V6-6c promociones solo con confirmación: #187 MQO (soporte/dev TI junior) y #188 Maquintel (junior software/robótica). V6-6d QA OK. Promociones futuras quedan bajo demanda con evidencia + confirmación. |
 
-| V6-7 | Automatización + expansión de fuentes (agentes sin conflictos) | En curso | 99% | A Operador: daily-search/schedule OK. B1-B29 registradas + B30 PwC Chile (`pwc.com/cl` -> `pwc.hiringroom.com/jobs`). SURA/Copec no confirmados. Sin integración automática/bypass. Pendiente: más fuentes y decisión de integración por fuente. Perfil/búsqueda: ver `AGENTS.md`. |
+| V6-7 | Automatización + expansión de fuentes (agentes sin conflictos) | En curso | 99% | A Operador: daily-search/schedule OK. B1-B30 registradas (B22-B30: SMU, Enel, CMPC, Nestlé, Sodexo, Claro, Caja Los Andes, ACHS, PwC). SURA/Copec no confirmados (descartado registrar patrón). Sin integración automática/bypass. Pendiente: más fuentes y decisión de integración por fuente. Perfil/búsqueda: ver `AGENTS.md`. |
 
-| V6-8 | Automatización del flujo de plan (lotes -> QA -> push con aceptación) | En curso | 45% | V6-8a: `npm run gate` listo. V6-8c: CI incluye consistencia (`check-consistency.mjs`) + validate/test/security-check. V6-8d parcial: consistencia url-patterns + regla gitignore para reportes locales sensibles (`reports/cv-fit-*.md`, `reports/review-noverificados-*.md`). Pendiente V6-8b resumen/actualización de lote; V6-8d completar consistencia de registros/referencias. |
-| V6-9 | Revisión web de campos `No verificado` (priorizados) | En curso | 20% | Script `npm run review:noverificados` creado (reporte, sin modificar jobs.json). 1) Priorizar vacantes abiertas A/B, O’Higgins/corredor, TI-junior y modalidad (remoto/híbrido/presencial cercano). Si modalidad es `No verificado`, no asumir: cruzar con duplicados de la misma empresa (otras publicaciones) como pista, sin copiar sin evidencia. Si la empresa es confidencial/no visible, no cruzar por nombre. 2) Lote web público: revisar URL original y extraer solo evidencia visible (salario/modalidad/fecha/cierre), sin login/captcha/bypass. 3) Registrar: actualizar solo con evidencia; si no, mantener `No verificado` + nota/fecha. 4) QA/build/gate. 5) Push solo con confirmación explícita. |
+| V6-8 | Automatización del flujo de plan (lotes -> QA -> push con aceptación) | En curso | 55% | V6-8a: `npm run gate` listo. V6-8b: plan actualizado con lotes reales. V6-8c: CI incluye consistencia (`check-consistency.mjs`) + validate/test/security-check. V6-8d parcial: consistencia url-patterns + regla gitignore para reportes locales sensibles (`reports/cv-fit-*.md`, `reports/review-noverificados-*.md`). Pendiente V6-8d completar consistencia de registros/referencias. |
+| V6-9 | Revisión web de campos `No verificado` (priorizados) | En curso | 40% | Script `npm run review:noverificados` activo. Lotes aplicados con evidencia: #142/#28/#168/#22, #6/#187/#175, #148/#26/#4, #188/#5/#138, #158 (BeBee agregador). Promoción lote candidatos: #189 Lisit Requínoa (O'Higgins, TI) y #190 Soporte Técnico (Santiago). Bloqueos 403/JS/no publicado quedan `No verificado` (sin bypass). Pendiente: seguir lotes automáticos y registrar progreso. |
+| V6-10 | Mejora de agentes/flujo (sin conflictos) | Hecho | 100% | P1-P3 completado: mejoras en `.opencode/agents/*` (handoffs, gate, lotes, descubrimiento autónomo V6-7, QA/reglas) + regla de lotes/auto-selección en `AGENTS.md`. |
 
 Guardrails v1.6:
 - No auto-postular, no contactar, no bypass.
