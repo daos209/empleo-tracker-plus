@@ -1855,9 +1855,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Jefe Proyectos ciberseguridad - Híbrido. Empresa: Smartjob (cliente rubro minero). Santiago Las Condes híbrido (4 días oficina), full-time indefinido. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere mín. 3 años liderando/coordinando proyectos tecnológicos o de ciberseguridad; ISO 27001/NIST; IAM/vulnerabilidades.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): jefe proyectos ciberseguridad (3+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Remote Office Assistant",
@@ -3393,9 +3396,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Principal Engineer (Cloud, Datos & IA). Empresa: Confidencial. Santiago mayormente remoto (presencial puntual), full-time. Salario competitivo (no monto). Publicada 2026-12-18, expira 2027-03-03. Requiere 5+ años experiencia transversal arquitectura/desarrollo/DB/nube; GCP u otra; LLM/IA en producción.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): principal engineer senior (5+ años) cloud/datos/IA; no junior."
     },
     {
       "Cargo": "Tecnico En Electronica",
@@ -3928,9 +3934,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de RemoteOK filtrado por ubicación/remoto global; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 RemoteOK activa. Cargo: RA Regulatory Lead (Regulatory Consultant in Argentina). Empresa: Syneos Health. Remoto Latin America (orientado a Argentina). USD 90k-170k/año. Publicada hace ~3 días. Requiere experiencia regulatoria EU/ROW submissions; background ciencias regulatorias/farma.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): rol regulatorio farmacéutico; no TI."
     },
     {
       "Cargo": "Tecnico En Telecomunicaciones",
@@ -4238,9 +4247,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Ingeniero/a DevOps (AWS · GitHub · CI/CD) SSE o Senior. Empresa: Haibu Solutions Spa. Santiago híbrido, full-time. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere AWS (ECS/EKS/IAM/redes), GitHub Actions CI/CD, Docker, IaC Terraform/CFN; senior adicional 5+ años en producción.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): DevOps senior/SSE (5+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Auditor Seguridad Ti",
@@ -6749,9 +6761,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Big Data Engineer (AWS + Snowflake). Empresa: Softserve. Remoto Chile, full-time Senior. Salario no informado. Publicada 2026-12-07. Requiere 5+ años Big Data/Data Engineering; Python y SQL fuerte; Snowflake, Spark, AWS; ETL/ELT; Airflow/Kafka; inglés B2+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): big data engineer senior (5+ años) remoto Chile; no junior."
     },
     {
       "Cargo": "Senior Full-Stack Developer (Data & Integrations)",
@@ -7530,9 +7545,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Datos Senior. Empresa: BICE VIDA. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-10-15. Requiere mín. 4 años gestión de datos/desarrollo y 2 años en AWS; SQL/Python intermedio-avanzado; GitHub; modelamiento de datos.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ingeniero de datos senior (4+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Data Engineer",
@@ -7930,9 +7948,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Team Lead. Empresa: Grupo Mariposa. Remoto (residir en Centroamérica/Chile/Argentina/Perú/Colombia/México/Ecuador), full-time Senior. Salario no informado. Publicada 2026-12-16. Requiere 5+ años automatización QA; 2+ años liderando equipos QA Automation; TypeScript/JS/Node; WebdriverIO/Appium.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA automation team lead senior (5+ años); no junior."
     },
     {
       "Cargo": "QA Automation Engineer Web (Playwright · TypeScript)",
@@ -8072,9 +8093,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Azure DevOps Engineer. Empresa: Magnet. Santiago presencial, full-time Senior. USD 3500-3800/mes. Publicada 2026-12-12. Requiere ~8 años infraestructura/cloud y 5 en Azure; migraciones Azure; Terraform/Bicep; PowerShell; inglés técnico avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Azure DevOps senior (8 años) presencial Santiago; no junior."
     },
     {
       "Cargo": "Especialista Power Platform",
@@ -8156,9 +8180,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: IT Service Manager (Gestor de Servicios TI). Empresa: Agrosuper. Rancagua O'Higgins híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-10. Requiere formación Ing. Informática/Civil/Comercial; Excel avanzado; Power BI; ITIL v4; gestión SLA/proveedores/SAP S/4HANA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): O'Higgins (Rancagua) pero gestor servicios TI semi senior (ITIL/proveedores), no soporte junior ni analista datos jr."
     },
     {
       "Cargo": "Ingeniero/a DevOps – Plataforma de Datos (AWS)",
@@ -8211,9 +8238,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Sistemas Senior. Empresa: Inexoos. Santiago Huechuraba presencial 100%, full-time Senior. USD 2000-2500/mes. Publicada 2026-12-09. Requiere al menos 5 años administrando infraestructura Linux y BD en producción; HAProxy, Docker, monitoreo.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ingeniero sistemas senior (5+ años) presencial Santiago; no junior."
     },
     {
       "Cargo": "Ingeniero DevOps GCP & AWS",
@@ -8324,9 +8354,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a DevOps Senior | GCP. Empresa: 3IT. Santiago Las Condes presencial 100%, full-time Senior. USD 1800-2500/mes. Publicada 2026-12-16. Requiere al menos 6 años experiencia; GitLab CI/CD; Terraform avanzado; GCP productivo.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): DevOps senior GCP (6+ años) presencial Santiago; no junior."
     },
     {
       "Cargo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
@@ -8408,9 +8441,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior AI Engineer (Product & Quality). Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere 10+ años ingeniería software; 2+ años sistemas LLM en producción; Python/FastAPI; RAG/agents; inglés C1+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): AI engineer senior (10+ años, LLM prod); no junior."
     },
     {
       "Cargo": "Ingeniero Infraestructura IT/Ot Onpremise & Cloud",
@@ -8463,9 +8499,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Lead AWS Infrastructure Engineer. Empresa: Niuro. Remoto (residir en Sudamérica/Centroamérica/México), full-time Expert. Salario no informado. Publicada 2026-12-14. Requiere 15-20 años infraestructura/DevOps/cloud AWS; liderazgo; cert AWS vigente; inglés C1+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): lead AWS infra (15-20 años) remoto; no junior."
     },
     {
       "Cargo": "Ingeniero QA",
@@ -8718,9 +8757,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero DevOps Cl (Cloud DevSecOps Senior). Empresa: Imagemaker. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-24. Requiere GCP, GKE/Docker/Helm, CI/CD, DevSecOps, Terraform, observabilidad.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): DevSecOps senior GCP/GKE; no junior."
     },
     {
       "Cargo": "Senior DevOps Engineer",
@@ -9732,9 +9774,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe/a de Proyecto TI | Azure. Empresa: Lisit. Santiago Providencia presencial, full-time Senior (proyecto ~3 meses). Salario no informado. Publicada 2026-12-10. Requiere experiencia liderando migraciones cloud/puestas en producción críticas; coordinar arquitectura/admin Azure/DevOps/Power Platform.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): jefatura proyecto TI Azure senior; no junior."
     },
     {
       "Cargo": "Consultor Tecnológico",
@@ -9955,9 +10000,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos TI. Empresa: BNP Paribas Cardif. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-03. Requiere mín. 5 años en análisis funcional/gestión proyectos TI; Java/Angular/SQL/Power BI; Jira/Confluence.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): jefe de proyectos TI senior (5+ años); no junior."
     },
     {
       "Cargo": "Jefe de Proyectos Semi Senior",
@@ -10091,9 +10139,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos TI. Empresa: GeoVictoria. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-25. Requiere experiencia previa gestionando proyectos TI (integraciones/migraciones/implementación); metodologías ágiles y/o tradicionales.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): jefe de proyectos TI semi senior; no junior."
     },
     {
       "Cargo": "Technical Product Analyst – Sector Eléctrico",
@@ -10427,9 +10478,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos TI – Modernización de Aplicaciones Legacy. Empresa: BC Tecnología. Santiago presencial 5x2, full-time Senior (plazo fijo 6 meses). USD 2500-2600/mes. Publicada 2026-10-16. Requiere Ing. Civil Informática o afín; experiencia mínima 5 años gestión proyectos tecnológicos.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): jefe de proyectos TI senior (5+ años) presencial; no junior."
     },
     {
       "Cargo": "Analista Funcional Senior",
@@ -11693,9 +11747,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Semi Senior Developer Back-end Golang (Bilingüe). Empresa: 23people (Equifax). Remoto Chile, full-time Semi Senior. USD 2300-2500/mes. Publicada 2026-12-18. Requiere 1+ año Golang productivo; 2+ años APIs REST/gRPC/microservicios; 1+ año AWS; inglés B2.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): backend Golang semi senior (inglés B2) remoto Chile; no soporte/datos jr."
     },
     {
       "Cargo": "Product Engineer",
@@ -12029,9 +12086,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Salesforce Developer Senior. Empresa: Xintec. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-04. Requiere experiencia comprobable como Salesforce Developer; Apex, LWC/Aura, Flows/Triggers/Batch; APIs REST/SOAP; Git/SFDX.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Salesforce developer senior; no junior."
     },
     {
       "Cargo": "Desarrollador Full-Stack Senior",
