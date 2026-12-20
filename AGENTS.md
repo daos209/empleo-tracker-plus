@@ -13,6 +13,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 | Regla | Detalle |
 |---|---|
 | Confirmaci?n obligatoria | Confirmar antes de cambios de datos/c?digo/commit/push. |
+| Confirmaciones con opciones | Cuando pida confirmaci?n para subir/commit/push (o decisiones de plan), mostrar opciones seleccionables (estilo `plan`). |
 | No inventar | No inventar datos: usar `No verificado`. |
 | Sin PII/secrets | No PII/secrets en repo. |
 | Sin bypass | No bypass de login/captcha/anti-bot/ToS. |
