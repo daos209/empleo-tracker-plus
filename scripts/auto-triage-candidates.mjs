@@ -7,7 +7,9 @@ if (!fs.existsSync(promotablesPath)) {
   console.log("auto-triage: no existe reports/promotables.json, omitiendo");
   process.exit(0);
 }
-const data = JSON.parse(fs.readFileSync(candidatesPath, "utf8"));
+const raw = JSON.parse(fs.readFileSync(candidatesPath, "utf8"));
+const data = Array.isArray(raw) ? { candidates: raw } : raw;
+if (!Array.isArray(data.candidates)) data.candidates = [];
 const promo = JSON.parse(fs.readFileSync(promotablesPath, "utf8"));
 const items = Array.isArray(promo.items) ? promo.items : [];
 const byUrl = new Map((data.candidates || []).map(c => [String(c["Link original"] || "").trim(), c]));

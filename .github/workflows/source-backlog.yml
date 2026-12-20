@@ -1,9 +1,9 @@
-name: Source Backlog
+﻿name: Source Backlog
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 13 * * 1,4" # lun/jue 13:00 UTC (verificación liviana, sin bypass)
+    - cron: "0 13 * * 1,4" # lun/jue 13:00 UTC (verificaciÃ³n liviana, sin bypass)
 
 permissions:
   contents: write
@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: Setup Node
-        uses: actions/setup-node@v5
+        uses: actions/setup-node@v4
         with:
           node-version: 20
 
@@ -39,11 +39,11 @@ jobs:
           title: "chore(v6-7b): source backlog verification report"
           commit-message: "chore(v6-7b): update source backlog verification report"
           body: |
-            Reporte automático V6-7b (verificación pública, sin bypass).
+            Reporte automÃ¡tico V6-7b (verificaciÃ³n pÃºblica, sin bypass).
 
-            - Genera borradores Bn con evidencia preliminar para revisión humana.
+            - Genera borradores Bn con evidencia preliminar para revisiÃ³n humana.
             - No integra daily-search, no modifica jobs.json, no postula/contacta.
-            - Requiere revisión y merge manual (aceptación = merge).
+            - Requiere revisiÃ³n y merge manual (aceptaciÃ³n = merge).
           add-paths: |
             reports/source-backlog/source-backlog-latest.json
             reports/source-backlog/source-backlog-latest.md

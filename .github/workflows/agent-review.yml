@@ -1,4 +1,4 @@
-name: Agent Review
+﻿name: Agent Review
 
 on:
   workflow_dispatch:
@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: Setup Node
-        uses: actions/setup-node@v5
+        uses: actions/setup-node@v4
         with:
           node-version: 20
 
@@ -39,11 +39,11 @@ jobs:
           title: "chore(agents): agent review report"
           commit-message: "chore(agents): update agent review report"
           body: |
-            Reporte automático de revisión de agentes/workflows (estático, sin secretos).
+            Reporte automÃ¡tico de revisiÃ³n de agentes/workflows (estÃ¡tico, sin secretos).
 
-            - Señala hallazgos y recomendaciones para mejorar agentes.
-            - No cambia lógica de agentes automáticamente.
-            - Requiere revisión y merge manual (aceptación = merge).
+            - SeÃ±ala hallazgos y recomendaciones para mejorar agentes.
+            - No cambia lÃ³gica de agentes automÃ¡ticamente.
+            - Requiere revisiÃ³n y merge manual (aceptaciÃ³n = merge).
           add-paths: |
             reports/agent-review/agent-review-latest.json
             reports/agent-review/agent-review-latest.md

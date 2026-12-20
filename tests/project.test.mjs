@@ -131,25 +131,27 @@ test('Búsqueda automática diaria + botón manual + candidatos no verificados',
   assert.match(workflow, /cron:/);
   assert.match(workflow, /workflow_dispatch/);
   assert.match(workflow, /contents: write/);
-  assert.match(workflow, /pages: write/);
+  assert.match(workflow, /pull-requests: write/);
+  assert.match(workflow, /create-pull-request/);
   assert.match(workflow, /data\/candidates\.json/);
-  assert.match(workflow, /git push/);
-  assert.match(workflow, /deploy-pages/);
+  assert.doesNotMatch(workflow, /git push origin main/);
+  assert.doesNotMatch(workflow, /deploy-pages/);
 });
 
-test('Actions vigentes, Node 24 y plan de cierre 100% documentado', () => {
+test('Actions vigentes, Node 20 y plan de cierre 100% documentado', () => {
   const daily = readFileSync(`${base}/.github/workflows/daily-scan.yml`, 'utf8');
   const pages = readFileSync(`${base}/.github/workflows/pages.yml`, 'utf8');
   for (const workflow of [daily, pages]) {
-    assert.match(workflow, /actions\/checkout@v7/);
-    assert.match(workflow, /actions\/setup-node@v7/);
-    assert.match(workflow, /node-version:\s*24/);
-    assert.doesNotMatch(workflow, /actions\/checkout@v4|actions\/setup-node@v4|node-version:\s*20/);
-    assert.match(workflow, /actions\/configure-pages@v6/);
-    assert.match(workflow, /actions\/upload-pages-artifact@v5/);
-    assert.match(workflow, /actions\/deploy-pages@v5/);
+    assert.match(workflow, /actions\/checkout@v4/);
+    assert.match(workflow, /actions\/setup-node@v4/);
+    assert.match(workflow, /node-version:\s*20/);
+    assert.doesNotMatch(workflow, /actions\/checkout@v5|actions\/setup-node@v5|node-version:\s*24/);
   }
-  assert.match(daily, /actions\/upload-artifact@v7/);
+  assert.match(pages, /actions\/configure-pages@v6/);
+  assert.match(pages, /actions\/upload-pages-artifact@v5/);
+  assert.match(pages, /actions\/deploy-pages@v5/);
+  assert.match(daily, /create-pull-request/);
+  assert.match(daily, /actions\/upload-artifact@v4/);
   assert.ok(existsSync(`${base}/docs/PLAN-DE-AVANCE.md`));
   const plan = readFileSync(`${base}/docs/PLAN-DE-AVANCE.md`, 'utf8');
   const readme = readFileSync(`${base}/README.md`, 'utf8');
@@ -365,4 +367,16 @@ test('UI: no duplicar bloque "Otras fuentes inclusivas" en Contactos', () => {
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const count = (html.match(/Otras fuentes inclusivas/g) || []).length;
   assert.equal(count, 1);
+});
+
+test('P0: daily-scan preserva campos de revision/promocion y workflow es PR-only', () => {
+  const scan = readFileSync(`${base}/scripts/daily-scan.mjs`, 'utf8');
+  for (const field of ['EstadoRevision','FechaRevision','NotaRevision','PromovidoAVacanteId','PromovidoEl']) {
+    assert.match(scan, new RegExp(field), `daily-scan debe preservar ${field}`);
+  }
+  const wf = readFileSync(`${base}/.github/workflows/daily-scan.yml`, 'utf8');
+  assert.match(wf, /pull-requests:\s*write/);
+  assert.match(wf, /create-pull-request/);
+  assert.doesNotMatch(wf, /git push origin main/);
+  assert.doesNotMatch(wf, /deploy-pages/);
 });

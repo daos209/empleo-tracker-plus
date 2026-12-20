@@ -2,8 +2,9 @@
 
 const base = process.cwd();
 const candidatesPath = `${base}/data/candidates.json`;
-const data = JSON.parse(fs.readFileSync(candidatesPath, "utf8"));
-const arr = data.candidates || [];
+const raw = JSON.parse(fs.readFileSync(candidatesPath, "utf8"));
+const data = Array.isArray(raw) ? { candidates: raw } : raw;
+const arr = Array.isArray(data.candidates) ? data.candidates : [];
 const today = new Date().toISOString().slice(0, 10);
 const limit = Math.max(1, Number(process.argv[2] || process.env.PROMOTABLES_LIMIT || 30));
 const offset = Math.max(0, Number(process.argv[3] || process.env.PROMOTABLES_OFFSET || 0));

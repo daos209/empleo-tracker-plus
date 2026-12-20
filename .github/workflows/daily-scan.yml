@@ -1,17 +1,16 @@
-name: Daily candidate search
+﻿name: Daily candidate search
 
 on:
   schedule:
-    - cron: "0 12,0 * * *" # 2 veces al día (UTC): mañana y noche aprox. en Chile; solo commitea si hay cambios.
+    - cron: "0 12,0 * * *" # 2 veces al día (UTC). Genera PR (sin push directo a main).
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
+  pull-requests: write
 
 concurrency:
-  group: pages
+  group: daily-scan
   cancel-in-progress: false
 
 jobs:
@@ -19,62 +18,38 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 20
       - name: Search sources; candidates remain unverified
         run: node scripts/daily-scan.mjs
       - name: Validate data and generate browser files
         run: npm test
-      - name: Commit new candidates
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/candidates.json data/candidates.js data/source-report.json data/source-report.js
-          if git diff --cached --quiet; then
-            echo "Sin cambios en candidatos ni reporte de fuentes."
-            exit 0
-          fi
-          git commit -m "Update daily candidates and source report $(date -u +%F)"
-          if git push; then
-            exit 0
-          fi
-          echo "Push rechazado; integrando origin/main."
-          git fetch origin main
-          if git rebase origin/main; then
-            git push
-          else
-            git rebase --abort || true
-            git reset --hard origin/main
-            echo "Otra ejecución publicó primero; se conserva la versión remota y se reintenta en la próxima ejecución."
-          fi
-      - name: Configure Pages
-        uses: actions/configure-pages@v6
-        with:
-          enablement: true
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: .
-      - name: Wait for artifact indexing
-        run: sleep 10
-      - name: Deploy updated page
-        id: deployment
-        uses: actions/deploy-pages@v5
-        continue-on-error: true
-      - name: Wait for any previous Pages deployment
-        if: steps.deployment.outcome == 'failure'
-        run: sleep 60
-      - name: Retry updated page deploy
-        if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v5
       - name: Upload scan report
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v4
         with:
           name: daily-scan-${{ github.run_id }}
           path: reports/daily/*
           if-no-files-found: ignore
           retention-days: 30
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/daily-scan
+          delete-branch: true
+          title: "chore(candidates): daily scan candidates report"
+          commit-message: "chore(candidates): update daily scan candidates"
+          body: |
+            Escaneo diario de candidatos (PR-only, sin push directo a main).
+
+            - Actualiza candidatos/reportes de fuentes generados por `scripts/daily-scan.mjs`.
+            - No promueve a `jobs.json` ni postula/contacta.
+            - Requiere revisión y merge manual (aceptación = merge).
+          add-paths: |
+            data/candidates.json
+            data/candidates.js
+            data/source-report.json
+            data/source-report.js
