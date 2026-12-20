@@ -18,6 +18,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: auto-triage
+  cancel-in-progress: false
+
 jobs:
   auto-triage:
     runs-on: ubuntu-latest
@@ -49,12 +53,12 @@ jobs:
         run: npm run gate
 
       - name: Create PR (if changes)
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@v7
         with:
           branch: auto/triage-candidates
           delete-branch: true
-          title: "chore(auto-triage): mark obvious closed candidates"
-          commit-message: "chore(auto-triage): mark obvious closed/no-encontrada candidates"
+          title: "chore(auto-triage): conservative candidate triage (PR)"
+          commit-message: "chore(auto-triage): conservative metadata triage"
           body: |
             Auto-triage conservador (PC off).
             - Solo marca candidatos `no_encontrada_o_cerrada` de la cola promotable como `descartado_cerrada` con evidencia.

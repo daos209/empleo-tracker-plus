@@ -1,0 +1,69 @@
+﻿name: Candidate Pipeline (PR)
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: candidate-pipeline
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run dedupe (report-only)
+        run: node scripts/dedupe-candidates.mjs
+
+      - name: Build promotables queue
+        env:
+          PROMOTABLES_LIMIT: "60"
+          PROMOTABLES_CONCURRENCY: "6"
+          PROMOTABLES_CACHE_TTL_HOURS: "24"
+        run: node scripts/build-promotables.mjs
+
+      - name: Run conservative auto-triage (full pool)
+        run: node scripts/auto-triage-candidates.mjs
+
+      - name: Build promote drafts (no auto-promote)
+        run: node scripts/build-promote-drafts.mjs
+
+      - name: Create or update PR
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/candidate-pipeline
+          delete-branch: true
+          title: "chore(v6-12): candidate pipeline (dedupe/triage/promotables/drafts)"
+          commit-message: "chore(v6-12): refresh candidate pipeline reports and triage"
+          body: |
+            Actualización automática del pipeline de candidatos (PR-only, sin auto-promover a jobs.json).
+
+            Incluye:
+            - dedupe report (sin borrado)
+            - promotables (HTTP básico, sin bypass)
+            - auto-triage conservador full-pool (sin promover)
+            - promote-drafts (borradores + checklist evidencia)
+
+            Requiere revisión humana antes de merge. No auto-merge.
+          add-paths: |
+            data/candidates.json
+            reports/dedupe-candidates.json
+            reports/dedupe-candidates.md
+            reports/promotables.json
+            reports/promotables.md
+            reports/auto-triage-latest.json
+            reports/promote-drafts/latest.json
+            reports/promote-drafts/latest.md
