@@ -541,9 +541,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones con Residencia Osorno. Empresa: Empresa en crecimiento. Osorno, terreno, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere residencia Osorno; experiencia similar; licencia B; instalación FTTH Claro.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico telecom terreno Osorno; no TI soporte/datos."
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Con Residencia En Valdivia",
@@ -567,9 +570,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones con Residencia en VALDIVIA. Empresa: Empresa en crecimiento. Valdivia, terreno, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere residencia Valdivia; experiencia similar; licencia B; instalación FTTH Claro.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico telecom terreno Valdivia; no TI soporte/datos."
     },
     {
       "Cargo": "Bodeguero Con Residencia En Valdivia",
@@ -648,9 +654,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Proyecto Técnico Redes en Aeropuerto de Santiago. Empresa: GSB. Aeropuerto AMB Santiago, presencial full-time por proyecto. $1.000.000. Publicada 2026-12-18, expira 2027-03-03. Requiere Ing/Técnico Telecomunicaciones/Redes; mín. 2 años diseño/gestión proyectos redes; FO/MMOO/DWDM; CCNA/CCNP ideal.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico redes proyecto aeropuerto (2 años, CCNA/CCNP ideal) presencial Santiago; no soporte TI jr ni datos."
     },
     {
       "Cargo": "Analista De Inteligencia De Amenazas Cti",
@@ -1741,9 +1750,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Ayudante – Faena Mantoverde. Empresa: Netaxion. Faena Mantoverde Atacama, presencial 4x3/7x7, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere residencia Atacama; téc. telecom/electrónica/electricidad; 1 año apoyo instalaciones; faena minera deseable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico ayudante terreno telecom/faena Atacama; no TI soporte/datos."
     },
     {
       "Cargo": "Consultor Sap Mm Sap Retail",
@@ -3368,9 +3380,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Tecnico en Electronica. Empresa: DYMEQ. Santiago RM, presencial/terreno con viajes, full-time. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere 2 años experiencia; edad 25-30; licencia B; disponibilidad viajar.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico electrónica terreno; no TI soporte/datos."
     },
     {
       "Cargo": "Life Sciences Project Manager",
@@ -3891,9 +3906,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TÉCNICO EN TELECOMUNICACIONES. Empresa: Tu Mundo Digital. Melipilla RM, full-time (mesa de ayuda FTTH). $700.000. Publicada 2026-12-17, expira 2027-03-02. Requiere experiencia ONUs FTTH, potencias ópticas, diagnóstico Wi-Fi, redes básicas, tickets; residir en Melipilla.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): soporte técnico FTTH/ISP en Melipilla (telecom), no TI corporativo/junior datos ni O'Higgins/remoto."
     },
     {
       "Cargo": "In-House CRA I (Mexico)",
@@ -3969,9 +3987,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones Antofagasta. Empresa: XR3. Antofagasta, terreno domiciliar, full-time. Sueldo base + variable. Publicada 2026-12-16, expira 2027-03-01. Requiere licencia B; residencia Antofagasta; aptitud altura; experiencia telecom deseable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico telecom terreno Antofagasta; no TI soporte/datos."
     },
     {
       "Cargo": "Soporte Tecnico",
@@ -4053,9 +4074,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Eléctrico y CCDD. Empresa: TNS TECH. Santiago RM, terreno, full-time. $900.000 líquidos. Publicada 2026-12-14, expira 2027-02-27. Requiere téc. electricidad/electrónica/automatización/telecom; licencia SEC D+; 2+ años instalaciones eléctricas/CCDD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico eléctrico/CCDD terreno; no TI soporte/datos."
     },
     {
       "Cargo": "Ingeniero Ti Con Experiencia",
@@ -4137,9 +4161,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Eléctrico_SEC B. Empresa: INGENIERIA EUREKA LTDA. Puente Alto RM, presencial terreno, full-time. $900.000. Publicada 2026-12-11, expira 2027-02-24. Requiere licencia SEC clase B vigente; experiencia electricidad; tableros BT; licencia B.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico eléctrico terreno; no TI."
     },
     {
       "Cargo": "Ingeniero A Devops Aws Github Ci Cd Sse O Senior",
@@ -6088,9 +6115,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Development Engineer. Empresa: Healthatom. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-15. Requiere experiencia sólida en desarrollo (Ruby on Rails o Python); arquitectura/integración APIs; IA en ciclo dev; pruebas automatizadas y CI/CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): dev semi senior (Ruby/Python) híbrido Santiago; no junior soporte/datos."
     },
     {
       "Cargo": "Tech Lead (Full-Stack)+IA Agéntica",
@@ -7831,9 +7861,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer Web (Playwright · TypeScript). Empresa: WiTi. Santiago/Montevideo híbrido (remoto desde regiones Chile), full-time Semi Senior (proyecto 12 meses). Salario no informado. Publicada 2026-12-16. Requiere +3 años QA; Playwright+TS en producción; APIs REST; CI/CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA automation web semi senior (+3 años); no junior."
     },
     {
       "Cargo": "QA Mobile Automation Engineer (iOS · Android)",
@@ -7857,9 +7890,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Mobile Automation Engineer (iOS · Android). Empresa: WiTi. Santiago/Montevideo híbrido (remoto desde regiones Chile), full-time Semi Senior. Salario no informado. Publicada 2026-12-16. Requiere +3 años probando apps iOS/Android; automatización mobile E2E (Maestro/Appium/Detox); APIs REST.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA mobile automation semi senior (+3 años); no junior."
     },
     {
       "Cargo": "DevOps Engineer",
@@ -8164,9 +8200,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer. Empresa: Algoworks. Remoto (residir Norte/Centro/Sudamérica), full-time Semi Senior. USD 3700-4000/mes. Publicada 2026-12-16. Requiere experiencia sólida QA Automation; Tricentis Tosca; JMeter; REST API/OAuth2; frameworks automatización.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA automation semi senior remoto; no junior soporte/datos."
     },
     {
       "Cargo": "Ingeniero/a DevOps Senior | GCP",
@@ -8384,9 +8423,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automatizador. Empresa: 3IT (Banco de Chile). Santiago híbrido, full-time Senior. USD 1800-2200/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario/financiero; BDD/Gherkin/Cucumber; Selenium; Jenkins/Bamboo; JMeter.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA automatizador senior (6+ años banca); no junior."
     },
     {
       "Cargo": "QA Automatizador (Reemplazo de 1 Mes)",
@@ -8410,9 +8452,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automatizador (Reemplazo de 1 Mes). Empresa: 3IT (Banco de Chile). Santiago Centro híbrido (1 vez/semana), full-time Senior (1 mes). USD 2000-2200/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario; Selenium/Jenkins/JMeter/BDD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA automatizador senior reemplazo temporal; no junior."
     },
     {
       "Cargo": "Software/Cloud Engineer Datadog Lead",
@@ -8885,9 +8930,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer. Empresa: Xintec. Santiago Centro híbrido (2 días presencial), full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere experiencia comprobable Playwright; GCP; ISTQB; deseable Selenium/Cypress.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA automation senior Playwright/GCP; no junior."
     },
     {
       "Cargo": "Analista Calidad Faenadora San Vicente",
@@ -10541,9 +10589,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: Inexoos. Huechuraba/Santiago 100% presencial, full-time Semi Senior. USD 1700-2200/mes. Publicada 2026-06-03. Requiere conocimientos Scrum y UX; certificación PO; análisis/estrategia de producto.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Product Owner presencial Santiago; no TI soporte/datos jr."
     },
     {
       "Cargo": "Consultor de Operaciones",
@@ -10978,9 +11029,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Supervisor de Mantención (Taller) - Talcahuano. Empresa: EMPRESA DE TRANSPORTE DE CARGA. Concepción/Talcahuano presencial, full-time. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere téc./prof. mecánica automotriz; 3+ años mantención flota pesada; supervisión taller.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): supervisor mantención mecánica Talcahuano; no TI."
     },
     {
       "Cargo": "Software Developer con Agentes de IA",
@@ -11004,9 +11058,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Software Developer con Agentes de IA. Empresa: Apside. Santiago híbrido, full-time Senior. USD 1800-2500/mes. Publicada 2026-12-18. Requiere experiencia entregando software a producción con agentes de código; Python+TS/JS; AWS serverless; Bedrock/AgentCore.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software developer senior IA/agentes; no junior."
     },
     {
       "Cargo": "Software Developer Trainee",
@@ -11447,9 +11504,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Engineer. Empresa: ICONSTRUYE. Santiago híbrido, full-time Senior. USD 2000-2600/mes. Publicada 2026-12-14. Requiere capacidad full-stack (frontend/backend/infra); IA en el día a día; SQL/NoSQL; APIs REST/GraphQL.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product engineer senior full-stack; no junior."
     },
     {
       "Cargo": "Desarrollador Full-Stack",
