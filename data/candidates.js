@@ -13061,7 +13061,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3938529). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 242,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Administrador De Restaurante",
@@ -13116,7 +13119,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3952310). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 243,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Director A Para Un Colegio Particular Subvencionado De Coyhaique",
@@ -13171,7 +13177,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3920870). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 241,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Trabajo En Parcela Para Dos Personas Preferiblemente Pareja O Matrimonio",
@@ -13197,7 +13206,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3952254). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 244,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ejecutivo A Comercial De Televenta",
@@ -13223,7 +13235,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3951681). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 239,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ejecutivos De Ventas",
@@ -13249,7 +13264,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3784900). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 240,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Junior",

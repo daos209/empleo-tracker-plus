@@ -1,81 +1,53 @@
 {
-  "generatedAt": "2026-12-20T19:58:35.676Z",
+  "generatedAt": "2026-12-20T20:50:46.594Z",
   "mode": "apply",
   "inputPath": "reports/promote-drafts/approved.json",
-  "totalInput": 10,
+  "totalInput": 6,
   "ready": 0,
-  "applied": 10,
+  "applied": 6,
   "skipped": 0,
   "results": [
     {
       "status": "applied",
-      "id": 229,
-      "cargo": "BI & Analytics Leader",
-      "empresa": "Cumplo",
-      "url": "https://www.getonbrd.com/jobs/bi-analytics-leader-cumplo-santiago"
+      "id": 239,
+      "cargo": "Ejecutivo/a Comercial de Televenta",
+      "empresa": "Protecci?n Legal Abogados",
+      "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-a-comercial-de-televenta-3951681"
     },
     {
       "status": "applied",
-      "id": 230,
-      "cargo": "Business Analyst (PO)",
-      "empresa": "BC Tecnolog?a",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/business-analyst-po-bc-tecnologia-santiago-bd4d"
+      "id": 240,
+      "cargo": "Ejecutivos de Ventas",
+      "empresa": "Salvatore Cosm?ticos",
+      "url": "https://www.chiletrabajos.cl/trabajo/ejecutivos-de-ventas-3784900"
     },
     {
       "status": "applied",
-      "id": 231,
-      "cargo": "Business Analyst de Procesos & IA",
-      "empresa": "WiTi",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/business-analyst-de-procesos-agile-kpis-ia-witi-santiago-db14"
+      "id": 241,
+      "cargo": "Gu?a de Turismo",
+      "empresa": "Torres del Paine Adventure",
+      "url": "https://www.chiletrabajos.cl/trabajo/guia-de-turismo-3920870"
     },
     {
       "status": "applied",
-      "id": 232,
-      "cargo": "Business Analyst SSR | Banca",
-      "empresa": "TCIT",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/business-analyst-ssr-banca-tcit-santiago"
+      "id": 242,
+      "cargo": "Maestro Planchero - Especialista en Shawarmas",
+      "empresa": "Simbad comida ?rabe",
+      "url": "https://www.chiletrabajos.cl/trabajo/maestro-planchero-especialista-en-shawarmas-3938529"
     },
     {
       "status": "applied",
-      "id": 233,
-      "cargo": "Consultor de Operaciones",
-      "empresa": "SONDA",
-      "url": "https://www.getonbrd.com/jobs/consultor-de-operaciones-sonda-santiago-71bd"
+      "id": 243,
+      "cargo": "Pr?ctica en consultora contable y tributaria",
+      "empresa": "Emprendemos",
+      "url": "https://www.chiletrabajos.cl/trabajo/practica-en-consultora-contable-y-tributaria-3952310"
     },
     {
       "status": "applied",
-      "id": 234,
-      "cargo": "Consultor SAP MM - SAP Retail",
-      "empresa": "Muck Consultores",
-      "url": "https://www.chiletrabajos.cl/trabajo/consultor-sap-mm-sap-retail-3951508"
-    },
-    {
-      "status": "applied",
-      "id": 235,
-      "cargo": "Data Engineer",
-      "empresa": "NeuralWorks",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-neuralworks-santiago-dd32"
-    },
-    {
-      "status": "applied",
-      "id": 236,
-      "cargo": "Data Engineer",
-      "empresa": "Rankmi",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-rankmi-ciudad-de-mexico-santiago-lima"
-    },
-    {
-      "status": "applied",
-      "id": 237,
-      "cargo": "Data Engineer",
-      "empresa": "Artefact LatAm",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago"
-    },
-    {
-      "status": "applied",
-      "id": 238,
-      "cargo": "Data Engineer ? AWS (Lakehouse)",
-      "empresa": "BC Tecnolog?a (para Cencosud)",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-aws-lakehouse-bc-tecnologia-santiago"
+      "id": 244,
+      "cargo": "Trabajo en parcela para dos personas (pareja/matrimonio)",
+      "empresa": "Particular",
+      "url": "https://www.chiletrabajos.cl/trabajo/trabajo-en-parcela-para-dos-personas-preferiblemente-pareja-o-matrimonio-3952254"
     }
   ],
   "note": "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones."
