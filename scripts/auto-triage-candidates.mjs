@@ -3,16 +3,24 @@
 const base = process.cwd();
 const candidatesPath = `${base}/data/candidates.json`;
 const promotablesPath = `${base}/reports/promotables.json`;
-if (!fs.existsSync(promotablesPath)) {
-  console.log("auto-triage: no existe reports/promotables.json, omitiendo");
-  process.exit(0);
-}
+
 const raw = JSON.parse(fs.readFileSync(candidatesPath, "utf8"));
 const data = Array.isArray(raw) ? { candidates: raw } : raw;
 if (!Array.isArray(data.candidates)) data.candidates = [];
-const promo = JSON.parse(fs.readFileSync(promotablesPath, "utf8"));
-const items = Array.isArray(promo.items) ? promo.items : [];
-const byUrl = new Map((data.candidates || []).map(c => [String(c["Link original"] || "").trim(), c]));
+
+let promoItems = [];
+let promoSource = "none";
+if (fs.existsSync(promotablesPath)) {
+  try {
+    const promo = JSON.parse(fs.readFileSync(promotablesPath, "utf8"));
+    promoItems = Array.isArray(promo.items) ? promo.items : [];
+    promoSource = "reports/promotables.json";
+  } catch {
+    promoItems = [];
+    promoSource = "promotables_json_invalid";
+  }
+}
+const promoByUrl = new Map(promoItems.map((it) => [String(it.url || "").trim(), it]));
 const today = new Date().toISOString().slice(0, 10);
 let changed = 0;
 const touched = [];
@@ -44,7 +52,7 @@ function isSenior(c) {
 }
 
 function classify(c, item) {
-  const ver = item.verificacion;
+  const ver = String(item?.verificacion || "");
   const blocked = ver === "bloqueada_o_manual";
   const notFound = ver === "no_encontrada_o_cerrada";
   const chile = isChile(c);
@@ -61,12 +69,13 @@ function classify(c, item) {
   // Ambiguous: keep for human review
   if (oh && (ti || !nonTI)) return null;
   if (chile && ti && !senior) return null; // possible fit, needs review
+
   if (chile && ti && senior) {
     return { estado: "descartado_seniority", verif: blocked ? "No verificable" : "Verificado por metadata", nota: `${today} Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ${blocked ? "URL bloqueada/manual." : ""}`, rev: `Descartado ${today} (auto-triage): seniority alta/no junior para perfil Daniel; ${blocked ? "fuente bloqueada/manual, metadata usada como evidencia." : "metadata pública."}` };
   }
 
   if (nonTI) {
-    return { estado: "descartado_no_calce", verif: blocked ? "No verificable" : "Verificado por metadata", nota: `${today} Auto-triage metadata: rubro no TI/no adyacente (${blocked ? "bloqueada/manual" : "accesible"}). Sin promoción.`, rev: `Descartado ${today} (auto-triage): no calce (rubro no TI). Evidencia: título/metadata${blocked ? "; URL bloqueada/manual" : ""}.` };
+    return { estado: "descartado_no_calce", verif: blocked ? "No verificable" : "Verificado por metadata", nota: `${today} Auto-triage metadata: rubro no TI/no adyacente (${blocked ? "bloqueada/manual" : "accesible/metadata"}). Sin promoción.`, rev: `Descartado ${today} (auto-triage): no calce (rubro no TI). Evidencia: título/metadata${blocked ? "; URL bloqueada/manual" : ""}.` };
   }
 
   if (!chile && !remoteWide) {
@@ -89,13 +98,15 @@ function classify(c, item) {
   return null;
 }
 
-for (const it of items) {
-  const c = byUrl.get(String(it.url || "").trim());
-  if (!c) continue;
+let inspected = 0;
+for (const c of data.candidates) {
   const reviewed = String(c.EstadoRevision || "").trim();
   const promoted = String(c.PromovidoAVacanteId || "").trim();
   if (reviewed || promoted) continue;
-  const decision = classify(c, it);
+  inspected++;
+  const url = String(c["Link original"] || "").trim();
+  const item = promoByUrl.get(url) || { url, verificacion: "sin_verificacion_http" };
+  const decision = classify(c, item);
   if (!decision) continue;
   c.VerificacionEstado = decision.verif;
   c.VerificacionFecha = today;
@@ -104,7 +115,7 @@ for (const it of items) {
   c.FechaRevision = today;
   c.NotaRevision = decision.rev;
   changed++;
-  touched.push({ url: it.url, estado: decision.estado, cargo: c.Cargo || '' });
+  if (touched.length < 200) touched.push({ url, estado: decision.estado, cargo: c.Cargo || "", ubicacion: c["Ubicación"] || c.Ubicacion || "" });
 }
 
 if (changed > 0) {
@@ -112,12 +123,18 @@ if (changed > 0) {
   fs.writeFileSync(candidatesPath, JSON.stringify(data, null, 2) + "\n", "utf8");
 }
 
+fs.mkdirSync(`${base}/reports`, { recursive: true });
 fs.writeFileSync(`${base}/reports/auto-triage-latest.json`, JSON.stringify({
   generatedAt: today,
+  mode: "full_pool_metadata_triage",
+  promotablesSource: promoSource,
+  promotablesItems: promoItems.length,
+  totalCandidates: data.candidates.length,
+  inspectedPending: inspected,
   changed,
-  totalInspected: items.length,
+  remainingPendingEstimate: Math.max(0, inspected - changed),
   rule: "conservative_metadata_triage_no_promote_no_ambiguous_ti_junior_chile",
   touched,
 }, null, 2) + "\n", "utf8");
 
-console.log(`auto-triage: inspected=${items.length} changed=${changed}`);
+console.log(`auto-triage: inspected=${inspected} changed=${changed} promotables=${promoItems.length} source=${promoSource}`);

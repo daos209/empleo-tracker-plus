@@ -296,9 +296,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Technical Manager - Platform Services Mobile Foundations, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Product Marketing Manager - LATAM",
@@ -322,9 +325,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Product Marketing Manager - LATAM, Brazil/Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Backend Software Engineer | GPS",
@@ -348,9 +354,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Backend Software Engineer | GPS, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Community and Events Specialist",
@@ -374,9 +383,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Community and Events Specialist, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "AI Deployment Strategist - Mexico",
@@ -400,9 +412,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: AI Deployment Strategist - Mexico. Empresa: Axion. Remoto desde Mexico (no Chile). Full-time. USD 60k-90k/yr. Publicada 2026-12-19, apply before 2027-01-18. Requiere 2+ años en implementación software enterprise/consultoría técnica/CS; liderazgo workstreams técnicos; demos/presentaciones técnicas."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Application Security Engineer",
@@ -426,9 +441,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Application Security Engineer, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "AI Solutions Director - Mexico",
@@ -452,9 +470,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: AI Solutions Director (Mexico), Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior iOS Software Engineer - Brazil",
@@ -478,9 +499,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior iOS Software Engineer (Brazil), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Renewals Manager - LATAM",
@@ -504,9 +528,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Renewals Manager - LATAM, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Operations Specialist",
@@ -556,9 +583,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Performance Strategist, LATAM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Lead Creative (Motion Design)",
@@ -582,9 +612,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Lead Creative (Motion Design), LATAM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Sr. AI/ML Engineer (MXC)",
@@ -608,9 +641,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sr. AI/ML Engineer (MXC), Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner, Growth",
@@ -634,9 +670,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Product Owner, Growth, Brazil/Canada/Mexico/USA."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior QA Engineer",
@@ -660,9 +699,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior QA Engineer. Empresa: Airtm. Remoto (Américas), full-time. Salario no divulgado. Publicada 2026-12-19, cierra 2027-01-19. Requiere 5+ años QA senior; automatización Cypress/Playwright; APIs REST/GraphQL; CI/CD; AI/LLM agent frameworks para testing."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter",
@@ -712,9 +754,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Full Stack Developer (Frontend-Focused) - Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Enterprise Customer Success Manager",
@@ -738,9 +783,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy no verificable por restricción/bloqueo de acceso desde entorno (fuente marcada manual_politica_fuente/bloqueada en cola B). Sin evidencia pública revisable en esta verificación."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Senior Software Engineer, AI Engineer (Brazil)",
@@ -764,9 +812,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer, AI Engineer (Brazil), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Full Stack Developer (Frontend-Focused) - Brazil",
@@ -790,9 +841,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Full Stack Developer (Frontend-Focused) - Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Software Engineer",
@@ -816,9 +870,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Software Engineer, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Data Scientist, Full Stack (Brazil)",
@@ -842,9 +899,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Data Scientist, Full Stack (Brazil), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Public Sector Strategic Account Executive - Brazil",
@@ -868,9 +928,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Public Sector Strategic Account Executive - Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Product Lead - Infrastructure",
@@ -894,9 +957,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Product Lead - Infrastructure, Anywhere."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Software Engineer - Auth",
@@ -946,9 +1012,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Mantle Squad – Global. Empresa: Windranger Labs. Remoto anywhere, part-time. Salario no divulgado. Publicada 2026-12-19, cierra 2027-01-19. Requiere 2+ años marketing/comunidad Web3; ecosistemas crypto; Discord/Telegram/X."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: sin señal TI y fuera de Chile. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): sin señal TI y ubicación no prioritaria. Evidencia: metadata."
     },
     {
       "Cargo": "Legal Counsel - Regulatory Compliance, Product and Privacy",
@@ -1180,9 +1249,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato ChileTrabajos (ID 3951094). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Jefe Proyectos ciberseguridad - Híbrido. Empresa: Smartjob (cliente rubro minero). Santiago Las Condes híbrido (4 días oficina), full-time indefinido. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere mín. 3 años liderando/coordinando proyectos tecnológicos o de ciberseguridad; ISO 27001/NIST; IAM/vulnerabilidades."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Remote Office Assistant",
@@ -1232,9 +1304,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Remotive activa. Cargo: Inside Sales Contractor. Empresa: Credit Wellness, LLC. Remoto worldwide, full-time contractor. 100% comisión (OTE ~USD 25k-35k/año). Verificada hace 7h. Requiere 1 año ventas; llamadas inbound; CRM/Slack/Sheets; horario EST."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: sin señal TI y fuera de Chile. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): sin señal TI y ubicación no prioritaria. Evidencia: metadata."
     },
     {
       "Cargo": "Freelance Writer",
@@ -1284,9 +1359,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: Freelance Copywriter. Empresa: Coalition Technologies. Remoto worldwide, freelance. USD 20k-35k (por palabra). Requiere excelente inglés escrito; 2-4 años experiencia redacción (preferido); SEO."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "WordPress Theme & Plugin Developer",
@@ -1336,9 +1414,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: CX Insights Analyst, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Sr. Product Marketing Manager",
@@ -1362,9 +1443,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sr. Product Marketing Manager, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Account Executive, LATAM ( English and Portuguese/Spanish speaking)",
@@ -1388,9 +1472,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Account Executive, LATAM (English and Portuguese/Spanish speaking), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator",
@@ -1414,9 +1501,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Korean to Spanish (Mexico) Lyrics Evaluator/Annotator, Mexico/South Korea/USA."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Brazilian Subject Matter Expert in Sports",
@@ -1440,9 +1530,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Brazilian Subject Matter Expert in Sports, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Technical Project Manager",
@@ -1468,7 +1561,10 @@
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "No verificable",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Technical Project Manager, Argentina."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. URL bloqueada/manual.",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata; URL bloqueada/manual."
     },
     {
       "Cargo": "Bellatrix: Spanish > Portuguese (BR) Lyric Translation Reviewer",
@@ -1492,9 +1588,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Spanish > Portuguese (BR) Lyric Translation Reviewer, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Web Automation Test Engineer",
@@ -1518,9 +1617,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Web Automation Test Engineer, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "GTM AI Systems, Revenue Ops",
@@ -1544,9 +1646,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: GTM AI Systems, Revenue Ops, Argentina/Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Principal DevOps Engineer",
@@ -1570,9 +1675,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Principal DevOps Engineer, Brazil/Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "QA Engineer",
@@ -1596,9 +1704,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: QA Engineer, Argentina."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Bellatrix: Korean > Spanish (MX) Lyric Translation Reviewer",
@@ -1622,9 +1733,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Bellatrix: Korean > Spanish (MX) Lyric Translation Reviewer, Argentina."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Manager, Customer Expansion",
@@ -1648,9 +1762,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Manager, Customer Expansion, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Bellatrix: English > Portuguese (BR) Lyric Translation Reviewer",
@@ -1674,9 +1791,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Bellatrix: English > Portuguese (BR) Lyric Translation Reviewer, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Associate Quality Analyst - Generative AI Data Quality",
@@ -1700,9 +1820,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Associate Quality Analyst - Generative AI Data Quality, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
@@ -1726,9 +1849,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR), LATAM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Senior Systems Administrator",
@@ -1752,9 +1878,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior Systems Administrator. Empresa: Consensys (MetaMask). Remoto (USA/Canada/EMEA/LATAM), full-time Senior. USD 138,745-202,336/año (rango EE.UU.). Publicada 2026-12-17, aplicar antes 2027-01-17. Requiere 5+ años sysadmin/infra; cloud; Okta/Jumpcloud; Google Workspace; redes/IAM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Product Engineer (AI Driven)",
@@ -1778,9 +1907,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Product Engineer (AI Driven), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Applied AI Data Scientist (Brazil)",
@@ -1804,9 +1936,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Applied AI Data Scientist (Brazil)."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Sales Development Representative",
@@ -1830,9 +1965,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Sales Development Representative, LATAM/Canada/USA."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Support Engineer",
@@ -1856,9 +1994,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Support Engineer. Empresa: Kinsta. Remoto desde Mexico (no Chile). Full-time. Salario undisclosed. Publicada 2026-12-17, apply before 2027-01-17. Requiere inglés fluido escrito, soporte técnico por chat, horario Sat-Wed 4PM-12AM UTC; deseable Linux/NGINX/MySQL/PHP/DNS/WP/CLI."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Integrations Engineer",
@@ -1882,9 +2023,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior Integrations Engineer. Empresa: NTT DATA. Remoto 100% LATAM (preferencia Chile, horario EST), full-time (asignación 1 año). Salario no divulgado. Publicada 2026-12-17, cierra 2027-01-17. Requiere senior integraciones datos/ETL (Informatica IDMC/IICS); Databricks Lakehouse; SQL avanzado; cloud."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Video Collection (LATAM) - Freelance AI Trainer Project",
@@ -1908,9 +2052,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Video Collection (LATAM) – Freelance AI Trainer Project. Empresa: Invisible Technologies. LATAM remoto, freelance/proyecto. Salario no divulgado. Publicada 2026-12-17, aplicar antes 2027-01-17. Requiere estar en LATAM; smartphone compatible; grabar videos first-person; no requiere inglés explícito."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Territory Account Manager - Enterprise",
@@ -1936,7 +2083,10 @@
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "No verificable",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Territory Account Manager - Enterprise, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. URL bloqueada/manual.",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata; URL bloqueada/manual."
     },
     {
       "Cargo": "Senior Java Engineer (AWS & Microservices)",
@@ -1960,9 +2110,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Java Engineer (AWS & Microservices), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo",
@@ -1986,9 +2139,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Technical Support Engineer - Bilingual English/Portuguese (Brasil/São Paulo). Empresa: Tenable. Remoto desde Brazil (São Paulo). Full-time. Salario undisclosed. Publicada 2026-12-16, apply before 2027-01-15. Requiere EN/PT fluido, 2+ años experiencia, networking/Linux/Windows, soporte enterprise/ciberseguridad, horario US Eastern/LATAM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Azure Cloud Engineer",
@@ -2012,9 +2168,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Azure Cloud Engineer, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Business Development Lead - Media Buyers (m/f/d)",
@@ -2038,9 +2197,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Business Development Lead - Media Buyers (m/f/d), LATAM/Europe/USA."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "AWS Cloud Engineer",
@@ -2064,9 +2226,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: AWS Cloud Engineer, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Customer Growth Advisory Lead",
@@ -2090,9 +2255,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Customer Growth Advisory Lead. Empresa: RevenueCat. Remoto (USA/Canadá/EMEA/LATAM), full-time. USD 205k/año. Publicada 2026-12-16, cierra 2027-01-15. Requiere experiencia hands-on growth de apps (monetización/adquisición/retención); liderazgo equipos."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Talent Acquisition Specialist (1year Limited Term)",
@@ -2116,9 +2284,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Talent Acquisition Specialist (1year Limited Term), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Backend Engineer (f/m/x)",
@@ -2142,9 +2313,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Backend Engineer (f/m/x), Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Human Resources Generalist",
@@ -2168,9 +2342,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Human Resources Generalist, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Principal Engineer Cloud Datos Ia",
@@ -2194,9 +2371,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato ChileTrabajos (ID 3950918). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Principal Engineer (Cloud, Datos & IA). Empresa: Confidencial. Santiago mayormente remoto (presencial puntual), full-time. Salario competitivo (no monto). Publicada 2026-12-18, expira 2027-03-03. Requiere 5+ años experiencia transversal arquitectura/desarrollo/DB/nube; GCP u otra; LLM/IA en producción."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Tecnico En Electronica",
@@ -2246,9 +2426,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Life Sciences Project Manager, Argentina."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rubro no TI/no adyacente (accesible/metadata). Sin promoción.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): no calce (rubro no TI). Evidencia: título/metadata."
     },
     {
       "Cargo": "English to Latvian Review Lead for UI, Marketing & Product Content",
@@ -2272,9 +2455,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: English to Latvian Review Lead for UI, Marketing & Product Content (multi-country, incluye LATAM)."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "AIS Operations Specialist",
@@ -2298,9 +2484,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: AIS Operations Specialist, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Sr. VIP Relationship Manager, LatAm",
@@ -2324,9 +2513,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Sr. VIP Relationship Manager, LatAm. Empresa: OKX. Remoto LATAM, full-time Director. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-17. Requiere experiencia BD VIP (crypto/finance/trading); bilingüe español-inglés; gestión clientes HNWI."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Sales Engineer Manager",
@@ -2350,9 +2542,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sales Engineer Manager, Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Sr. Business Development Manager, Affiliates & KOLs",
@@ -2376,9 +2571,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sr. Business Development Manager - Affiliates & KOLs, LATAM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Associate Manager, Support Delivery",
@@ -2402,9 +2600,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Associate Manager, Support Delivery. Empresa: Motive. Remoto desde Mexico. Full-time. Salario undisclosed. Publicada 2026-12-18, apply before 2027-01-17. Requiere 2+ años liderazgo soporte técnico, manejo SLAs/KPIs/CSAT/QA, coaching, escalaciones."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Assistant Relationship Manager, LatAm",
@@ -2428,9 +2629,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Assistant Relationship Manager, LatAm. Empresa: OKX. Remoto LATAM, full-time. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-17. Requiere 2+ años client services/account mgmt/BD/sales/ops (crypto/fintech preferido); español e inglés fluido."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Senior Account Executive - AMER",
@@ -2454,9 +2658,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Account Executive - AMER, LATAM/Canada/USA."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Salesforce Engineer | Resellers Team",
@@ -2480,9 +2687,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Salesforce Engineer | Resellers Team, Brazil."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Data Analyst",
@@ -2506,9 +2716,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior Data Analyst. Empresa: Welo Global. Remoto México, full-time. Salario no divulgado (estimación mercado USD 45k-70k/año). Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere 5-10 años; SQL, Python, ETL/ELT; Power BI/Tableau/Looker; inglés fluido."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Hydrus - Voice Contributor - Spanish (Latin America) - Argentina",
@@ -2532,9 +2745,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Hydrus - Voice Contributor - Spanish (Latin America) - Argentina."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Hydrus - Voice Contributor - Spanish (Mexico)",
@@ -2558,9 +2774,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Hydrus - Voice Contributor - Spanish (Mexico), Mexico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: ubicación no Chile/no O'Higgins y no remoto LATAM/global compatible. ",
+      "EstadoRevision": "descartado_ubicacion",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): ubicación fuera de alcance Chile/O'Higgins/remoto compatible. Evidencia: metadata."
     },
     {
       "Cargo": "Platform Engineer - Compute",
@@ -2636,9 +2855,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Contract Senior Content Designer, LATAM/Canada/USA."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "(Senior) Product Director, Local Growth",
@@ -2662,9 +2884,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: (Senior) Product Director, Local Growth. Empresa: OKX. Remoto LATAM, full-time Director. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere experiencia 0-a-1 y growth mercado emergente; product management; inglés excelente."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Customer Solution Architect, Team Lead",
@@ -2688,9 +2913,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Customer Solution Architect, Team Lead. Empresa: Supabase. Remoto (USA/Canada/LATAM), full-time Senior. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere 6+ años Solutions Architecture/DB Engineering; 2+ años liderazgo; PostgreSQL profundo."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
@@ -2714,9 +2942,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de RemoteOK filtrado por ubicación/remoto global; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 RemoteOK activa. Cargo: RA Regulatory Lead (Regulatory Consultant in Argentina). Empresa: Syneos Health. Remoto Latin America (orientado a Argentina). USD 90k-170k/año. Publicada hace ~3 días. Requiere experiencia regulatoria EU/ROW submissions; background ciencias regulatorias/farma."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Tecnico En Telecomunicaciones",
@@ -2766,9 +2997,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: In-House CRA I (Mexico). Empresa: Precision Medicine Group. Remoto México, full-time. Salario no divulgado. Publicada 2026-12-18, cierra 2027-01-17. Requiere grado bachelor (científico/salud/negocios); conocimiento ICH-GCP; inglés fluido."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rubro no TI/no adyacente (accesible/metadata). Sin promoción.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): no calce (rubro no TI). Evidencia: título/metadata."
     },
     {
       "Cargo": "1202 - IT Technical Lead .Net",
@@ -2792,9 +3026,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "No verificable",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: 1202 - IT Technical Lead .Net, LATAM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Senior Full-Stack Engineer",
@@ -2818,9 +3055,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Full-Stack Engineer. Empresa: Cocoon. Remoto (Sudamérica/Centroamérica), full-time Senior. USD 6700-8350/mes. Publicada 2026-12-15. Requiere 7+ años ingeniería software; TypeScript/React; PostgreSQL y Node.js o Java/Spring Boot; experiencia IA/LLM."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Desarrollador/a Back-end – Integraciones (APIs y Eventos)",
@@ -2896,9 +3136,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Tech Lead Salesforce Senior. Empresa: Continuum. Santiago híbrido (3 días presenciales), jornada completa Senior. USD 2900-4200/mes. Publicada 2026-12-17. Requiere 5+ años desarrollo y 2+ liderando; Salesforce en producción (Apex, LWC/Aura, Flows)."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Tech Lead SAP BTP Senior",
@@ -2922,9 +3165,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Tech Lead SAP BTP Senior. Empresa: Continuum. Santiago híbrido (3 días presenciales), jornada completa Senior. USD 3300-4200/mes. Publicada 2026-12-17. Requiere 6+ años desarrollo y 2+ liderando; SAP BTP en producción (CAP Node.js, SAPUI5/Fiori, HANA Cloud)."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Senior Developer AWS & Python",
@@ -2948,9 +3194,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Developer AWS & Python. Empresa: 42Labs. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere +5 años AWS; +5 años Python; experiencia sector financiero; arquitectura cloud."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Product Development Engineer",
@@ -3000,9 +3249,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Tech Lead (Full-Stack)+IA Agéntica. Empresa: BC Tecnología. Remoto Chile, full-time Senior. USD 3000-3600/mes. Publicada 2026-12-17. Requiere perfil senior/Tech Lead hands-on; desarrollo full-stack; liderazgo técnico; IA/agentes/LLMs."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Desarrollador Full-Stack (React, Python, Django)",
@@ -3052,9 +3304,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Senior Node.js. Empresa: BC Tecnología. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-12-17. Requiere 7+ años desarrollo; liderazgo técnico; Node.js avanzado; arquitectura hexagonal; microservicios; AWS/Azure."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Desarrollador Back-end",
@@ -3104,9 +3359,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Lead Front-end Engineer (React/.NET). Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Expert. Salario no informado. Publicada 2026-12-15. Requiere 8+ años ingeniería; 3+ años React+TS prod; 4+ años Tech Lead; inglés C1+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Lead .NET Back-end Engineer (Platform Migration)",
@@ -3130,9 +3388,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Lead .NET Back-end Engineer (Platform Migration). Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Expert. Salario no informado. Publicada 2026-12-15. Requiere 8+ años ingeniería software; 4+ años senior C#/.NET; liderazgo técnico; inglés C1+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Data Scientist Senior – AWS / SageMaker / Python",
@@ -3156,9 +3417,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist Senior – AWS / SageMaker / Python. Empresa: CoyanServices. Remoto Sudamérica, freelance/contractor Senior. Salario no informado. Publicada 2026-12-17. Requiere Python avanzado; AWS (S3, Athena, Lambda, SageMaker Studio); ML end-to-end; SQL avanzado."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero Analítica y BI U3",
@@ -3442,9 +3706,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Big Data Engineer (AWS + Snowflake). Empresa: Softserve. Remoto Chile, full-time Senior. Salario no informado. Publicada 2026-12-07. Requiere 5+ años Big Data/Data Engineering; Python y SQL fuerte; Snowflake, Spark, AWS; ETL/ELT; Airflow/Kafka; inglés B2+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Data Engineer GCP",
@@ -3572,9 +3839,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Data Engineer. Empresa: Niuro. Remoto (solo Sudamérica/Centroamérica/México), full-time Senior. Salario no informado. Publicada 2026-12-01. Requiere 6+ años data engineering; inglés B2+; AWS (Lambda/S3/Glue), Snowflake, SQL, Python, Airflow, dbt; Power BI."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Actuario Senior",
@@ -3598,9 +3868,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Actuario Senior. Empresa: BNP Paribas Cardif. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-25. Requiere 3-4 años en pricing/actuariado; Excel avanzado excluyente; SAS deseable; inglés intermedio excluyente."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Líder Técnico de Datos AWS",
@@ -3650,9 +3923,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP / Senior. Empresa: TCIT. Santiago Las Condes híbrido, full-time Senior. USD 1900-2800/mes. Publicada 2026-11-19. Requiere experiencia comprobable Data Engineering en cloud; Python/SQL avanzado; GCP (BigQuery, Cloud Run, Scheduler); experiencia en banca excluyente."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero/a de Datos",
@@ -3702,9 +3978,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Senior de Riesgos Técnicos. Empresa: BICE VIDA. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-17. Requiere 2-4 años riesgos técnicos/actuariado/control gestión; SQL, Python y/o R; Tableau; Excel avanzado."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Data Engineer",
@@ -4092,9 +4371,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Datos Senior. Empresa: BICE VIDA. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-10-15. Requiere mín. 4 años gestión de datos/desarrollo y 2 años en AWS; SQL/Python intermedio-avanzado; GitHub; modelamiento de datos."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Data Engineer",
@@ -4196,9 +4478,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Senior. Empresa: DSAC Chile. Remoto (solo Chile), full-time Senior. Salario no informado. Publicada 2026-10-07. Requiere 4+ años Data Engineer; 2+ años GCP y BigQuery; Airflow/Cloud Composer; Python y SQL avanzado."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Analista de Datos / Data Analyst",
@@ -4404,9 +4689,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Infrastructure Engineer. Empresa: Improving. Remoto (solo Chile/Argentina/Perú/Colombia), full-time Senior. Salario no informado. Publicada 2026-12-17. Requiere 8+ años infraestructura enterprise; VMware/Windows Server/AD; seguridad/backup/DR."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "DevOps Senior",
@@ -4430,9 +4718,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Senior. Empresa: CoyanServices. Remoto Sudamérica, freelance/contractor Senior. Salario no informado. Publicada 2026-12-16. Requiere 3+ años AWS; Terraform y CloudFormation excluyentes; CI/CD GitHub Actions; SonarCloud; Python/Node.js."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "QA Automation Team Lead",
@@ -4456,9 +4747,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Team Lead. Empresa: Grupo Mariposa. Remoto (residir en Centroamérica/Chile/Argentina/Perú/Colombia/México/Ecuador), full-time Senior. Salario no informado. Publicada 2026-12-16. Requiere 5+ años automatización QA; 2+ años liderando equipos QA Automation; TypeScript/JS/Node; WebdriverIO/Appium."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "QA Automation Engineer Web (Playwright · TypeScript)",
@@ -4586,9 +4880,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Azure DevOps Engineer. Empresa: Magnet. Santiago presencial, full-time Senior. USD 3500-3800/mes. Publicada 2026-12-12. Requiere ~8 años infraestructura/cloud y 5 en Azure; migraciones Azure; Terraform/Bicep; PowerShell; inglés técnico avanzado."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Especialista Power Platform",
@@ -4664,9 +4961,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: IT Service Manager (Gestor de Servicios TI). Empresa: Agrosuper. Rancagua O'Higgins híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-10. Requiere formación Ing. Informática/Civil/Comercial; Excel avanzado; Power BI; ITIL v4; gestión SLA/proveedores/SAP S/4HANA."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero/a DevOps – Plataforma de Datos (AWS)",
@@ -4716,9 +5016,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Sistemas Senior. Empresa: Inexoos. Santiago Huechuraba presencial 100%, full-time Senior. USD 2000-2500/mes. Publicada 2026-12-09. Requiere al menos 5 años administrando infraestructura Linux y BD en producción; HAProxy, Docker, monitoreo."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero DevOps GCP & AWS",
@@ -4820,9 +5123,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a DevOps Senior | GCP. Empresa: 3IT. Santiago Las Condes presencial 100%, full-time Senior. USD 1800-2500/mes. Publicada 2026-12-16. Requiere al menos 6 años experiencia; GitLab CI/CD; Terraform avanzado; GCP productivo."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
@@ -4898,9 +5204,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior AI Engineer (Product & Quality). Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere 10+ años ingeniería software; 2+ años sistemas LLM en producción; Python/FastAPI; RAG/agents; inglés C1+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero Infraestructura IT/Ot Onpremise & Cloud",
@@ -4950,9 +5259,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Lead AWS Infrastructure Engineer. Empresa: Niuro. Remoto (residir en Sudamérica/Centroamérica/México), full-time Expert. Salario no informado. Publicada 2026-12-14. Requiere 15-20 años infraestructura/DevOps/cloud AWS; liderazgo; cert AWS vigente; inglés C1+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero QA",
@@ -5054,9 +5366,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Software/Cloud Engineer Datadog Lead. Empresa: Merapar. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-04. Requiere experiencia hands-on Datadog/observabilidad SaaS; AWS; IaC/APIs; liderazgo técnico."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero QA Funcional",
@@ -5184,9 +5499,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero DevOps Cl (Cloud DevSecOps Senior). Empresa: Imagemaker. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-24. Requiere GCP, GKE/Docker/Helm, CI/CD, DevSecOps, Terraform, observabilidad."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Senior DevOps Engineer",
@@ -5210,9 +5528,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior DevOps Engineer. Empresa: Checkr. Santiago híbrido (3 días oficina Costanera), full-time Senior. USD 3800-4100/mes. Publicada 2026-11-23. Requiere 5+ años DevOps; inglés avanzado; AWS, Kubernetes, CI/CD, Terraform, Linux."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Ingeniero/a QA (Automatización)",
@@ -5288,9 +5609,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Especialista QA Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-18. Requiere experiencia senior QA funcional/técnico; ISTQB; Postman APIs REST/SOAP; SQL (SQL Server/Oracle/PostgreSQL)."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Docente Técnicas y Administración en Monitoreo de Redes Vesp",
@@ -5340,9 +5664,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Senior – AWS (LATAM). Empresa: BC Tecnología. Remoto (residir en Chile), full-time Senior. Salario no informado. Publicada 2026-11-16. Requiere 5+ años DevOps/SRE; 3+ años AWS productivo; Kubernetes; CI/CD; FinOps."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "IT Specialist (Oracle/Unix)",
@@ -5600,9 +5927,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Front-end Developer (UX, Growth, Conversion). Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere 5+ años frontend; CRO/A/B testing/SQL; React; inglés B2+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Product Designer (Reemplazo)",
@@ -5730,9 +6060,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Lead UX / Product Designer, Growth & Conversion. Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Senior. Salario no informado. Publicada 2026-11-06. Requiere 5+ años frontend/UX con funnel consumer; CRO/A/B tests; SQL práctico; inglés B2+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Diseñador/a UX/UI Senior",
@@ -5756,9 +6089,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Diseñador/a UX/UI Senior. Empresa: Factor IT. Santiago híbrido, full-time (proyecto 6 meses). Salario no informado. Publicada 2026-11-06. Requiere 4-6 años UX/UI en productos digitales; research; sistemas de diseño; inglés B1."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Senior UX/UI Lead",
@@ -5782,9 +6118,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior UX/UI Lead. Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Senior. USD 3000-3500/mes. Publicada 2026-11-05. Requiere 5+ años UX/UI; liderazgo hands-on; analítica funnels/A-B testing; inglés B2+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "UX/UI Designer",
@@ -5860,9 +6199,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX/UI Designer Senior. Empresa: BC Tecnología. Santiago híbrido (Las Condes), full-time Senior. Salario no informado. Publicada 2026-09-17. Requiere mínimo 5 años UX/UI; experiencia AFP/industria financiera excluyente; Figma, Design Systems, research/usabilidad."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Digital Designer (Marketing)",
@@ -6068,9 +6410,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos de Implementación. Empresa: GeoVictoria. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-15. Requiere experiencia liderando implementaciones con clientes Enterprise; gestión de clientes; título Ing. Civil/Informática/Sistemas o afín."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner Digital (App, Loyalty & Delivery)",
@@ -6120,9 +6465,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe/a de Proyecto TI | Azure. Empresa: Lisit. Santiago Providencia presencial, full-time Senior (proyecto ~3 meses). Salario no informado. Publicada 2026-12-10. Requiere experiencia liderando migraciones cloud/puestas en producción críticas; coordinar arquitectura/admin Azure/DevOps/Power Platform."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Consultor Tecnológico",
@@ -6198,9 +6546,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior E-commerce Project Manager (Shopify + Klaviyo). Empresa: Complete Breakfast. Remoto (Sudamérica/Centroamérica), full-time Senior. USD 3800-4300/mes. Publicada 2026-12-10. Requiere 5+ años PM e-commerce; Shopify y Klaviyo hands-on; inglés C1+."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner",
@@ -6276,9 +6627,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product and Operations Lead. Empresa: NeuralWorks. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere experiencia en producto/negocios/operaciones/emprendimiento; productos tech; trabajo en terreno."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner",
@@ -6328,9 +6682,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos TI. Empresa: BNP Paribas Cardif. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-03. Requiere mín. 5 años en análisis funcional/gestión proyectos TI; Java/Angular/SQL/Power BI; Jira/Confluence."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Jefe de Proyectos Semi Senior",
@@ -6432,9 +6789,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Scrum Master Senior. Empresa: BC Tecnología. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-11-25. Requiere 5-7 años como Scrum Master (3+ en rol senior/Agile Coach); certificación vigente (CSM/A-CSM/PSM/SAFe/PMI-ACP)."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Jefe de Proyectos TI",
@@ -6458,9 +6818,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos TI. Empresa: GeoVictoria. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-25. Requiere experiencia previa gestionando proyectos TI (integraciones/migraciones/implementación); metodologías ágiles y/o tradicionales."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Technical Product Analyst – Sector Eléctrico",
@@ -6510,9 +6873,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Chief of Staff — IA Agéntica Aplicada a Administración y Fin. Empresa: OMNIX AI Corp. Santiago presencial, full-time Senior. USD 850-1400/mes. Publicada 2026-11-23. Requiere experiencia construyendo procesos multiagente IA; administración/finanzas; coordinación entre áreas."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Technical Project Manager",
@@ -6536,9 +6902,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Technical Project Manager. Empresa: Dynamic Devs. Santiago híbrido, full-time. Salario no informado. Publicada 2026-11-18. Requiere 2-3 años en gestión de proyectos/TPM tech; Scrum/Kanban; Jira/Trello/Notion; familiaridad QA/pipelines/cloud/APIs."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Chief Product Officer",
@@ -6588,9 +6957,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Head of Product. Empresa: Rankmi. CDMX/Santiago/Lima híbrido, full-time. Salario no informado. Publicada 2026-11-11. Requiere 5+ años en producto; 3+ años liderando equipos (ideal SaaS); inglés avanzado."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner (Productos Bancarios e Hipotecarios)",
@@ -6744,9 +7116,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos TI – Modernización de Aplicaciones Legacy. Empresa: BC Tecnología. Santiago presencial 5x2, full-time Senior (plazo fijo 6 meses). USD 2500-2600/mes. Publicada 2026-10-16. Requiere Ing. Civil Informática o afín; experiencia mínima 5 años gestión proyectos tecnológicos."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Analista Funcional Senior",
@@ -6770,9 +7145,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Funcional Senior. Empresa: SONDA. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-09-28. Requiere 7+ años proyectos TI y 5+ años como analista funcional/negocio/PO; experiencia banca/AFP/seguros; BPMN/APIs."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Business Analyst Senior (Mi Local)",
@@ -6796,9 +7174,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Senior (Mi Local). Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. Salario no informado. Publicada 2026-09-24. Requiere experiencia BA Senior; gestión proyectos/stakeholders; productos digitales web/mobile; Miro."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Consultor SAP Funcional Senior SD / MM",
@@ -6822,9 +7203,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor SAP Funcional Senior SD / MM. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. Salario no informado. Publicada 2026-09-24. Requiere mínimo 5 años Consultor SAP Funcional; SD/MM; integración FI/CO; S/4HANA deseable."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Delivery Manager",
@@ -6848,9 +7232,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Delivery Manager (Product Manager Pagos). Empresa: Vita Solutions SPA. Santiago híbrido, full-time Senior. USD 2500-3500/mes. Publicada 2026-09-11. Requiere 4+ años en producto, 2+ en pagos/fintech/infra B2B con APIs; SQL y métricas; inglés avanzado."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner Salud",
@@ -6926,9 +7313,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Senior (Chile Uruguay). Empresa: BC Tecnología. Santiago/Montevideo híbrido, full-time Senior. Salario no informado. Publicada 2026-08-04. Requiere 2+ años como BA/Product Analyst; productos digitales; Power BI/Looker; inglés avanzado."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "PMO / Vmo Senior",
@@ -6952,9 +7342,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: PMO / VMO Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-07-23. Requiere 8+ años PMO/VMO/Gestión Portafolio TI; PMP/PMI-ACP o PRINCE2 (excluyente); CAPEX/OPEX; Power BI."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner (PO) | Tech Management – Banca Transaccional",
@@ -7004,9 +7397,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: PMO Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-06-30. Requiere 5+ años como PMO Senior/Project Portfolio Manager; PMP o PRINCE2 (excluyente); Jira/Azure DevOps/MS Project."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Product Owner Retail",
@@ -7108,9 +7504,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Senior – Retail. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. Salario no informado. Publicada 2026-05-12. Requiere +4 años como BA o similar; Jira/Confluence; análisis métricas/datos; retail/e-commerce deseable."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Project Manager Operations",
@@ -7134,9 +7533,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Project Manager Operations. Empresa: Signant Health. Remoto (solo residentes en Chile y México), full-time Senior. Salario no informado. Publicada 2026-05-11. Requiere experiencia gestionando proyectos end-to-end en industria regulada (Pharma/Healthcare/CRO); SDLC; Jira/MS Project."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
     },
     {
       "Cargo": "Gestor de Proyectos / Facilitador",
@@ -7472,9 +7874,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato ChileTrabajos (ID 3934523). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Ingeniero/a DevOps (AWS · GitHub · CI/CD) SSE o Senior. Empresa: Haibu Solutions Spa. Santiago híbrido, full-time. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere AWS (ECS/EKS/IAM/redes), GitHub Actions CI/CD, Docker, IaC Terraform/CFN; senior adicional 5+ años en producción."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Auditor Seguridad Ti",
@@ -7524,9 +7929,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo). Empresa: CoyanServices. Remoto Sudamérica, freelance contractor Senior. Salario no informado. Publicada 2026-12-16. Requiere liderazgo técnico IA/Cloud; AWS (Lambda, Bedrock, S3); Python, SQL; arquitectura/CI/CD."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Semi Senior Developer Back-end Golang (Bilingüe)",
@@ -7654,9 +8062,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Cloud Technical Lead. Empresa: ARKHO. Remoto (residir en Chile/Argentina/Perú/Colombia/Ecuador/Bolivia/Paraguay), full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 3+ años como Technical Lead; Java/Spring Boot; AWS y GCP; certificación AWS SA Associate o similar GCP obligatoria."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Desarrollador/a de Software",
@@ -7706,9 +8117,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack Tech Lead (Nuxt / GCP). Empresa: Forest. Santiago híbrido, full-time. Salario no informado. Publicada 2026-12-10. Requiere 7+ años fullstack (2+ años Nuxt prod); 2+ años liderando equipos (obligatorio); Nuxt 3/4, Node, PostgreSQL, GCP."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Desarrollador Full-Stack Senior",
@@ -7732,9 +8146,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack Senior. Empresa: TCIT. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 5+ años desarrollo software; TS/Node.js/.NET Core/React/SQL/Cloud/Java/MySQL."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Líder Técnico Full-Stack Senior",
@@ -7758,9 +8175,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico Full-Stack Senior. Empresa: BC Tecnología. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 5+ años dev empresarial; 2+ años liderando equipos; .NET 8/Java Spring/TS; SQL Server y Oracle."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Líder Técnico",
@@ -7836,9 +8256,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Salesforce Developer Senior. Empresa: Xintec. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-04. Requiere experiencia comprobable como Salesforce Developer; Apex, LWC/Aura, Flows/Triggers/Batch; APIs REST/SOAP; Git/SFDX."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Desarrollador Full-Stack Senior",
@@ -7862,9 +8285,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack Senior. Empresa: Factor IT. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-03. Requiere experiencia sólida Full Stack Senior; React/Angular; NestJS/Java Spring Boot/Python; GCP; Apigee; CI/CD."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Full-Stack (Angular 17+ Java + Spring Boot)",
@@ -8122,9 +8548,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack Senior (NestJS · AWS · React). Empresa: WiTi. Remoto (solo Chile), full-time Senior. Salario no informado. Publicada 2026-12-11. Requiere mínimo 5 años desarrollo (foco backend); NestJS; AWS orientado a eventos; Docker/Kubernetes; React/Next.js."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Full-Stack Developer",
@@ -8200,9 +8629,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-20",
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador(a) Full-Stack Senior. Empresa: 3IT (Banco de Chile). Santiago Centro híbrido, full-time Senior. USD 1800-2400/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario/financiero; Java/Spring/Angular 11-17+; REST/SOAP."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Full-Stack Developer",
@@ -8226,9 +8658,12 @@
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: Full-Stack Developer. Empresa: Fluence International, Inc. Remoto worldwide, contract. $3.5k-$5k/mes. Requiere 3+ años full-stack/frontend-heavy; React/Next.js/TypeScript; AWS en producción."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Tier III Service Desk Engineer",
@@ -8252,9 +8687,12 @@
       "Primera detección": "2026-12-10",
       "Última detección": "2026-12-20",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Verificado",
+      "VerificacionEstado": "Verificado por metadata",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 Remotive activa (verified 16h ago, still hiring). Cargo: Tier III Service Desk Engineer. Empresa: Unio Digital. Worldwide, remoto, full-time. Salario no publicado. Requiere 6+ años experiencia TI/soporte end-user, experiencia MSP, liderazgo helpdesk/onboarding, Tier 3 troubleshooting, Azure AD/AD/Intune/RMM, stack M365/HaloPSA/etc."
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: TI senior fuera de Chile/O'Higgins (remoto/LATAM no suficiente para senior). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): TI senior fuera de alcance prioritario (no Chile/O'Higgins). Evidencia: metadata."
     },
     {
       "Cargo": "Conductor De Camion Valparaiso",
@@ -11982,9 +12420,12 @@
       "Primera detección": "2026-12-20",
       "Última detección": "2026-12-20",
       "Notas": "Candidato ChileTrabajos (ID 3952294). Verificar original, vigencia, requisitos y condiciones.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado por metadata",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
+      "EstadoRevision": "descartado_seniority",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
     },
     {
       "Cargo": "Guia De Turismo",

@@ -9,6 +9,9 @@ const today = new Date().toISOString().slice(0, 10);
 const limit = Math.max(1, Number(process.argv[2] || process.env.PROMOTABLES_LIMIT || 30));
 const offset = Math.max(0, Number(process.argv[3] || process.env.PROMOTABLES_OFFSET || 0));
 const timeoutMs = Math.max(3000, Number(process.env.PROMOTABLES_TIMEOUT_MS || 12000));
+const concurrency = Math.max(1, Math.min(15, Number(process.env.PROMOTABLES_CONCURRENCY || 6)));
+const cacheTtlHours = Math.max(1, Number(process.env.PROMOTABLES_CACHE_TTL_HOURS || 24));
+const cachePath = `${base}/reports/promotables-http-cache.json`;
 
 const norm = (v) => String(v || "").toLowerCase().trim();
 const isRemote = (c) => {
@@ -61,8 +64,26 @@ function blockedByPolicy(url) {
   }
 }
 
-async function checkUrl(url) {
-  const out = { url, check: "no_verificada", httpStatus: null, finalUrl: null, note: "" };
+function loadCache() {
+  try {
+    const c = JSON.parse(fs.readFileSync(cachePath, "utf8"));
+    return c && typeof c === "object" && c.entries && typeof c.entries === "object" ? c : { entries: {} };
+  } catch {
+    return { entries: {} };
+  }
+}
+function saveCache(cache) {
+  fs.mkdirSync(`${base}/reports`, { recursive: true });
+  fs.writeFileSync(cachePath, JSON.stringify(cache, null, 2) + "\n", "utf8");
+}
+function freshCacheEntry(entry) {
+  if (!entry || !entry.checkedAt) return false;
+  const ageMs = Date.now() - new Date(entry.checkedAt).getTime();
+  return Number.isFinite(ageMs) && ageMs >= 0 && ageMs < cacheTtlHours * 3600 * 1000;
+}
+
+async function checkUrl(url, cache) {
+  const out = { url, check: "no_verificada", httpStatus: null, finalUrl: null, note: "", cache: "miss" };
   if (!url || !/^https?:\/\//i.test(url)) {
     out.check = "sin_url_valida";
     out.note = "URL faltante o inválida";
@@ -72,7 +93,12 @@ async function checkUrl(url) {
   if (policy) {
     out.check = "manual_politica_fuente";
     out.note = policy;
+    out.cache = "policy";
     return out;
+  }
+  const cached = cache.entries[url];
+  if (freshCacheEntry(cached)) {
+    return { ...cached.value, url, cache: "hit" };
   }
   const controller = new AbortController();
   const t = setTimeout(() => controller.abort(), timeoutMs);
@@ -102,6 +128,20 @@ async function checkUrl(url) {
   } finally {
     clearTimeout(t);
   }
+  cache.entries[url] = { checkedAt: new Date().toISOString(), value: { check: out.check, httpStatus: out.httpStatus, finalUrl: out.finalUrl, note: out.note } };
+  return out;
+}
+
+async function mapLimit(items, n, fn) {
+  const out = new Array(items.length);
+  let i = 0;
+  const workers = Array.from({ length: Math.min(n, items.length) }, async () => {
+    while (i < items.length) {
+      const idx = i++;
+      out[idx] = await fn(items[idx], idx);
+    }
+  });
+  await Promise.all(workers);
   return out;
 }
 
@@ -131,15 +171,20 @@ const pool = arr.filter((c) => {
 }).sort((a, b) => b.score - a.score || a.cargo.localeCompare(b.cargo));
 
 const selected = pool.slice(offset, offset + limit);
-for (const item of selected) {
-  // eslint-disable-next-line no-await-in-loop
-  const check = await checkUrl(item.url);
+const cache = loadCache();
+let cacheHits = 0;
+await mapLimit(selected, concurrency, async (item) => {
+  const check = await checkUrl(item.url, cache);
+  if (check.cache === "hit") cacheHits++;
   item.verificacion = check.check;
   item.httpStatus = check.httpStatus;
   item.finalUrl = check.finalUrl;
   item.notaVerificacion = check.note;
+  item.cache = check.cache;
   item.promovibleSugerido = check.check === "accesible_publica" && ["Medio-Alto", "Medio"].includes(item.fitPreliminar);
-}
+  return item;
+});
+saveCache(cache);
 
 const summary = {
   generatedAt: today,
@@ -147,6 +192,9 @@ const summary = {
   poolConsiderado: pool.length,
   offset,
   limit,
+  concurrency,
+  cacheTtlHours,
+  cacheHits,
   revisadosEnLote: selected.length,
   promoviblesSugeridos: selected.filter(x=>x.promovibleSugerido).length,
   accesiblesPublicas: selected.filter(x=>x.verificacion==="accesible_publica").length,
@@ -162,6 +210,7 @@ const md = [
   "",
   `Fecha: ${today}`,
   `Lote revisado: ${selected.length} (de pool ${pool.length}, total candidatos ${arr.length})`,
+  `Concurrencia: ${concurrency} | Cache hits: ${cacheHits} | TTL cache: ${cacheTtlHours}h`,
   "",
   "## Resumen",
   "",
