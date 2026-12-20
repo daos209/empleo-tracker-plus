@@ -6,6 +6,7 @@ const data = JSON.parse(fs.readFileSync(candidatesPath, "utf8"));
 const arr = data.candidates || [];
 const today = new Date().toISOString().slice(0, 10);
 const limit = Math.max(1, Number(process.argv[2] || process.env.PROMOTABLES_LIMIT || 30));
+const offset = Math.max(0, Number(process.argv[3] || process.env.PROMOTABLES_OFFSET || 0));
 const timeoutMs = Math.max(3000, Number(process.env.PROMOTABLES_TIMEOUT_MS || 12000));
 
 const norm = (v) => String(v || "").toLowerCase().trim();
@@ -128,7 +129,7 @@ const pool = arr.filter((c) => {
   };
 }).sort((a, b) => b.score - a.score || a.cargo.localeCompare(b.cargo));
 
-const selected = pool.slice(0, limit);
+const selected = pool.slice(offset, offset + limit);
 for (const item of selected) {
   // eslint-disable-next-line no-await-in-loop
   const check = await checkUrl(item.url);
@@ -143,6 +144,8 @@ const summary = {
   generatedAt: today,
   totalCandidates: arr.length,
   poolConsiderado: pool.length,
+  offset,
+  limit,
   revisadosEnLote: selected.length,
   promoviblesSugeridos: selected.filter(x=>x.promovibleSugerido).length,
   accesiblesPublicas: selected.filter(x=>x.verificacion==="accesible_publica").length,

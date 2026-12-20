@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "0 * * * *" # cada 1 hora (UTC)
   workflow_dispatch:
+    inputs:
+      limit:
+        description: "Cantidad de candidatos a revisar"
+        required: false
+        default: "50"
+      offset:
+        description: "Offset dentro del pool priorizado"
+        required: false
+        default: "0"
 
 permissions:
   contents: read
@@ -26,7 +35,7 @@ jobs:
 
       - name: Build promotables queue (B, no jobs.json changes)
         continue-on-error: true
-        run: node scripts/build-promotables.mjs 50
+        run: node scripts/build-promotables.mjs ${{ inputs.limit || 50 }} ${{ inputs.offset || 0 }}
 
       - name: Upload promotables artifact
         uses: actions/upload-artifact@v7

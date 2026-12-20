@@ -6500,9 +6500,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (manual). Cargo: Analista de Performance & Business Analytics (E-commerce). Empresa: DSAC Chile. Santiago, híbrido. Full-time Junior. Salario no publicado. Publicada 2026-12-07. Requiere Ing. Comercial (o Civil Industrial/Economía); 6 meses-2 años exp (práctica incluida) en analítica performance/business analytics/ecommerce; Excel/Sheets intermedio-avanzado; ROAS/CPA/conversión; GA4; reporting/dashboards.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (manual V6-12): junior datos/analytics pero perfil comercial-performance ecommerce (Ing. Comercial) y Santiago híbrido (no O'Higgins/remoto). Práctica incluida en experiencia (no excluye por sí sola), pero calce parcial con perfil TI soporte/datos jr. No promovido."
     },
     {
       "Cargo": "Data Scientist",
