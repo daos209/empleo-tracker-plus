@@ -1161,9 +1161,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Operations Specialist, LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; operations specialist (no TI soporte/datos jr, sin evidencia de calce)."
     },
     {
       "Cargo": "Senior Performance Strategist",
@@ -1213,9 +1216,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Lead Creative (Motion Design), LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol creativo/motion design (no TI)."
     },
     {
       "Cargo": "Sr. AI/ML Engineer (MXC)",
@@ -1534,9 +1540,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Product Lead - Infrastructure, Anywhere.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; product lead infraestructura senior (no junior)."
     },
     {
       "Cargo": "Software Engineer - Auth",
@@ -2053,9 +2062,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: CX Insights Analyst, Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; CX Insights Analyst México (no Chile/O'Higgins)."
     },
     {
       "Cargo": "Sr. Product Marketing Manager",
@@ -2319,9 +2331,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: QA Engineer, Argentina.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; QA Engineer Argentina (no Chile/O'Higgins, sin evidencia junior)."
     },
     {
       "Cargo": "Bellatrix: Korean > Spanish (MX) Lyric Translation Reviewer",
@@ -3077,9 +3092,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Functional Consultant (Finance Systems / ERP Implementation), LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; consultor funcional ERP/finanzas (no junior soporte/datos)."
     },
     {
       "Cargo": "General Accountant - Mexico remote",
@@ -3381,9 +3399,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Fuse - Forward Deployed Engineer, Business Optimization, LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; forward deployed engineer (perfil senior/ingeniería)."
     },
     {
       "Cargo": "Sr. Enterprise Account Executive",
@@ -3734,9 +3755,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Account Executive - AMER, LATAM/Canada/USA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol comercial senior (no TI)."
     },
     {
       "Cargo": "Senior Salesforce Engineer | Resellers Team",
@@ -3925,9 +3949,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Contract Senior Content Designer, LATAM/Canada/USA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol senior content designer (no TI soporte/datos jr)."
     },
     {
       "Cargo": "(Senior) Product Director, Local Growth",
@@ -4415,9 +4442,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: SE BUSCA COPERO(A) PARA RESTAURANTE EN LAS CONDES. Empresa: COMERCIALIZADORA. Santiago Las Condes, full-time indefinido. Salario publicado en ficha no confiable/atípico. Publicada 2026-12-17, expira 2027-03-02. Requiere responsabilidad/compromiso; horario lunes a sábado 10:00-17:00.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): copero restaurante Las Condes; no TI."
     },
     {
       "Cargo": "Lavador De Vehiculos Con Experiencia",
@@ -4441,9 +4471,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Lavador de vehículos con experiencia. Empresa: Also Servicios Automotrices. Santiago (Las Condes/La Dehesa), full-time. $600.000 líquido. Publicada 2026-12-17, expira 2027-03-02. Requiere experiencia en lavado de vehículos; lunes a viernes 08:00-17:00.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): lavador de vehículos Santiago; no TI."
     },
     {
       "Cargo": "Vendedor A Multifuncional Lives Y Atencion En Tienda",
@@ -4522,9 +4555,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Pizzero con experiencia Full-time – Ñuñoa. Empresa: La rústica pizzeria. Santiago Ñuñoa, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere experiencia comprobable como pizzero; trabajo presencial.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): pizzero Ñuñoa; no TI."
     },
     {
       "Cargo": "Senior Full-stack Engineer (Java/Go) - Media (Mexico)",
@@ -5141,9 +5177,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Procurement Specialist, LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; procurement specialist (no TI)."
     },
     {
       "Cargo": "Human Resources Generalist",
@@ -5297,9 +5336,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Product Manager - Administration & Governance, Anywhere.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; product manager senior (no TI soporte/datos jr)."
     },
     {
       "Cargo": "Software Engineer - AI Tooling Infrastructure",
@@ -5381,9 +5423,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Head of New Media, Anywhere.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol Head/marketing (no TI)."
     },
     {
       "Cargo": "Mid-Enterprise Account Executive, Sao Paolo",
@@ -5679,9 +5724,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Full Stack Web Engineer, LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; full-stack web engineer (perfil no junior por título/rol)."
     },
     {
       "Cargo": "Content Designer | LATAM",
@@ -5705,9 +5753,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Content Designer | LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol Content Designer (no TI soporte/datos jr)."
     },
     {
       "Cargo": "Senior Software Engineer, Canvas Core",
@@ -5919,9 +5970,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: PSICOLOGO(A) AFT PF CURACAVÍ (REEMPLAZO). Empresa: Corporación Prodel. Santiago (trabajo en Curacaví), full-time plazo fijo reemplazo. $905.625 brutos + bono movilización. Publicada 2026-12-18, expira 2027-03-03. Requiere psicólogo/a titulado; experiencia en programas protección infancia/SENAME.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): psicólogo reemplazo Curacaví (no TI)."
     },
     {
       "Cargo": "Tutor A Socioeducativo A Pac Rancagua Reemplazo Pre Post Natal",
@@ -6003,9 +6057,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Mecánico automotriz. Empresa: Authievre Motors. Santiago, full-time indefinido. $800.000 (variable por bonos). Publicada 2026-12-18, expira 2027-03-03. Requiere experiencia en mantenciones, frenos, neumáticos, alineación, tren delantero, suspensión.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): mecánico automotriz Santiago; no TI."
     },
     {
       "Cargo": "Asistente Administrativo Area De Operaciones",
@@ -11923,9 +11980,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Prevencionista de Riegos. Empresa: Empresa Confidencial. Santiago, full-time. $1.200.000 líquidos. Publicada 2026-12-09, expira 2027-02-22. Requiere Ingeniero/a en Prevención de Riesgos con registro SEREMI; al menos 2 años experiencia; DS 44/MIPER; ISO 45001/9001/14001.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): prevencionista de riesgos Santiago; no TI."
     },
     {
       "Cargo": "Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo)",
