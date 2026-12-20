@@ -27,12 +27,15 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [Metro de Santiago](metro-santiago.md)
 - [Sodimac](sodimac.md)
 - [SMU](smu.md)
+- [Sodexo](sodexo.md)
 - [BCI](bci.md)
 - [Falabella](falabella.md)
 - [LATAM](latam.md)
 - [Scotiabank Chile](scotiabank-cl.md)
 - [CCU](ccu.md)
+- [Claro Chile](claro-chile.md)
 - [Cencosud](cencosud.md)
+- [CMPC](cmpc.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
