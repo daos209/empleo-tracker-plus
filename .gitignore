@@ -26,3 +26,5 @@ reports/daily/*.html
 # Local review artifacts (no subir por defecto)
 reports/cv-fit-*.md
 reports/review-noverificados-*.md
+reports/promotables.json
+reports/promotables.md

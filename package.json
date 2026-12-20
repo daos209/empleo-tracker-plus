@@ -21,7 +21,8 @@
     "gate": "node scripts/qa-gate.mjs",
     "mobile:check": "node scripts/open-mobile-devtools.mjs",
     "review:candidates": "node scripts/review-candidates-lote.mjs",
-    "review:noverificados": "node scripts/review-noverificados.mjs"
+    "review:noverificados": "node scripts/review-noverificados.mjs",
+    "promotables": "node scripts/build-promotables.mjs"
   },
   "keywords": [
     "empleo",

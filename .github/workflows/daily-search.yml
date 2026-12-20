@@ -29,9 +29,20 @@ jobs:
       - name: Run daily job search (report only, no apply)
         run: node scripts/daily-job-search.mjs
 
+      - name: Build promotables queue (B, no jobs.json changes)
+        continue-on-error: true
+        run: node scripts/build-promotables.mjs 30
+
       - name: Upload report artifact
         uses: actions/upload-artifact@v4
         with:
           name: daily-job-search
           path: reports/daily/
+          if-no-files-found: warn
+
+      - name: Upload promotables artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: promotables-queue
+          path: reports/promotables.*
           if-no-files-found: warn
