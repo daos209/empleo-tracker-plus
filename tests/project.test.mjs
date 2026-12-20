@@ -195,7 +195,7 @@ test('Panel de estado y listo para uso consistente', () => {
   assert.match(readme, /Listo para uso.*100 %/);
   assert.match(readme, /docs\/ESTADO\.md/);
   assert.match(readme, /PLAN-V1\.1\.md/);
-  for (const id of ['readiness', 'readiness-label', 'readiness-percent', 'readiness-bar', 'readiness-detail', 'readiness-next']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(html, /id=\"readiness\"[^>]*hidden/, 'readiness hidden');
   assert.match(html, /data\/status\.js/);
   assert.match(app, /renderReadiness/);
   assert.match(app, /EMPLEO_STATUS/);
