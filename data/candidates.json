@@ -54,8 +54,11 @@
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
-      "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada activa 2026-12-12: IT support worldwide, pero requiere 6+ años MSP (senior). Calce bajo para perfil junior."
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Remotive activa (verified 16h ago, still hiring). Cargo: Tier III Service Desk Engineer. Empresa: Unio Digital. Worldwide, remoto, full-time. Salario no publicado. Requiere 6+ años experiencia TI/soporte end-user, experiencia MSP, liderazgo helpdesk/onboarding, Tier 3 troubleshooting, Azure AD/AD/Intune/RMM, stack M365/HaloPSA/etc.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote remoto V6-12): rol Tier III senior (6+ años, MSP) muy sobre perfil junior/soporte TI jr. Remoto worldwide pero no calce por seniority."
     },
     {
       "Cargo": "FinOps Data Engineer",
@@ -983,9 +986,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: AI Deployment Strategist - Mexico. Empresa: Axion. Remoto desde Mexico (no Chile). Full-time. USD 60k-90k/yr. Publicada 2026-12-19, apply before 2027-01-18. Requiere 2+ años en implementación software enterprise/consultoría técnica/CS; liderazgo workstreams técnicos; demos/presentaciones técnicas.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote remoto V6-12): senior/consultivo (2+ años), ubicación remota restringida a México; no TI soporte/junior Chile."
     },
     {
       "Cargo": "Application Security Engineer",
@@ -2471,9 +2477,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Support Engineer. Empresa: Kinsta. Remoto desde Mexico (no Chile). Full-time. Salario undisclosed. Publicada 2026-12-17, apply before 2027-01-17. Requiere inglés fluido escrito, soporte técnico por chat, horario Sat-Wed 4PM-12AM UTC; deseable Linux/NGINX/MySQL/PHP/DNS/WP/CLI.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote remoto V6-12): ubicación restringida a México (no Chile), horario UTC fijo y requiere inglés fluido + base técnica; no calce para perfil Chile/junior."
     },
     {
       "Cargo": "Senior Integrations Engineer",
@@ -2601,9 +2610,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Technical Support Engineer - Bilingual English/Portuguese (Brasil/São Paulo). Empresa: Tenable. Remoto desde Brazil (São Paulo). Full-time. Salario undisclosed. Publicada 2026-12-16, apply before 2027-01-15. Requiere EN/PT fluido, 2+ años experiencia, networking/Linux/Windows, soporte enterprise/ciberseguridad, horario US Eastern/LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote remoto V6-12): senior soporte enterprise/ciberseguridad (2+ años), ubicación São Paulo Brasil y bilingüe EN/PT; no calce."
     },
     {
       "Cargo": "Azure Cloud Engineer",
@@ -3511,9 +3523,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Associate Manager, Support Delivery. Empresa: Motive. Remoto desde Mexico. Full-time. Salario undisclosed. Publicada 2026-12-18, apply before 2027-01-17. Requiere 2+ años liderazgo soporte técnico, manejo SLAs/KPIs/CSAT/QA, coaching, escalaciones.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote remoto V6-12): rol liderazgo/gestión soporte (no junior) y ubicado en México; no calce."
     },
     {
       "Cargo": "Assistant Relationship Manager, LatAm",
@@ -5311,9 +5326,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Junior Expansion Account Executive. Empresa: Nextiva. Remoto desde Mexico (onsite si <80km Guadalajara). Full-time. Salario undisclosed (base+commission). Publicada 2026-12-14, apply before 2027-01-14. Requiere 2+ años rol customer-facing con metas/revenue, ventas B2B/upsell, inglés avanzado, Salesforce.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote remoto V6-12): rol comercial/ventas (no TI soporte/datos), ubicado en México, pide 2+ años con metas; no calce."
     },
     {
       "Cargo": "Enterprise Sales Executive, AI Solutions",
