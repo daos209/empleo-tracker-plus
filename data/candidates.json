@@ -1299,9 +1299,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter. Empresa: Language Services Associates. Remoto anywhere, contract on-demand. Salario no divulgado. Publicada 2026-12-19, cierra 2027-01-19. Requiere fluidez inglés + Toisan + Mandarín/Cantonés; 1+ año interpretación preferido.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): interpretación lingüística; no TI."
     },
     {
       "Cargo": "Full Stack Developer (Frontend-Focused) - Mexico",
@@ -1536,9 +1539,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Software Engineer – Auth. Empresa: Supabase. Remoto global, full-time. Salario no divulgado. Publicada 2026-12-19, cierra 2027-01-19. Requiere 4+ años Go en producción; 2+ años sistemas auth; OAuth/OIDC/SAML; Postgres.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer auth senior (4+ años Go); no junior."
     },
     {
       "Cargo": "Mantle Squad - Global",
@@ -1562,9 +1568,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Mantle Squad – Global. Empresa: Windranger Labs. Remoto anywhere, part-time. Salario no divulgado. Publicada 2026-12-19, cierra 2027-01-19. Requiere 2+ años marketing/comunidad Web3; ecosistemas crypto; Discord/Telegram/X.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): comunidad/marketing Web3; no TI soporte/datos."
     },
     {
       "Cargo": "Legal Counsel - Regulatory Compliance, Product and Privacy",
@@ -5226,9 +5235,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Software Engineer – Turso. Empresa: Supabase. Remoto global, full-time. Salario no divulgado. Publicada 2026-12-14, cierra 2027-01-13. Requiere experiencia databases/sistemas low-level; Rust; AWS/K8s; performance/testing.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer DB/sistemas senior (Rust); no junior."
     },
     {
       "Cargo": "Head of New Media",
@@ -6256,9 +6268,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Senior Node.js. Empresa: BC Tecnología. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-12-17. Requiere 7+ años desarrollo; liderazgo técnico; Node.js avanzado; arquitectura hexagonal; microservicios; AWS/Azure.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): dev senior Node.js (7+ años) presencial Santiago; no junior."
     },
     {
       "Cargo": "Desarrollador Back-end",
@@ -6415,9 +6430,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist Senior – AWS / SageMaker / Python. Empresa: CoyanServices. Remoto Sudamérica, freelance/contractor Senior. Salario no informado. Publicada 2026-12-17. Requiere Python avanzado; AWS (S3, Athena, Lambda, SageMaker Studio); ML end-to-end; SQL avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): data scientist senior AWS/SageMaker; no junior."
     },
     {
       "Cargo": "Ingeniero Analítica y BI U3",
@@ -6925,9 +6943,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Actuario Senior. Empresa: BNP Paribas Cardif. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-25. Requiere 3-4 años en pricing/actuariado; Excel avanzado excluyente; SAS deseable; inglés intermedio excluyente.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): actuario senior (3-4 años) híbrido Santiago; no TI soporte/datos jr."
     },
     {
       "Cargo": "Líder Técnico de Datos AWS",
@@ -6980,9 +7001,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP / Senior. Empresa: TCIT. Santiago Las Condes híbrido, full-time Senior. USD 1900-2800/mes. Publicada 2026-11-19. Requiere experiencia comprobable Data Engineering en cloud; Python/SQL avanzado; GCP (BigQuery, Cloud Run, Scheduler); experiencia en banca excluyente.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): data engineer GCP senior (banca excluyente); no junior."
     },
     {
       "Cargo": "Ingeniero/a de Datos",
@@ -7035,9 +7059,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Senior de Riesgos Técnicos. Empresa: BICE VIDA. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-17. Requiere 2-4 años riesgos técnicos/actuariado/control gestión; SQL, Python y/o R; Tableau; Excel avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): analista riesgos senior (2-4 años) seguros; no soporte TI jr ni datos jr."
     },
     {
       "Cargo": "Data Engineer",
@@ -7445,9 +7472,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Semi Senior. Empresa: Factor IT. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-10-16. Requiere 2-4 años Data Engineer; GCP (BigQuery, Composer/Airflow, Dataflow, Pub/Sub); SQL avanzado y Python.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): data engineer semi senior (2-4 años); no junior."
     },
     {
       "Cargo": "Ingeniero de Datos Middle",
@@ -7613,9 +7643,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Senior. Empresa: DSAC Chile. Remoto (solo Chile), full-time Senior. Salario no informado. Publicada 2026-10-07. Requiere 4+ años Data Engineer; 2+ años GCP y BigQuery; Airflow/Cloud Composer; Python y SQL avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): data engineer senior (4+ años) remoto Chile; no junior."
     },
     {
       "Cargo": "Analista de Datos / Data Analyst",
@@ -7668,9 +7701,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Semi Senior. Empresa: DRIMO. Santiago híbrido, full-time Semi Senior. USD 100/mes (dato atípico en ficha). Publicada 2026-10-02. Requiere suite GCP (BigQuery, Dataflow, Vertex AI etc.); Python/SQL avanzado; APIs/Pub/Sub/Dataform; Terraform/CI-CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): data engineer semi senior GCP; no junior (salario en ficha atípico)."
     },
     {
       "Cargo": "Ingeniero de Datos AWS",
@@ -7865,9 +7901,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Senior. Empresa: CoyanServices. Remoto Sudamérica, freelance/contractor Senior. Salario no informado. Publicada 2026-12-16. Requiere 3+ años AWS; Terraform y CloudFormation excluyentes; CI/CD GitHub Actions; SonarCloud; Python/Node.js.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): DevOps senior (3+ años, Terraform/CFN excluyentes); no junior."
     },
     {
       "Cargo": "QA Automation Team Lead",
@@ -8789,9 +8828,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Especialista QA Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-18. Requiere experiencia senior QA funcional/técnico; ISTQB; Postman APIs REST/SOAP; SQL (SQL Server/Oracle/PostgreSQL).",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA senior híbrido Santiago; no junior."
     },
     {
       "Cargo": "Docente Técnicas y Administración en Monitoreo de Redes Vesp",
@@ -11454,9 +11496,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Gestión de Datos Senior Inteligencia Artificial. Empresa: RyC Consultores. Santiago Las Condes híbrido (3 presencial/2 remoto), full-time contrato 6 meses. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere mín. 4 años análisis datos/SQL/BI/automatización; SQL avanzado, Python, ETL/ELT, Power BI; IA generativa.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): analista datos senior (4+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Desarrollador A Frontend React Typescript Azure",
@@ -11871,9 +11916,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack Senior. Empresa: TCIT. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 5+ años desarrollo software; TS/Node.js/.NET Core/React/SQL/Cloud/Java/MySQL.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack senior (5+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Líder Técnico Full-Stack Senior",
@@ -12007,9 +12055,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack Senior. Empresa: Factor IT. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-03. Requiere experiencia sólida Full Stack Senior; React/Angular; NestJS/Java Spring Boot/Python; GCP; Apigee; CI/CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack senior híbrido Santiago; no junior."
     },
     {
       "Cargo": "Full-Stack (Angular 17+ Java + Spring Boot)",
@@ -12062,9 +12113,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack Semi Senior. Empresa: Factor IT. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-03. Requiere 3+ años desarrollando APIs/apps web; NestJS; PostgreSQL; React+TypeScript; GCP.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack semi senior (3+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Desarrollador(a) de Software",
@@ -12291,9 +12345,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack Senior (NestJS · AWS · React). Empresa: WiTi. Remoto (solo Chile), full-time Senior. Salario no informado. Publicada 2026-12-11. Requiere mínimo 5 años desarrollo (foco backend); NestJS; AWS orientado a eventos; Docker/Kubernetes; React/Next.js.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack senior (5+ años) remoto Chile; no junior."
     },
     {
       "Cargo": "Full-Stack Developer",
@@ -12375,9 +12432,12 @@
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador(a) Full-Stack Senior. Empresa: 3IT (Banco de Chile). Santiago Centro híbrido, full-time Senior. USD 1800-2400/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario/financiero; Java/Spring/Angular 11-17+; REST/SOAP.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack senior banca (6+ años); no junior."
     }
   ]
 }
