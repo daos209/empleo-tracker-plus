@@ -246,7 +246,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3952173). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Inteligencia de Amenazas (CTI). Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time. Salario no publicado. Publicada 2026-12-18, expira 2027-03-03. Requiere 4+ años CTI/ciberseguridad; OpenCTI/STIX 2.1; monitoreo dark web/fuentes; Jira."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Inteligencia de Amenazas (CTI). Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time. Salario no publicado. Publicada 2026-12-18, expira 2027-03-03. Requiere 4+ años CTI/ciberseguridad; OpenCTI/STIX 2.1; monitoreo dark web/fuentes; Jira.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 216,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista De Operaciones De Seguridad Soc",
@@ -272,7 +275,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3952175). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Operaciones de Seguridad (SOC). Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time (plazo fijo luego indefinido). Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere >=2 años en monitoreo/análisis alertas SOC; SIEM/SOAR Google SecOps, SCC, Jira; deseable CrowdStrike/Qualys/Entra ID/cloud."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Operaciones de Seguridad (SOC). Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time (plazo fijo luego indefinido). Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere >=2 años en monitoreo/análisis alertas SOC; SIEM/SOAR Google SecOps, SCC, Jira; deseable CrowdStrike/Qualys/Entra ID/cloud.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 217,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Technical Manager - Platform Services Mobile Foundations",
@@ -1095,7 +1101,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato de RemoteOK filtrado por ubicación/remoto global; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 RemoteOK activa. Cargo: Licensing Coordinator (Contractor). Empresa: Duolingo. Worldwide remoto, contrato 20h/semana 3 meses. USD 90k-170k (rango listado). Requiere 5+ años en licensing/consumer products/entertainment; coordinación stakeholders/timezones; Slack/trackers."
+      "VerificacionNota": "2026-12-20 RemoteOK activa. Cargo: Licensing Coordinator (Contractor). Empresa: Duolingo. Worldwide remoto, contrato 20h/semana 3 meses. USD 90k-170k (rango listado). Requiere 5+ años en licensing/consumer products/entertainment; coordinación stakeholders/timezones; Slack/trackers.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 210,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Licencia C Para Santiago",
@@ -3798,7 +3807,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Actuario Sr. Empresa: BNP Paribas Cardif. Santiago híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-02. Requiere 3-4 años en actuariado/productos; Excel avanzado excluyente; inglés intermedio excluyente."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Actuario Sr. Empresa: BNP Paribas Cardif. Santiago híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-02. Requiere 3-4 años en actuariado/productos; Excel avanzado excluyente; inglés intermedio excluyente.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 211,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero de Estudios Actuariales",
@@ -5843,7 +5855,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Calidad Faenadora San Vicente. Empresa: Agrosuper. San Vicente, O'Higgins, presencial. Full-time Semi Senior. USD 1000-1200/mes. Publicada 2026-11-03. Requiere Médico Veterinario o Ing. en Alimentos (excluyente); Excel avanzado; Power BI; presencial Lun-Vie."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Calidad Faenadora San Vicente. Empresa: Agrosuper. San Vicente, O'Higgins, presencial. Full-time Semi Senior. USD 1000-1200/mes. Publicada 2026-11-03. Requiere Médico Veterinario o Ing. en Alimentos (excluyente); Excel avanzado; Power BI; presencial Lun-Vie.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 215,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Consultor de Operaciones",
@@ -12397,7 +12412,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3952313). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 214,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Practica En Consultora Contable Y Tributaria",

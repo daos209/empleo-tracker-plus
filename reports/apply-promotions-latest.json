@@ -1,46 +1,74 @@
 {
-  "generatedAt": "2026-12-20T19:23:21.707Z",
+  "generatedAt": "2026-12-20T19:43:51.944Z",
   "mode": "apply",
   "inputPath": "reports/promote-drafts/approved.json",
-  "totalInput": 5,
+  "totalInput": 9,
   "ready": 0,
-  "applied": 5,
+  "applied": 9,
   "skipped": 0,
   "results": [
     {
       "status": "applied",
-      "id": 205,
-      "cargo": "Analista de Datos / Data Analyst",
-      "empresa": "BC Tecnología",
-      "url": "https://www.getonbrd.com/jobs/analista-de-datos-data-analyst-bc-tecnologia-santiago"
+      "id": 210,
+      "cargo": "Licensing Coordinator (Contractor)",
+      "empresa": "Duolingo",
+      "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194"
     },
     {
       "status": "applied",
-      "id": 206,
-      "cargo": "Data Analyst (Microsoft + IA)",
-      "empresa": "cenac (para DREAMS)",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-analyst-microsoft-ia-cenac-santiago"
+      "id": 211,
+      "cargo": "Actuario Sr",
+      "empresa": "BNP Paribas Cardif",
+      "url": "https://www.getonbrd.com/jobs/actuario-sr-bnp-paribas-cardif-santiago"
     },
     {
       "status": "applied",
-      "id": 207,
-      "cargo": "Técnico Soporte Informático en Terreno - X Región (Puerto Montt)",
-      "empresa": "SLP Soluciones Informáticas SPA",
-      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-soporte-informatico-en-terreno-x-region-puerto-montt-3661488"
+      "id": 212,
+      "cargo": "Administrador Azure Semi Sr",
+      "empresa": "Lisit (para Clinicas Achs Salud)",
+      "url": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/administrador-azure-semi-sr-lisit-santiago"
     },
     {
       "status": "applied",
-      "id": 208,
-      "cargo": "Remote Office Assistant",
-      "empresa": "Coalition Technologies",
-      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
+      "id": 213,
+      "cargo": "Administrador de Respaldo",
+      "empresa": "SONDA",
+      "url": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/administrador-de-respaldo-sonda-santiago"
     },
     {
       "status": "applied",
-      "id": 209,
-      "cargo": "WordPress Theme & Plugin Developer",
-      "empresa": "Steward Web Development",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
+      "id": 214,
+      "cargo": "Administrador de Restaurante",
+      "empresa": "Patagonia Acres Lodge",
+      "url": "https://www.chiletrabajos.cl/trabajo/administrador-de-restaurante-3952313"
+    },
+    {
+      "status": "applied",
+      "id": 215,
+      "cargo": "Analista Calidad Faenadora San Vicente",
+      "empresa": "Agrosuper",
+      "url": "https://www.getonbrd.com/jobs/analista-calidad-faenadora-san-vicente-agrosuper-san-vicente"
+    },
+    {
+      "status": "applied",
+      "id": 216,
+      "cargo": "Analista de Inteligencia de Amenazas (CTI)",
+      "empresa": "Muck Consultores",
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-inteligencia-de-amenazas-cti-3952173"
+    },
+    {
+      "status": "applied",
+      "id": 217,
+      "cargo": "Analista de Operaciones de Seguridad (SOC)",
+      "empresa": "Muck Consultores",
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-operaciones-de-seguridad-soc-3952175"
+    },
+    {
+      "status": "applied",
+      "id": 218,
+      "cargo": "Analista de Performance & Business Analytics (E-commerce)",
+      "empresa": "DSAC Chile",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago"
     }
   ],
   "note": "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones."
