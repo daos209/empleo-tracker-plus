@@ -2391,7 +2391,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Soporte TI, híbrido, implementación, Copiapó, programación, SAP, Odoo, Salesforce",
     "CV versión": "No verificado",
     "Próximo paso": "Si se acepta región, postular antes 2026-12-31; no inventar email oculto; usar correo publicado.",
-    "Notas": "CV + pretensión renta + disponibilidad + breve proyecto. Correo [administracioncopiapo@ricardoidini.cl](mailto:administracioncopiapo@ricardoidini.cl); empresa [fierrosidini.cl](http://fierrosidini.cl). No es O'Higgins. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado. El aviso revisado no contiene una declaración de Ley 21.015. No se localizó una declaración explícita de Ley N°21.015 en la publicación revisada. Revisión lote 2026-12-18: publicación ChileTrabajos carga (HTTP accesible); sin evidencia explícita de cierre/expiración en este chequeo. | CV-fit 2026-12-19: SIRVE / POSTULAR | soporte TI; O'Higgins",
+    "Notas": "CV + pretensión renta + disponibilidad + breve proyecto. Correo [administracioncopiapo@ricardoidini.cl](mailto:administracioncopiapo@ricardoidini.cl); empresa [fierrosidini.cl](http://fierrosidini.cl). No es O'Higgins. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado. El aviso revisado no contiene una declaración de Ley 21.015. No se localizó una declaración explícita de Ley N°21.015 en la publicación revisada. Revisión lote 2026-12-18: publicación ChileTrabajos carga (HTTP accesible); sin evidencia explícita de cierre/expiración en este chequeo. | CV-fit 2026-12-19: SIRVE / POSTULAR | soporte TI; O'Higgins | Revisión web 2026-12-20 (ChileTrabajos 3915881): publicada 2026-10-17, expira 2026-12-31 (vigencia por vencer, sin evidencia de cierre), full-time 40h híbrido Copiapó, salario $900.000 publicado. Seniority no explícita. Badge Ley inclusión sin declaración explícita 21.015 en texto; cumplimiento no verificado.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -2400,7 +2400,7 @@ window.EMPLEO_JOBS = [
     "Movilidad propia requerida": false,
     "Match con perfil": "Medio",
     "Ranking": "B",
-    "Familia de cargo": "No evaluado",
+    "Familia de cargo": "TI",
     "Porcentaje ingreso": 32,
     "Carta personalizada": "No verificado",
     "Postulada": false,
@@ -2409,7 +2409,10 @@ window.EMPLEO_JOBS = [
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81709aeaf5371c2af48f",
     "Mención inclusión en oferta": "Sí",
     "Norma/ley mencionada": "Ley 21.015",
-    "Fecha cierre": "2026-12-31"
+    "Fecha cierre": "2026-12-31",
+    "Fecha publicaci�n": "2026-10-17",
+    "Ubicaci�n": "Copiapó, Atacama (híbrido)",
+    "�ltima revisi�n": "2026-12-20"
   },
   {
     "id": 102,
@@ -3294,7 +3297,7 @@ window.EMPLEO_JOBS = [
     "7x7": "No verificado",
     "Faena": "No verificado",
     "Seniority": "Semi-senior",
-    "Tipo": "Full-time",
+    "Tipo": "Full-time (plazo indefinido)",
     "Salario": "No verificado",
     "Renta": "No verificado",
     "Salud": "No verificado",
@@ -3314,7 +3317,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "Soporte técnico, informática, usuarios, hardware, software",
     "CV versión": "No verificado",
     "Próximo paso": "Verificar híbrido/remoto; 2 años; MySQL; no hay salario.",
-    "Notas": "Fuente original: [https://www.chiletrabajos.cl/encuentra-un-empleo?2=remoto&13=&fecha=&categoria=&8=&14=&inclusion=1&f=2](https://www.chiletrabajos.cl/encuentra-un-empleo?2=remoto&13=&fecha=&categoria=&8=&14=&inclusion=1&f=2). Fragmento revisado 2026-12-03; detalle completo no verificado. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado. La fila proviene del filtro de inclusión, pero no se verificó una declaración de Ley 21.015 en el aviso. No se localizó una declaración explícita de Ley N°21.015 en la publicación revisada. Revisión lote 2026-12-18: publicación ChileTrabajos carga (HTTP accesible); sin evidencia explícita de cierre/expiración en este chequeo. Ficha ChileTrabajos 3937423 revisada 2026-12-19: Soporte Técnico Informático (Consultora RRHH). Plazo indefinido, Santiago. Sin salario publicado. 2 años exp, redes/Windows/MySQL. Etiqueta Ley inclusión portal. | CV-fit 2026-12-19: SIRVE / POSTULAR | backend PHP/Laravel/API; soporte TI; remoto/Chile",
+    "Notas": "Fuente original: [https://www.chiletrabajos.cl/encuentra-un-empleo?2=remoto&13=&fecha=&categoria=&8=&14=&inclusion=1&f=2](https://www.chiletrabajos.cl/encuentra-un-empleo?2=remoto&13=&fecha=&categoria=&8=&14=&inclusion=1&f=2). Fragmento revisado 2026-12-03; detalle completo no verificado. \\|\\| Auditoría 2026-12-03: se degrada Ley inclusión de Sí a No verificado. La fila proviene del filtro de inclusión, pero no se verificó una declaración de Ley 21.015 en el aviso. No se localizó una declaración explícita de Ley N°21.015 en la publicación revisada. Revisión lote 2026-12-18: publicación ChileTrabajos carga (HTTP accesible); sin evidencia explícita de cierre/expiración en este chequeo. Ficha ChileTrabajos 3937423 revisada 2026-12-19: Soporte Técnico Informático (Consultora RRHH). Plazo indefinido, Santiago. Sin salario publicado. 2 años exp, redes/Windows/MySQL. Etiqueta Ley inclusión portal. | CV-fit 2026-12-19: SIRVE / POSTULAR | backend PHP/Laravel/API; soporte TI; remoto/Chile | Revisión web 2026-12-20 (ChileTrabajos 3937423): publicada 2026-11-23, expira 2027-02-06, full-time indefinido, 2 años exp., sin salario publicado. Badge Ley inclusión sin declaración explícita 21.015 en texto; cumplimiento no verificado.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "No verificado",
@@ -3323,7 +3326,7 @@ window.EMPLEO_JOBS = [
     "Movilidad propia requerida": false,
     "Match con perfil": "Medio",
     "Ranking": "B",
-    "Familia de cargo": "No evaluado",
+    "Familia de cargo": "TI",
     "Porcentaje ingreso": 26,
     "Carta personalizada": "No verificado",
     "Postulada": false,
@@ -3332,7 +3335,10 @@ window.EMPLEO_JOBS = [
     "Notion URL": "https://app.notion.com/p/42b34b851e3e81388b64db16bbf28c25",
     "Mención inclusión en oferta": "Sí",
     "Norma/ley mencionada": "Ley 21.015 (etiqueta portal ChileTrabajos)",
-    "Fecha cierre": "2027-02-06"
+    "Fecha cierre": "2027-02-06",
+    "Fecha publicaci�n": "2026-11-23",
+    "Ubicaci�n": "Santiago, RM",
+    "�ltima revisi�n": "2026-12-20"
   },
   {
     "id": 67,
@@ -9071,7 +9077,7 @@ window.EMPLEO_JOBS = [
     "Familia de cargo": "TI",
     "Porcentaje ingreso": 58,
     "Área": "Soporte TI",
-    "Seniority": "Junior/Nivel 1",
+    "Seniority": "Junior/Nivel 1 (1-2 años experiencia)",
     "Tipo": "Full-time",
     "Ubicación": "Rancagua/El Teniente, Región de O'Higgins, Chile",
     "Estado": "Abierta",
@@ -9094,7 +9100,7 @@ window.EMPLEO_JOBS = [
     "Keywords": "soporte TI, terreno, help desk, El Teniente, Rancagua, O'Higgins, tickets, ITSM, hardware, impresión",
     "CV versión": "No aplica",
     "Próximo paso": "Revisar vacante oficial y postular manualmente si calza experiencia/licencia/disponibilidad; confirmar contrato, renta y requisitos de faena.",
-    "Notas": "Verificado en página oficial Accenture 2026-12-16. Rol presencial en División El Teniente; residencia Rancagua/alrededores. Calce posible para perfil soporte TI junior, pero pide 1-2 años experiencia y turno 5x2/faena; confirmar ajuste antes de postular. No se detectó honorarios en aviso. Revisión inclusión lote 2026-12-18: mención detectada. Revisión lote 2026-12-18: URL accesible/consultada; sin cierre explícito confirmable por extracción simple (JS/dinámica). Se mantiene estado. Ficha Accenture R00368184 revisada 2026-12-19: sin salario publicado. Soporte Terreno N1 Polifuncional El Teniente, turno 5x2, residencia Rancagua o alrededores. | CV-fit 2026-12-19: SIRVE / POSTULAR | soporte TI; O'Higgins; remoto/Chile",
+    "Notas": "Verificado en página oficial Accenture 2026-12-16. Rol presencial en División El Teniente; residencia Rancagua/alrededores. Calce posible para perfil soporte TI junior, pero pide 1-2 años experiencia y turno 5x2/faena; confirmar ajuste antes de postular. No se detectó honorarios en aviso. Revisión inclusión lote 2026-12-18: mención detectada. Revisión lote 2026-12-18: URL accesible/consultada; sin cierre explícito confirmable por extracción simple (JS/dinámica). Se mantiene estado. Ficha Accenture R00368184 revisada 2026-12-19: sin salario publicado. Soporte Terreno N1 Polifuncional El Teniente, turno 5x2, residencia Rancagua o alrededores. | CV-fit 2026-12-19: SIRVE / POSTULAR | soporte TI; O'Higgins; remoto/Chile | Revisión web 2026-12-20 (Accenture R00368184): full-time presencial/terreno, turno 5x2, residencia Rancagua/alrededores. Sin salario/fecha publicación/expiración publicados en ficha.",
     "Ajustes razonables": "No verificado",
     "Ley inclusión": "No verificado",
     "Licencia requerida": "Deseable clase B (no excluyente en aviso)",
@@ -9122,7 +9128,10 @@ window.EMPLEO_JOBS = [
     "Postulada el": null,
     "En proceso": false,
     "Notion URL": "",
-    "Jornada": "5x2"
+    "Jornada": "5x2",
+    "Ubicaci�n": "Rancagua/Región de O'Higgins (División El Teniente)",
+    "Fecha publicaci�n": "No verificado",
+    "�ltima revisi�n": "2026-12-20"
   },
   {
     "id": 149,
