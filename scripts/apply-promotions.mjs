@@ -1,5 +1,6 @@
 ﻿import fs from "node:fs";
 import { blankJobDraft } from "./lib/candidate-job-schema.mjs";
+import { normalizeUrl as normalizeUrlKey, urlKeys } from "./lib/url-normalize.mjs";
 
 const base = process.cwd();
 const args = process.argv.slice(2);
@@ -13,23 +14,7 @@ const apply = args.includes("--apply");
 const today = new Date().toISOString().slice(0, 10);
 
 function canonicalUrl(input) {
-  const s = String(input || "").trim();
-  if (!s) return "";
-  try {
-    const u = new URL(s);
-    u.hash = "";
-    const drop = new Set(["utm_source","utm_medium","utm_campaign","utm_term","utm_content","fbclid","gclid","ref","source","igshid","mc_cid","mc_eid"]);
-    for (const k of [...u.searchParams.keys()]) {
-      const lk = k.toLowerCase();
-      if (lk.startsWith("utm_") || drop.has(lk)) u.searchParams.delete(k);
-    }
-    const host = u.hostname.toLowerCase();
-    const path = u.pathname.replace(/\/+$/, "") || "/";
-    const qs = u.searchParams.toString();
-    return `${u.protocol}//${host}${path}${qs ? `?${qs}` : ""}`;
-  } catch {
-    return s.replace(/#.*$/, "").replace(/\/+$/, "");
-  }
+  return normalizeUrlKey(input);
 }
 
 if (!fs.existsSync(inputPath)) {
@@ -67,8 +52,10 @@ for (const item of items) {
   if (!empresa || empresa === "No verificado") reasons.push("missing_empresa");
   if (!url || url === "No verificado") reasons.push("missing_link_original");
   if (!fuente || fuente === "No verificado") reasons.push("missing_fuente");
-  if (cu && existingByUrl.has(cu)) reasons.push(`duplicate_url_existing_job_${existingByUrl.get(cu).id || "?"}`);
-  if (cu && toAdd.some(x => canonicalUrl(x["Link original"]) === cu)) reasons.push("duplicate_url_in_input");
+  const keys = urlKeys(url);
+  const dupExisting = keys.map(k=>existingByUrl.get(k)).find(Boolean);
+  if (dupExisting) reasons.push(`duplicate_url_existing_job_${dupExisting.id || "?"}`);
+  if (keys.length && toAdd.some(x => urlKeys(x["Link original"]).some(k=>keys.includes(k)))) reasons.push("duplicate_url_in_input");
 
   if (reasons.length) {
     results.push({ status: "skipped", cargo, empresa, url, reasons });

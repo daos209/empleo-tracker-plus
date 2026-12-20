@@ -1,4 +1,5 @@
 ﻿import fs from 'node:fs';
+import { urlKeys } from './lib/url-normalize.mjs';
 
 const jobs = JSON.parse(fs.readFileSync('data/jobs.json', 'utf8'));
 const data = JSON.parse(fs.readFileSync('data/candidates.json', 'utf8'));
@@ -7,18 +8,23 @@ const candidates = Array.isArray(data) ? data : (data.candidates || []);
 const jobByUrl = new Map();
 for (const j of jobs) {
   for (const k of ['Link original', 'Fuente URL']) {
-    const u = String(j?.[k] || '').trim().toLowerCase();
-    if (u) jobByUrl.set(u, j.id);
+    for (const key of urlKeys(j?.[k])) {
+      if (!jobByUrl.has(key)) jobByUrl.set(key, j.id);
+    }
   }
 }
 
 const today = new Date().toISOString().slice(0, 10);
 let changed = 0;
 for (const c of candidates) {
-  const url = String(c?.['Link original'] || c?.['Fuente URL'] || c?.URL || '').trim().toLowerCase();
-  const jobId = url ? jobByUrl.get(url) : null;
+  const keys = [...urlKeys(c?.['Link original']), ...urlKeys(c?.['Fuente URL']), ...urlKeys(c?.URL)];
+  const jobId = keys.map(k=>jobByUrl.get(k)).find(Boolean) || null;
   if (jobId && String(c.EstadoCandidato || '').toLowerCase() !== 'promovido') {
     c.EstadoCandidato = 'Promovido';
+    c.PromovidoAVacanteId = jobId;
+    c.PromovidoEl = c.PromovidoEl || today;
+    changed++;
+  } else if (jobId && !c.PromovidoAVacanteId) {
     c.PromovidoAVacanteId = jobId;
     c.PromovidoEl = c.PromovidoEl || today;
     changed++;

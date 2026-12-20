@@ -116,7 +116,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3950799). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones con Residencia Osorno. Empresa: Empresa en crecimiento. Osorno, terreno, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere residencia Osorno; experiencia similar; licencia B; instalación FTTH Claro."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones con Residencia Osorno. Empresa: Empresa en crecimiento. Osorno, terreno, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere residencia Osorno; experiencia similar; licencia B; instalación FTTH Claro.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Con Residencia En Valdivia",
@@ -142,7 +145,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3950800). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones con Residencia en VALDIVIA. Empresa: Empresa en crecimiento. Valdivia, terreno, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere residencia Valdivia; experiencia similar; licencia B; instalación FTTH Claro."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones con Residencia en VALDIVIA. Empresa: Empresa en crecimiento. Valdivia, terreno, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere residencia Valdivia; experiencia similar; licencia B; instalación FTTH Claro.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Bodeguero Con Residencia En Valdivia",
@@ -168,7 +174,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3950804). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Bodeguero con Residencia en VALDIVIA. Empresa: Empresa en crecimiento. Valdivia, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere experiencia mínima 1 año en cargo; Excel intermedio; licencia B (D deseable); conocimientos sistemas logísticos."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Bodeguero con Residencia en VALDIVIA. Empresa: Empresa en crecimiento. Valdivia, full-time. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere experiencia mínima 1 año en cargo; Excel intermedio; licencia B (D deseable); conocimientos sistemas logísticos.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista De Threat Hunting",
@@ -223,7 +232,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3952186). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Proyecto Técnico Redes en Aeropuerto de Santiago. Empresa: GSB. Aeropuerto AMB Santiago, presencial full-time por proyecto. $1.000.000. Publicada 2026-12-18, expira 2027-03-03. Requiere Ing/Técnico Telecomunicaciones/Redes; mín. 2 años diseño/gestión proyectos redes; FO/MMOO/DWDM; CCNA/CCNP ideal."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Proyecto Técnico Redes en Aeropuerto de Santiago. Empresa: GSB. Aeropuerto AMB Santiago, presencial full-time por proyecto. $1.000.000. Publicada 2026-12-18, expira 2027-03-03. Requiere Ing/Técnico Telecomunicaciones/Redes; mín. 2 años diseño/gestión proyectos redes; FO/MMOO/DWDM; CCNA/CCNP ideal.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista De Inteligencia De Amenazas Cti",
@@ -1133,7 +1145,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3950798). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones Licencia C para Santiago. Empresa: Empresa en crecimiento. Santiago terreno, full-time. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere licencia C vigente (excluyente); experiencia terreno telecom; instalaciones/reparaciones FTTH."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones Licencia C para Santiago. Empresa: Empresa en crecimiento. Santiago terreno, full-time. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere licencia C vigente (excluyente); experiencia terreno telecom; instalaciones/reparaciones FTTH.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Soporte Informatico En Terreno X Region Puerto Montt",
@@ -1188,7 +1203,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3948867). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Ayudante – Faena Mantoverde. Empresa: Netaxion. Faena Mantoverde Atacama, presencial 4x3/7x7, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere residencia Atacama; téc. telecom/electrónica/electricidad; 1 año apoyo instalaciones; faena minera deseable."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Ayudante – Faena Mantoverde. Empresa: Netaxion. Faena Mantoverde Atacama, presencial 4x3/7x7, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere residencia Atacama; téc. telecom/electrónica/electricidad; 1 año apoyo instalaciones; faena minera deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Consultor Sap Mm Sap Retail",
@@ -1243,7 +1261,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3951125). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TECNICOS de terreno - Atención Domiciliaria en servicios Telecomunicaciones. Empresa: rubro Telecomunicaciones. Santiago terreno, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere 1 año exp (excluyente); licencia B vigente; instalaciones FTTH."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TECNICOS de terreno - Atención Domiciliaria en servicios Telecomunicaciones. Empresa: rubro Telecomunicaciones. Santiago terreno, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere 1 año exp (excluyente); licencia B vigente; instalaciones FTTH.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Jefe Proyectos Ciberseguridad Hibrido",
@@ -1272,7 +1293,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Remote Office Assistant",
@@ -2400,7 +2424,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico En Electronica",
@@ -2426,7 +2453,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3935109). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Tecnico en Electronica. Empresa: DYMEQ. Santiago RM, presencial/terreno con viajes, full-time. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere 2 años experiencia; edad 25-30; licencia B; disponibilidad viajar."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Tecnico en Electronica. Empresa: DYMEQ. Santiago RM, presencial/terreno con viajes, full-time. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere 2 años experiencia; edad 25-30; licencia B; disponibilidad viajar.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Life Sciences Project Manager",
@@ -2997,7 +3027,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3940781). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TÉCNICO EN TELECOMUNICACIONES. Empresa: Tu Mundo Digital. Melipilla RM, full-time (mesa de ayuda FTTH). $700.000. Publicada 2026-12-17, expira 2027-03-02. Requiere experiencia ONUs FTTH, potencias ópticas, diagnóstico Wi-Fi, redes básicas, tickets; residir en Melipilla."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TÉCNICO EN TELECOMUNICACIONES. Empresa: Tu Mundo Digital. Melipilla RM, full-time (mesa de ayuda FTTH). $700.000. Publicada 2026-12-17, expira 2027-03-02. Requiere experiencia ONUs FTTH, potencias ópticas, diagnóstico Wi-Fi, redes básicas, tickets; residir en Melipilla.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "In-House CRA I (Mexico)",
@@ -3084,7 +3117,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a Back-end – Integraciones (APIs y Eventos)",
@@ -3110,7 +3146,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Back-end – Integraciones (APIs y Eventos). Empresa: WiTi. Remoto LatAm, full-time Semi Senior. Salario no informado. Publicada 2026-12-18. Requiere 3+ años backend; Node.js+TypeScript; APIs REST; colas/mensajería (Kafka/RabbitMQ/SQS); SQL relacional."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Back-end – Integraciones (APIs y Eventos). Empresa: WiTi. Remoto LatAm, full-time Semi Senior. Salario no informado. Publicada 2026-12-18. Requiere 3+ años backend; Node.js+TypeScript; APIs REST; colas/mensajería (Kafka/RabbitMQ/SQS); SQL relacional.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Líder Técnico – Node.js / Arquitectura Cloud / IA",
@@ -3136,7 +3175,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico – Node.js / Arquitectura Cloud / IA. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. Salario no informado. Publicada 2026-12-17. Requiere 7+ años desarrollo y 3+ como líder técnico; Node.js; microservicios; AWS/Azure; IA agéntica."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico – Node.js / Arquitectura Cloud / IA. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. Salario no informado. Publicada 2026-12-17. Requiere 7+ años desarrollo y 3+ como líder técnico; Node.js; microservicios; AWS/Azure; IA agéntica.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tech Lead Salesforce Senior",
@@ -3165,7 +3207,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tech Lead SAP BTP Senior",
@@ -3194,7 +3239,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Developer AWS & Python",
@@ -3223,7 +3271,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Development Engineer",
@@ -3249,7 +3300,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Development Engineer. Empresa: Healthatom. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-15. Requiere experiencia sólida en desarrollo (Ruby on Rails o Python); arquitectura/integración APIs; IA en ciclo dev; pruebas automatizadas y CI/CD."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Development Engineer. Empresa: Healthatom. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-15. Requiere experiencia sólida en desarrollo (Ruby on Rails o Python); arquitectura/integración APIs; IA en ciclo dev; pruebas automatizadas y CI/CD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tech Lead (Full-Stack)+IA Agéntica",
@@ -3278,7 +3332,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack (React, Python, Django)",
@@ -3304,7 +3361,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack (React, Python, Django). Empresa: Magnet. Santiago presencial, full-time Junior. USD 1800-2100/mes. Publicada 2026-12-17. Requiere 0-3 años (acepta recién egresados con proyectos/prácticas relevantes); React excluyente; Python/Django deseable."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack (React, Python, Django). Empresa: Magnet. Santiago presencial, full-time Junior. USD 1800-2100/mes. Publicada 2026-12-17. Requiere 0-3 años (acepta recién egresados con proyectos/prácticas relevantes); React excluyente; Python/Django deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Senior Node.js",
@@ -3333,7 +3393,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Back-end",
@@ -3359,7 +3422,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Back-end. Empresa: 3IT (Banchile). Santiago híbrido (1 día/mes presencial), full-time Semi Senior. USD 1800-2000/mes. Publicada 2026-12-17. Requiere 3-5 años sector bancario; Java 7, Spring MVC, Oracle WebLogic, REST/SOAP."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Back-end. Empresa: 3IT (Banchile). Santiago híbrido (1 día/mes presencial), full-time Semi Senior. USD 1800-2000/mes. Publicada 2026-12-17. Requiere 3-5 años sector bancario; Java 7, Spring MVC, Oracle WebLogic, REST/SOAP.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Lead Front-end Engineer (React/.NET)",
@@ -3388,7 +3454,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Lead .NET Back-end Engineer (Platform Migration)",
@@ -3417,7 +3486,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Scientist Senior – AWS / SageMaker / Python",
@@ -3446,7 +3518,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero Analítica y BI U3",
@@ -3472,7 +3547,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero Analítica y BI U3. Empresa: Agrosuper. Rancagua (O'Higgins), híbrido, full-time. Salario no informado. Publicada 2026-11-28. Requiere 3+ años BI/analítica; Power BI/Tableau/Looker Studio; ETL/modelado datos; SQL/Python; deseable cloud y GCP."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero Analítica y BI U3. Empresa: Agrosuper. Rancagua (O'Higgins), híbrido, full-time. Salario no informado. Publicada 2026-11-28. Requiere 3+ años BI/analítica; Power BI/Tableau/Looker Studio; ETL/modelado datos; SQL/Python; deseable cloud y GCP.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "BI & Analytics Leader",
@@ -3527,7 +3605,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder de Data Governance. Empresa: Grupo Mariposa. Remoto (residir en Centroamérica/Chile/Argentina/Perú/Colombia/México/Ecuador), full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere 5+ años gobierno de datos; Databricks/Unity Catalog; SAP S/4HANA maestros; DAMA-DMBOK."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder de Data Governance. Empresa: Grupo Mariposa. Remoto (residir en Centroamérica/Chile/Argentina/Perú/Colombia/México/Ecuador), full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere 5+ años gobierno de datos; Databricks/Unity Catalog; SAP S/4HANA maestros; DAMA-DMBOK.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer GCP",
@@ -3553,7 +3634,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. USD 2800-3000/mes. Publicada 2026-12-14. Requiere SQL/Dataform avanzados; BigQuery; Terraform; GitLab CI/CD; SAP ERP; certificación GCP excluyente (PDE/ACE)."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. USD 2800-3000/mes. Publicada 2026-12-14. Requiere SQL/Dataform avanzados; BigQuery; Terraform; GitLab CI/CD; SAP ERP; certificación GCP excluyente (PDE/ACE).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Arquitecto/a de Integraciones – GCP",
@@ -3608,7 +3692,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Data Analyst (Microsoft + IA). Empresa: cenac (para DREAMS). Santiago híbrido. Full-time Semi Senior. USD 2900/mes bruto. Publicada 2026-12-10. Requiere 2-4 años experiencia, Power BI avanzado, SQL avanzado, Azure intermedio, inglés intermedio."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Data Analyst (Microsoft + IA). Empresa: cenac (para DREAMS). Santiago híbrido. Full-time Semi Senior. USD 2900/mes bruto. Publicada 2026-12-10. Requiere 2-4 años experiencia, Power BI avanzado, SQL avanzado, Azure intermedio, inglés intermedio.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 206,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista de Performance & Business Analytics (E-commerce)",
@@ -3634,7 +3721,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista de Performance & Business Analytics (E-commerce). Empresa: DSAC Chile. Santiago, híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere 2-4 años en analítica performance/medios/business analytics; Google Ads/Meta Ads, GA4, Excel/Sheets avanzado, Looker Studio/Power BI."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista de Performance & Business Analytics (E-commerce). Empresa: DSAC Chile. Santiago, híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere 2-4 años en analítica performance/medios/business analytics; Google Ads/Meta Ads, GA4, Excel/Sheets avanzado, Looker Studio/Power BI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 218,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista de Performance & Business Analytics (E-commerce)",
@@ -3660,7 +3750,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa (manual). Cargo: Analista de Performance & Business Analytics (E-commerce). Empresa: DSAC Chile. Santiago, híbrido. Full-time Junior. Salario no publicado. Publicada 2026-12-07. Requiere Ing. Comercial (o Civil Industrial/Economía); 6 meses-2 años exp (práctica incluida) en analítica performance/business analytics/ecommerce; Excel/Sheets intermedio-avanzado; ROAS/CPA/conversión; GA4; reporting/dashboards."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (manual). Cargo: Analista de Performance & Business Analytics (E-commerce). Empresa: DSAC Chile. Santiago, híbrido. Full-time Junior. Salario no publicado. Publicada 2026-12-07. Requiere Ing. Comercial (o Civil Industrial/Economía); 6 meses-2 años exp (práctica incluida) en analítica performance/business analytics/ecommerce; Excel/Sheets intermedio-avanzado; ROAS/CPA/conversión; GA4; reporting/dashboards.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 219,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Scientist",
@@ -3686,7 +3779,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist. Empresa: NeuralWorks. Santiago híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-07. Requiere 4+ años Data Scientist/Engineer; Python, SQL avanzado, ML end-to-end."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist. Empresa: NeuralWorks. Santiago híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-07. Requiere 4+ años Data Scientist/Engineer; Python, SQL avanzado, ML end-to-end.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Applied Scientist",
@@ -3744,7 +3840,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer GCP",
@@ -3770,7 +3869,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP. Empresa: VR Group. Santiago híbrido, full-time Semi Senior. USD 1300-2200/mes. Publicada 2026-12-10. Requiere 3+ años; SQL/Dataform; Terraform/CI/CD; SAP ERP; certificación GCP vigente excluyente."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP. Empresa: VR Group. Santiago híbrido, full-time Semi Senior. USD 1300-2200/mes. Publicada 2026-12-10. Requiere 3+ años; SQL/Dataform; Terraform/CI/CD; SAP ERP; certificación GCP vigente excluyente.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer",
@@ -3796,7 +3898,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer. Empresa: NeuralWorks. Santiago híbrido, full-time. Salario no informado. Publicada 2026-12-09. Requiere 3+ años Data/Software Engineer; Python; SQL avanzado; cloud GCP/AWS/Azure."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer. Empresa: NeuralWorks. Santiago híbrido, full-time. Salario no informado. Publicada 2026-12-09. Requiere 3+ años Data/Software Engineer; Python; SQL avanzado; cloud GCP/AWS/Azure.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 235,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Actuario Sr",
@@ -3851,7 +3956,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Estudios Actuariales. Empresa: BNP Paribas Cardif. Santiago híbrido (2 días presencial), full-time Junior. Salario no informado. Publicada 2026-10-30. Requiere egresado/titulado Ing Civil Matemática/Industrial mención finanzas o afín (excluyente); Excel avanzado; R/Python/VBA/MATLAB; deseable seguros."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Estudios Actuariales. Empresa: BNP Paribas Cardif. Santiago híbrido (2 días presencial), full-time Junior. Salario no informado. Publicada 2026-10-30. Requiere egresado/titulado Ing Civil Matemática/Industrial mención finanzas o afín (excluyente); Excel avanzado; R/Python/VBA/MATLAB; deseable seguros.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Data Engineer",
@@ -3880,7 +3988,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Actuario Senior",
@@ -3909,7 +4020,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Líder Técnico de Datos AWS",
@@ -3935,7 +4049,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico de Datos AWS. Empresa: DSAC Chile. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-23. Requiere 4-5 años ingeniería de datos; AWS (S3/Glue/Lambda/Redshift/Athena/Step Functions); Python/SQL avanzados; ETL/ELT."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico de Datos AWS. Empresa: DSAC Chile. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-23. Requiere 4-5 años ingeniería de datos; AWS (S3/Glue/Lambda/Redshift/Athena/Step Functions); Python/SQL avanzados; ETL/ELT.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer GCP / Senior",
@@ -3964,7 +4081,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a de Datos",
@@ -3990,7 +4110,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Datos. Empresa: Baudata. Lima/Santiago híbrido, full-time. USD 1500-2000/mes. Publicada 2026-11-17. Requiere 1-3 años ingeniería de datos en producción; Python y SQL sólidos; ETL; Docker/Git; Playwright."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Datos. Empresa: Baudata. Lima/Santiago híbrido, full-time. USD 1500-2000/mes. Publicada 2026-11-17. Requiere 1-3 años ingeniería de datos en producción; Python y SQL sólidos; ETL; Docker/Git; Playwright.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista Senior de Riesgos Técnicos",
@@ -4019,7 +4142,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer",
@@ -4045,7 +4171,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer. Empresa: Rankmi. CDMX/Santiago/Lima híbrido, full-time. Salario no informado. Publicada 2026-11-11. Requiere 2+ años datos/analítica/BI; SQL sólido; AWS/Redshift; Airflow/dbt."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer. Empresa: Rankmi. CDMX/Santiago/Lima híbrido, full-time. Salario no informado. Publicada 2026-11-11. Requiere 2+ años datos/analítica/BI; SQL sólido; AWS/Redshift; Airflow/dbt.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 236,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Scientist – Analítica Avanzada",
@@ -4071,7 +4200,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist – Analítica Avanzada. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. USD 2000-2400/mes. Publicada 2026-11-05. Requiere experiencia forecasting series de tiempo en producción; Python sólido, SQL."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist – Analítica Avanzada. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. USD 2000-2400/mes. Publicada 2026-11-05. Requiere experiencia forecasting series de tiempo en producción; Python sólido, SQL.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer – Plataforma de Datos",
@@ -4097,7 +4229,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer – Plataforma de Datos. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-05. Requiere Python sólido; SQL avanzado; ETL/ELT; Dagster/Airflow/Prefect; Docker/CI."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer – Plataforma de Datos. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-05. Requiere Python sólido; SQL avanzado; ETL/ELT; Dagster/Airflow/Prefect; Docker/CI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer GCP – Plataforma de Datos",
@@ -4123,7 +4258,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP – Plataforma de Datos. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-05. Requiere Python sólido; SQL avanzado; ETL/ELT; Dagster/Airflow/Prefect; Docker/CI; GCP deseable."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer GCP – Plataforma de Datos. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-05. Requiere Python sólido; SQL avanzado; ETL/ELT; Dagster/Airflow/Prefect; Docker/CI; GCP deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer (Python / Airflow / GCP)",
@@ -4149,7 +4287,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer (Python / Airflow / GCP). Empresa: Xintec. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere 4+ años Data Engineer; Python avanzado; Airflow; GCP comprobable; SQL avanzado."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer (Python / Airflow / GCP). Empresa: Xintec. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere 4+ años Data Engineer; Python avanzado; Airflow; GCP comprobable; SQL avanzado.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero Gobierno de Datos",
@@ -4175,7 +4316,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero Gobierno de Datos. Empresa: Agrosuper. Rancagua (O'Higgins), híbrido, full-time. Salario no informado. Publicada 2026-11-28. Requiere 3+ años en gobierno/calidad de datos; catálogo/linaje; MDG/MDS/Collibra/Purview; SQL/Python; BI."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero Gobierno de Datos. Empresa: Agrosuper. Rancagua (O'Higgins), híbrido, full-time. Salario no informado. Publicada 2026-11-28. Requiere 3+ años en gobierno/calidad de datos; catálogo/linaje; MDG/MDS/Collibra/Purview; SQL/Python; BI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer (GCP/Bigquery)",
@@ -4201,7 +4345,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer (GCP/Bigquery). Empresa: DSAC Chile. Remoto Chile, full-time Senior (staffing 3 meses). Salario no informado. Publicada 2026-10-24. Requiere 4+ años Data Engineer; 3+ años GCP/BigQuery; Airflow/Composer; Python/SQL avanzado."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer (GCP/Bigquery). Empresa: DSAC Chile. Remoto Chile, full-time Senior (staffing 3 meses). Salario no informado. Publicada 2026-10-24. Requiere 4+ años Data Engineer; 3+ años GCP/BigQuery; Airflow/Composer; Python/SQL avanzado.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Governance GCP",
@@ -4227,7 +4374,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Governance GCP. Empresa: DSAC Chile. Remoto Chile (LATAM). Full-time Senior. Salario no publicado. Publicada 2026-10-24. Requiere 5+ años datos y 3+ en gobierno/calidad de datos; GCP (BigQuery/Dataplex/DLP/IAM), SQL avanzado."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Governance GCP. Empresa: DSAC Chile. Remoto Chile (LATAM). Full-time Senior. Salario no publicado. Publicada 2026-10-24. Requiere 5+ años datos y 3+ en gobierno/calidad de datos; GCP (BigQuery/Dataplex/DLP/IAM), SQL avanzado.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador .NET ETL",
@@ -4253,7 +4403,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador .NET ETL. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no publicado. Publicada 2026-10-23. Requiere experiencia .NET/C#, ETL, SQL, stored procedures; deseable SSIS/Azure Data Factory."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador .NET ETL. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no publicado. Publicada 2026-10-23. Requiere experiencia .NET/C#, ETL, SQL, stored procedures; deseable SSIS/Azure Data Factory.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a de Datos GCP",
@@ -4279,7 +4432,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Datos GCP. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-10-20. Requiere experiencia sólida en GCP (BigQuery, Pub/Sub, Dataflow, Composer); Python/SQL avanzado; Spark; Terraform; CI/CD."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Datos GCP. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-10-20. Requiere experiencia sólida en GCP (BigQuery, Pub/Sub, Dataflow, Composer); Python/SQL avanzado; Spark; Terraform; CI/CD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineering",
@@ -4305,7 +4461,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineering. Empresa: Lisit (Abastible). Santiago híbrido, full-time Senior. USD 1500-2000/mes. Publicada 2026-10-20. Requiere liderazgo técnico datos; pipelines ETL/ELT complejos; streaming/batch; calidad y trazabilidad de datos."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineering. Empresa: Lisit (Abastible). Santiago híbrido, full-time Senior. USD 1500-2000/mes. Publicada 2026-10-20. Requiere liderazgo técnico datos; pipelines ETL/ELT complejos; streaming/batch; calidad y trazabilidad de datos.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst SSR | Banca",
@@ -4331,7 +4490,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst SSR | Banca. Empresa: TCIT. Santiago Las Condes presencial, full-time (proyecto 5 meses). USD 1200-1800/mes. Publicada 2026-10-20. Requiere experiencia BA/funcional; SQL básico; Power BI/Looker/Tableau; Jira/Confluence."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst SSR | Banca. Empresa: TCIT. Santiago Las Condes presencial, full-time (proyecto 5 meses). USD 1200-1800/mes. Publicada 2026-10-20. Requiere experiencia BA/funcional; SQL básico; Power BI/Looker/Tableau; Jira/Confluence.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 232,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer Semi Senior",
@@ -4357,7 +4519,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Semi Senior. Empresa: Factor IT. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-10-16. Requiere 2-4 años Data Engineer; GCP (BigQuery, Composer/Airflow, Dataflow, Pub/Sub); SQL avanzado y Python."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Semi Senior. Empresa: Factor IT. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-10-16. Requiere 2-4 años Data Engineer; GCP (BigQuery, Composer/Airflow, Dataflow, Pub/Sub); SQL avanzado y Python.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero de Datos Middle",
@@ -4383,7 +4548,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Datos Middle. Empresa: BICE Vida. Santiago híbrido (2 días oficina), full-time Mid-level. Salario no informado. Publicada 2026-12-09. Requiere 3-4 años ingeniería de datos; SQL avanzado; Python; Airflow/NiFi/Kafka; Spark/dbt."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Datos Middle. Empresa: BICE Vida. Santiago híbrido (2 días oficina), full-time Mid-level. Salario no informado. Publicada 2026-12-09. Requiere 3-4 años ingeniería de datos; SQL avanzado; Python; Airflow/NiFi/Kafka; Spark/dbt.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero de Datos Senior",
@@ -4412,7 +4580,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer",
@@ -4438,7 +4609,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer. Empresa: Artefact LatAm. CDMX/Lima/Bogotá/Santiago híbrido, full-time Semi Senior. USD 1500-2000/mes. Publicada 2026-10-15. Requiere Python/PySpark; SQL; data warehouse/lakehouse; ETL; inglés profesional."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer. Empresa: Artefact LatAm. CDMX/Lima/Bogotá/Santiago híbrido, full-time Semi Senior. USD 1500-2000/mes. Publicada 2026-10-15. Requiere Python/PySpark; SQL; data warehouse/lakehouse; ETL; inglés profesional.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 237,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Operational Engineer",
@@ -4464,7 +4638,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Operational Engineer. Empresa: TIMINING. Santiago híbrido, full-time Semi Senior. Salario no publicado. Publicada 2026-10-14. Requiere 2+ años; pipelines ETL; Python/SQL avanzado; Airflow/Dagster; turnos 24/7."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Operational Engineer. Empresa: TIMINING. Santiago híbrido, full-time Semi Senior. Salario no publicado. Publicada 2026-10-14. Requiere 2+ años; pipelines ETL; Python/SQL avanzado; Airflow/Dagster; turnos 24/7.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst (PO)",
@@ -4490,7 +4667,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (PO). Empresa: BC Tecnología. Santiago híbrido, full-time. Salario no informado. Publicada 2026-10-08. Requiere 3+ años BA/PO; historias de usuario/backlog; Scrum/Kanban; Jira/Confluence."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (PO). Empresa: BC Tecnología. Santiago híbrido, full-time. Salario no informado. Publicada 2026-10-08. Requiere 3+ años BA/PO; historias de usuario/backlog; Scrum/Kanban; Jira/Confluence.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 230,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer Senior",
@@ -4519,7 +4699,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista de Datos / Data Analyst",
@@ -4574,7 +4757,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Semi Senior. Empresa: DRIMO. Santiago híbrido, full-time Semi Senior. USD 100/mes (dato atípico en ficha). Publicada 2026-10-02. Requiere suite GCP (BigQuery, Dataflow, Vertex AI etc.); Python/SQL avanzado; APIs/Pub/Sub/Dataform; Terraform/CI-CD."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer Semi Senior. Empresa: DRIMO. Santiago híbrido, full-time Semi Senior. USD 100/mes (dato atípico en ficha). Publicada 2026-10-02. Requiere suite GCP (BigQuery, Dataflow, Vertex AI etc.); Python/SQL avanzado; APIs/Pub/Sub/Dataform; Terraform/CI-CD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero de Datos AWS",
@@ -4600,7 +4786,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Datos (AWS). Empresa: DSAC Chile. Santiago híbrido, full-time. Salario no informado. Publicada 2026-10-16. Requiere 2+ años ingeniería de datos en AWS (Glue, EMR, Athena, Redshift, Lake Formation); SQL/Python; PySpark; Airflow."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Datos (AWS). Empresa: DSAC Chile. Santiago híbrido, full-time. Salario no informado. Publicada 2026-10-16. Requiere 2+ años ingeniería de datos en AWS (Glue, EMR, Athena, Redshift, Lake Formation); SQL/Python; PySpark; Airflow.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst Junior / Analista de Procesos",
@@ -4655,7 +4844,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer – AWS (Lakehouse). Empresa: BC Tecnología (Cencosud). Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-09-15. Requiere AWS Glue/Lambda/S3/Redshift; Airflow; Terraform/dbt."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Engineer – AWS (Lakehouse). Empresa: BC Tecnología (Cencosud). Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-09-15. Requiere AWS Glue/Lambda/S3/Redshift; Airflow; Terraform/dbt.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 238,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero de Calidad de Datos y Métricas",
@@ -4681,7 +4873,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Calidad de Datos y Métricas. Empresa: BICE Vida. Santiago híbrido (2 días oficina), full-time Mid-senior. Salario no informado. Publicada 2026-12-09. Requiere 5+ años en datos; 2+ en calidad/gobierno de datos; SQL avanzado; Python; dbt/Airflow/Power BI."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero de Calidad de Datos y Métricas. Empresa: BICE Vida. Santiago híbrido (2 días oficina), full-time Mid-senior. Salario no informado. Publicada 2026-12-09. Requiere 5+ años en datos; 2+ en calidad/gobierno de datos; SQL avanzado; Python; dbt/Airflow/Power BI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Site Reliability Engineer Jr",
@@ -4739,7 +4934,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "DevOps Senior",
@@ -4768,7 +4966,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "QA Automation Team Lead",
@@ -4797,7 +4998,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "QA Automation Engineer Web (Playwright · TypeScript)",
@@ -4823,7 +5027,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer Web (Playwright · TypeScript). Empresa: WiTi. Santiago/Montevideo híbrido (remoto desde regiones Chile), full-time Semi Senior (proyecto 12 meses). Salario no informado. Publicada 2026-12-16. Requiere +3 años QA; Playwright+TS en producción; APIs REST; CI/CD."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer Web (Playwright · TypeScript). Empresa: WiTi. Santiago/Montevideo híbrido (remoto desde regiones Chile), full-time Semi Senior (proyecto 12 meses). Salario no informado. Publicada 2026-12-16. Requiere +3 años QA; Playwright+TS en producción; APIs REST; CI/CD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "QA Mobile Automation Engineer (iOS · Android)",
@@ -4849,7 +5056,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Mobile Automation Engineer (iOS · Android). Empresa: WiTi. Santiago/Montevideo híbrido (remoto desde regiones Chile), full-time Semi Senior. Salario no informado. Publicada 2026-12-16. Requiere +3 años probando apps iOS/Android; automatización mobile E2E (Maestro/Appium/Detox); APIs REST."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Mobile Automation Engineer (iOS · Android). Empresa: WiTi. Santiago/Montevideo híbrido (remoto desde regiones Chile), full-time Semi Senior. Salario no informado. Publicada 2026-12-16. Requiere +3 años probando apps iOS/Android; automatización mobile E2E (Maestro/Appium/Detox); APIs REST.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "DevOps Engineer",
@@ -4875,7 +5085,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Engineer. Empresa: Improving. Remoto (Chile, residencia Chile), full-time Senior. Salario no informado. Publicada 2026-11-20. Requiere 5+ años DevOps/SRE; Kubernetes, Terraform, Ansible, CI/CD, Docker, cloud."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Engineer. Empresa: Improving. Remoto (Chile, residencia Chile), full-time Senior. Salario no informado. Publicada 2026-11-20. Requiere 5+ años DevOps/SRE; Kubernetes, Terraform, Ansible, CI/CD, Docker, cloud.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista Funcional QA",
@@ -4933,7 +5146,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Especialista Power Platform",
@@ -4959,7 +5175,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Especialista Power Platform. Empresa: Lisit (sector retail). Santiago híbrido (3 días oficina/2 remoto), full-time Senior. USD 3300-3500/mes. Publicada 2026-10-15. Requiere 5+ años TI y 3+ en Power Platform; Power Apps/Automate/Power BI/Dataverse; Copilot Studio; inglés B2."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Especialista Power Platform. Empresa: Lisit (sector retail). Santiago híbrido (3 días oficina/2 remoto), full-time Senior. USD 3300-3500/mes. Publicada 2026-10-15. Requiere 5+ años TI y 3+ en Power Platform; Power Apps/Automate/Power BI/Dataverse; Copilot Studio; inglés B2.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a DevOps (PostgreSQL y Monitoreo)",
@@ -4985,7 +5204,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a DevOps (PostgreSQL y Monitoreo). Empresa: Lisit (Clínicas Achs Salud). Santiago (modalidad ambigua: etiqueta in-office, beneficio 100% remoto, texto menciona presencial Providencia a definir), full-time Semi Senior. Salario no informado. Publicada 2026-12-10. Requiere experiencia comprobable DevOps en producción; CI/CD; PostgreSQL operación/migración; monitoreo."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a DevOps (PostgreSQL y Monitoreo). Empresa: Lisit (Clínicas Achs Salud). Santiago (modalidad ambigua: etiqueta in-office, beneficio 100% remoto, texto menciona presencial Providencia a definir), full-time Semi Senior. Salario no informado. Publicada 2026-12-10. Requiere experiencia comprobable DevOps en producción; CI/CD; PostgreSQL operación/migración; monitoreo.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "IT Service Manager",
@@ -5014,7 +5236,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a DevOps – Plataforma de Datos (AWS)",
@@ -5040,7 +5265,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a DevOps – Plataforma de Datos (AWS). Empresa: WiTi. Santiago híbrido (1 día/semana), full-time Senior. Salario no informado. Publicada 2026-12-09. Requiere 5+ años operando sistemas en producción; AWS data (Glue/Lake Formation/Iceberg/DMS); Terraform; GitHub Actions; ECS/EKS."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a DevOps – Plataforma de Datos (AWS). Empresa: WiTi. Santiago híbrido (1 día/semana), full-time Senior. Salario no informado. Publicada 2026-12-09. Requiere 5+ años operando sistemas en producción; AWS data (Glue/Lake Formation/Iceberg/DMS); Terraform; GitHub Actions; ECS/EKS.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a de Sistemas Senior",
@@ -5069,7 +5297,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero DevOps GCP & AWS",
@@ -5095,7 +5326,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero DevOps (GCP / AWS). Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-05. Requiere 4+ años en cloud; GCP y/o AWS; GKE, Cloud Run, Cloud SQL, VPC, IAM; CI/CD; Terraform/Helm."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero DevOps (GCP / AWS). Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-05. Requiere 4+ años en cloud; GCP y/o AWS; GKE, Cloud Run, Cloud SQL, VPC, IAM; CI/CD; Terraform/Helm.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Oracle DBA Performance, OCI & Multicloud",
@@ -5121,7 +5355,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Oracle DBA Performance, OCI & Multicloud. Empresa: Crossjoin Solutions. Santiago híbrido, full-time Senior. USD 2900-4500/mes. Publicada 2026-12-17. Requiere 5+ años DBA Oracle producción crítica; OCP; OCI; RAC/Data Guard/RMAN; tuning; inglés técnico."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Oracle DBA Performance, OCI & Multicloud. Empresa: Crossjoin Solutions. Santiago híbrido, full-time Senior. USD 2900-4500/mes. Publicada 2026-12-17. Requiere 5+ años DBA Oracle producción crítica; OCP; OCI; RAC/Data Guard/RMAN; tuning; inglés técnico.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "QA Automation Engineer",
@@ -5147,7 +5384,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer. Empresa: Algoworks. Remoto (residir Norte/Centro/Sudamérica), full-time Semi Senior. USD 3700-4000/mes. Publicada 2026-12-16. Requiere experiencia sólida QA Automation; Tricentis Tosca; JMeter; REST API/OAuth2; frameworks automatización."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer. Empresa: Algoworks. Remoto (residir Norte/Centro/Sudamérica), full-time Semi Senior. USD 3700-4000/mes. Publicada 2026-12-16. Requiere experiencia sólida QA Automation; Tricentis Tosca; JMeter; REST API/OAuth2; frameworks automatización.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a DevOps Senior | GCP",
@@ -5176,7 +5416,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
@@ -5202,7 +5445,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Infrastructure Engineer (Level 3) - Windows / VMware. Empresa: Interfell. Remoto (LATAM/solo residentes Chile), contractor full-time Senior. USD 1500-2300/mes. Publicada 2026-12-10. Requiere 4-6 años infraestructura enterprise; Windows Server/VMware ESXi/vCenter/AD/GPO/PowerShell; inglés avanzado."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Infrastructure Engineer (Level 3) - Windows / VMware. Empresa: Interfell. Remoto (LATAM/solo residentes Chile), contractor full-time Senior. USD 1500-2300/mes. Publicada 2026-12-10. Requiere 4-6 años infraestructura enterprise; Windows Server/VMware ESXi/vCenter/AD/GPO/PowerShell; inglés avanzado.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Network Engineer (Level 2)",
@@ -5228,7 +5474,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Network Engineer (Level 2). Empresa: Interfell (Axletree Solutions). Remoto (Sudamérica/Centroamérica, residentes), full-time Semi Senior. USD 3000-3800/mes. Horario 9:00-17:00 EST. Publicada 2026-12-15. Requiere 3-5 años redes empresariales; firewalls; VPN IPsec; BGP/OSPF; Wireshark; inglés C1/C2."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Network Engineer (Level 2). Empresa: Interfell (Axletree Solutions). Remoto (Sudamérica/Centroamérica, residentes), full-time Semi Senior. USD 3000-3800/mes. Horario 9:00-17:00 EST. Publicada 2026-12-15. Requiere 3-5 años redes empresariales; firewalls; VPN IPsec; BGP/OSPF; Wireshark; inglés C1/C2.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior AI Engineer (Product & Quality)",
@@ -5257,7 +5506,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero Infraestructura IT/Ot Onpremise & Cloud",
@@ -5283,7 +5535,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero Infraestructura IT/OT Onpremise & Cloud. Empresa: Agrosuper. Rancagua (O'Higgins) presencial, full-time Senior. USD 1700-2200/mes. Publicada 2026-12-14. Requiere mín. 5 años; VMware/OpenShift; Windows/Linux/AIX; cloud; inglés intermedio."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero Infraestructura IT/OT Onpremise & Cloud. Empresa: Agrosuper. Rancagua (O'Higgins) presencial, full-time Senior. USD 1700-2200/mes. Publicada 2026-12-14. Requiere mín. 5 años; VMware/OpenShift; Windows/Linux/AIX; cloud; inglés intermedio.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 33,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Lead AWS Infrastructure Engineer",
@@ -5312,7 +5567,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero QA",
@@ -5338,7 +5596,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero QA. Empresa: 3IT. Santiago presencial, full-time Semi Senior. USD 1600-1800/mes. Publicada 2026-12-14. Requiere 3-5 años QA funcional manual y automatizado; autonomía para definir proceso QA."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero QA. Empresa: 3IT. Santiago presencial, full-time Semi Senior. USD 1600-1800/mes. Publicada 2026-12-14. Requiere 3-5 años QA funcional manual y automatizado; autonomía para definir proceso QA.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "QA Automatizador",
@@ -5364,7 +5625,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automatizador. Empresa: 3IT (Banco de Chile). Santiago híbrido, full-time Senior. USD 1800-2200/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario/financiero; BDD/Gherkin/Cucumber; Selenium; Jenkins/Bamboo; JMeter."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automatizador. Empresa: 3IT (Banco de Chile). Santiago híbrido, full-time Senior. USD 1800-2200/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario/financiero; BDD/Gherkin/Cucumber; Selenium; Jenkins/Bamboo; JMeter.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "QA Automatizador (Reemplazo de 1 Mes)",
@@ -5390,7 +5654,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automatizador (Reemplazo de 1 Mes). Empresa: 3IT (Banco de Chile). Santiago Centro híbrido (1 vez/semana), full-time Senior (1 mes). USD 2000-2200/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario; Selenium/Jenkins/JMeter/BDD."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automatizador (Reemplazo de 1 Mes). Empresa: 3IT (Banco de Chile). Santiago Centro híbrido (1 vez/semana), full-time Senior (1 mes). USD 2000-2200/mes. Publicada 2026-12-07. Requiere 6+ años experiencia reciente sector bancario; Selenium/Jenkins/JMeter/BDD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Software/Cloud Engineer Datadog Lead",
@@ -5419,7 +5686,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero QA Funcional",
@@ -5445,7 +5715,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero QA Funcional. Empresa: 3IT (SUCC). Santiago híbrido (1 vez/semana), full-time Semi Senior. USD 1600-2000/mes. Publicada 2026-12-01. Requiere 3-5 años; Excel; PostgreSQL; Azure DevOps; VS Code (Python/JS)."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero QA Funcional. Empresa: 3IT (SUCC). Santiago híbrido (1 vez/semana), full-time Semi Senior. USD 1600-2000/mes. Publicada 2026-12-01. Requiere 3-5 años; Excel; PostgreSQL; Azure DevOps; VS Code (Python/JS).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 19,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Administrador Azure Semi Sr",
@@ -5471,7 +5744,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Administrador Azure Semi Sr. Empresa: Lisit (para Clínicas Achs Salud). Santiago, híbrido. Full-time. USD 1000-1500 bruto/mes. Publicada 2026-11-27. Requiere experiencia práctica administrando Azure (VNet/NSG/RBAC/monitoreo/troubleshooting); deseable CI/CD, PowerShell/Azure CLI."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Administrador Azure Semi Sr. Empresa: Lisit (para Clínicas Achs Salud). Santiago, híbrido. Full-time. USD 1000-1500 bruto/mes. Publicada 2026-11-27. Requiere experiencia práctica administrando Azure (VNet/NSG/RBAC/monitoreo/troubleshooting); deseable CI/CD, PowerShell/Azure CLI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 212,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista QA Funcional",
@@ -5526,7 +5802,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Integración. Empresa: Robotia. Santiago híbrido con viajes a faena, full-time Senior. USD 3200-4200/mes. Publicada 2026-11-25. Requiere 3+ años DevOps/admin sistemas; Linux/Windows; Python/Bash/PowerShell; Docker; redes; viajes."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Integración. Empresa: Robotia. Santiago híbrido con viajes a faena, full-time Senior. USD 3200-4200/mes. Publicada 2026-11-25. Requiere 3+ años DevOps/admin sistemas; Linux/Windows; Python/Bash/PowerShell; Docker; redes; viajes.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero DevOps Cl",
@@ -5555,7 +5834,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior DevOps Engineer",
@@ -5584,7 +5866,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a QA (Automatización)",
@@ -5610,7 +5895,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a QA (Automatización). Empresa: WiTi. Remoto Chile (solo residentes; reuniones presenciales ocasionales Santiago), full-time Semi Senior. Salario no informado. Publicada 2026-11-23. Requiere automatización E2E (Playwright/Cypress) y API; TS/JS; CI/CD; GitHub."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a QA (Automatización). Empresa: WiTi. Remoto Chile (solo residentes; reuniones presenciales ocasionales Santiago), full-time Semi Senior. Salario no informado. Publicada 2026-11-23. Requiere automatización E2E (Playwright/Cypress) y API; TS/JS; CI/CD; GitHub.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "DevOps (a Demanda, Híbrido)",
@@ -5636,7 +5924,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps (a demanda, híbrido). Empresa: Lisit (Clínicas ACHS). Santiago híbrido (1 mes presencial luego híbrido), part-time por demanda Senior. USD 2400-3600/mes. Publicada 2026-10-15. Requiere Azure DevOps, Docker/containers, CI/CD, IaC Terraform/Bicep/ARM, PowerShell/Bash."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps (a demanda, híbrido). Empresa: Lisit (Clínicas ACHS). Santiago híbrido (1 mes presencial luego híbrido), part-time por demanda Senior. USD 2400-3600/mes. Publicada 2026-10-15. Requiere Azure DevOps, Docker/containers, CI/CD, IaC Terraform/Bicep/ARM, PowerShell/Bash.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Especialista QA Senior",
@@ -5665,7 +5956,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Docente Técnicas y Administración en Monitoreo de Redes Vesp",
@@ -5691,7 +5985,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Docente Técnicas y Administración en Monitoreo de Redes (Vesp). Empresa: Duoc UC. Santiago presencial, part-time (vespertino). Salario no informado. Publicada 2026-12-18. Requiere título Ing Redes/Telecom/Conectividad; 3 años exp; certificación CCNA u otra redes; deseable experiencia docente."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Docente Técnicas y Administración en Monitoreo de Redes (Vesp). Empresa: Duoc UC. Santiago presencial, part-time (vespertino). Salario no informado. Publicada 2026-12-18. Requiere título Ing Redes/Telecom/Conectividad; 3 años exp; certificación CCNA u otra redes; deseable experiencia docente.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "DevOps Senior – AWS (LATAM)",
@@ -5720,7 +6017,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "IT Specialist (Oracle/Unix)",
@@ -5746,7 +6046,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: IT Specialist (Oracle/Unix). Empresa: Agilistik (Falabella). Santiago híbrido (mín. 2 días presencial), full-time Semi Senior. Salario no informado. Publicada 2026-11-10. Requiere BBDD Oracle/Sybase intermedio-avanzado; Unix/Microsoft intermedio; inglés B1; deseable mesa de ayuda/Jira."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: IT Specialist (Oracle/Unix). Empresa: Agilistik (Falabella). Santiago híbrido (mín. 2 días presencial), full-time Semi Senior. Salario no informado. Publicada 2026-11-10. Requiere BBDD Oracle/Sybase intermedio-avanzado; Unix/Microsoft intermedio; inglés B1; deseable mesa de ayuda/Jira.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "DevOps Engineer",
@@ -5772,7 +6075,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Engineer. Empresa: Improving. Remoto (Chile, residencia Chile), full-time Senior. Salario no informado. Publicada 2026-12-04. Requiere 5+ años cloud/automatización; AWS/GCP/Azure, Kubernetes, Terraform, CI/CD, scripting."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Engineer. Empresa: Improving. Remoto (Chile, residencia Chile), full-time Senior. Salario no informado. Publicada 2026-12-04. Requiere 5+ años cloud/automatización; AWS/GCP/Azure, Kubernetes, Terraform, CI/CD, scripting.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a Full-Stack DevOps",
@@ -5798,7 +6104,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack DevOps. Empresa: Agilesoft SpA (Yoursoft). Santiago híbrido (1 día presencial), full-time Semi Senior. Salario no informado. Publicada 2026-11-05. Requiere experiencia sólida Java Spring Boot, Node.js/React, CI/CD, Terraform, Docker/K8s, cloud."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack DevOps. Empresa: Agilesoft SpA (Yoursoft). Santiago híbrido (1 día presencial), full-time Semi Senior. Salario no informado. Publicada 2026-11-05. Requiere experiencia sólida Java Spring Boot, Node.js/React, CI/CD, Terraform, Docker/K8s, cloud.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Arquitecto/a de Infraestructura y Redes – Cisco",
@@ -5853,7 +6162,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer. Empresa: Xintec. Santiago Centro híbrido (2 días presencial), full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere experiencia comprobable Playwright; GCP; ISTQB; deseable Selenium/Cypress."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: QA Automation Engineer. Empresa: Xintec. Santiago Centro híbrido (2 días presencial), full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere experiencia comprobable Playwright; GCP; ISTQB; deseable Selenium/Cypress.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista Calidad Faenadora San Vicente",
@@ -5937,7 +6249,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Administrador de Respaldo. Empresa: SONDA. Santiago, híbrido. Full-time. Salario no publicado. Publicada 2026-11-02. Requiere 3-5 años en administración de respaldo/monitoreo; Veritas/ARCserve/NetWorker/Veeam/Commvault; RPO/RTO/DRP; turnos."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Administrador de Respaldo. Empresa: SONDA. Santiago, híbrido. Full-time. Salario no publicado. Publicada 2026-11-02. Requiere 3-5 años en administración de respaldo/monitoreo; Veritas/ARCserve/NetWorker/Veeam/Commvault; RPO/RTO/DRP; turnos.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 213,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a de Calidad de Datos",
@@ -5963,7 +6278,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Calidad de Datos. Empresa: Agrosuper. Rancagua (O'Higgins) presencial, full-time Semi Senior. USD 1600-2400/mes. Publicada 2026-11-02. Requiere especialización datos con foco calidad/gobierno; excluyente Microsoft Purview y servicios datos Microsoft; Databricks/Synapse."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Calidad de Datos. Empresa: Agrosuper. Rancagua (O'Higgins) presencial, full-time Semi Senior. USD 1600-2400/mes. Publicada 2026-11-02. Requiere especialización datos con foco calidad/gobierno; excluyente Microsoft Purview y servicios datos Microsoft; Databricks/Synapse.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 11,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Front-end Developer (UX, Growth, Conversion)",
@@ -5992,7 +6310,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Designer (Reemplazo)",
@@ -6018,7 +6339,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer (Reemplazo). Empresa: Forest. Santiago híbrido, full-time (contrato fijo 10 meses). Salario no informado. Publicada 2026-12-03. Requiere 3+ años Product/UX-UI Designer; Figma; Amplitude; inglés fluido."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer (Reemplazo). Empresa: Forest. Santiago híbrido, full-time (contrato fijo 10 meses). Salario no informado. Publicada 2026-12-03. Requiere 3+ años Product/UX-UI Designer; Figma; Amplitude; inglés fluido.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "UI Designer AI First – Cross",
@@ -6044,7 +6368,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UI Designer AI First – Cross. Empresa: WiTi. Montevideo/Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-18. Requiere 3+ años diseño UI/producto digital; Figma avanzado; design systems; Agile/Scrum."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UI Designer AI First – Cross. Empresa: WiTi. Montevideo/Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-18. Requiere 3+ años diseño UI/producto digital; Figma avanzado; design systems; Agile/Scrum.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Designer Beliv",
@@ -6070,7 +6397,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Beliv (Digital Product Designer UX/UI). Empresa: BICE VIDA. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-17. Requiere 3-5 años diseño productos digitales; Figma; research/usabilidad; células ágiles."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Beliv (Digital Product Designer UX/UI). Empresa: BICE VIDA. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-17. Requiere 3-5 años diseño productos digitales; Figma; research/usabilidad; células ágiles.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Designer AI First – Mercado Brasil (Portugués)",
@@ -6096,7 +6426,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer AI First – Mercado Brasil (Portugués). Empresa: WiTi. Santiago/Montevideo/São Paulo híbrido, full-time (reemplazo 6 meses). Salario no informado. Publicada 2026-11-12. Requiere 3+ años Product Designer; Figma; uso diario IA; portugués oral/escrito."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer AI First – Mercado Brasil (Portugués). Empresa: WiTi. Santiago/Montevideo/São Paulo híbrido, full-time (reemplazo 6 meses). Salario no informado. Publicada 2026-11-12. Requiere 3+ años Product Designer; Figma; uso diario IA; portugués oral/escrito.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Lead UX / Product Designer, Growth & Conversion",
@@ -6125,7 +6458,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Diseñador/a UX/UI Senior",
@@ -6154,7 +6490,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior UX/UI Lead",
@@ -6183,7 +6522,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "UX/UI Designer",
@@ -6209,7 +6551,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX/UI Designer. Empresa: Pyxl. Remoto (Sudamérica/EE.UU.), full-time (engagement 6 meses). USD 5000/mes. Publicada 2026-11-02. Requiere inglés excelente; disponibilidad horario US (EST/CST); experiencia eCommerce/D2C/apps; Figma experto; ideal 10+ años."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX/UI Designer. Empresa: Pyxl. Remoto (Sudamérica/EE.UU.), full-time (engagement 6 meses). USD 5000/mes. Publicada 2026-11-02. Requiere inglés excelente; disponibilidad horario US (EST/CST); experiencia eCommerce/D2C/apps; Figma experto; ideal 10+ años.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Diseñador Digital",
@@ -6235,7 +6580,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Diseñador Digital. Empresa: LeytonMedia. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-10-19. Requiere título Diseño Gráfico; >2 años; Suite Adobe excluyente; HTML."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Diseñador Digital. Empresa: LeytonMedia. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-10-19. Requiere título Diseño Gráfico; >2 años; Suite Adobe excluyente; HTML.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "UX/UI Designer Senior",
@@ -6264,7 +6612,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Digital Designer (Marketing)",
@@ -6290,7 +6641,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Digital Designer (Marketing). Empresa: Wunderdogs. Remoto (Chile/otros LATAM), full-time Senior contractor. USD 2500-3750/mes. Publicada 2026-08-31. Requiere 5+ años diseño marketing; Figma/Adobe; inglés profesional."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Digital Designer (Marketing). Empresa: Wunderdogs. Remoto (Chile/otros LATAM), full-time Senior contractor. USD 2500-3750/mes. Publicada 2026-08-31. Requiere 5+ años diseño marketing; Figma/Adobe; inglés profesional.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "UX y Design Systems",
@@ -6316,7 +6670,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX y Design Systems. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-08-19. Requiere dominio avanzado Figma y Design Systems; UX Research/testing; métricas de negocio."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: UX y Design Systems. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-08-19. Requiere dominio avanzado Figma y Design Systems; UX Research/testing; métricas de negocio.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Designer",
@@ -6342,7 +6699,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time. Salario no informado. Publicada 2026-03-13. Requiere 2+ años en squads ágiles; Figma/Jira/Miro; Design Systems; UX research."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time. Salario no informado. Publicada 2026-03-13. Requiere 2+ años en squads ágiles; Figma/Jira/Miro; Design Systems; UX research.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Líder UX/UI",
@@ -6368,7 +6728,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder UX/UI. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. USD 2200-2500/mes. Publicada 2026-02-03. Requiere 4+ años liderando equipos UX/UI; Figma; research; HTML/CSS."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder UX/UI. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. USD 2200-2500/mes. Publicada 2026-02-03. Requiere 4+ años liderando equipos UX/UI; Figma; research; HTML/CSS.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Designer Semi Senior",
@@ -6394,7 +6757,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Semi Senior. Empresa: BC Tecnología. Santiago híbrido, freelance contractor Semi Senior. Salario no informado. Publicada 2026-02-03. Requiere 3+ años Product/UX Design; Figma; investigación UX; portafolio."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Semi Senior. Empresa: BC Tecnología. Santiago híbrido, freelance contractor Semi Senior. Salario no informado. Publicada 2026-02-03. Requiere 3+ años Product/UX Design; Figma; investigación UX; portafolio.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Diseñador UX/UI",
@@ -6420,7 +6786,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Diseñador UX/UI. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-01-30. Requiere experiencia demostrable UX/UI; Figma/Sketch; research/usabilidad."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Diseñador UX/UI. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-01-30. Requiere experiencia demostrable UX/UI; Figma/Sketch; research/usabilidad.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Designer Semi Senior",
@@ -6446,7 +6815,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Semi Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. USD 2200-2500/mes. Publicada 2025-12-26. Requiere 3+ años UX/UI y productos digitales; portfolio; prototipos/Figma."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Semi Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. USD 2200-2500/mes. Publicada 2025-12-26. Requiere 3+ años UX/UI y productos digitales; portfolio; prototipos/Figma.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Jefe de Proyectos de Implementación",
@@ -6475,7 +6847,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner Digital (App, Loyalty & Delivery)",
@@ -6501,7 +6876,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Digital (App, Loyalty & Delivery). Empresa: WiTi. Santiago híbrido (3 días oficina), full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere trayectoria sólida como PO digital; integraciones/backend; inglés avanzado."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Digital (App, Loyalty & Delivery). Empresa: WiTi. Santiago híbrido (3 días oficina), full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere trayectoria sólida como PO digital; integraciones/backend; inglés avanzado.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Jefe/a de Proyecto TI | Azure",
@@ -6530,7 +6908,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Consultor Tecnológico",
@@ -6556,7 +6937,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor Tecnológico. Empresa: Agrosuper. Rancagua O'Higgins presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-10. Requiere Ing. Informática (excluyente); >=3 años experiencia; gestión proyectos tecnológicos; Gobierno de Datos (excluyente); inglés intermedio."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor Tecnológico. Empresa: Agrosuper. Rancagua O'Higgins presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-10. Requiere Ing. Informática (excluyente); >=3 años experiencia; gestión proyectos tecnológicos; Gobierno de Datos (excluyente); inglés intermedio.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista Gestión Tecnológica y Datos",
@@ -6614,7 +6998,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner",
@@ -6640,7 +7027,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: GeoVictoria. Santiago Providencia híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere 3+ años como PO/PM; roadmap/MVPs; Scrum/Kanban; stakeholders."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: GeoVictoria. Santiago Providencia híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere 3+ años como PO/PM; roadmap/MVPs; Scrum/Kanban; stakeholders.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista Funcional Tecnológico",
@@ -6666,7 +7056,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Funcional Tecnológico. Empresa: VR Group. Santiago híbrido, full-time Semi Senior. USD 800-1300/mes. Publicada 2026-12-10. Requiere Ing. Civil/Comercial; >2 años en áreas comerciales/negocio relacionadas a Producto/Journey; análisis; metodologías ágiles."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Funcional Tecnológico. Empresa: VR Group. Santiago híbrido, full-time Semi Senior. USD 800-1300/mes. Publicada 2026-12-10. Requiere Ing. Civil/Comercial; >2 años en áreas comerciales/negocio relacionadas a Producto/Journey; análisis; metodologías ágiles.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product and Operations Lead",
@@ -6695,7 +7088,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner",
@@ -6721,7 +7117,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: Cumplo. Santiago presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-03. Requiere 3-5 años rol similar (ideal fintech); Scrum/Jira; SQL medio-avanzado; arquitectura software."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: Cumplo. Santiago presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-03. Requiere 3-5 años rol similar (ideal fintech); Scrum/Jira; SQL medio-avanzado; arquitectura software.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Jefe de Proyectos TI",
@@ -6750,7 +7149,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Jefe de Proyectos Semi Senior",
@@ -6776,7 +7178,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos Semi Senior. Empresa: TCIT. Santiago presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-02. Requiere 3-5 años en proyectos desarrollo software (1-2 años coordinando equipos); Scrum/Kanban/Cascada; Jira/Azure DevOps."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Jefe de Proyectos Semi Senior. Empresa: TCIT. Santiago presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-02. Requiere 3-5 años en proyectos desarrollo software (1-2 años coordinando equipos); Scrum/Kanban/Cascada; Jira/Azure DevOps.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst Funcional (Retail Media Self Service)",
@@ -6802,7 +7207,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Funcional (Retail Media Self Service). Empresa: WiTi. Santiago híbrido (URL dice remote pero detalle indica híbrido en Santiago), full-time Semi Senior. Salario no informado. Publicada 2026-11-30. Requiere 2+ años BA/analista funcional; e-commerce/retail media; integraciones APIs/mapeo datos; Jira/Confluence/Excel avanzado."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Funcional (Retail Media Self Service). Empresa: WiTi. Santiago híbrido (URL dice remote pero detalle indica híbrido en Santiago), full-time Semi Senior. Salario no informado. Publicada 2026-11-30. Requiere 2+ años BA/analista funcional; e-commerce/retail media; integraciones APIs/mapeo datos; Jira/Confluence/Excel avanzado.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Builder",
@@ -6828,7 +7236,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Builder. Empresa: ComunidadFeliz. Remoto Chile, full-time Semi Senior. USD 1600-2400/mes. Publicada 2026-11-25. Requiere 1-3 años programando (base Ruby on Rails); GraphQL; testing automatizado nociones."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Builder. Empresa: ComunidadFeliz. Remoto Chile, full-time Semi Senior. USD 1600-2400/mes. Publicada 2026-11-25. Requiere 1-3 años programando (base Ruby on Rails); GraphQL; testing automatizado nociones.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Scrum Master Senior",
@@ -6857,7 +7268,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Jefe de Proyectos TI",
@@ -6886,7 +7300,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Technical Product Analyst – Sector Eléctrico",
@@ -6912,7 +7329,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Technical Product Analyst – Sector Eléctrico. Empresa: Galilei. Santiago híbrido (slug remote, ficha híbrido), full-time Semi Senior. USD 1500-2000/mes. Publicada 2026-11-24. Requiere título Ing. Civil Eléctrica/Industrial/Comercial o afín; SQL/Python o Excel avanzado; levantamiento requerimientos con clientes; deseable mercado eléctrico/BI/APIs."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Technical Product Analyst – Sector Eléctrico. Empresa: Galilei. Santiago híbrido (slug remote, ficha híbrido), full-time Semi Senior. USD 1500-2000/mes. Publicada 2026-11-24. Requiere título Ing. Civil Eléctrica/Industrial/Comercial o afín; SQL/Python o Excel avanzado; levantamiento requerimientos con clientes; deseable mercado eléctrico/BI/APIs.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Chief of Staff — IA Agéntica Aplicada a Administración y Fin",
@@ -6941,7 +7361,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Technical Project Manager",
@@ -6970,7 +7393,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Chief Product Officer",
@@ -6996,7 +7422,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Chief Product Officer. Empresa: GeoVictoria. Santiago híbrido, full-time Expert. Salario no informado. Publicada 2026-11-12. Requiere >=8 años combinando Producto y liderazgo comercial/estratégico; SaaS B2B."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Chief Product Officer. Empresa: GeoVictoria. Santiago híbrido, full-time Expert. Salario no informado. Publicada 2026-11-12. Requiere >=8 años combinando Producto y liderazgo comercial/estratégico; SaaS B2B.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Head of Product",
@@ -7025,7 +7454,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner (Productos Bancarios e Hipotecarios)",
@@ -7051,7 +7483,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (Productos Bancarios e Hipotecarios). Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-09. Requiere 3+ años como BA/PO/Analista Funcional; productos bancarios e hipotecarios; HU/backlog."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (Productos Bancarios e Hipotecarios). Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-09. Requiere 3+ años como BA/PO/Analista Funcional; productos bancarios e hipotecarios; HU/backlog.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Practicante Agentes IA",
@@ -7077,7 +7512,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Practicante Agentes IA. Empresa: AgendaPro. Santiago presencial, internship/práctica. Salario no informado. Publicada 2026-11-03. Requiere estudiante que necesite práctica profesional; análisis/documentación; herramientas IA; SQL/Excel deseable."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Practicante Agentes IA. Empresa: AgendaPro. Santiago presencial, internship/práctica. Salario no informado. Publicada 2026-11-03. Requiere estudiante que necesite práctica profesional; análisis/documentación; herramientas IA; SQL/Excel deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner – Producto Digital",
@@ -7103,7 +7541,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner – Producto Digital. Empresa: Xintec. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere 2+ años como PO o similar; Scrum/Kanban; Jira; procesos finanzas corporativas."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner – Producto Digital. Empresa: Xintec. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere 2+ años como PO o similar; Scrum/Kanban; Jira; procesos finanzas corporativas.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst (E-commerce & Digital)",
@@ -7129,7 +7570,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (E-commerce & Digital). Empresa: WiTi. Santiago Alto Las Condes híbrido (1-2 días oficina), full-time Semi Senior. Salario no informado. Publicada 2026-10-26. Requiere >=2 años BA; historias/criterios aceptación; BPMN; Jira/Confluence; QA/UAT; Excel avanzado; e-commerce."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (E-commerce & Digital). Empresa: WiTi. Santiago Alto Las Condes híbrido (1-2 días oficina), full-time Semi Senior. Salario no informado. Publicada 2026-10-26. Requiere >=2 años BA; historias/criterios aceptación; BPMN; Jira/Confluence; QA/UAT; Excel avanzado; e-commerce.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner (E-commerce & Mobile)",
@@ -7155,7 +7599,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (E-commerce & Mobile). Empresa: WiTi. Montevideo/Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-10-26. Requiere 6+ años experiencia total (2+ agile/gestión productos); roadmap/backlog/KPIs."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (E-commerce & Mobile). Empresa: WiTi. Montevideo/Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-10-26. Requiere 6+ años experiencia total (2+ agile/gestión productos); roadmap/backlog/KPIs.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Jefe de Proyectos TI – Modernización de Aplicaciones Legacy",
@@ -7184,7 +7631,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista Funcional Senior",
@@ -7213,7 +7663,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst Senior (Mi Local)",
@@ -7242,7 +7695,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Consultor SAP Funcional Senior SD / MM",
@@ -7271,7 +7727,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Delivery Manager",
@@ -7300,7 +7759,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner Salud",
@@ -7326,7 +7788,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Salud. Empresa: Inexoos. Santiago presencial, full-time Senior. USD 1700-2200/mes. Publicada 2026-09-08. Requiere experiencia comprobable sector salud (licencias médicas/SANNA); certificación PO vigente; normativa chilena salud."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Salud. Empresa: Inexoos. Santiago presencial, full-time Senior. USD 1700-2200/mes. Publicada 2026-09-08. Requiere experiencia comprobable sector salud (licencias médicas/SANNA); certificación PO vigente; normativa chilena salud.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner Junior",
@@ -7384,7 +7849,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "PMO / Vmo Senior",
@@ -7413,7 +7881,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner (PO) | Tech Management – Banca Transaccional",
@@ -7439,7 +7910,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (PO) | Tech Management – Banca Transaccional. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-07-16. Requiere experiencia como PO gestionando productos/iniciativas tecnológicas; banca transaccional; Scrum/Kanban; Jira/Confluence."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (PO) | Tech Management – Banca Transaccional. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-07-16. Requiere experiencia como PO gestionando productos/iniciativas tecnológicas; banca transaccional; Scrum/Kanban; Jira/Confluence.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "PMO Senior",
@@ -7468,7 +7942,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner Retail",
@@ -7494,7 +7971,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Retail. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-06-24. Requiere 3+ años liderando productos digitales/células ágiles; experiencia PO Senior/PM; roadmap/backlog."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Retail. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-06-24. Requiere 3+ años liderando productos digitales/células ágiles; experiencia PO Senior/PM; roadmap/backlog.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner",
@@ -7520,7 +8000,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: Inexoos. Huechuraba/Santiago 100% presencial, full-time Semi Senior. USD 1700-2200/mes. Publicada 2026-06-03. Requiere conocimientos Scrum y UX; certificación PO; análisis/estrategia de producto."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner. Empresa: Inexoos. Huechuraba/Santiago 100% presencial, full-time Semi Senior. USD 1700-2200/mes. Publicada 2026-06-03. Requiere conocimientos Scrum y UX; certificación PO; análisis/estrategia de producto.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Consultor de Operaciones",
@@ -7546,7 +8029,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor de Operaciones. Empresa: SONDA. Santiago híbrido, full-time Semi Senior (turnos standby). Salario no informado. Publicada 2026-05-27. Requiere 3-4 años; redes L2/L3/L4, routing, VPN/MPLS/SD-WAN, firewalls Cisco/Fortinet/HPE/F5; seguridad."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor de Operaciones. Empresa: SONDA. Santiago híbrido, full-time Semi Senior (turnos standby). Salario no informado. Publicada 2026-05-27. Requiere 3-4 años; redes L2/L3/L4, routing, VPN/MPLS/SD-WAN, firewalls Cisco/Fortinet/HPE/F5; seguridad.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst Senior – Retail",
@@ -7575,7 +8061,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Project Manager Operations",
@@ -7604,7 +8093,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: rol senior/no TI y sin calce junior objetivo. ",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): senior/no TI, sin calce. Evidencia: metadata.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Gestor de Proyectos / Facilitador",
@@ -7630,7 +8122,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Gestor de Proyectos / Facilitador. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-04-30. Requiere +6 años exp total; +5 años gestión de proyectos TI; banca/retail; SQL/ETL/cloud; Power BI/Tableau; Jira/Confluence."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Gestor de Proyectos / Facilitador. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-04-30. Requiere +6 años exp total; +5 años gestión de proyectos TI; banca/retail; SQL/ETL/cloud; Power BI/Tableau; Jira/Confluence.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner (PO) Agile",
@@ -7656,7 +8151,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (PO) Agile. Empresa: BC Tecnología. Santiago híbrido, freelance contractor Semi Senior. Salario no informado. Publicada 2026-04-29. Requiere +3 años como PO/Business Analyst o similar; backlog/stakeholders; Scrum/Kanban."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner (PO) Agile. Empresa: BC Tecnología. Santiago híbrido, freelance contractor Semi Senior. Salario no informado. Publicada 2026-04-29. Requiere +3 años como PO/Business Analyst o similar; backlog/stakeholders; Scrum/Kanban.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst Junior",
@@ -7740,7 +8238,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Software Developer con Agentes de IA. Empresa: Apside. Santiago híbrido, full-time Senior. USD 1800-2500/mes. Publicada 2026-12-18. Requiere experiencia entregando software a producción con agentes de código; Python+TS/JS; AWS serverless; Bedrock/AgentCore."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Software Developer con Agentes de IA. Empresa: Apside. Santiago híbrido, full-time Senior. USD 1800-2500/mes. Publicada 2026-12-18. Requiere experiencia entregando software a producción con agentes de código; Python+TS/JS; AWS serverless; Bedrock/AgentCore.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica)",
@@ -7766,7 +8267,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica). Empresa: WiTi. Remoto LatAm, full-time Senior. Salario no informado. Publicada 2026-12-18. Requiere 5+ años full stack; React/Next.js/TS; Node.js; uso agentes IA en desarrollo."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica). Empresa: WiTi. Remoto LatAm, full-time Senior. Salario no informado. Publicada 2026-12-18. Requiere 5+ años full stack; React/Next.js/TS; Node.js; uso agentes IA en desarrollo.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst de Procesos & IA",
@@ -7792,7 +8296,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst de Procesos & IA. Empresa: WiTi. Santiago híbrido (1 día oficina), full-time. Salario no informado. Publicada 2026-12-18. Requiere 4+ años; solución IA propia en uso; BPMN/AS-IS/TO-BE; reside en Chile."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst de Procesos & IA. Empresa: WiTi. Santiago híbrido (1 día oficina), full-time. Salario no informado. Publicada 2026-12-18. Requiere 4+ años; solución IA propia en uso; BPMN/AS-IS/TO-BE; reside en Chile.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 231,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Antofagasta",
@@ -7818,7 +8325,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3901393). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones Antofagasta. Empresa: XR3. Antofagasta, terreno domiciliar, full-time. Sueldo base + variable. Publicada 2026-12-16, expira 2027-03-01. Requiere licencia B; residencia Antofagasta; aptitud altura; experiencia telecom deseable."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones Antofagasta. Empresa: XR3. Antofagasta, terreno domiciliar, full-time. Sueldo base + variable. Publicada 2026-12-16, expira 2027-03-01. Requiere licencia B; residencia Antofagasta; aptitud altura; experiencia telecom deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Electrico Y Ccdd",
@@ -7844,7 +8354,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3948829). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Eléctrico y CCDD. Empresa: TNS TECH. Santiago RM, terreno, full-time. $900.000 líquidos. Publicada 2026-12-14, expira 2027-02-27. Requiere téc. electricidad/electrónica/automatización/telecom; licencia SEC D+; 2+ años instalaciones eléctricas/CCDD."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Eléctrico y CCDD. Empresa: TNS TECH. Santiago RM, terreno, full-time. $900.000 líquidos. Publicada 2026-12-14, expira 2027-02-27. Requiere téc. electricidad/electrónica/automatización/telecom; licencia SEC D+; 2+ años instalaciones eléctricas/CCDD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero Ti Con Experiencia",
@@ -7870,7 +8383,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3896731). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Ingeniero TI - Con Experiencia. Empresa: EKNOW. Santiago, full-time (teletrabajo opcional según beneficios). $1.500.000 CLP. Publicada 2026-12-14, expira 2027-02-27. Requiere mín. 3 años infraestructura/proyectos; VMware/Hyper-V; Windows Server/Linux; Zabbix; redes/seguridad."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Ingeniero TI - Con Experiencia. Empresa: EKNOW. Santiago, full-time (teletrabajo opcional según beneficios). $1.500.000 CLP. Publicada 2026-12-14, expira 2027-02-27. Requiere mín. 3 años infraestructura/proyectos; VMware/Hyper-V; Windows Server/Linux; Zabbix; redes/seguridad.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Developer Fullstack Nest React Cloud Aws",
@@ -7896,7 +8412,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3515525). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Developer Fullstack Nest - React / Cloud AWS. Empresa: Haibu Solutions. Santiago híbrido (2 días presencial), full-time plazo fijo. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere 5+ años en AWS; NestJS/Node.js/TS avanzado; React 18+; microservicios; PostgreSQL; Redis/BullMQ."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Developer Fullstack Nest - React / Cloud AWS. Empresa: Haibu Solutions. Santiago híbrido (2 días presencial), full-time plazo fijo. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere 5+ años en AWS; NestJS/Node.js/TS avanzado; React 18+; microservicios; PostgreSQL; Redis/BullMQ.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Electrico Sec B",
@@ -7922,7 +8441,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3947358). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Eléctrico_SEC B. Empresa: INGENIERIA EUREKA LTDA. Puente Alto RM, presencial terreno, full-time. $900.000. Publicada 2026-12-11, expira 2027-02-24. Requiere licencia SEC clase B vigente; experiencia electricidad; tableros BT; licencia B."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Eléctrico_SEC B. Empresa: INGENIERIA EUREKA LTDA. Puente Alto RM, presencial terreno, full-time. $900.000. Publicada 2026-12-11, expira 2027-02-24. Requiere licencia SEC clase B vigente; experiencia electricidad; tableros BT; licencia B.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero A Devops Aws Github Ci Cd Sse O Senior",
@@ -7951,7 +8473,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Auditor Seguridad Ti",
@@ -8009,7 +8534,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Semi Senior Developer Back-end Golang (Bilingüe)",
@@ -8035,7 +8563,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Semi Senior Developer Back-end Golang (Bilingüe). Empresa: 23people (Equifax). Remoto Chile, full-time Semi Senior. USD 2300-2500/mes. Publicada 2026-12-18. Requiere 1+ año Golang productivo; 2+ años APIs REST/gRPC/microservicios; 1+ año AWS; inglés B2."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Semi Senior Developer Back-end Golang (Bilingüe). Empresa: 23people (Equifax). Remoto Chile, full-time Semi Senior. USD 2300-2500/mes. Publicada 2026-12-18. Requiere 1+ año Golang productivo; 2+ años APIs REST/gRPC/microservicios; 1+ año AWS; inglés B2.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Engineer",
@@ -8061,7 +8592,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Engineer. Empresa: ICONSTRUYE. Santiago híbrido, full-time Senior. USD 2000-2600/mes. Publicada 2026-12-14. Requiere capacidad full-stack (frontend/backend/infra); IA en el día a día; SQL/NoSQL; APIs REST/GraphQL."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Engineer. Empresa: ICONSTRUYE. Santiago híbrido, full-time Senior. USD 2000-2600/mes. Publicada 2026-12-14. Requiere capacidad full-stack (frontend/backend/infra); IA en el día a día; SQL/NoSQL; APIs REST/GraphQL.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack",
@@ -8087,7 +8621,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack. Empresa: nviro. Santiago híbrido, full-time Junior. USD 1400-1800/mes. Publicada 2026-12-14. Requiere al menos 1 año experiencia; JS, SQL (ideal PostgreSQL), Git, Linux, inglés leído/escrito; plus React/Docker/AWS."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack. Empresa: nviro. Santiago híbrido, full-time Junior. USD 1400-1800/mes. Publicada 2026-12-14. Requiere al menos 1 año experiencia; JS, SQL (ideal PostgreSQL), Git, Linux, inglés leído/escrito; plus React/Docker/AWS.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 184,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Engineer Trac",
@@ -8113,7 +8650,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Engineer Trac. Empresa: ICONSTRUYE. Santiago híbrido, full-time Junior (según ficha). Salario no informado. Publicada 2026-12-14. Requiere ownership end-to-end; full-stack (Go/Mongo/Python/React/Next.js); contacto con usuarios; uso IA."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Engineer Trac. Empresa: ICONSTRUYE. Santiago híbrido, full-time Junior (según ficha). Salario no informado. Publicada 2026-12-14. Requiere ownership end-to-end; full-stack (Go/Mongo/Python/React/Next.js); contacto con usuarios; uso IA.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 186,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Cloud Technical Lead",
@@ -8142,7 +8682,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a de Software",
@@ -8168,7 +8711,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a de Software. Empresa: LeytonMedia. Santiago híbrido, full-time Semi Senior. USD 2100-2500/mes. Publicada 2026-12-10. Requiere experiencia en desarrollo (ideal C#/.NET), BD relacionales, APIs REST, Git."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a de Software. Empresa: LeytonMedia. Santiago híbrido, full-time Semi Senior. USD 2100-2500/mes. Publicada 2026-12-10. Requiere experiencia en desarrollo (ideal C#/.NET), BD relacionales, APIs REST, Git.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Full-Stack Tech Lead (Nuxt / GCP)",
@@ -8197,7 +8743,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack Senior",
@@ -8226,7 +8775,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Líder Técnico Full-Stack Senior",
@@ -8255,7 +8807,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Líder Técnico",
@@ -8281,7 +8836,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico. Empresa: ABENIS. Santiago Providencia híbrido, full-time Senior. USD 3000-4500/mes. Publicada 2026-12-09. Requiere 3+ años liderando equipos/proyectos; Java backend/APIs REST; GCP; SDD."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico. Empresa: ABENIS. Santiago Providencia híbrido, full-time Senior. USD 3000-4500/mes. Publicada 2026-12-09. Requiere 3+ años liderando equipos/proyectos; Java backend/APIs REST; GCP; SDD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Full-Stack Engineer – Cloud & AI",
@@ -8307,7 +8865,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack Engineer – Cloud & AI. Empresa: Boosmap. CDMX/Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-08. Requiere >=3 años desarrollo; Go/React/TypeScript; microservicios; AI-SDLC."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack Engineer – Cloud & AI. Empresa: Boosmap. CDMX/Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-08. Requiere >=3 años desarrollo; Go/React/TypeScript; microservicios; AI-SDLC.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Salesforce Developer Senior",
@@ -8336,7 +8897,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack Senior",
@@ -8365,7 +8929,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Full-Stack (Angular 17+ Java + Spring Boot)",
@@ -8391,7 +8958,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack (Angular 17+ Java + Spring Boot). Empresa: 3IT (Banco de Chile). Santiago híbrido (1 semana/mes presencial), full-time Senior. USD 2000-2400/mes. Publicada 2026-12-03. Requiere 4 años trayectoria reciente sector bancario (excluyente); Angular 17+; Java 7+/Spring; Oracle PL/SQL."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack (Angular 17+ Java + Spring Boot). Empresa: 3IT (Banco de Chile). Santiago híbrido (1 semana/mes presencial), full-time Senior. USD 2000-2400/mes. Publicada 2026-12-03. Requiere 4 años trayectoria reciente sector bancario (excluyente); Angular 17+; Java 7+/Spring; Oracle PL/SQL.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a Full-Stack Semi Senior",
@@ -8417,7 +8987,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack Semi Senior. Empresa: Factor IT. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-03. Requiere 3+ años desarrollando APIs/apps web; NestJS; PostgreSQL; React+TypeScript; GCP."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack Semi Senior. Empresa: Factor IT. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-03. Requiere 3+ años desarrollando APIs/apps web; NestJS; PostgreSQL; React+TypeScript; GCP.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador(a) de Software",
@@ -8443,7 +9016,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador(a) de Software. Empresa: Outliers capital. Santiago Vitacura híbrido, full-time Junior. USD 1200-1800/mes. Publicada 2026-12-16. Requiere 1-4 años; TypeScript/Node.js (NestJS); SQL/PostgreSQL; experiencia productos financieros; uso herramientas IA."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador(a) de Software. Empresa: Outliers capital. Santiago Vitacura híbrido, full-time Junior. USD 1200-1800/mes. Publicada 2026-12-16. Requiere 1-4 años; TypeScript/Node.js (NestJS); SQL/PostgreSQL; experiencia productos financieros; uso herramientas IA.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Automation Engineer",
@@ -8469,7 +9045,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Automation Engineer. Empresa: ICONSTRUYE. Santiago híbrido, full-time. USD 1600-2100/mes. Publicada 2026-12-16. Requiere 2-3 años automatización/integración; n8n, APIs REST, .NET/C#, Angular, SQL Server, MongoDB, Azure DevOps."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Automation Engineer. Empresa: ICONSTRUYE. Santiago híbrido, full-time. USD 1600-2100/mes. Publicada 2026-12-16. Requiere 2-3 años automatización/integración; n8n, APIs REST, .NET/C#, Angular, SQL Server, MongoDB, Azure DevOps.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 228,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack IA",
@@ -8495,7 +9074,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack IA. Empresa: 3IT. Santiago Las Condes presencial, full-time Senior. USD 1800-2000/mes. Publicada 2026-12-14. Requiere 4+ años; agentes IA; GCP; Python+Node.js; Next.js."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack IA. Empresa: 3IT. Santiago Las Condes presencial, full-time Senior. USD 1800-2000/mes. Publicada 2026-12-14. Requiere 4+ años; agentes IA; GCP; Python+Node.js; Next.js.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a de Software",
@@ -8521,7 +9103,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Software. Empresa: OGP MINECON (OASI). Santiago presencial (slug dice remote pero ficha indica on-site), full-time Semi Senior. USD 2000-2500/mes bruto. Publicada 2026-12-14, cierre indicado 2026-12-31 18:00. Requiere título Ing. Civil Computación/TI o afín; APIs REST; PostgreSQL; Python (Django); Git."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Software. Empresa: OGP MINECON (OASI). Santiago presencial (slug dice remote pero ficha indica on-site), full-time Semi Senior. USD 2000-2500/mes bruto. Publicada 2026-12-14, cierre indicado 2026-12-31 18:00. Requiere título Ing. Civil Computación/TI o afín; APIs REST; PostgreSQL; Python (Django); Git.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack",
@@ -8547,7 +9132,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack. Empresa: 3IT. Santiago Las Condes 100% presencial, full-time Semi Senior. USD 1800-2000/mes. Publicada 2026-12-14. Requiere 4+ años; GCP; Next.js/Vite; Python+Node.js; PostgreSQL/Firestore/BigQuery."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack. Empresa: 3IT. Santiago Las Condes 100% presencial, full-time Semi Senior. USD 1800-2000/mes. Publicada 2026-12-14. Requiere 4+ años; GCP; Next.js/Vite; Python+Node.js; PostgreSQL/Firestore/BigQuery.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Front-end (Next.JS · React)",
@@ -8573,7 +9161,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Front-end (Next.JS · React). Empresa: WiTi. Santiago/Montevideo híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-11. Requiere 5+ años web y 2+ años React/Next.js producción."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Front-end (Next.JS · React). Empresa: WiTi. Santiago/Montevideo híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-11. Requiere 5+ años web y 2+ años React/Next.js producción.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a de Software",
@@ -8599,7 +9190,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a de Software. Empresa: VR Group. Santiago híbrido (beneficio indica remoto desde Chile), full-time Semi Senior. USD 1800-2300/mes. Publicada 2026-12-11. Requiere 2+ años; JS/Java/Python/SQL; Spring Boot indispensable; APIs/microservicios; AWS."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a de Software. Empresa: VR Group. Santiago híbrido (beneficio indica remoto desde Chile), full-time Semi Senior. USD 1800-2300/mes. Publicada 2026-12-11. Requiere 2+ años; JS/Java/Python/SQL; Spring Boot indispensable; APIs/microservicios; AWS.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador/a Full-Stack Senior (NestJS · AWS · React)",
@@ -8628,7 +9222,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Full-Stack Developer",
@@ -8654,7 +9251,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack Developer. Empresa: TCIT. Santiago híbrido, full-time Junior. Salario no informado. Publicada 2026-12-10. Requiere Ing. Informática/Civil/Software o afín; exp. desarrollo software; HTML/CSS/JS, fundamentos React/Node, SQL básico, Git, testing, APIs."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack Developer. Empresa: TCIT. Santiago híbrido, full-time Junior. Salario no informado. Publicada 2026-12-10. Requiere Ing. Informática/Civil/Software o afín; exp. desarrollo software; HTML/CSS/JS, fundamentos React/Node, SQL básico, Git, testing, APIs.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador Full-Stack Java + AngularJS",
@@ -8680,7 +9280,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack Java + AngularJS. Empresa: 3IT (Banco de Chile). Santiago híbrido (1 semana/mes presencial), full-time Semi Senior. USD 2500-2800/mes. Publicada 2026-12-10. Requiere 3-5 años banca; Angular 17+/AngularJS; Java 7+ Spring; Oracle PLSQL."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack Java + AngularJS. Empresa: 3IT (Banco de Chile). Santiago híbrido (1 semana/mes presencial), full-time Semi Senior. USD 2500-2800/mes. Publicada 2026-12-10. Requiere 3-5 años banca; Angular 17+/AngularJS; Java 7+ Spring; Oracle PLSQL.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador(a) Full-Stack Senior",
@@ -8709,7 +9312,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 Auto-triage metadata: Chile TI pero seniority alta para perfil junior (evidencia: título/metadata). ",
       "EstadoRevision": "descartado_seniority",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública."
+      "NotaRevision": "Descartado 2026-12-20 (auto-triage): seniority alta/no junior para perfil Daniel; metadata pública.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Full-Stack Developer",
@@ -11377,7 +11983,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Software Engineer – Data Sources. Empresa: Checkr. Santiago híbrido (12 días/mes oficina), full-time Senior. USD 3500-4400/mes. Publicada 2026-12-02. Requiere 5+ años backend producción; Python fuerte; AWS, Docker, CI/CD; inglés avanzado.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer senior backend (5+ años) híbrido Santiago; no junior."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer senior backend (5+ años) híbrido Santiago; no junior.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Software Engineer – Integraciones (Crawler)",
@@ -11406,7 +12015,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Software Engineer – Integraciones (Crawler). Empresa: Checkr. Santiago híbrido (3 días oficina), full-time Senior. USD 3800-4400/mes. Publicada 2026-12-02. Requiere 5+ años backend producción; Python avanzado; redes/HTTP/TLS; inglés B2+.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer senior backend (5+ años) híbrido Santiago; no junior."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer senior backend (5+ años) híbrido Santiago; no junior.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Full-Stack Developer (Data & Integrations)",
@@ -11435,7 +12047,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 GetOnBoard indica \"Closed job - No longer accepting applications\". Cargo: Senior Full-Stack Developer (Data & Integrations). Empresa: Media Removal. Remoto (Sudamérica/Centroamérica), contractor. USD 1500/mes. Publicada 2026-12-12. Requería 4+ años integraciones/pipelines de datos.",
       "EstadoRevision": "descartado_cerrada",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): aviso cerrado en fuente; además senior (4+ años)."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): aviso cerrado en fuente; además senior (4+ años).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst de Procesos (Agile, Kpis & IA)",
@@ -11464,7 +12079,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 GetOnBoard indica \"Closed job - No longer accepting applications\". Cargo: Business Analyst de Procesos (Agile, Kpis & IA). Empresa: WiTi. Santiago híbrido. Publicada 2026-11-18. Requería 4+ años procesos ágiles/KPIs/IA.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): aviso cerrado en fuente; además perfil senior (4+ años). No promovido."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): aviso cerrado en fuente; además perfil senior (4+ años). No promovido.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 154,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Administrador A De Contratos Servicios Industriales Region Del Biobio",
@@ -11725,7 +12343,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TECNICO TELECOMUNICACIONES MOVISTAR ATC. Empresa: TECNODREAMS. Santiago terreno (RM/regiones), full-time. $900.000 base + bonos/viáticos. Publicada 2026-12-14, expira 2027-02-27. Requiere experiencia instalaciones/mantención fibra óptica; disponibilidad viajar.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico fibra óptica terreno; no TI soporte/datos."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico fibra óptica terreno; no TI soporte/datos.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer Gcp Migracion De Datos Sector Bancario",
@@ -11754,7 +12375,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Data Engineer GCP – Migración de datos, sector bancario. Empresa: Icirculab.io. Santiago, full-time (proyecto). $1.200.000. Publicada 2026-12-11, expira 2027-02-24. Requiere experiencia GCP/BigQuery, migración DB, pipelines ETL/ELT, calidad de datos.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): Data Engineer GCP proyecto bancario Santiago; requiere experiencia GCP, no junior soporte/datos."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Data Engineer GCP proyecto bancario Santiago; requiere experiencia GCP, no junior soporte/datos.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Especialista Redes",
@@ -11783,7 +12407,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Especialista Redes. Empresa: Confidencial. Santiago presencial, full-time. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere 6-8 años redes; Cisco CCNP; routing/switching BGP/OSPF; firewalls Fortinet/Palo Alto; F5; VPN.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): especialista redes senior (6-8 años) presencial; no junior."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): especialista redes senior (6-8 años) presencial; no junior.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Analista De Gestion De Datos Senior Inteligencia Artificial",
@@ -11812,7 +12439,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Gestión de Datos Senior Inteligencia Artificial. Empresa: RyC Consultores. Santiago Las Condes híbrido (3 presencial/2 remoto), full-time contrato 6 meses. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere mín. 4 años análisis datos/SQL/BI/automatización; SQL avanzado, Python, ETL/ELT, Power BI; IA generativa.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): analista datos senior (4+ años) híbrido Santiago; no junior."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): analista datos senior (4+ años) híbrido Santiago; no junior.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador A Frontend React Typescript Azure",
@@ -11841,7 +12471,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Desarrollador/a Frontend React + TypeScript + Azure. Empresa: RyC Consultores. Santiago Las Condes, híbrido, full-time. Salario no publicado. Publicada 2026-12-10, expira 2027-02-23. Requiere 3+ años frontend; React 18+, TypeScript, testing, Azure DevOps.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): frontend React 3+ años; no junior."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): frontend React 3+ años; no junior.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Desarrollador A Backend C Net Azure",
@@ -11870,7 +12503,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Desarrollador/a Backend C# + .NET + Azure. Empresa: RyC Consultores. Santiago Las Condes, híbrido, full-time. Salario no publicado. Publicada 2026-12-10, expira 2027-02-23. Requiere 3+ años backend .NET/C#; APIs REST; EF Core; Azure; CI/CD.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): backend .NET 3+ años; no junior."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): backend .NET 3+ años; no junior.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Lider Tecnico Full Stack Net Java Proyecto 2027",
@@ -11899,7 +12535,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Líder Técnico Full Stack – .NET / Java – Proyecto 2027. Empresa: SoftGroup. Santiago Centro presencial 4 días + 1 teletrabajo, full-time (proyecto 1 año). A convenir. Publicada 2026-12-09, expira 2027-02-22. Requiere 5+ años desarrollo y 2+ años liderando equipos; .NET 8/Java Spring/SQL Server/Oracle.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): líder técnico full stack senior (5+ años); no junior."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): líder técnico full stack senior (5+ años); no junior.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Prevencionista De Riegos",
@@ -11928,7 +12567,10 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Prevencionista de Riegos. Empresa: Empresa Confidencial. Santiago, full-time. $1.200.000 líquidos. Publicada 2026-12-09, expira 2027-02-22. Requiere Ingeniero/a en Prevención de Riesgos con registro SEREMI; al menos 2 años experiencia; DS 44/MIPER; ISO 45001/9001/14001.",
       "EstadoRevision": "descartado_no_calce",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Descartado 2026-12-20 (V6-12): prevencionista de riesgos Santiago; no TI."
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): prevencionista de riesgos Santiago; no TI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 187,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "FinOps Data Engineer",
