@@ -380,3 +380,41 @@ test('P0: daily-scan preserva campos de revision/promocion y workflow es PR-only
   assert.doesNotMatch(wf, /git push origin main/);
   assert.doesNotMatch(wf, /deploy-pages/);
 });
+
+
+test('Lote 2/3: esquema compartido candidato-vacante y borradores seguros', async () => {
+  const mod = await import('../scripts/lib/candidate-job-schema.mjs');
+  assert.ok(Array.isArray(mod.JOB_CORE_FIELDS));
+  assert.ok(mod.JOB_CORE_FIELDS.includes('Cargo'));
+  assert.ok(mod.JOB_CORE_FIELDS.includes('Link original'));
+  assert.ok(Array.isArray(mod.CANDIDATE_CORE_FIELDS));
+  const draft = mod.blankJobDraft({ today: '2026-12-20', cargo: 'Dev Jr', empresa: 'ACME', ubicacion: 'Rancagua', modalidad: 'H?brido', fuente: 'Portal', url: 'https://example.com', fechaPublicacion: '2026-12-20' });
+  assert.equal(draft.Cargo, 'Dev Jr');
+  assert.equal(draft['Link original'], 'https://example.com');
+  assert.equal(draft.Estado, 'Activa');
+  const promote = readFileSync(`${base}/scripts/build-promote-drafts.mjs`, 'utf8');
+  assert.match(promote, /candidate-job-schema\.mjs/);
+  assert.match(promote, /no_promover_sin_revision_manual/);
+  assert.doesNotMatch(promote, /writeFileSync\([^\n]*jobs\.json/);
+});
+
+test('Lote C: apply-promotions es dry-run por defecto y exige aprobacion+evidencia', () => {
+  const s = readFileSync(`${base}/scripts/apply-promotions.mjs`, 'utf8');
+  assert.match(s, /dry-run/);
+  assert.match(s, /--apply/);
+  assert.match(s, /approved === true/);
+  assert.match(s, /evidenceReviewed === true/);
+  assert.match(s, /duplicate_url_existing_job/);
+  assert.doesNotMatch(s, /git push|create-pull-request/);
+});
+
+test('Lote B: candidate-pipeline workflow es PR-only y sin auto-promover', () => {
+  const wf = readFileSync(`${base}/.github/workflows/candidate-pipeline.yml`, 'utf8');
+  assert.match(wf, /pull-requests: write/);
+  assert.match(wf, /create-pull-request/);
+  assert.match(wf, /auto\/candidate-pipeline/);
+  assert.match(wf, /build-promote-drafts\.mjs/);
+  assert.doesNotMatch(wf, /git push origin main/);
+  assert.doesNotMatch(wf, /add-paths:[\s\S]*data\/jobs\.json/);
+  assert.doesNotMatch(wf, /apply-promotions/);
+});
