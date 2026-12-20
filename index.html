@@ -114,7 +114,8 @@
             <button id="export-jobs" type="button">Exportar CSV</button>
           </div>
           <div id="active-filters" class="active-filters wide" aria-live="polite"></div>
-            <label data-advanced="1">Familia
+            <label data-advanced="1">contactos
+          <input id="contact-filter" type="search" placeholder="Empresa, canal, correo, sector"></label>
               <select id="familia"><option value="">Todas</option><option>TI</option><option>Adyacente</option><option value="No TI">No TI</option><option value="No evaluado">No evaluado</option></select>
             </label>
             <label data-advanced="1">Área
@@ -238,6 +239,16 @@
       <div id="candidate-search-wrapper">
         <label>Buscar cargo / categoría (aplica a ambos)
           <input id="profile-career" type="search" placeholder="Ej: soporte TI, contador, enfermería, logística">
+        </label>
+      </div>
+      <div class="contact-search-wrapper">
+        <label>Buscar contactos
+          <input id="contact-search" type="search" placeholder="Empresa, canal, correo, sector, región, requisitos">
+        </label>
+      </div>
+      <div class="profile-keywords-wrapper">
+        <label>Palabras clave de búsqueda
+          <input id="profile-keywords" type="search" placeholder="Ej: programación, administración, ventas">
         </label>
       </div>
       <div id="candidate-results"></div>
