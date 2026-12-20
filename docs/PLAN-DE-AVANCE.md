@@ -203,9 +203,9 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | Exportación manual de cambios | Respaldo/Notion | CSV/paquete diario para copiar a Notion sin sync automático |
 | Cola de verificación de candidatos | Evitar que queden sin verificar | Lista priorizada (nuevo/antiguo, calce perfil, fuente), checklist de verificación (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; sin auto-postular |
 
-## v1.2 (en curso)
+## v1.2 (cerrado, legacy)
 
-**Progreso v1.2:** en curso (v1.0 y v1.1 cerradas al 100%). Datos actuales: 164 vacantes, 461 empresas, 16 contactos, 450 candidatos (revisados por metadatos; 0 pendientes manuales), 112 fuentes.
+**Progreso v1.2:** cerrado/legacy (v1.0 y v1.1 cerradas al 100%). Snapshot histórico: 164 vacantes, 461 empresas, 16 contactos, 450 candidatos (revisados por metadatos; 0 pendientes manuales), 112 fuentes.
 
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
@@ -301,7 +301,7 @@ gh run list --workflow=pages.yml --limit 5
 
 ---
 
-## 6. v1.2 (en curso) - planificación operativa
+## 6. v1.2 (cerrado, legacy) - planificación operativa
 
 **Objetivo:** mejorar búsqueda/verificación sin romper reglas (sin auto-postulación, sin PII, sin bypass anti-bot).
 
@@ -446,7 +446,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 - 2026-12-19: si webfetch devuelve landing/login/anti-bot y no expone ficha (ej. Duoc/Laborum/Jobsora), registrar intento y usar navegador manual-asistido (Chrome conectado). Si aparece login/captcha, el usuario puede resolverlo manualmente; el agente continúa solo después, sin bypass/automatización. Si no se puede revisar, dejar `No verificado` con evidencia.
 - 2026-12-19: en Duoc/Laborum el link directo puede redirigir; confirmar en la página/listado propio de la fuente (cargo+empresa). Si la fuente muestra “oferta no encontrada”/no existe en su propio listado, registrarlo como evidencia de no encontrada en revisión.
 
-## Plan v1.5 (en curso)
+## Plan v1.5 (cerrado, legacy)
 
 | ID | Tarea | Estado | % | Criterio de listo |
 |---|---|---:|---:|---|
@@ -483,7 +483,7 @@ Reglas: sin evasión anti-bot/login/captcha; sin PII del usuario; sin datos priv
 | V6-8 | Automatización del flujo de plan (lotes -> QA -> push con aceptación) | Hecho | 100% | V6-8a: `npm run gate` listo. V6-8b: plan actualizado con lotes reales. V6-8c: CI incluye consistencia (`check-consistency.mjs`) + validate/test/security-check. V6-8d: consistencia reforzada (detecta huérfanos en `reports/url-patterns`) y referencia faltante `nestle.md` corregida en README. |
 | V6-9 | Revisión web de campos `No verificado` (priorizados) | Hecho | 100% | L1-L5 completados (2026-12-20). Bloqueados resueltos por verificación en navegador real (sin bypass): #165/#7/#129/#162 actualizados con evidencia; #18 cerrada por 'oferta ya no disponible' en Computrabajo (evidencia browser). L2-L4 verificados con evidencia; no publicados/bloqueados documentados. L5 sin promocionables nuevos. #28 Ley inclusión corregida (mención != cumplimiento). |
 | V6-10 | Mejora de agentes/flujo (sin conflictos) | Hecho | 100% | P1-P3 completado: mejoras en `.opencode/agents/*` (handoffs, gate, lotes, descubrimiento autónomo V6-7, QA/reglas) + regla de lotes/auto-selección en `AGENTS.md`. |
-| V6-12 | Promoción candidatos -> Vacantes (remotos + presenciales/híbridos, por lotes con evidencia) | En curso | 18% | Selección automática por lotes: O'Higgins/cercano, TI/soporte/datos jr, luego híbrido/presencial Chile, luego remoto CL (worldwide solo si calce claro). Verificar URL/evidencia antes de promover; sin bypass. Marcar promovidos con trazabilidad (V6-11). Lote remoto 0 (2026-12-20): 2 verificados; promovida #194 Data Analyst I (Signant Health, remoto CL) y SRE Jr revisado sin calce. Lote presencial/híbrido 1 (2026-12-20, triage paralelo 2 agentes): 10 revisados, 0 promovidos. Lote remoto 2 (2026-12-20, triage paralelo 2 agentes): 6 revisados con evidencia (Tier III Service Desk Unio Digital WW, Kinsta MX, Axion MX, Tenable BR, Motive MX, Nextiva MX); 0 promovidos, 6 descartados no calce (seniority/ubicación MX-BR/rol no TI). Backlog remoto sin revisar sigue alto pero con bajo calce detectable. |
+| V6-12 | Promoción candidatos -> Vacantes (remotos + presenciales/híbridos, por lotes con evidencia) | En curso | 18% | Selección automática por lotes: O'Higgins/cercano, TI/soporte/datos jr, luego híbrido/presencial Chile, luego remoto CL (worldwide solo si calce claro). Verificar URL/evidencia antes de promover; sin bypass. Marcar promovidos con trazabilidad (V6-11). Cola B (Promotables Queue) implementada: workflow `.github/workflows/promotables-queue.yml` cada 2 horas (`0 */2 * * *`) + manual; lote 50; usa `scripts/build-promotables.mjs` (`npm run promotables`); sube artifact `promotables-queue`; NO modifica `data/jobs.json`; NO auto-postula/contacta/bypass; LinkedIn se marca `manual_politica_fuente` sin fetch. Lote remoto 0 (2026-12-20): 2 verificados; promovida #194 Data Analyst I (Signant Health, remoto CL) y SRE Jr revisado sin calce. Lote presencial/híbrido 1 (2026-12-20, triage paralelo 2 agentes): 10 revisados, 0 promovidos. Lote remoto 2 (2026-12-20, triage paralelo 2 agentes): 6 revisados con evidencia (Tier III Service Desk Unio Digital WW, Kinsta MX, Axion MX, Tenable BR, Motive MX, Nextiva MX); 0 promovidos, 6 descartados no calce (seniority/ubicación MX-BR/rol no TI). Backlog remoto sin revisar sigue alto pero con bajo calce detectable. |
 
 Guardrails v1.6:
 - No auto-postular, no contactar, no bypass.
