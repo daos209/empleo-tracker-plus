@@ -7000,7 +7000,18 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
       "VerificacionEstado": null,
       "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionNota": null,
+      "promotedToJobId": 194,
+      "promotedJobN": 194,
+      "promotedAt": "2026-12-20",
+      "promotedCargo": "Data Analyst I",
+      "promotedEmpresa": "Signant Health",
+      "EstadoRevision": "promovido_a_vacante",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Promovido a vacante #194 (Data Analyst I - Signant Health) con evidencia verificada 2026-12-20.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 194,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer (GCP/Bigquery)",
@@ -7518,9 +7529,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "Activa 2026-12-20 GetOnBoard. Site Reliability Engineer Jr, Grupo Mariposa, remoto (residencia incluye Chile), Junior, full-time. Pide título Ing. Informática/Sistemas/Computación + 1 año cloud/observabilidad/SRE + GCP/Azure/K8s/Datadog/Python/Bash + on-call + inglés básico. Salario no publicado.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (lote remoto V6-12): fit bajo-medio para perfil soporte TI/datos jr; rol SRE/DevOps con 1 año exp + stack/on-call. No promovido por calce parcial; se mantiene como candidato con evidencia."
     },
     {
       "Cargo": "Senior Infrastructure Engineer",
