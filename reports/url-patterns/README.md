@@ -25,6 +25,7 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [ACHS](achs.md)
 - [AngloAmerican](angloamerican.md)
 - [Walmart Chile](walmart-chile.md)
+- [SQM](sqm.md)
 - [Metro de Santiago](metro-santiago.md)
 - [PwC Chile](pwc-chile.md)
 - [Sodimac](sodimac.md)
