@@ -1,0 +1,70 @@
+﻿name: Auto Triage Candidates (PR)
+
+on:
+  schedule:
+    - cron: "30 * * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max promotables to inspect"
+        required: false
+        default: "30"
+      offset:
+        description: "Offset in promotables queue"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  auto-triage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Build promotables queue
+        env:
+          PROMOTABLES_LIMIT: ${{ github.event.inputs.limit || '30' }}
+          PROMOTABLES_OFFSET: ${{ github.event.inputs.offset || '0' }}
+        run: node scripts/build-promotables.mjs "$PROMOTABLES_LIMIT" "$PROMOTABLES_OFFSET"
+
+      - name: Auto-triage obvious closed/no-encontrada
+        run: node scripts/auto-triage-candidates.mjs
+
+      - name: Build data
+        run: node scripts/build-data.mjs
+
+      - name: Gate
+        run: npm run gate
+
+      - name: Create PR (if changes)
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: auto/triage-candidates
+          delete-branch: true
+          title: "chore(auto-triage): mark obvious closed candidates"
+          commit-message: "chore(auto-triage): mark obvious closed/no-encontrada candidates"
+          body: |
+            Auto-triage conservador (PC off).
+            - Solo marca candidatos `no_encontrada_o_cerrada` de la cola promotable como `descartado_cerrada` con evidencia.
+            - No promueve a `jobs.json`.
+            - No toca casos ambiguos.
+            - Gate ejecutado en workflow.
+            Aceptación = revisar y hacer merge.
+          add-paths: |
+            data/candidates.js
+            data/candidates.json
+            index.html
+            reports/auto-triage-latest.json
+            reports/promotables.json
