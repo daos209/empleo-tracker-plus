@@ -28,8 +28,11 @@ window.EMPLEO_CANDIDATES = {
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
       "VerificacionEstado": "Verificado",
-      "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada activa 2026-12-12: full-stack worldwide contract, requiere 3+ años. Calce bajo/medio."
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: Full-Stack Developer. Empresa: Fluence International, Inc. Remoto worldwide, contract. $3.5k-$5k/mes. Requiere 3+ años full-stack/frontend-heavy; React/Next.js/TypeScript; AWS en producción.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack developer (3+ años) remoto worldwide; no junior soporte/datos."
     },
     {
       "Cargo": "Tier III Service Desk Engineer",
@@ -111,9 +114,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-12",
       "Última detección": "2026-12-17",
       "Notas": "Candidato detectado desde DuocLaboral (API paginada); verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": "Descartado",
-      "VerificacionFecha": "2026-12-12",
-      "VerificacionNota": "Verificada 2026-12-12: es práctica (no empleo), part-time, remota. No calza como vacante laboral."
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 DuoCLaboral activa. Cargo: Desarrollo Web, Integraciones y Automatización de Procesos - NoMall®. Empresa: NOMALL Tienda & Cultura. Remota Chile (base Concepción), part-time práctica. Salario no divulgado. Publicada 2026-12-11. Requiere estudiante de Ingeniería en Informática; HTML/CSS/JS, APIs, SQL, automatización.",
+      "EstadoRevision": "descartado_practica",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): práctica para estudiante (excluida por regla del proyecto)."
     },
     {
       "Cargo": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
@@ -1273,9 +1279,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior QA Engineer. Empresa: Airtm. Remoto (Américas), full-time. Salario no divulgado. Publicada 2026-12-19, cierra 2027-01-19. Requiere 5+ años QA senior; automatización Cypress/Playwright; APIs REST/GraphQL; CI/CD; AI/LLM agent frameworks para testing.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA senior (5+ años) remoto Américas; no junior."
     },
     {
       "Cargo": "International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter",
@@ -1626,9 +1635,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Garment Manufacturing QC Specialist – Freelance AI Trainer Project. Empresa: Invisible Technologies. Remoto LATAM, freelance/contract. USD 12k-30k/año (~$6-$15/hora). Publicada 2026-12-19, cierra 2027-01-19. Requiere experiencia QC manufactura textil/inspección en fábrica.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QC manufactura textil/AI trainer; no TI."
     },
     {
       "Cargo": "Licensing Coordinator (Contractor)",
@@ -1971,9 +1983,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: Freelance Copywriter. Empresa: Coalition Technologies. Remoto worldwide, freelance. USD 20k-35k (por palabra). Requiere excelente inglés escrito; 2-4 años experiencia redacción (preferido); SEO.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): copywriter freelance; no TI."
     },
     {
       "Cargo": "WordPress Theme & Plugin Developer",
@@ -2575,9 +2590,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior Integrations Engineer. Empresa: NTT DATA. Remoto 100% LATAM (preferencia Chile, horario EST), full-time (asignación 1 año). Salario no divulgado. Publicada 2026-12-17, cierra 2027-01-17. Requiere senior integraciones datos/ETL (Informatica IDMC/IICS); Databricks Lakehouse; SQL avanzado; cloud.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): integrations engineer senior (ETL/Databricks) remoto LATAM; no junior."
     },
     {
       "Cargo": "Video Collection (LATAM) - Freelance AI Trainer Project",
@@ -2789,9 +2807,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Customer Growth Advisory Lead. Empresa: RevenueCat. Remoto (USA/Canadá/EMEA/LATAM), full-time. USD 205k/año. Publicada 2026-12-16, cierra 2027-01-15. Requiere experiencia hands-on growth de apps (monetización/adquisición/retención); liderazgo equipos.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): growth advisory lead senior; no TI soporte/datos."
     },
     {
       "Cargo": "Talent Acquisition Specialist (1year Limited Term)",
@@ -3156,9 +3177,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Sales & Operations Specialist, RC Capital. Empresa: RevenueCat. Remoto (USA/Canadá/EMEA/LATAM), full-time. USD 167k/año. Publicada 2026-12-16, cierra 2027-01-16. Requiere 4+ años rol comercial/operaciones customer-facing; fintech/pagos; CRM/analítica.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ventas/operaciones fintech; no TI."
     },
     {
       "Cargo": "Site Reliability Engineer",
@@ -3211,9 +3235,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Platform Engineer, Managed Postgres. Empresa: Supabase. Remoto global, full-time. Salario no divulgado. Publicada 2026-12-16, cierra 2027-01-16. Requiere 5+ años TypeScript y/o Go; AWS; contenedores/orquestación; IaC; on-call.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): platform engineer senior (5+ años) remoto; no junior."
     },
     {
       "Cargo": "AI Platform Engineer",
@@ -3639,9 +3666,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Assistant Relationship Manager, LatAm. Empresa: OKX. Remoto LATAM, full-time. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-17. Requiere 2+ años client services/account mgmt/BD/sales/ops (crypto/fintech preferido); español e inglés fluido.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): rol comercial/relación clientes fintech; no TI."
     },
     {
       "Cargo": "Senior Account Executive - AMER",
@@ -3879,9 +3909,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: (Senior) Product Director, Local Growth. Empresa: OKX. Remoto LATAM, full-time Director. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere experiencia 0-a-1 y growth mercado emergente; product management; inglés excelente.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product director senior (growth) remoto LATAM; no TI soporte/datos jr."
     },
     {
       "Cargo": "Customer Solution Architect, Team Lead",
@@ -3992,9 +4025,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: In-House CRA I (Mexico). Empresa: Precision Medicine Group. Remoto México, full-time. Salario no divulgado. Publicada 2026-12-18, cierra 2027-01-17. Requiere grado bachelor (científico/salud/negocios); conocimiento ICH-GCP; inglés fluido.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): rol clínico/regulatorio remoto México; no TI."
     },
     {
       "Cargo": "1202 - IT Technical Lead .Net",
@@ -6170,9 +6206,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Developer AWS & Python. Empresa: 42Labs. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere +5 años AWS; +5 años Python; experiencia sector financiero; arquitectura cloud.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): developer senior AWS/Python (5+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Product Development Engineer",
@@ -6390,9 +6429,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Software Engineer – Data Sources. Empresa: Checkr. Santiago híbrido (12 días/mes oficina), full-time Senior. USD 3500-4400/mes. Publicada 2026-12-02. Requiere 5+ años backend producción; Python fuerte; AWS, Docker, CI/CD; inglés avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer senior backend (5+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Senior Software Engineer – Integraciones (Crawler)",
@@ -6790,9 +6832,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Cerrada",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard indica \"Closed job - No longer accepting applications\". Cargo: Senior Full-Stack Developer (Data & Integrations). Empresa: Media Removal. Remoto (Sudamérica/Centroamérica), contractor. USD 1500/mes. Publicada 2026-12-12. Requería 4+ años integraciones/pipelines de datos.",
+      "EstadoRevision": "descartado_cerrada",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): aviso cerrado en fuente; además senior (4+ años)."
     },
     {
       "Cargo": "Data Engineer GCP",
@@ -6932,9 +6977,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Data Engineer. Empresa: Niuro. Remoto (solo Sudamérica/Centroamérica/México), full-time Senior. Salario no informado. Publicada 2026-12-01. Requiere 6+ años data engineering; inglés B2+; AWS (Lambda/S3/Glue), Snowflake, SQL, Python, Airflow, dbt; Power BI.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): data engineer senior (6+ años) remoto LatAm; no junior."
     },
     {
       "Cargo": "Actuario Senior",
@@ -7893,9 +7941,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Infrastructure Engineer. Empresa: Improving. Remoto (solo Chile/Argentina/Perú/Colombia), full-time Senior. Salario no informado. Publicada 2026-12-17. Requiere 8+ años infraestructura enterprise; VMware/Windows Server/AD; seguridad/backup/DR.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): infrastructure engineer senior (8+ años) remoto Chile elegible; no junior."
     },
     {
       "Cargo": "DevOps Senior",
@@ -8615,9 +8666,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Software/Cloud Engineer Datadog Lead. Empresa: Merapar. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-04. Requiere experiencia hands-on Datadog/observabilidad SaaS; AWS; IaC/APIs; liderazgo técnico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): cloud/observability lead senior; no junior."
     },
     {
       "Cargo": "Ingeniero QA Funcional",
@@ -8786,9 +8840,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior DevOps Engineer. Empresa: Checkr. Santiago híbrido (3 días oficina Costanera), full-time Senior. USD 3800-4100/mes. Publicada 2026-11-23. Requiere 5+ años DevOps; inglés avanzado; AWS, Kubernetes, CI/CD, Terraform, Linux.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): DevOps senior (5+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Ingeniero/a QA (Automatización)",
@@ -9218,9 +9275,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Front-end Developer (UX, Growth, Conversion). Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Senior. Salario no informado. Publicada 2026-12-15. Requiere 5+ años frontend; CRO/A/B testing/SQL; React; inglés B2+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): frontend senior (5+ años) remoto LatAm; no junior."
     },
     {
       "Cargo": "Product Designer (Reemplazo)",
