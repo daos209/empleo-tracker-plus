@@ -2261,9 +2261,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Technical Project Manager, Argentina.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; technical project manager Argentina (no junior/Chile)."
     },
     {
       "Cargo": "Bellatrix: Spanish > Portuguese (BR) Lyric Translation Reviewer",
@@ -2780,9 +2783,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Territory Account Manager - Enterprise, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; account manager enterprise Brasil (no TI)."
     },
     {
       "Cargo": "Senior Java Engineer (AWS & Microservices)",
@@ -3067,9 +3073,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Security Engineer, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior security engineer Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Paid Search Specialist (PPC) - Brazil",
@@ -3122,9 +3131,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer (Full Stack | Node.js & React | AI Focus), Argentina/Brazil/Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior full-stack engineer (no junior/Chile)."
     },
     {
       "Cargo": "Salesforce Developer (f/m/x)",
@@ -3583,9 +3595,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: The Mobile First Company - Senior/Staff Mobile Engineer, Argentina.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior/staff mobile engineer Argentina (no junior/Chile)."
     },
     {
       "Cargo": "Principal Engineer Cloud Datos Ia",
@@ -5001,9 +5016,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Product Manager, Ad Tech, Argentina.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior product manager Argentina (no junior/Chile)."
     },
     {
       "Cargo": "Finance & Billing Support Specialist",
@@ -5433,9 +5451,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Technical Program Manager, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; technical program manager Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Senior Software Engineer, Product/AI",
@@ -5923,9 +5944,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer (Full Stack | Node.js & React | AI Focus), Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior full-stack engineer Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Full Stack Web Engineer",
@@ -6007,9 +6031,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer, Canvas Core, Argentina/Canada/UK.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior software engineer (no junior/Chile)."
     },
     {
       "Cargo": "Senior Software Engineer, Admin & IAM",
@@ -6033,9 +6060,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer, Admin & IAM, Argentina.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior software engineer Argentina (no junior/Chile)."
     },
     {
       "Cargo": "Solutions Architect, LATAM",
