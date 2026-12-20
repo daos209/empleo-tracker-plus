@@ -82,9 +82,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-13",
       "Última detección": "2026-12-17",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": "Descartado",
-      "VerificacionFecha": "2026-12-13",
-      "VerificacionNota": "Verificada activa 2026-12-13 (Supabase, Anywhere). Descartada por calce: requiere AWS/GCP/FinOps/dbt/BigQuery senior-especializado; no calza perfil junior TI/soporte."
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: FinOps Data Engineer. Empresa: Supabase. Anywhere remoto global, full-time. Salario no divulgado. Publicada 2026-12-13, aplicar antes 2027-01-13. Requiere AWS fuerte + GCP; dbt/BigQuery/SQL; Python/Terraform/Lambda; FinOps/cost governance.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): FinOps Data Engineer senior (stack amplio); no junior."
     },
     {
       "Cargo": "No verificado",
@@ -1585,9 +1588,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Legal Counsel – Regulatory Compliance, Product and Privacy. Empresa: Canonical. UK/USA/Canada/EMEA/LATAM remoto, full-time. Salario no divulgado. Publicada 2026-12-19, aplicar antes 2027-01-19. Requiere título/licencia en derecho; experiencia compliance/privacy/product.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): rol legal; no TI."
     },
     {
       "Cargo": "Garment Manufacturing QC Specialist - Freelance AI Trainer Project",
@@ -1666,9 +1672,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Telecomunicaciones Licencia C para Santiago. Empresa: Empresa en crecimiento. Santiago terreno, full-time. Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere licencia C vigente (excluyente); experiencia terreno telecom; instalaciones/reparaciones FTTH.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico telecom terreno Santiago; no TI soporte/datos."
     },
     {
       "Cargo": "Desarrollador A Y Soporte Ti Junior",
@@ -1808,9 +1817,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TECNICOS de terreno - Atención Domiciliaria en servicios Telecomunicaciones. Empresa: rubro Telecomunicaciones. Santiago terreno, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere 1 año exp (excluyente); licencia B vigente; instalaciones FTTH.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico telecom terreno Santiago; no TI soporte/datos."
     },
     {
       "Cargo": "Jefe Proyectos Ciberseguridad Hibrido",
@@ -2571,9 +2583,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Video Collection (LATAM) – Freelance AI Trainer Project. Empresa: Invisible Technologies. LATAM remoto, freelance/proyecto. Salario no divulgado. Publicada 2026-12-17, aplicar antes 2027-01-17. Requiere estar en LATAM; smartphone compatible; grabar videos first-person; no requiere inglés explícito.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): proyecto freelance recolección de video (no TI soporte/analista datos jr)."
     },
     {
       "Cargo": "Territory Account Manager - Enterprise",
@@ -3146,9 +3161,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Site Reliability Engineer. Empresa: Supabase. Anywhere remoto global, full-time. Salario no divulgado. Publicada 2026-12-16, aplicar antes 2027-01-16. Requiere 7+ años SRE/prod engineering; SLO/SLI; incident response; AWS+IaC.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): SRE senior (7+ años); no junior."
     },
     {
       "Cargo": "Platform Engineer, Managed Postgres",
@@ -3750,9 +3768,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Platform Engineer – Compute. Empresa: Supabase. Anywhere remoto global, full-time. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere Go y TypeScript; 5+ años cloud AWS; 3+ años Kubernetes/controllers a gran escala; IaC.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Platform Engineer senior (5+ años/K8s); no junior."
     },
     {
       "Cargo": "Chief Technology Officer",
@@ -3776,9 +3797,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Chief Technology Officer. Empresa: Toptal. Remoto (Canada, Europe, LATAM), full-time Director. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere 15+ años liderazgo ingeniería; AI moderna; arquitectura distribuida/cloud.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): CTO ejecutivo global (15+ años); no calce."
     },
     {
       "Cargo": "Contract Senior Content Designer",
@@ -5155,9 +5179,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Software Engineer – AI Tooling Infrastructure. Empresa: Supabase. Anywhere remoto global, full-time. Salario no divulgado. Publicada 2026-12-14, aplicar antes 2027-01-13. Requiere 5+ años backend prod+on-call; TS o Go; APIs; OAuth/OIDC; PostgreSQL; CI/CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer backend/infra senior (5+ años); no junior."
     },
     {
       "Cargo": "Software Engineer - Turso",
@@ -5363,9 +5390,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: AI Scientist (LATAM). Empresa: TRM Labs. LATAM remoto (overlap PST), full-time. Salario no divulgado. Publicada 2026-12-14, aplicar antes 2027-01-14. Requiere 5+ años ML aplicado; Python/SQL fuertes; Spark/BigQuery/Airflow; modelos/agents en producción.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): AI Scientist senior (5+ años); no junior."
     },
     {
       "Cargo": "Junior Expansion Account Executive",
@@ -9728,9 +9758,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Funcional Tecnológico. Empresa: VR Group. Santiago híbrido, full-time Semi Senior. USD 800-1300/mes. Publicada 2026-12-10. Requiere Ing. Civil/Comercial; >2 años en áreas comerciales/negocio relacionadas a Producto/Journey; análisis; metodologías ágiles.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): analista funcional/negocio semi senior (2+ años) híbrido Santiago; no soporte TI jr ni analista datos jr puro. No promovido."
     },
     {
       "Cargo": "Product and Operations Lead",
@@ -9858,9 +9891,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Funcional (Retail Media Self Service). Empresa: WiTi. Santiago híbrido (URL dice remote pero detalle indica híbrido en Santiago), full-time Semi Senior. Salario no informado. Publicada 2026-11-30. Requiere 2+ años BA/analista funcional; e-commerce/retail media; integraciones APIs/mapeo datos; Jira/Confluence/Excel avanzado.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): BA funcional semi senior (2+ años) híbrido Santiago; calce parcial datos/integraciones pero no junior/O'Higgins. No promovido."
     },
     {
       "Cargo": "Product Builder",
@@ -10040,9 +10076,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable (cerrada)",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard indica \"Closed job - No longer accepting applications\". Cargo: Business Analyst de Procesos (Agile, Kpis & IA). Empresa: WiTi. Santiago híbrido. Publicada 2026-11-18. Requería 4+ años procesos ágiles/KPIs/IA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): aviso cerrado en fuente; además perfil senior (4+ años). No promovido."
     },
     {
       "Cargo": "Chief Product Officer",
@@ -10066,9 +10105,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Chief Product Officer. Empresa: GeoVictoria. Santiago híbrido, full-time Expert. Salario no informado. Publicada 2026-11-12. Requiere >=8 años combinando Producto y liderazgo comercial/estratégico; SaaS B2B.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): CPO ejecutivo (8+ años); no calce."
     },
     {
       "Cargo": "Head of Product",
@@ -10196,9 +10238,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (E-commerce & Digital). Empresa: WiTi. Santiago Alto Las Condes híbrido (1-2 días oficina), full-time Semi Senior. Salario no informado. Publicada 2026-10-26. Requiere >=2 años BA; historias/criterios aceptación; BPMN; Jira/Confluence; QA/UAT; Excel avanzado; e-commerce.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): BA e-commerce semi senior (2+ años) híbrido Santiago; calce parcial pero no junior/datos. No promovido."
     },
     {
       "Cargo": "Product Owner (E-commerce & Mobile)",
@@ -10433,9 +10478,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst. Empresa: BICE VIDA. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-08-21. Requiere 1-3 años en análisis de negocio/BA funcional/UAT; historias de usuario; Excel avanzado y nociones BI (Power BI/Looker); Jira/Confluence/BPMN; deseable SQL.",
+      "EstadoRevision": "revisado_calce_potencial",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): CALCE POTENCIAL (BA/analista datos jr, 1-3 años, Excel/BI/SQL deseable) Santiago híbrido. No promovido automáticamente; requiere confirmación explícita para promover a jobs.json."
     },
     {
       "Cargo": "Business Analyst Senior ( Chile Uruguay)",
@@ -10618,9 +10666,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor de Operaciones. Empresa: SONDA. Santiago híbrido, full-time Semi Senior (turnos standby). Salario no informado. Publicada 2026-05-27. Requiere 3-4 años; redes L2/L3/L4, routing, VPN/MPLS/SD-WAN, firewalls Cisco/Fortinet/HPE/F5; seguridad.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): consultor operaciones redes (3-4 años) con turnos standby; no junior soporte/datos."
     },
     {
       "Cargo": "Business Analyst Senior – Retail",
@@ -10809,9 +10860,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (Backlog y Requerimientos). Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Junior. Salario no informado. Publicada 2026-04-13. Requiere 1-3 años como BA/PO o similar; backlog/historias; análisis de KPIs; Scrum/Kanban.",
+      "EstadoRevision": "revisado_calce_potencial",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): CALCE POTENCIAL (BA junior, 1-3 años, KPIs/backlog) Santiago híbrido. No promovido automáticamente; requiere confirmación explícita para promover a jobs.json."
     },
     {
       "Cargo": "Administrador A De Contratos Servicios Industriales Region Del Biobio",
@@ -11174,9 +11228,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (Proyecto). Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Semi Senior. USD 1500-1700/mes. Publicada 2026-04-07. Requiere levantamiento/análisis requerimientos; Jira/Confluence; SQL intermedio; entendimiento básico APIs; inglés intermedio.",
+      "EstadoRevision": "revisado_calce_potencial",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): CALCE POTENCIAL (BA con SQL intermedio/APIs, perfil semi senior) Santiago híbrido. No promovido automáticamente; requiere confirmación explícita para promover a jobs.json."
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Movistar Atc",
@@ -11200,9 +11257,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TECNICO TELECOMUNICACIONES MOVISTAR ATC. Empresa: TECNODREAMS. Santiago terreno (RM/regiones), full-time. $900.000 base + bonos/viáticos. Publicada 2026-12-14, expira 2027-02-27. Requiere experiencia instalaciones/mantención fibra óptica; disponibilidad viajar.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): técnico fibra óptica terreno; no TI soporte/datos."
     },
     {
       "Cargo": "Data Engineer Gcp Migracion De Datos Sector Bancario",
