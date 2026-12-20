@@ -21,13 +21,16 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [Entel](entel.md)
 - [BancoEstado](bancoestado.md)
 - [Arauco](arauco.md)
+- [AngloAmerican](angloamerican.md)
 - [Walmart Chile](walmart-chile.md)
 - [Metro de Santiago](metro-santiago.md)
 - [Sodimac](sodimac.md)
 - [BCI](bci.md)
 - [Falabella](falabella.md)
+- [LATAM](latam.md)
 - [Scotiabank Chile](scotiabank-cl.md)
 - [CCU](ccu.md)
+- [Cencosud](cencosud.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.
