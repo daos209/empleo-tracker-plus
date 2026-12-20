@@ -1,74 +1,81 @@
 {
-  "generatedAt": "2026-12-20T19:43:51.944Z",
+  "generatedAt": "2026-12-20T19:55:51.334Z",
   "mode": "apply",
   "inputPath": "reports/promote-drafts/approved.json",
-  "totalInput": 9,
+  "totalInput": 10,
   "ready": 0,
-  "applied": 9,
+  "applied": 10,
   "skipped": 0,
   "results": [
     {
       "status": "applied",
-      "id": 210,
-      "cargo": "Licensing Coordinator (Contractor)",
-      "empresa": "Duolingo",
-      "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194"
-    },
-    {
-      "status": "applied",
-      "id": 211,
-      "cargo": "Actuario Sr",
-      "empresa": "BNP Paribas Cardif",
-      "url": "https://www.getonbrd.com/jobs/actuario-sr-bnp-paribas-cardif-santiago"
-    },
-    {
-      "status": "applied",
-      "id": 212,
-      "cargo": "Administrador Azure Semi Sr",
-      "empresa": "Lisit (para Clinicas Achs Salud)",
-      "url": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/administrador-azure-semi-sr-lisit-santiago"
-    },
-    {
-      "status": "applied",
-      "id": 213,
-      "cargo": "Administrador de Respaldo",
-      "empresa": "SONDA",
-      "url": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/administrador-de-respaldo-sonda-santiago"
-    },
-    {
-      "status": "applied",
-      "id": 214,
-      "cargo": "Administrador de Restaurante",
-      "empresa": "Patagonia Acres Lodge",
-      "url": "https://www.chiletrabajos.cl/trabajo/administrador-de-restaurante-3952313"
-    },
-    {
-      "status": "applied",
-      "id": 215,
-      "cargo": "Analista Calidad Faenadora San Vicente",
-      "empresa": "Agrosuper",
-      "url": "https://www.getonbrd.com/jobs/analista-calidad-faenadora-san-vicente-agrosuper-san-vicente"
-    },
-    {
-      "status": "applied",
-      "id": 216,
-      "cargo": "Analista de Inteligencia de Amenazas (CTI)",
-      "empresa": "Muck Consultores",
-      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-inteligencia-de-amenazas-cti-3952173"
-    },
-    {
-      "status": "applied",
-      "id": 217,
-      "cargo": "Analista de Operaciones de Seguridad (SOC)",
-      "empresa": "Muck Consultores",
-      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-operaciones-de-seguridad-soc-3952175"
-    },
-    {
-      "status": "applied",
-      "id": 218,
+      "id": 219,
       "cargo": "Analista de Performance & Business Analytics (E-commerce)",
       "empresa": "DSAC Chile",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago"
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526"
+    },
+    {
+      "status": "applied",
+      "id": 220,
+      "cargo": "Analista de Threat Hunting",
+      "empresa": "Muck Consultores",
+      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-threat-hunting-3952183"
+    },
+    {
+      "status": "applied",
+      "id": 221,
+      "cargo": "Analista Funcional QA",
+      "empresa": "Gatblac",
+      "url": "https://www.getonbrd.com/jobs/analista-funcional-qa-gatblac-remote-67ce"
+    },
+    {
+      "status": "applied",
+      "id": 222,
+      "cargo": "Analista Gesti?n Tecnol?gica y Datos",
+      "empresa": "Agrosuper",
+      "url": "https://www.getonbrd.com/jobs/analista-gestion-tecnologica-y-datos-agrosuper-rancagua"
+    },
+    {
+      "status": "applied",
+      "id": 223,
+      "cargo": "Analista QA Funcional",
+      "empresa": "BC Tecnolog?a",
+      "url": "https://www.getonbrd.com/jobs/analista-qa-funcional-bc-tecnologia-santiago"
+    },
+    {
+      "status": "applied",
+      "id": 224,
+      "cargo": "Applied Scientist",
+      "empresa": "NeuralWorks",
+      "url": "https://www.getonbrd.com/jobs/applied-scientist-neuralworks-santiago-7ba0"
+    },
+    {
+      "status": "applied",
+      "id": 225,
+      "cargo": "Arquitecto/a de Infraestructura y Redes ? Cisco",
+      "empresa": "SONDA",
+      "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-infraestructura-y-redes-cisco-sonda-santiago"
+    },
+    {
+      "status": "applied",
+      "id": 226,
+      "cargo": "Arquitecto/a de Integraciones ? GCP",
+      "empresa": "Factor IT",
+      "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-integraciones-gcp-factor-it-santiago"
+    },
+    {
+      "status": "applied",
+      "id": 227,
+      "cargo": "Auditor Seguridad TI",
+      "empresa": "Adaptive Security",
+      "url": "https://www.chiletrabajos.cl/trabajo/auditor-seguridad-ti-3869675"
+    },
+    {
+      "status": "applied",
+      "id": 228,
+      "cargo": "Automation Engineer",
+      "empresa": "ICONSTRUYE",
+      "url": "https://www.getonbrd.com/jobs/programming/automation-engineer-iconstruye-santiago"
     }
   ],
   "note": "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones."

@@ -194,7 +194,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3952183). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Threat Hunting. Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time. Salario no publicado (renta competitiva). Publicada 2026-12-18, expira 2027-03-03. Requiere +4 años ciberseguridad/threat hunting; MITRE ATT&CK; Google SecOps/YARA-L; Google Cloud SCC; OpenCTI."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Threat Hunting. Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time. Salario no publicado (renta competitiva). Publicada 2026-12-18, expira 2027-03-03. Requiere +4 años ciberseguridad/threat hunting; MITRE ATT&CK; Google SecOps/YARA-L; Google Cloud SCC; OpenCTI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 220,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Proyecto Tecnico Redes En Aeropuerto De Santiago",
@@ -3570,7 +3573,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Arquitecto/a de Integraciones – GCP. Empresa: Factor IT. Santiago, híbrido. Full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 5+ años arquitectura integraciones; GCP (Apigee/PubSub/Cloud Run), APIs/microservicios/EDA, IAM/OAuth2, Terraform/CI/CD."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Arquitecto/a de Integraciones – GCP. Empresa: Factor IT. Santiago, híbrido. Full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 5+ años arquitectura integraciones; GCP (Apigee/PubSub/Cloud Run), APIs/microservicios/EDA, IAM/OAuth2, Terraform/CI/CD.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 226,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Analyst (Microsoft + IA)",
@@ -3700,7 +3706,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Applied Scientist. Empresa: NeuralWorks. Santiago, híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere experiencia en evaluación de impacto causal (RCT/DiD/PSM), Python/R intermedio, SQL, inglés lectura papers."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Applied Scientist. Empresa: NeuralWorks. Santiago, híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere experiencia en evaluación de impacto causal (RCT/DiD/PSM), Python/R intermedio, SQL, inglés lectura papers.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 224,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Big Data Engineer (AWS + Snowflake)",
@@ -4886,7 +4895,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Funcional QA. Empresa: Gatblac. Lima/Santiago/Bogotá, híbrido. Full-time Semi Senior. USD 1200-2000 bruto/mes. Publicada 2026-12-14. Requiere >=1 año en proyectos QA; Jira/Azure DevOps, Selenium/Playwright, Postman, SQL, Git/Jenkins, JMeter; Agile."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Funcional QA. Empresa: Gatblac. Lima/Santiago/Bogotá, híbrido. Full-time Semi Senior. USD 1200-2000 bruto/mes. Publicada 2026-12-14. Requiere >=1 año en proyectos QA; Jira/Azure DevOps, Selenium/Playwright, Postman, SQL, Git/Jenkins, JMeter; Agile.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 221,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Azure DevOps Engineer",
@@ -5479,7 +5491,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista QA Funcional. Empresa: BC Tecnología. Santiago (Providencia), híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-11-26. Requiere mínimo 3 años QA funcional; pruebas funcionales/regresión; SQL; Jira; documentación/trazabilidad."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista QA Funcional. Empresa: BC Tecnología. Santiago (Providencia), híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-11-26. Requiere mínimo 3 años QA funcional; pruebas funcionales/regresión; SQL; Jira; documentación/trazabilidad.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 223,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Ingeniero/a de Integración",
@@ -5803,7 +5818,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Arquitecto/a de Infraestructura y Redes – Cisco. Empresa: SONDA. Santiago, híbrido. Full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere experiencia redes Cisco gran escala (>100 sedes), BGP/OSPF/SD-WAN/Meraki, CCNP deseable."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Arquitecto/a de Infraestructura y Redes – Cisco. Empresa: SONDA. Santiago, híbrido. Full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere experiencia redes Cisco gran escala (>100 sedes), BGP/OSPF/SD-WAN/Meraki, CCNP deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 225,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "QA Automation Engineer",
@@ -6555,7 +6573,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Gestión Tecnológica y Datos. Empresa: Agrosuper. Rancagua, O'Higgins, 100% presencial (4x1). Full-time Semi Senior. Salario no publicado. Publicada 2026-12-10. Requiere título Ing. Informática/Civil/Industrial o afín; 3+ años en PMO/gestión/liderazgo de proyectos; Excel avanzado; MS Project; disponibilidad presencial Punta de Cortés, Rancagua."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Gestión Tecnológica y Datos. Empresa: Agrosuper. Rancagua, O'Higgins, 100% presencial (4x1). Full-time Semi Senior. Salario no publicado. Publicada 2026-12-10. Requiere título Ing. Informática/Civil/Industrial o afín; 3+ años en PMO/gestión/liderazgo de proyectos; Excel avanzado; MS Project; disponibilidad presencial Punta de Cortés, Rancagua.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 222,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior E-commerce Project Manager (Shopify + Klaviyo)",
@@ -7947,7 +7968,10 @@ window.EMPLEO_CANDIDATES = {
       "Notas": "Candidato ChileTrabajos (ID 3869675). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Auditor Seguridad TI. Empresa: Adaptive Security. Santiago presencial, full-time proyecto. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere auditoría controles TI/ciberseguridad, PCI/ISO 27001/22301, gestión riesgos, informes."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Auditor Seguridad TI. Empresa: Adaptive Security. Santiago presencial, full-time proyecto. Salario no informado. Publicada 2026-12-11, expira 2027-02-24. Requiere auditoría controles TI/ciberseguridad, PCI/ISO 27001/22301, gestión riesgos, informes.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 227,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo)",
