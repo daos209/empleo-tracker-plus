@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-20",
+  "mode": "report_only",
+  "totalCandidates": 452,
+  "canonicalDuplicateGroups": 0,
+  "canonicalDuplicateItems": 0,
+  "fuzzyDuplicateGroups": 0,
+  "fuzzyDuplicateItems": 0,
+  "marked": 0,
+  "note": "No borra candidatos. --mark solo marca duplicados por URL canónica cuando el duplicado no tiene revisión/promoción previa.",
+  "canonicalGroups": [],
+  "fuzzyGroups": []
+}

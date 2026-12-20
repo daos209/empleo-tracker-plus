@@ -4587,7 +4587,10 @@
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Business Analyst Junior / Analista de Procesos. Empresa: BC Tecnología. Santiago, 100% presencial (banco). Full-time Junior. Salario no publicado. Publicada 2026-09-16. Requiere recién egresado/experiencia inicial en levantamiento/análisis de procesos; Office 365; no requiere experiencia formal previa en PMO/banca (práctica valorada)."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Business Analyst Junior / Analista de Procesos. Empresa: BC Tecnología. Santiago, 100% presencial (banco). Full-time Junior. Salario no publicado. Publicada 2026-09-16. Requiere recién egresado/experiencia inicial en levantamiento/análisis de procesos; Office 365; no requiere experiencia formal previa en PMO/banca (práctica valorada).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 200,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Data Engineer – AWS (Lakehouse)",
@@ -4665,7 +4668,10 @@
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "Activa 2026-12-20 GetOnBoard. Site Reliability Engineer Jr, Grupo Mariposa, remoto (residencia incluye Chile), Junior, full-time. Pide título Ing. Informática/Sistemas/Computación + 1 año cloud/observabilidad/SRE + GCP/Azure/K8s/Datadog/Python/Bash + on-call + inglés básico. Salario no publicado."
+      "VerificacionNota": "Activa 2026-12-20 GetOnBoard. Site Reliability Engineer Jr, Grupo Mariposa, remoto (residencia incluye Chile), Junior, full-time. Pide título Ing. Informática/Sistemas/Computación + 1 año cloud/observabilidad/SRE + GCP/Azure/K8s/Datadog/Python/Bash + on-call + inglés básico. Salario no publicado.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 201,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Senior Infrastructure Engineer",
@@ -7289,7 +7295,10 @@
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Junior. Empresa: Grupo Lagos. Santiago híbrido. Full-time Junior. USD 1500-1900/mes bruto. Publicada 2026-08-28. Requiere 1-3 años como PO/BA en productos digitales/transformación digital; Scrum/Kanban deseable."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Junior. Empresa: Grupo Lagos. Santiago híbrido. Full-time Junior. USD 1500-1900/mes bruto. Publicada 2026-08-28. Requiere 1-3 años como PO/BA en productos digitales/transformación digital; Scrum/Kanban deseable.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 203,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst Senior ( Chile Uruguay)",
@@ -7616,7 +7625,10 @@
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Junior. Empresa: BC Tecnología. Santiago híbrido (base Mall Alto Las Condes). Full-time Junior. USD 1500-1700/mes bruto. Publicada 2026-04-22. Requiere 1 año exp. en levantamiento requerimientos/análisis funcional/gestión productos; eCommerce; Jira/Confluence; SQL intermedio; inglés intermedio."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Junior. Empresa: BC Tecnología. Santiago híbrido (base Mall Alto Las Condes). Full-time Junior. USD 1500-1700/mes bruto. Publicada 2026-04-22. Requiere 1 año exp. en levantamiento requerimientos/análisis funcional/gestión productos; eCommerce; Jira/Confluence; SQL intermedio; inglés intermedio.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 202,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Product Owner Junior",
@@ -7642,7 +7654,10 @@
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Junior. Empresa: BC Tecnología. Santiago híbrido (2 días presencial). Full-time Junior. USD 1900-2200/mes bruto. Publicada 2026-04-15. Requiere 1-3 años como PO/BA o similar; backlog/historias/KPIs; agile; productos digitales/apps móviles."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Junior. Empresa: BC Tecnología. Santiago híbrido (2 días presencial). Full-time Junior. USD 1900-2200/mes bruto. Publicada 2026-04-15. Requiere 1-3 años como PO/BA o similar; backlog/historias/KPIs; agile; productos digitales/apps móviles.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 204,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Software Developer con Agentes de IA",
@@ -12558,8 +12573,9 @@
       "VerificacionNota": "2026-12-20 SONDA carrera.sonda.com activa. Cargo: Desarrollador Junior (ID 81973). Empresa: SONDA. RM Santiago, Chile. Híbrido. Recién titulado o máx 1 año; Ing. Informática/Civil Informática; inglés avanzado. Deseable OutSystems/SQL/HTML/CSS/JS/APIs/agile. Salario no informado.",
       "FechaRevision": "2026-12-20",
       "NotaRevision": "Promovido 2026-12-20 a vacante #199 (V6-7b B41): calce real junior TI Chile, recién titulado. Evidencia portal oficial SONDA.",
-      "PromovidoAVacanteId": "199",
-      "PromovidoEl": "2026-12-20"
+      "PromovidoAVacanteId": 199,
+      "PromovidoEl": "2026-12-20",
+      "EstadoCandidato": "Promovido"
     },
     {
       "Cargo": "Analista Monitoreo Transaccional (Junior)",
@@ -12588,8 +12604,9 @@
       "VerificacionNota": "2026-12-20 GetOnBrd activa. Cargo: Analista Monitoreo Transaccional (Junior). Empresa: ProntoPaga. Santiago presencial, Junior, full-time. Sin experiencia previa requerida. Título técnico/profesional informática; MySQL básico. Deseable Grafana/Kibana/Datadog/JIRA/ServiceNow. Salario no informado.",
       "FechaRevision": "2026-12-20",
       "NotaRevision": "Promovido 2026-12-20 a vacante #198 (V6-12 daily): calce real junior TI/monitoreo, sin experiencia requerida, full-time Chile. Evidencia GetOnBrd.",
-      "PromovidoAVacanteId": "198",
-      "PromovidoEl": "2026-12-20"
+      "PromovidoAVacanteId": 198,
+      "PromovidoEl": "2026-12-20",
+      "EstadoCandidato": "Promovido"
     }
   ]
 }

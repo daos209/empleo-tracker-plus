@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-20T19:16:24.408Z",
+  "mode": "apply",
+  "inputPath": "reports/promote-drafts/approved.json",
+  "totalInput": 5,
+  "ready": 0,
+  "applied": 5,
+  "skipped": 0,
+  "results": [
+    {
+      "status": "applied",
+      "id": 200,
+      "cargo": "Business Analyst Junior / Analista de Procesos",
+      "empresa": "BC Tecnología",
+      "url": "https://www.getonbrd.com/jobs/business-analyst-junior-analista-de-procesos-bc-tecnologia-santiago"
+    },
+    {
+      "status": "applied",
+      "id": 201,
+      "cargo": "Site Reliability Engineer Jr",
+      "empresa": "Grupo Mariposa",
+      "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote"
+    },
+    {
+      "status": "applied",
+      "id": 202,
+      "cargo": "Business Analyst Junior",
+      "empresa": "BC Tecnología",
+      "url": "https://www.getonbrd.com/jobs/business-analyst-junior-bc-tecnologia-santiago"
+    },
+    {
+      "status": "applied",
+      "id": 203,
+      "cargo": "Product Owner Junior",
+      "empresa": "Grupo Lagos",
+      "url": "https://www.getonbrd.com/jobs/product-owner-grupo-lagos-santiago-b8d8"
+    },
+    {
+      "status": "applied",
+      "id": 204,
+      "cargo": "Product Owner Junior",
+      "empresa": "BC Tecnología",
+      "url": "https://www.getonbrd.com/jobs/product-owner-junior-bc-tecnologia-santiago"
+    }
+  ],
+  "note": "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones."
+}
