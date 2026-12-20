@@ -47,11 +47,29 @@ function fitLabel(c, s) {
   return { fit: "Bajo", reason: "sin señal clara de calce TI/junior" };
 }
 
+function blockedByPolicy(url) {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    if (host === "linkedin.com" || host.endsWith(".linkedin.com")) {
+      return "LinkedIn: revisión manual-asistida por navegador (sin scraping/webfetch directo).";
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
 async function checkUrl(url) {
   const out = { url, check: "no_verificada", httpStatus: null, finalUrl: null, note: "" };
   if (!url || !/^https?:\/\//i.test(url)) {
     out.check = "sin_url_valida";
     out.note = "URL faltante o inválida";
+    return out;
+  }
+  const policy = blockedByPolicy(url);
+  if (policy) {
+    out.check = "manual_politica_fuente";
+    out.note = policy;
     return out;
   }
   const controller = new AbortController();
@@ -128,7 +146,7 @@ const summary = {
   revisadosEnLote: selected.length,
   promoviblesSugeridos: selected.filter(x=>x.promovibleSugerido).length,
   accesiblesPublicas: selected.filter(x=>x.verificacion==="accesible_publica").length,
-  bloqueadasOManual: selected.filter(x=>["bloqueada_o_manual","revision_manual","error_revision_manual","no_verificada","sin_url_valida"].includes(x.verificacion)).length,
+  bloqueadasOManual: selected.filter(x=>["bloqueada_o_manual","manual_politica_fuente","revision_manual","error_revision_manual","no_verificada","sin_url_valida"].includes(x.verificacion)).length,
   noEncontradasOCerradas: selected.filter(x=>x.verificacion==="no_encontrada_o_cerrada").length,
   nota: "Sugerencia automática con evidencia HTTP básica. No promociona a jobs.json. Revisar contenido antes de promover."
 };

@@ -1,0 +1,36 @@
+﻿name: Promotables Queue (B)
+
+on:
+  schedule:
+    - cron: "0 */2 * * *" # cada 2 horas (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  promotables:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Build promotables queue (B, no jobs.json changes)
+        continue-on-error: true
+        run: node scripts/build-promotables.mjs 50
+
+      - name: Upload promotables artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: promotables-queue
+          path: reports/promotables.*
+          if-no-files-found: warn
