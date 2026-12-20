@@ -25,6 +25,9 @@ jobs:
       - name: Validate data
         run: node scripts/validate-data.mjs
 
+      - name: Consistency check
+        run: node scripts/check-consistency.mjs
+
       - name: Build + tests
         run: npm test
 
