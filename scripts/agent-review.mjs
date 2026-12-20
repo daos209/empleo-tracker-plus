@@ -98,6 +98,17 @@ function buildRecommendations(workflows, data, interconnections) {
   return recs;
 }
 
+function coordinationMap() {
+  return [
+    { role: 'Coordinador/reglas', files: ['AGENTS.md', '.opencode/agents/*'], mode: 'define flujo y límites; no ejecuta scraping' },
+    { role: 'Descubrimiento', files: ['.github/workflows/daily-scan.yml','scripts/daily-scan.mjs','.github/workflows/source-backlog.yml','scripts/source-backlog-check.mjs'], mode: 'genera PR/reportes; sin push directo a main; sin bypass' },
+    { role: 'Triage/cola', files: ['.github/workflows/auto-triage.yml','scripts/auto-triage-candidates.mjs','.github/workflows/promotables-queue.yml','scripts/build-promotables.mjs'], mode: 'PR/artefactos; no promueve a jobs.json' },
+    { role: 'Revisor', files: ['.github/workflows/agent-review.yml','scripts/agent-review.mjs'], mode: 'detecta errores/conflictos/interconexiones; PR' },
+    { role: 'Calidad', files: ['.github/workflows/ci.yml','scripts/qa-gate.mjs','scripts/validate-data.mjs'], mode: 'gate antes de merge/push' },
+    { role: 'Humano', files: ['merge PR / git push / confirmación'], mode: 'aceptación final; promoción a jobs.json solo con evidencia' },
+  ];
+}
+
 function renderMd(report) {
   const lines = [];
   lines.push('# Agent Review');
@@ -135,10 +146,17 @@ function renderMd(report) {
   lines.push('');
   for (const r of report.recommendations) lines.push(`- ${r}`);
   lines.push('');
+  lines.push('## Mapa de coordinación (interconectado)');
+  lines.push('');
+  for (const c of report.coordination) {
+    lines.push(`- **${c.role}**: ${c.files.join(', ')}`);
+    lines.push(`  - modo: ${c.mode}`);
+  }
+  lines.push('');
   lines.push('## Dónde ver mejoras');
   lines.push('');
   lines.push('- GitHub Actions: runs y artifacts.');
-  lines.push('- GitHub Pull requests: `auto/triage-candidates`, `auto/source-backlog`, `auto/agent-review`.');
+  lines.push('- GitHub Pull requests: `auto/daily-scan`, `auto/triage-candidates`, `auto/source-backlog`, `auto/agent-review`.');
   lines.push('- Este reporte: `reports/agent-review/agent-review-latest.md`.');
   lines.push('');
   return lines.join('\n');
@@ -149,7 +167,8 @@ function main() {
   const data = scanData();
   const interconnections = { workflows, scripts: scanScriptInterconnections() };
   const recommendations = buildRecommendations(workflows, data, interconnections);
-  const report = { generatedAt: nowIso(), data, workflows, interconnections, recommendations };
+  const coordination = coordinationMap();
+  const report = { generatedAt: nowIso(), data, workflows, interconnections, coordination, recommendations };
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(OUT_JSON, JSON.stringify(report, null, 2) + '\n', 'utf8');
   fs.writeFileSync(OUT_MD, renderMd(report), 'utf8');

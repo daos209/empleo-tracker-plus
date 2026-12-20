@@ -50,8 +50,9 @@ async function checkUrl(url) {
 }
 
 function decisionOf(r) {
-  if (r.blocked) return { decision: 'no_verificable_automático', reason: 'Bloqueo/captcha/JS o acceso restringido; requiere revisión manual.' };
-  if (!r.ok) return { decision: 'no_verificable_automático', reason: 'No respondió OK por fetch público; revisar manualmente.' };
+  if (r.status === 403) return { decision: 'requiere_verificacion_asistida', reason: 'Fetch simple recibió 403/WAF; la fuente puede ser pública en navegador. Verificar con webfetch/browser asistido (sin bypass).' };
+  if (r.blocked) return { decision: 'requiere_verificacion_asistida', reason: 'Bloqueo/captcha/JS o acceso restringido en fetch simple; requiere verificación asistida/browser (sin bypass).' };
+  if (!r.ok) return { decision: 'no_verificable_automático', reason: 'No respondió OK por fetch público; revisar manualmente/asistido.' };
   if (r.hasJobsHint) return { decision: 'apta_condicionada_borrador', reason: 'Portal público accesible con señales de empleo/concursos; falta revisión humana de evidencia/calce antes de registrar Bn.' };
   return { decision: 'apta_condicionada_borrador', reason: 'Portal público accesible; falta confirmar sección de empleos/calce antes de registrar Bn.' };
 }
