@@ -1476,11 +1476,7 @@ document.addEventListener('click', (e) => {
   saveFilterState('Filtro quitado.');
   renderJobs();
 });
-const moreBtn = $('toggle-more-presets');
-const moreBox = $('more-presets');
-if (moreBtn && moreBox) moreBtn.addEventListener('click', () => {
-  const show = moreBox.hidden; moreBox.hidden = !show; moreBtn.textContent = show ? 'Menos filtros' : 'Más filtros';
-});
+// (presets avanzados movidos a filtros avanzados)
 $('export-jobs-top')?.addEventListener('click', () => $('export-jobs')?.click());
 $('save-filters-top')?.addEventListener('click', () => saveFilterState('Filtros guardados.'));
 $('clear-filters-top')?.addEventListener('click', () => { $('filters')?.reset(); render(); saveFilterState('Filtros limpiados.'); });
