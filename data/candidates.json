@@ -1214,7 +1214,10 @@
       "Notas": "Candidato ChileTrabajos (ID 3951508). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Consultor SAP MM - SAP RETAIL. Empresa: Muck Consultores. Santiago 100% remoto, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere +5 años SAP MM; S/4HANA Retail; abastecimiento/facturas/rebates."
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Consultor SAP MM - SAP RETAIL. Empresa: Muck Consultores. Santiago 100% remoto, full-time. Salario no informado. Publicada 2026-12-17, expira 2027-03-02. Requiere +5 años SAP MM; S/4HANA Retail; abastecimiento/facturas/rebates.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 234,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnicos De Terreno Atencion Domiciliaria En Servicios Telecomunicaciones",
@@ -3495,7 +3498,10 @@
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: BI & Analytics Leader. Empresa: Cumplo. Santiago presencial, full-time. Salario no informado. Publicada 2026-12-17. Requiere 5+ años datos/BI, 3+ liderando equipos, SQL, AWS, QuickSight/Power BI."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: BI & Analytics Leader. Empresa: Cumplo. Santiago presencial, full-time. Salario no informado. Publicada 2026-12-17. Requiere 5+ años datos/BI, 3+ liderando equipos, SQL, AWS, QuickSight/Power BI.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 229,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Líder de Data Governance",
@@ -5902,7 +5908,10 @@
       "Notas": "Candidato GetOnBoard (No verificado). Verificar original, vigencia, requisitos y condiciones.",
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
-      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor de Operaciones. Empresa: SONDA. Santiago híbrido, full-time. Salario no informado. Publicada 2026-11-02. Requiere 3-4 años; redes/conectividad Cisco/Fortinet/HPE/F5, SD-WAN/VPN; seguridad; turnos standby."
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor de Operaciones. Empresa: SONDA. Santiago híbrido, full-time. Salario no informado. Publicada 2026-11-02. Requiere 3-4 años; redes/conectividad Cisco/Fortinet/HPE/F5, SD-WAN/VPN; seguridad; turnos standby.",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 233,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Administrador de Respaldo",

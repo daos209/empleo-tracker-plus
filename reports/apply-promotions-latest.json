@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:55:51.334Z",
+  "generatedAt": "2026-12-20T19:58:35.676Z",
   "mode": "apply",
   "inputPath": "reports/promote-drafts/approved.json",
   "totalInput": 10,
@@ -9,73 +9,73 @@
   "results": [
     {
       "status": "applied",
-      "id": 219,
-      "cargo": "Analista de Performance & Business Analytics (E-commerce)",
-      "empresa": "DSAC Chile",
-      "url": "https://www.getonbrd.com/jobs/data-science-analytics/analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526"
+      "id": 229,
+      "cargo": "BI & Analytics Leader",
+      "empresa": "Cumplo",
+      "url": "https://www.getonbrd.com/jobs/bi-analytics-leader-cumplo-santiago"
     },
     {
       "status": "applied",
-      "id": 220,
-      "cargo": "Analista de Threat Hunting",
-      "empresa": "Muck Consultores",
-      "url": "https://www.chiletrabajos.cl/trabajo/analista-de-threat-hunting-3952183"
-    },
-    {
-      "status": "applied",
-      "id": 221,
-      "cargo": "Analista Funcional QA",
-      "empresa": "Gatblac",
-      "url": "https://www.getonbrd.com/jobs/analista-funcional-qa-gatblac-remote-67ce"
-    },
-    {
-      "status": "applied",
-      "id": 222,
-      "cargo": "Analista Gesti?n Tecnol?gica y Datos",
-      "empresa": "Agrosuper",
-      "url": "https://www.getonbrd.com/jobs/analista-gestion-tecnologica-y-datos-agrosuper-rancagua"
-    },
-    {
-      "status": "applied",
-      "id": 223,
-      "cargo": "Analista QA Funcional",
+      "id": 230,
+      "cargo": "Business Analyst (PO)",
       "empresa": "BC Tecnolog?a",
-      "url": "https://www.getonbrd.com/jobs/analista-qa-funcional-bc-tecnologia-santiago"
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/business-analyst-po-bc-tecnologia-santiago-bd4d"
     },
     {
       "status": "applied",
-      "id": 224,
-      "cargo": "Applied Scientist",
-      "empresa": "NeuralWorks",
-      "url": "https://www.getonbrd.com/jobs/applied-scientist-neuralworks-santiago-7ba0"
+      "id": 231,
+      "cargo": "Business Analyst de Procesos & IA",
+      "empresa": "WiTi",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/business-analyst-de-procesos-agile-kpis-ia-witi-santiago-db14"
     },
     {
       "status": "applied",
-      "id": 225,
-      "cargo": "Arquitecto/a de Infraestructura y Redes ? Cisco",
+      "id": 232,
+      "cargo": "Business Analyst SSR | Banca",
+      "empresa": "TCIT",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/business-analyst-ssr-banca-tcit-santiago"
+    },
+    {
+      "status": "applied",
+      "id": 233,
+      "cargo": "Consultor de Operaciones",
       "empresa": "SONDA",
-      "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-infraestructura-y-redes-cisco-sonda-santiago"
+      "url": "https://www.getonbrd.com/jobs/consultor-de-operaciones-sonda-santiago-71bd"
     },
     {
       "status": "applied",
-      "id": 226,
-      "cargo": "Arquitecto/a de Integraciones ? GCP",
-      "empresa": "Factor IT",
-      "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-integraciones-gcp-factor-it-santiago"
+      "id": 234,
+      "cargo": "Consultor SAP MM - SAP Retail",
+      "empresa": "Muck Consultores",
+      "url": "https://www.chiletrabajos.cl/trabajo/consultor-sap-mm-sap-retail-3951508"
     },
     {
       "status": "applied",
-      "id": 227,
-      "cargo": "Auditor Seguridad TI",
-      "empresa": "Adaptive Security",
-      "url": "https://www.chiletrabajos.cl/trabajo/auditor-seguridad-ti-3869675"
+      "id": 235,
+      "cargo": "Data Engineer",
+      "empresa": "NeuralWorks",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-neuralworks-santiago-dd32"
     },
     {
       "status": "applied",
-      "id": 228,
-      "cargo": "Automation Engineer",
-      "empresa": "ICONSTRUYE",
-      "url": "https://www.getonbrd.com/jobs/programming/automation-engineer-iconstruye-santiago"
+      "id": 236,
+      "cargo": "Data Engineer",
+      "empresa": "Rankmi",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-rankmi-ciudad-de-mexico-santiago-lima"
+    },
+    {
+      "status": "applied",
+      "id": 237,
+      "cargo": "Data Engineer",
+      "empresa": "Artefact LatAm",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago"
+    },
+    {
+      "status": "applied",
+      "id": 238,
+      "cargo": "Data Engineer ? AWS (Lakehouse)",
+      "empresa": "BC Tecnolog?a (para Cencosud)",
+      "url": "https://www.getonbrd.com/jobs/data-science-analytics/data-engineer-aws-lakehouse-bc-tecnologia-santiago"
     }
   ],
   "note": "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones."
