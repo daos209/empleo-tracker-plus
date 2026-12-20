@@ -772,9 +772,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 webfetch: HTTP 404 al revisar URL (no encontrada). Slug indica conductor camión Rancagua; no TI.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote presencial/híbrido V6-12): URL 404 no encontrada en revisión; además rol no TI (conductor). Sin promoción."
     },
     {
       "Cargo": "Conductor De Camion Valdivia",
@@ -1685,9 +1688,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Técnico Soporte Informático en Terreno – X Región (PUERTO MONTT). Empresa: SLP Soluciones Informáticas SPA. Puerto Montt CL, presencial terreno 100%. Full-time 44h lun-vie. $640.000 líquido. Publicada 2026-12-17, expira 2027-03-02. Requiere título técnico informática/redes o afín; conocimientos reparación impresoras; movilización propia (excluyente); experiencia terreno deseable.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (lote V6-12): rol TI soporte/terreno (calce funcional parcial), pero ubicación Puerto Montt (no O’Higgins) y exige movilización propia; no promovido por ubicación."
     },
     {
       "Cargo": "Tecnico Ayudante Faena Mantoverde",
@@ -5669,9 +5675,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: TUTOR(A) SOCIOEDUCATIVO(A) PAC RANCAGUA (reemplazo pre-post natal). Empresa: Corporación Prodel. Rancagua CL. Full-time 40h. $950.000 brutos. Publicada 2026-12-18, expira 2027-03-03. Requiere técnico/educador social y experiencia con NNA vulnerable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote V6-12): rol social/educativo, no TI; no calce perfil. Ubicación O'Higgins pero área no corresponde."
     },
     {
       "Cargo": "Preparador A Sociolaboral Pac Rancagua",
@@ -5695,9 +5704,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: PREPARADOR(A) SOCIOLABORAL PAC RANCAGUA. Empresa: Corporación Prodel. Rancagua CL. Full-time 40h. $850.000 brutos. Publicada 2026-12-18, expira 2027-03-03. Requiere título/técnico en ciencias sociales/orientación laboral y experiencia con población vulnerable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote V6-12): rol sociolaboral, no TI; no calce perfil. Ubicación O'Higgins pero área no corresponde."
     },
     {
       "Cargo": "Mecanico Automotriz",
@@ -6400,9 +6412,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Data Analyst (Microsoft + IA). Empresa: cenac (para DREAMS). Santiago híbrido. Full-time Semi Senior. USD 2900/mes bruto. Publicada 2026-12-10. Requiere 2-4 años experiencia, Power BI avanzado, SQL avanzado, Azure intermedio, inglés intermedio.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote V6-12): semi senior (2-4 años) y stack avanzado; Santiago híbrido, no O’Higgins. No calce junior."
     },
     {
       "Cargo": "Analista de Performance & Business Analytics (E-commerce)",
@@ -7373,9 +7388,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Analista de Datos / Data Analyst. Empresa: BC Tecnología. Santiago híbrido. Full-time Semi Senior. Salario no publicado. Publicada 2026-10-06. Requiere experiencia en análisis/ETL/SQL/Python/Power BI/estadística/IA generativa.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote V6-12): perfil semi senior con experiencia y stack amplio; Santiago híbrido, no O’Higgins. No calce junior."
     },
     {
       "Cargo": "Data Engineer Semi Senior",
@@ -7451,9 +7469,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa (Last checked today). Cargo: Business Analyst Junior / Analista de Procesos. Empresa: BC Tecnología. Santiago, 100% presencial (banco). Full-time Junior. Salario no publicado. Publicada 2026-09-16. Requiere recién egresado/experiencia inicial en levantamiento/análisis de procesos; Office 365; no requiere experiencia formal previa en PMO/banca (práctica valorada).",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (lote V6-12): junior afín procesos/BA, acepta recién egresado (práctica valorada, no excluyente). No promovido: 100% presencial Santiago (no O’Higgins) y foco procesos/BA, no soporte TI ni datos jr puro."
     },
     {
       "Cargo": "Data Engineer – AWS (Lakehouse)",
@@ -10080,9 +10101,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Junior. Empresa: Grupo Lagos. Santiago híbrido. Full-time Junior. USD 1500-1900/mes bruto. Publicada 2026-08-28. Requiere 1-3 años como PO/BA en productos digitales/transformación digital; Scrum/Kanban deseable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote V6-12): rol Product Owner/negocio (no soporte TI ni datos jr), pide 1-3 años; Santiago híbrido. No calce."
     },
     {
       "Cargo": "Business Analyst",
@@ -10418,9 +10442,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst Junior. Empresa: BC Tecnología. Santiago híbrido (base Mall Alto Las Condes). Full-time Junior. USD 1500-1700/mes bruto. Publicada 2026-04-22. Requiere 1 año exp. en levantamiento requerimientos/análisis funcional/gestión productos; eCommerce; Jira/Confluence; SQL intermedio; inglés intermedio.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (lote V6-12): junior pero BA/producto eCommerce (no soporte TI ni datos jr), pide 1 año experiencia; Santiago híbrido, no O’Higgins. No promovido."
     },
     {
       "Cargo": "Product Owner Junior",
@@ -10444,9 +10471,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Owner Junior. Empresa: BC Tecnología. Santiago híbrido (2 días presencial). Full-time Junior. USD 1900-2200/mes bruto. Publicada 2026-04-15. Requiere 1-3 años como PO/BA o similar; backlog/historias/KPIs; agile; productos digitales/apps móviles.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (lote V6-12): rol Product Owner/producto mobile (no soporte TI ni datos jr), pide 1-3 años; Santiago híbrido. No calce."
     },
     {
       "Cargo": "Business Analyst (Backlog y Requerimientos)",
