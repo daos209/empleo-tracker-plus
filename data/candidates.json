@@ -898,9 +898,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Supervisor de Aseo – Centro Comercial $800.000 líquidos. Empresa: Confidencial. Santiago Peñalolén, full-time. $800.000 líquidos. Publicada 2026-12-18, expira 2027-03-03. Requiere experiencia 1+ año supervisando aseo en centros comerciales; manejo Excel básico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): supervisor de aseo Peñalolén; no TI."
     },
     {
       "Cargo": "Technical Manager - Platform Services Mobile Foundations",
@@ -1083,9 +1086,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: AI Solutions Director (Mexico), Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; director AI senior México (no junior/Chile)."
     },
     {
       "Cargo": "Senior iOS Software Engineer - Brazil",
@@ -1109,9 +1115,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior iOS Software Engineer (Brazil), Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior iOS engineer Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Renewals Manager - LATAM",
@@ -1190,9 +1199,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Performance Strategist, LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol marketing/performance senior (no TI)."
     },
     {
       "Cargo": "Lead Creative (Motion Design)",
@@ -2117,9 +2129,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Account Executive, LATAM (English and Portuguese/Spanish speaking), Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; account executive comercial Brasil/LATAM (no TI)."
     },
     {
       "Cargo": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator",
@@ -2253,9 +2268,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Web Automation Test Engineer, Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; QA automation México (no Chile/O'Higgins, sin evidencia junior)."
     },
     {
       "Cargo": "GTM AI Systems, Revenue Ops",
@@ -2464,9 +2482,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR), LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior back-end .NET/Azure (no junior)."
     },
     {
       "Cargo": "Senior Systems Administrator",
@@ -2574,9 +2595,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Sales Development Representative, LATAM/Canada/USA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol comercial senior (no TI)."
     },
     {
       "Cargo": "Support Engineer",
@@ -3538,9 +3562,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Life Sciences Project Manager, Argentina.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; project manager life sciences Argentina (no TI)."
     },
     {
       "Cargo": "English to Latvian Review Lead for UI, Marketing & Product Content",
@@ -3671,9 +3698,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sr. Business Development Manager - Affiliates & KOLs, LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; rol business development senior (no TI)."
     },
     {
       "Cargo": "Associate Manager, Support Delivery",
@@ -4500,9 +4530,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: VENDEDOR/A MULTIFUNCIONAL – LIVES Y ATENCIÓN EN TIENDA. Empresa: Comunidad Vintage. Santiago, full-time. $600.000. Publicada 2026-12-19, expira 2027-03-04. Requiere experiencia en ventas/atención clientes; manejo RRSS/lives; presencial.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): vendedor retail Santiago; no TI."
     },
     {
       "Cargo": "Bodeguero Multifuncional Y Atencion Al Cliente",
@@ -4717,9 +4750,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Accountant I - Mexico remote, Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; contador remoto México (no TI)."
     },
     {
       "Cargo": "Director of Partnerships - Brazil",
@@ -4989,9 +5025,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Project Manager - Zscaler Academy, Costa Rica.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior project manager Costa Rica (no Chile/O'Higgins, no junior)."
     },
     {
       "Cargo": "Accounts Payable Specialist",
@@ -5125,9 +5164,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Backend Java Engineer (1 year contract - Fully Remote), Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; backend Java Brasil (sin evidencia junior/Chile/O'Higgins)."
     },
     {
       "Cargo": "Principal Cloud Software Architect",
@@ -5258,9 +5300,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer, Product/AI, LATAM/Canada/USA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior software/AI engineer (no junior)."
     },
     {
       "Cargo": "Senior Software Engineer, Backend",
@@ -5284,9 +5329,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer, Backend, LATAM/Canada/USA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior backend engineer (no junior)."
     },
     {
       "Cargo": "Senior IBM Business Automation Workflow (BAW) Developer",
@@ -5672,9 +5720,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Digital Project Manager - LATAM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior project manager (no junior)."
     },
     {
       "Cargo": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus)",
@@ -5886,9 +5937,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Arbeitnow filtrado por ubicación/remoto; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Arbeitnow activa. Cargo: Senior Account Executive - Americas. Empresa: Hopae. Remote (Americas). Senior sales/enterprise, identidad digital/Web3; 5+ años experiencia. Salario no informado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): senior sales remoto Americas (no Chile/O'Higgins, no TI soporte/datos jr)."
     },
     {
       "Cargo": "Account Executive New Business, French Market (based in Barcelona)",
@@ -11404,9 +11458,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: VENDEDOR / GARZÓN. Empresa: x. Santiago Pudahuel, full-time. $300.000. Publicada 2026-12-19, expira 2027-03-04. Requiere experiencia ventas/garzón/restaurante; atención clientes.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): vendedor/garzón Pudahuel; no TI."
     },
     {
       "Cargo": "Practica Profesional Rrhh En Aeropuerto",
@@ -11546,9 +11603,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Vendedor/a Óptica Part-Time Maipú; Sábado-Domingo. Empresa: GRUPO C&L. Santiago Maipú, part-time fin de semana. Salario no informado. Publicada 2026-12-19, expira 2027-03-04. Requiere experiencia ventas retail óptica; atención clientes.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): vendedor óptica part-time Maipú; no TI."
     },
     {
       "Cargo": "Supervisor De Mantencion Taller Talcahuano",
