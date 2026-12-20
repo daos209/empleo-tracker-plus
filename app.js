@@ -589,6 +589,8 @@ function combinedCandidates() {
   const seen = new Set();
   return [...liveCandidates, ...scheduledCandidates].filter((candidate) => {
     if (String(candidate?.EstadoCandidato || '').toLowerCase() === 'promovido') return false;
+    const er = String(candidate?.EstadoRevision || '').toLowerCase();
+    if (er.includes('descart') || er.includes('revisado') || er.includes('promov')) return false;
     const key = candidateKey(candidate);
     if (seen.has(key)) return false;
     seen.add(key);

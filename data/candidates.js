@@ -619,9 +619,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Threat Hunting. Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time. Salario no publicado (renta competitiva). Publicada 2026-12-18, expira 2027-03-03. Requiere +4 años ciberseguridad/threat hunting; MITRE ATT&CK; Google SecOps/YARA-L; Google Cloud SCC; OpenCTI.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ciberseguridad especializada (4+ años), Santiago híbrido; no calce junior."
     },
     {
       "Cargo": "Proyecto Tecnico Redes En Aeropuerto De Santiago",
@@ -671,9 +674,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Inteligencia de Amenazas (CTI). Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time. Salario no publicado. Publicada 2026-12-18, expira 2027-03-03. Requiere 4+ años CTI/ciberseguridad; OpenCTI/STIX 2.1; monitoreo dark web/fuentes; Jira.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): CTI especializada (4+ años), Santiago híbrido; no calce junior."
     },
     {
       "Cargo": "Analista De Operaciones De Seguridad Soc",
@@ -697,9 +703,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Analista de Operaciones de Seguridad (SOC). Empresa: Muck Consultores. Santiago, híbrido (2 días presenciales). Full-time (plazo fijo luego indefinido). Salario no informado. Publicada 2026-12-18, expira 2027-03-03. Requiere >=2 años en monitoreo/análisis alertas SOC; SIEM/SOAR Google SecOps, SCC, Jira; deseable CrowdStrike/Qualys/Entra ID/cloud.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): SOC con 2+ años experiencia, Santiago híbrido; no calce junior soporte/datos."
     },
     {
       "Cargo": "Conductor De Camion Valparaiso",
@@ -1931,9 +1940,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: WordPress Theme & Plugin Developer. Empresa: Steward Web Development. Remoto (Americas/LATAM/Canada/USA timezones), contract 5 meses full-time. USD 57K-67K. Requiere 4+ años construyendo themes/plugins WordPress; OOP; inglés fuerte; disponibilidad solapada con horario US (LA).",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): desarrollo WordPress senior (4+ años), contrato full-time con horario US; no calce junior soporte/datos."
     },
     {
       "Cargo": "CX Insights Analyst",
@@ -6459,9 +6471,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista de Performance & Business Analytics (E-commerce). Empresa: DSAC Chile. Santiago, híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere 2-4 años en analítica performance/medios/business analytics; Google Ads/Meta Ads, GA4, Excel/Sheets avanzado, Looker Studio/Power BI.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): perfil analytics comercial/performance (2-4 años), Santiago híbrido; no calce junior soporte TI/datos jr."
     },
     {
       "Cargo": "Analista de Performance & Business Analytics (E-commerce)",
@@ -7753,9 +7768,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Funcional QA. Empresa: Gatblac. Lima/Santiago/Bogotá, híbrido. Full-time Semi Senior. USD 1200-2000 bruto/mes. Publicada 2026-12-14. Requiere >=1 año en proyectos QA; Jira/Azure DevOps, Selenium/Playwright, Postman, SQL, Git/Jenkins, JMeter; Agile.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA funcional (no soporte TI ni datos jr), requiere experiencia y stack QA; híbrido multi-país, no O'Higgins."
     },
     {
       "Cargo": "Senior Azure DevOps Engineer",
@@ -8299,9 +8317,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Administrador Azure Semi Sr. Empresa: Lisit (para Clínicas Achs Salud). Santiago, híbrido. Full-time. USD 1000-1500 bruto/mes. Publicada 2026-11-27. Requiere experiencia práctica administrando Azure (VNet/NSG/RBAC/monitoreo/troubleshooting); deseable CI/CD, PowerShell/Azure CLI.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): semi senior admin cloud Azure, Santiago híbrido; no junior soporte/datos jr ni O'Higgins."
     },
     {
       "Cargo": "Analista QA Funcional",
@@ -8325,9 +8346,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista QA Funcional. Empresa: BC Tecnología. Santiago (Providencia), híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-11-26. Requiere mínimo 3 años QA funcional; pruebas funcionales/regresión; SQL; Jira; documentación/trazabilidad.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): QA funcional con 3+ años, Santiago híbrido; no calce junior soporte/datos."
     },
     {
       "Cargo": "Ingeniero/a de Integración",
@@ -8741,9 +8765,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Administrador de Respaldo. Empresa: SONDA. Santiago, híbrido. Full-time. Salario no publicado. Publicada 2026-11-02. Requiere 3-5 años en administración de respaldo/monitoreo; Veritas/ARCserve/NetWorker/Veeam/Commvault; RPO/RTO/DRP; turnos.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): rol semi senior backup (3-5 años), Santiago híbrido; no calce junior."
     },
     {
       "Cargo": "Ingeniero/a de Calidad de Datos",
@@ -9365,9 +9392,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Gestión Tecnológica y Datos. Empresa: Agrosuper. Rancagua, O'Higgins, 100% presencial (4x1). Full-time Semi Senior. Salario no publicado. Publicada 2026-12-10. Requiere título Ing. Informática/Civil/Industrial o afín; 3+ años en PMO/gestión/liderazgo de proyectos; Excel avanzado; MS Project; disponibilidad presencial Punta de Cortés, Rancagua.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): ubicación O'Higgins/Rancagua calza, pero rol PMO/gestión de proyectos semi senior (3+ años), no soporte TI junior ni analista datos jr. No promovido."
     },
     {
       "Cargo": "Senior E-commerce Project Manager (Shopify + Klaviyo)",
