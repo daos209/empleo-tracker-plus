@@ -1,0 +1,49 @@
+name: Source Backlog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 13 * * 1,4" # lun/jue 13:00 UTC (verificación liviana, sin bypass)
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: source-backlog
+  cancel-in-progress: false
+
+jobs:
+  source-backlog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 20
+
+      - name: Check source backlog
+        run: node scripts/source-backlog-check.mjs
+
+      - name: Gate
+        run: npm run gate
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/source-backlog
+          delete-branch: true
+          title: "chore(v6-7b): source backlog verification report"
+          commit-message: "chore(v6-7b): update source backlog verification report"
+          body: |
+            Reporte automático V6-7b (verificación pública, sin bypass).
+
+            - Genera borradores Bn con evidencia preliminar para revisión humana.
+            - No integra daily-search, no modifica jobs.json, no postula/contacta.
+            - Requiere revisión y merge manual (aceptación = merge).
+          add-paths: |
+            reports/source-backlog/source-backlog-latest.json
+            reports/source-backlog/source-backlog-latest.md

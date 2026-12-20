@@ -1,0 +1,26 @@
+[
+  {
+    "id": "B58",
+    "name": "Empleos Públicos (Servicio Civil)",
+    "url": "https://www.empleospublicos.cl/",
+    "type": "official_public",
+    "priority": "alta",
+    "notes": "Portal oficial Servicio Civil (Chile). Verificar acceso público, filtros por región O'Higgins y calce TI/junior/No TI."
+  },
+  {
+    "id": "B59",
+    "name": "Municipalidad de San Fernando",
+    "url": "https://www.munisanfernando.cl/",
+    "type": "official_municipal",
+    "priority": "alta",
+    "notes": "Municipio O'Higgins. Verificar sección empleos/concursos/OMIL y acceso público."
+  },
+  {
+    "id": "B60",
+    "name": "Servicio de Salud O'Higgins",
+    "url": "https://www.saludohiggins.cl/",
+    "type": "official_public",
+    "priority": "alta",
+    "notes": "Salud pública O'Higgins. Verificar sección Trabaje con Nosotros/concursos y acceso público."
+  }
+]
