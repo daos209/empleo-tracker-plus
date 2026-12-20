@@ -3,7 +3,7 @@
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 13 * * 1,4" # lun/jue 13:00 UTC (verificaciÃ³n liviana, sin bypass)
+    - cron: "0 13 * * 1,4" # lun/jue 13:00 UTC (verificación liviana, sin bypass)
 
 permissions:
   contents: write
@@ -39,11 +39,14 @@ jobs:
           title: "chore(v6-7b): source backlog verification report"
           commit-message: "chore(v6-7b): update source backlog verification report"
           body: |
-            Reporte automÃ¡tico V6-7b (verificaciÃ³n pÃºblica, sin bypass).
+            Reporte automático V6-7b (verificación pública, sin bypass).
 
-            - Genera borradores Bn con evidencia preliminar para revisiÃ³n humana.
+            - Genera borradores Bn con evidencia preliminar para revisión humana.
+            - Actualiza bloque marcado en `docs/PLAN-DE-AVANCE.md` (solo bloque AUTO-SOURCE-BACKLOG).
             - No integra daily-search, no modifica jobs.json, no postula/contacta.
-            - Requiere revisiÃ³n y merge manual (aceptaciÃ³n = merge).
+            - Requiere revisión y merge manual (aceptación = merge).
           add-paths: |
             reports/source-backlog/source-backlog-latest.json
             reports/source-backlog/source-backlog-latest.md
+            reports/source-backlog/plan-proposed-snippet.md
+            docs/PLAN-DE-AVANCE.md

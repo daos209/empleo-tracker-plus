@@ -7,6 +7,10 @@ const SEED_PATH = path.join(ROOT, 'data', 'source-backlog.json');
 const OUT_DIR = path.join(ROOT, 'reports', 'source-backlog');
 const OUT_JSON = path.join(OUT_DIR, 'source-backlog-latest.json');
 const OUT_MD = path.join(OUT_DIR, 'source-backlog-latest.md');
+const OUT_SNIPPET = path.join(OUT_DIR, 'plan-proposed-snippet.md');
+const PLAN_PATH = path.join(ROOT, 'docs', 'PLAN-DE-AVANCE.md');
+const START = '<!-- AUTO-SOURCE-BACKLOG:START -->';
+const END = '<!-- AUTO-SOURCE-BACKLOG:END -->';
 
 function nowIso() { return new Date().toISOString(); }
 
@@ -24,8 +28,9 @@ async function checkUrl(url) {
     const text = await res.text();
     const lower = text.toLowerCase();
     const blocked = res.status === 401 || res.status === 403 || res.status === 429 ||
-      lower.includes('captcha') || lower.includes('access denied') || lower.includes('forbidden') ||
-      lower.includes('enable javascript') || lower.includes('just a moment');
+      lower.includes('cf-challenge') || lower.includes('just a moment...') ||
+      (lower.includes('captcha') && lower.includes('challenge')) ||
+      lower.includes('access denied') && res.status !== 200;
     const hasJobsHint = /trabaj|empleo|vacante|concurso|postul|career|job|convocatoria|oferta/.test(lower);
     return {
       ok: res.ok,
@@ -78,6 +83,36 @@ function renderMd(report) {
   return lines.join('\n');
 }
 
+function renderSnippet(report) {
+  const lines = [];
+  lines.push('## Borradores V6-7b (auto, pendientes confirmación humana)');
+  lines.push('');
+  lines.push(`Generado: ${report.generatedAt}`);
+  lines.push('');
+  lines.push('> Borrador automático. No integra daily-search ni modifica jobs.json. Requiere revisión humana y confirmación antes de registrar como Bn definitivo.');
+  lines.push('');
+  for (const item of report.items) {
+    lines.push(`- **${item.id} (borrador)** ${item.name} — ${item.url} — evidencia: ${item.check.evidence} — decisión sugerida: ${item.decision} (${item.reason})`);
+  }
+  lines.push('');
+  return lines.join('\n');
+}
+
+function updatePlanBlock(snippet) {
+  if (!fs.existsSync(PLAN_PATH)) return false;
+  let plan = fs.readFileSync(PLAN_PATH, 'utf8');
+  const block = `${START}\n${snippet.trim()}\n${END}`;
+  if (plan.includes(START) && plan.includes(END)) {
+    const before = plan.slice(0, plan.indexOf(START));
+    const after = plan.slice(plan.indexOf(END) + END.length);
+    plan = before + block + after;
+  } else {
+    plan = plan.trimEnd() + '\n\n' + block + '\n';
+  }
+  fs.writeFileSync(PLAN_PATH, plan, 'utf8');
+  return true;
+}
+
 async function main() {
   const seed = JSON.parse(fs.readFileSync(SEED_PATH, 'utf8'));
   const items = [];
@@ -90,7 +125,10 @@ async function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(OUT_JSON, JSON.stringify(report, null, 2) + '\n', 'utf8');
   fs.writeFileSync(OUT_MD, renderMd(report), 'utf8');
-  console.log(`source-backlog: ${items.length} checked -> ${path.relative(ROOT, OUT_MD)}`);
+  const snippet = renderSnippet(report);
+  fs.writeFileSync(OUT_SNIPPET, snippet, 'utf8');
+  updatePlanBlock(snippet);
+  console.log(`source-backlog: ${items.length} checked -> ${path.relative(ROOT, OUT_MD)} (+plan snippet)`);
 }
 
 main().catch((err) => { console.error(err); process.exit(1); });
