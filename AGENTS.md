@@ -19,6 +19,7 @@ Guía rápida para no perder contexto. Mantener consistencia con los docs existe
 - V6-7 fuentes: buscar/verificar URL oficial de forma autónoma (web/navegador, sin bypass). Si no se confirma portal oficial/estable, **descartar = no registrar patrón** (no borrar nada) y probar otra fuente; no pedir nombre/URL al usuario salvo que lo pida. Confirmar solo datos/código/commit/push.
 - Lotes: trabajar en lotes pequeños (no todo junto) para agilizar. Avanzar por lotes hasta completar el 100% del alcance; al finalizar mostrar resultado/evidencia completa y pedir aceptación o rechazo antes de commit/push. (Los cambios de datos/código siguen requiriendo confirmación antes de aplicarse.)
 - Nuevos hallazgos -> Vacantes: el agente selecciona automáticamente lotes pequeños por prioridad (O'Higgins/cercano, TI/junior, remoto/híbrido, inclusión como mención/prioridad) y verifica evidencia antes de promover. No promover sin evidencia; cambios de datos/commit/push requieren confirmación.
+- Al promover candidato -> vacante: marcar trazabilidad en `data/candidates.json` (`EstadoCandidato=Promovido`, `PromovidoAVacanteId`, `PromovidoEl`) sin borrar historial; ejecutar `node scripts/mark-promoted-candidates.mjs` o equivalente.
 - Cierres con evidencia (o override explícito). No borrar historial; vacante cerrada = Ranking E, % 0.
 - Duplicados entre fuentes: vincular, no borrar.
 - Si ocurre un error/regresión: registrar causa y prevención en `docs/REGISTRO-ERRORES.md`.
