@@ -32,9 +32,9 @@ nav button.active { background:var(--accent); color:#fff; border-color:var(--acc
 main { max-width:1400px; margin:0 auto; padding:1rem; }
 .panel { display:none; scroll-margin-top:4.5rem; } .panel.active { display:block; }
 .section { margin:1rem 0; }
-.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(105px,1fr)); gap:.5rem; margin:.8rem 0; }
-.stat { background:#fff; border:1px solid var(--line); border-radius:.45rem; padding:.55rem; box-shadow:0 1px 2px rgba(23,32,42,.04); }
-.stat strong { display:block; font-size:1.2rem; } .stat span { color:var(--muted); font-size:.78rem; }
+.stats { display:flex; flex-wrap:wrap; gap:.35rem; margin:.45rem 0; }
+.stat { background:#fff; border:1px solid var(--line); border-radius:.4rem; padding:.3rem .5rem; box-shadow:0 1px 2px rgba(23,32,42,.04); display:flex; align-items:baseline; gap:.35rem; min-width:0; }
+.stat strong { font-size:.95rem; line-height:1; } .stat span { color:var(--muted); font-size:.72rem; white-space:nowrap; }
 .filters-wrap { margin-bottom:.5rem; }
 .filters-wrap > summary { cursor:pointer; font-weight:700; padding:.45rem .2rem; color:var(--accent); }
 .filters-summary { display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; }
