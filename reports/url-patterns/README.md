@@ -26,6 +26,7 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [AngloAmerican](angloamerican.md)
 - [Walmart Chile](walmart-chile.md)
 - [SQM](sqm.md)
+- [Colbún](colbun.md)
 - [Metro de Santiago](metro-santiago.md)
 - [PwC Chile](pwc-chile.md)
 - [Sodimac](sodimac.md)
