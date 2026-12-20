@@ -1,13 +1,13 @@
-﻿# Metro de Santiago (Trabajando.cl)
+﻿# Metro de Santiago (B37)
 
-- Tipo: portal de carreras empresa (subdominio trabajando.cl)
+- Tipo: portal de carreras empresa (Trabajando.com, enlazado desde sitio oficial)
 - Uso: revisión manual-asistida. Sin bypass/login/captcha/anti-bot. No scraping masivo.
 
 ## URLs útiles
-- Landing: https://metro.trabajando.cl/
-- Ofertas: https://metro.trabajando.cl/trabajo-empleo
-- Oferta: https://metro.trabajando.cl/trabajo/<id>-<slug>
-- Portal relacionado: https://vigilantesmetro.trabajando.cl/
+- Landing oficial: https://www.metro.cl/ (enlace "Trabaja con Nosotros")
+- Portal empleos: https://metro.trabajando.cl/
 
 ## Notas
-- Usa plataforma Trabajando.cl; aplicar reglas de `trabajando-cl.md`.
+- Sitio oficial de Metro enlaza al portal de empleo.
+- Verificar vigencia/ubicación antes de usar como evidencia.
+- No integración automática en daily-search (decisión por fuente más adelante).
