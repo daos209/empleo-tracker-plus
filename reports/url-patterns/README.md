@@ -39,6 +39,7 @@ Un archivo por fuente para evitar errores de búsqueda y 404. No inventar rutas.
 - [Caja Los Andes](caja-los-andes.md)
 - [Cencosud](cencosud.md)
 - [CMPC](cmpc.md)
+- [Nestlé Chile](nestle.md)
 
 ## Regla general
 - Empezar por categoría/búsqueda conocida; no construir rutas profundas a mano.

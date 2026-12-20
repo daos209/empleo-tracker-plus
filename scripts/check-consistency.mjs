@@ -30,6 +30,19 @@ for (const f of ['AGENTS.md','.opencode/agents/investigador.md','.opencode/agent
   }
 }
 
+// Patrón huérfano: archivo .md en reports/url-patterns no enlazado en README
+const patternDir = path.join(root, 'reports', 'url-patterns');
+if (fs.existsSync(patternDir)) {
+  const files = fs.readdirSync(patternDir).filter((n) => n.toLowerCase().endsWith('.md') && n.toLowerCase() !== 'readme.md');
+  for (const name of files) {
+    const rel = `./${name}`;
+    const rel2 = name;
+    if (!idx.includes(rel) && !idx.includes(`(${rel2})`) && !idx.includes(`(./${rel2})`)) {
+      problems.push(`Patrón url-patterns sin enlace en README: ${name}`);
+    }
+  }
+}
+
 if (problems.length) {
   console.error('CONSISTENCY: FAIL');
   for (const p of problems) console.error('- ' + p);
