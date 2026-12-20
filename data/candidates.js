@@ -7216,7 +7216,6 @@ window.EMPLEO_CANDIDATES = {
       "promotedAt": "2026-12-20",
       "promotedCargo": "Data Analyst I",
       "promotedEmpresa": "Signant Health",
-      "EstadoRevision": "promovido_a_vacante",
       "FechaRevision": "2026-12-20",
       "NotaRevision": "Promovido a vacante #194 (Data Analyst I - Signant Health) con evidencia verificada 2026-12-20.",
       "EstadoCandidato": "Promovido",
@@ -10481,9 +10480,11 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
       "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst. Empresa: BICE VIDA. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-08-21. Requiere 1-3 años en análisis de negocio/BA funcional/UAT; historias de usuario; Excel avanzado y nociones BI (Power BI/Looker); Jira/Confluence/BPMN; deseable SQL.",
-      "EstadoRevision": "revisado_calce_potencial",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Revisado 2026-12-20 (V6-12): CALCE POTENCIAL (BA/analista datos jr, 1-3 años, Excel/BI/SQL deseable) Santiago híbrido. No promovido automáticamente; requiere confirmación explícita para promover a jobs.json."
+      "NotaRevision": "Promovido a jobs.json #195 (2026-12-20, V6-12 lote 10, confirmación usuario).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 195,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Business Analyst Senior ( Chile Uruguay)",
@@ -10863,9 +10864,11 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
       "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (Backlog y Requerimientos). Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Junior. Salario no informado. Publicada 2026-04-13. Requiere 1-3 años como BA/PO o similar; backlog/historias; análisis de KPIs; Scrum/Kanban.",
-      "EstadoRevision": "revisado_calce_potencial",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Revisado 2026-12-20 (V6-12): CALCE POTENCIAL (BA junior, 1-3 años, KPIs/backlog) Santiago híbrido. No promovido automáticamente; requiere confirmación explícita para promover a jobs.json."
+      "NotaRevision": "Promovido a jobs.json #196 (2026-12-20, V6-12 lote 10, confirmación usuario).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 196,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Administrador A De Contratos Servicios Industriales Region Del Biobio",
@@ -11231,9 +11234,11 @@ window.EMPLEO_CANDIDATES = {
       "VerificacionEstado": "Verificado",
       "VerificacionFecha": "2026-12-20",
       "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Business Analyst (Proyecto). Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Semi Senior. USD 1500-1700/mes. Publicada 2026-04-07. Requiere levantamiento/análisis requerimientos; Jira/Confluence; SQL intermedio; entendimiento básico APIs; inglés intermedio.",
-      "EstadoRevision": "revisado_calce_potencial",
       "FechaRevision": "2026-12-20",
-      "NotaRevision": "Revisado 2026-12-20 (V6-12): CALCE POTENCIAL (BA con SQL intermedio/APIs, perfil semi senior) Santiago híbrido. No promovido automáticamente; requiere confirmación explícita para promover a jobs.json."
+      "NotaRevision": "Promovido a jobs.json #197 (2026-12-20, V6-12 lote 10, confirmación usuario).",
+      "EstadoCandidato": "Promovido",
+      "PromovidoAVacanteId": 197,
+      "PromovidoEl": "2026-12-20"
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Movistar Atc",
