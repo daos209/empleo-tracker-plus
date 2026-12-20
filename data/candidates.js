@@ -3878,9 +3878,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Customer Solution Architect, Team Lead. Empresa: Supabase. Remoto (USA/Canada/LATAM), full-time Senior. Salario no divulgado. Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere 6+ años Solutions Architecture/DB Engineering; 2+ años liderazgo; PostgreSQL profundo.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): team lead/solutions architect senior (6+ años); no junior."
     },
     {
       "Cargo": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
@@ -5448,9 +5451,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Enterprise Sales Executive, AI Solutions. Empresa: Toptal. Remoto (Canada/Europe/LATAM) con viajes, full-time Director. Salario no divulgado. Publicada 2026-12-14, aplicar antes 2027-01-14. Requiere 7-10+ años ventas enterprise tech/AI; cartera $5M+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ventas enterprise senior/director; no TI."
     },
     {
       "Cargo": "Senior Digital Project Manager - LATAM",
@@ -6041,9 +6047,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico – Node.js / Arquitectura Cloud / IA. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. Salario no informado. Publicada 2026-12-17. Requiere 7+ años desarrollo y 3+ como líder técnico; Node.js; microservicios; AWS/Azure; IA agéntica.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): líder técnico senior (7+ años); no junior."
     },
     {
       "Cargo": "Tech Lead Salesforce Senior",
@@ -8817,9 +8826,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: DevOps Senior – AWS (LATAM). Empresa: BC Tecnología. Remoto (residir en Chile), full-time Senior. Salario no informado. Publicada 2026-11-16. Requiere 5+ años DevOps/SRE; 3+ años AWS productivo; Kubernetes; CI/CD; FinOps.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): DevOps senior (5+ años) remoto Chile; no junior."
     },
     {
       "Cargo": "IT Specialist (Oracle/Unix)",
@@ -9130,9 +9142,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer (Reemplazo). Empresa: Forest. Santiago híbrido, full-time (contrato fijo 10 meses). Salario no informado. Publicada 2026-12-03. Requiere 3+ años Product/UX-UI Designer; Figma; Amplitude; inglés fluido.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product designer (3+ años) reemplazo; no TI soporte/datos."
     },
     {
       "Cargo": "UI Designer AI First – Cross",
@@ -9182,9 +9197,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Beliv (Digital Product Designer UX/UI). Empresa: BICE VIDA. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-11-17. Requiere 3-5 años diseño productos digitales; Figma; research/usabilidad; células ágiles.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product designer UX/UI (3-5 años); no TI soporte/datos."
     },
     {
       "Cargo": "Product Designer AI First – Mercado Brasil (Portugués)",
@@ -9208,9 +9226,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer AI First – Mercado Brasil (Portugués). Empresa: WiTi. Santiago/Montevideo/São Paulo híbrido, full-time (reemplazo 6 meses). Salario no informado. Publicada 2026-11-12. Requiere 3+ años Product Designer; Figma; uso diario IA; portugués oral/escrito.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product designer (3+ años, portugués) reemplazo; no TI soporte/datos."
     },
     {
       "Cargo": "Lead UX / Product Designer, Growth & Conversion",
@@ -9338,9 +9359,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Diseñador Digital. Empresa: LeytonMedia. Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-10-19. Requiere título Diseño Gráfico; >2 años; Suite Adobe excluyente; HTML.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): diseño digital; no TI soporte/datos."
     },
     {
       "Cargo": "UX/UI Designer Senior",
@@ -9390,9 +9414,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Digital Designer (Marketing). Empresa: Wunderdogs. Remoto (Chile/otros LATAM), full-time Senior contractor. USD 2500-3750/mes. Publicada 2026-08-31. Requiere 5+ años diseño marketing; Figma/Adobe; inglés profesional.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): diseño marketing senior; no TI soporte/datos."
     },
     {
       "Cargo": "UX y Design Systems",
@@ -9442,9 +9469,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time. Salario no informado. Publicada 2026-03-13. Requiere 2+ años en squads ágiles; Figma/Jira/Miro; Design Systems; UX research.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product designer (2+ años); no TI soporte/datos."
     },
     {
       "Cargo": "Líder UX/UI",
@@ -9468,9 +9498,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder UX/UI. Empresa: BC Tecnología. Santiago Las Condes híbrido, full-time Senior. USD 2200-2500/mes. Publicada 2026-02-03. Requiere 4+ años liderando equipos UX/UI; Figma; research; HTML/CSS.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): líder UX/UI senior; no TI soporte/datos."
     },
     {
       "Cargo": "Product Designer Semi Senior",
@@ -9520,9 +9553,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Diseñador UX/UI. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-01-30. Requiere experiencia demostrable UX/UI; Figma/Sketch; research/usabilidad.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): UX/UI senior; no TI soporte/datos."
     },
     {
       "Cargo": "Product Designer Semi Senior",
@@ -9650,9 +9686,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Consultor Tecnológico. Empresa: Agrosuper. Rancagua O'Higgins presencial, full-time Semi Senior. Salario no informado. Publicada 2026-12-10. Requiere Ing. Informática (excluyente); >=3 años experiencia; gestión proyectos tecnológicos; Gobierno de Datos (excluyente); inglés intermedio.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): O'Higgins (Rancagua) pero consultor tecnológico semi senior (3+ años, Gobierno de Datos) presencial; no junior."
     },
     {
       "Cargo": "Analista Gestión Tecnológica y Datos",
@@ -9919,9 +9958,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Builder. Empresa: ComunidadFeliz. Remoto Chile, full-time Semi Senior. USD 1600-2400/mes. Publicada 2026-11-25. Requiere 1-3 años programando (base Ruby on Rails); GraphQL; testing automatizado nociones.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product builder/dev (Ruby on Rails 1-3 años) remoto Chile; no soporte/datos jr."
     },
     {
       "Cargo": "Scrum Master Senior",
@@ -10185,9 +10227,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Practicante Agentes IA. Empresa: AgendaPro. Santiago presencial, internship/práctica. Salario no informado. Publicada 2026-11-03. Requiere estudiante que necesite práctica profesional; análisis/documentación; herramientas IA; SQL/Excel deseable.",
+      "EstadoRevision": "descartado_practica",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): práctica profesional explícita (excluida por regla del proyecto)."
     },
     {
       "Cargo": "Product Owner – Producto Digital",
@@ -11627,9 +11672,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Engineer Trac. Empresa: ICONSTRUYE. Santiago híbrido, full-time Junior (según ficha). Salario no informado. Publicada 2026-12-14. Requiere ownership end-to-end; full-stack (Go/Mongo/Python/React/Next.js); contacto con usuarios; uso IA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product engineer full-stack (ownership end-to-end, stack amplio) híbrido Santiago; no soporte/datos jr."
     },
     {
       "Cargo": "Cloud Technical Lead",
@@ -11815,9 +11863,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico. Empresa: ABENIS. Santiago Providencia híbrido, full-time Senior. USD 3000-4500/mes. Publicada 2026-12-09. Requiere 3+ años liderando equipos/proyectos; Java backend/APIs REST; GCP; SDD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): líder técnico senior; no junior."
     },
     {
       "Cargo": "Full-Stack Engineer – Cloud & AI",
@@ -11841,9 +11892,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack Engineer – Cloud & AI. Empresa: Boosmap. CDMX/Santiago híbrido, full-time Semi Senior. Salario no informado. Publicada 2026-12-08. Requiere >=3 años desarrollo; Go/React/TypeScript; microservicios; AI-SDLC.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack semi senior (3+ años) Go/React; no junior soporte/datos."
     },
     {
       "Cargo": "Salesforce Developer Senior",
@@ -11919,9 +11973,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Full-Stack (Angular 17+ Java + Spring Boot). Empresa: 3IT (Banco de Chile). Santiago híbrido (1 semana/mes presencial), full-time Senior. USD 2000-2400/mes. Publicada 2026-12-03. Requiere 4 años trayectoria reciente sector bancario (excluyente); Angular 17+; Java 7+/Spring; Oracle PL/SQL.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack senior banca (4 años excluyente); no junior."
     },
     {
       "Cargo": "Desarrollador/a Full-Stack Semi Senior",
@@ -12058,9 +12115,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Ingeniero/a de Software. Empresa: OGP MINECON (OASI). Santiago presencial (slug dice remote pero ficha indica on-site), full-time Semi Senior. USD 2000-2500/mes bruto. Publicada 2026-12-14, cierre indicado 2026-12-31 18:00. Requiere título Ing. Civil Computación/TI o afín; APIs REST; PostgreSQL; Python (Django); Git.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): ingeniero software (Django/APIs/PostgreSQL) presencial Santiago; no junior soporte/datos. Slug \"remote\" pero modalidad real presencial."
     },
     {
       "Cargo": "Desarrollador Full-Stack",
