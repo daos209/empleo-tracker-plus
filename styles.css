@@ -155,6 +155,15 @@ small.warn { color:var(--warn); font-weight:600; }
   .subtab.active{background:#e2e8f0;color:#0f172a;border-color:#e2e8f0}
 }
 
+/* Type badges for mixed table */
+.type-badge { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:.08rem .35rem; font-size:.7rem; font-weight:700; color:var(--accent); background:#eef5fb; line-height:1.2; }
+.type-badge.ok { background:#d9f3e5; color:var(--good); border-color:#b8dfc8; }
+.type-badge.source-rendering { background:#fff0cf; color:var(--warn); border-color:#e0c06b; }
+.type-badge.source-error { background:#f3e5e5; color:var(--bad); border-color:#e2b8b8; }
+
+/* Mixed table: add "Links públicos" column header style */
+th.data-label .public-links { color:var(--muted); font-size:.72rem; }
+
 
 /* P1 UI */
 .action-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0;padding:10px 0;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0}
@@ -186,4 +195,15 @@ small.warn { color:var(--warn); font-weight:600; }
   .table-wrap td { font-size:.92rem; overflow-wrap:anywhere; word-break:break-word; }
   .table-wrap td.num { text-align:left; }
   .help summary { padding:.8rem; font-size:1rem; }
+  /* Mobile: mixed table becomes full-width rows with labels */
+  .table-wrap table thead { display:none; }
+  .table-wrap tr { background:var(--card); border:1px solid var(--line); border-radius:.5rem; margin-bottom:.75rem; padding:.6rem; }
+  .table-wrap td { display:block; width:100%; border:0; padding:.32rem 0; align-items:start; white-space:normal; }
+  .table-wrap td::before { content:attr(data-label); font-weight:700; color:var(--muted); }
+  .table-wrap td.num, .table-wrap td.actions { position:static; }
+  .table-wrap td.actions { display:flex; flex-wrap:wrap; gap:.4rem; padding-top:.5rem; }
+  .table-wrap td.actions::before { content:''; }
+  .table-wrap td:empty { display:none; }
+  /* Mobile: type badge visible */
+  .table-wrap .type-badge { display:inline-block; margin-top:.2rem; }
 }

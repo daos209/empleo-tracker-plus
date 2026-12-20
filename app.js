@@ -327,6 +327,289 @@ function renderJobs() {
     </tr>`).join('');
 }
 
+// Nueva función: renderizar tabla mixta (vacantes + candidatos)
+function renderMixedTable() {
+  if (!$('jobs-body')) return;
+  renderStats();
+  // Obtener candidatos filtrados
+  const candidateData = window.EMPLEO_CANDIDATES || { candidates: [] };
+  let scheduledCandidates = Array.isArray(candidateData) ? candidateData : (candidateData.candidates || []);
+  const liveCandidates = [];
+  const combinedCandidates = combinedCandidates();
+  // Filtrar candidatos (mismos filtros que vacantes, adaptados)
+  const f = getFilters();
+  const location = norm(f.ubicacion);
+  const scope = f['scope-ubicacion'] || 'chile-latam';
+  const query = norm($('search')?.value);
+  const matchFilter = f.match;
+  const rankingFilter = f.ranking;
+  const familiaFilter = f.familia;
+  const areaFilter = f.area;
+  const estadoFilter = f.estado;
+  const modalidadFilter = f.modalidad;
+  const contratoFilter = f.contrato;
+  const inclusionFilter = f.inclusion;
+  const mentionInclusionFilter = f['mencion-inclusion'];
+  const normaLefyFilter = f['norma-ley'];
+  const conditionFilter = f.condition;
+  const reviewStateFilter = f['review-state'];
+  // Build result array with type markers
+  const entries = [];
+  // Add jobs
+  const filteredJobsResult = filteredJobs();
+  for (const job of filteredJobsResult) {
+    entries.push({
+      type: 'vacante',
+      data: job,
+      source: 'job'
+    });
+  }
+  // Add candidates
+  for (const candidate of combinedCandidates) {
+    // Aplicar filtros de perfil
+    if (!candidateMatchesProfile(candidate)) continue;
+    // Aplicar filtros de búsqueda
+    const cQuery = norm(candidate.Cargo || candidate.title || '').includes(query) || norm([candidate.Empresa, candidate.Fuente, candidate.Notas, candidate['Link original']].join(' ')).includes(query);
+    if (query && !cQuery) continue;
+    // Match filter (usar Match con perfil del candidato si existe, sino "No evaluado")
+    const cMatch = safe(candidate['Match con perfil'], 'No evaluado');
+    if (matchFilter && cMatch !== matchFilter) continue;
+    // Ranking filter
+    const cRanking = (isClosedCandidato(candidate) ? 'E' : safe(candidate.Ranking, UNKNOWN));
+    if (rankingFilter && cRanking !== rankingFilter) continue;
+    // Familia filter
+    const c Familia = safe(candidate['Familia de cargo'] || 'No evaluado', 'No evaluado');
+    if (familiaFilter && cFamilia !== familiaFilter) continue;
+    // Área filter
+    const cArea = areaOfCandidate(candidate);
+    if (areaFilter && cArea !== areaFilter) continue;
+    // Estado filter
+    const cEstado = candidate.Estado || 'Por revisar';
+    if (estadoFilter && cEstado !== estadoFilter) continue;
+    // Modalidad filter
+    const cModalidad = norm(candidate.Modalidad);
+    if (modalidadFilter && !cModalidad.includes(norm(modalidadFilter))) continue;
+    // Contrato filter
+    const cContrato = candidate.Tipo || '';
+    if (contratoFilter && !contratoMatchCandidate(cContrato, contratoFilter)) continue;
+    // Inclusión filter
+    const cInclusion = safe(candidate['Ley inclusión'], 'No verificado');
+    if (inclusionFilter && cInclusion !== inclusionFilter) continue;
+    // Mención inclusión filter
+    const cMentionInclusion = safe(candidate['Mención inclusión en oferta'], 'No verificado');
+    if (mentionInclusionFilter && cMentionInclusion !== mentionInclusionFilter) continue;
+    // Norma/ley filter
+    const cNormaLefy = safe(candidate['Norma/ley mencionada'], 'No verificado');
+    if (normaLefyFilter) {
+      const parts = cNormaLefy.split(';').map(x=>x.trim());
+      if (normaLefyFilter === 'Otra') { if (!(cNormaLefy.startsWith('Otra') || parts.includes('Otra'))) continue; }
+      else if (!parts.includes(normaLefyFilter) && cNormaLefy !== normaLefyFilter) continue;
+    }
+    // Condition filter
+    if (!conditionMatchCandidate(candidate, conditionFilter)) continue;
+    // Review state filter
+    if (reviewStateFilter && reviewStateOfCandidate(candidate) !== reviewStateFilter) continue;
+    entries.push({
+      type: 'candidato',
+      data: candidate,
+      source: 'candidate'
+    });
+  }
+  // Render table
+  const total = entries.length;
+  const closedCount = entries.filter(e => isClosedRow(e)).length;
+  const pctValues = entries.map(e => e.type === 'vacante' ? pct(e.data) : (e.data['Porcentaje ingreso'] !== undefined ? Number(e.data['Porcentaje ingreso']) : 0));
+  const validPct = pctValues.every(p => Number.isFinite(p) && p >= 0 && p <= 100);
+  $('result-count').textContent = `${total} elementos (${filteredJobsResult.length} vacantes + ${combinedCandidates.length} candidatos disponibles). Sin inventar; no auto re-ranking.`;
+  $('empty').hidden = total > 0;
+  // Badge classes for type differentiation
+  function typeBadgeCls(type) {
+    if (type === 'vacante') return 'type-badge type-badge-ok';
+    return 'type-badge type-badge-source-rendering';
+  }
+  function matchBadgeCls(match) {
+    return `badge match-${norm(match).replace(/\s+/g, '-')}`;
+  }
+  function rankingBadgeCls(ranking) {
+    return ranking ? `badge ranking-${ranking.toLowerCase()}` : '';
+  }
+  function isClosedRow(e) {
+    if (e.type === 'vacante') return isClosed(e.data);
+    // Para candidatos, estado 'Promovido' se descarta antes, pero otros estados pueden estar "cerrados"
+    return false;
+  }
+  function salaryNum(job) {
+    const raw = String(job.Salario || job.Renta || '');
+    if (!raw || /no verificado/i.test(raw)) return -1;
+    const usd = /usd/i.test(raw);
+    const nums = (raw.replace(/\./g,'').match(/\d+/g) || []).map(Number).filter(n=>n>0);
+    if (!nums.length) return -1;
+    const n = Math.max(...nums);
+    return usd ? n * 950 : n;
+  }
+  function pubDate(job) {
+    const m = String(job['Fecha publicación'] || '').match(/(20\d{2}-\d{2}-\d{2})/);
+    return m ? m[1] : '';
+  }
+  function candidateStatus(cand) {
+    return cand.Estado || 'Candidato sin verificar';
+  }
+  // Sort
+  const sort = f.sort || 'porcentaje-desc';
+  const result = [...entries].sort((a, b) => {
+    if (sort === 'porcentaje-desc') {
+      const pa = a.type === 'vacante' ? pct(a.data) : (a.data['Porcentaje ingreso'] !== undefined ? Number(a.data['Porcentaje ingreso']) : 0);
+      const pb = b.type === 'vacante' ? pct(b.data) : (b.data['Porcentaje ingreso'] !== undefined ? Number(b.data['Porcentaje ingreso']) : 0);
+      return pb - pa || a.data['Nº fila'] - b.data['Nº fila'];
+    }
+    if (sort === 'porcentaje-asc') {
+      const pa = a.type === 'vacante' ? pct(a.data) : (a.data['Porcentaje ingreso'] !== undefined ? Number(a.data['Porcentaje ingreso']) : 0);
+      const pb = b.type === 'vacante' ? pct(b.data) : (b.data['Porcentaje ingreso'] !== undefined ? Number(b.data['Porcentaje ingreso']) : 0);
+      return pa - pb || a.data['Nº fila'] - b.data['Nº fila'];
+    }
+    if (sort === 'ranking-asc') {
+      const ra = rankingBadgeCls(a.type === 'vacante' ? safe(a.data.Ranking, UNKNOWN) : rankingBadgeCls(a.data.Ranking));
+      const rb = rankingBadgeCls(b.type === 'vacante' ? safe(b.data.Ranking, UNKNOWN) : rankingBadgeCls(b.data.Ranking));
+      const orderA = {A:1,B:2,C:3,D:4,E:5}[ra] || 9;
+      const orderB = {A:1,B:2,C:3,D:4,E:5}[rb] || 9;
+      return orderA - orderB || pct(b.data) - pct(a.data);
+    }
+    if (sort === 'salario-desc') {
+      const sa = salaryNum(a.type === 'vacante' ? a.data : a.data);
+      const sb = salaryNum(b.type === 'vacante' ? b.data : b.data);
+      return sb - sa || pct(b.data) - pct(a.data);
+    }
+    if (sort === 'fecha-publicacion-desc') {
+      const da = pubDate(a.type === 'vacante' ? a.data : a.data);
+      const db = pubDate(b.type === 'vacante' ? b.data : b.data);
+      return db.localeCompare(da) || a.data['Nº fila'] - b.data['Nº fila'];
+    }
+    if (sort === 'numero-asc') return Number(a.data['Nº fila']) - Number(b.data['Nº fila']);
+    if (sort === 'empresa-asc') return String(a.type === 'vacante' ? a.data.Empresa : a.data.Empresa || '').localeCompare(String(b.type === 'vacante' ? b.data.Empresa : b.data.Empresa || ''), 'es');
+    if (sort === 'fecha-desc') return String(b.data['Última revisión'] || '').localeCompare(String(a.data['Última revisión'] || ''));
+    return 0;
+  });
+  $('jobs-body').innerHTML = result.map((e, i) => {
+    const d = e.data;
+    const isJob = e.type === 'vacante';
+    // Determinar estado de visualización para candidatos
+    let displayEstado;
+    if (isJob) {
+      displayEstado = d.Postulada ? 'Postulada' : d.Estado;
+    } else {
+      displayEstado = candidateStatus(d);
+    }
+    // Links públicos - mostrar links conocidos
+    let publicLinks = '';
+    const knownLinks = [];
+    if (isJob && isKnown(d['Link original']) && String(d['Link original']).startsWith('http')) {
+      knownLinks.push(`<a class="button-link" href="${esc(d['Link original'])}" target="_blank" rel="noopener">Original</a>`);
+    }
+    // Agregar links públicos comunes según fuente
+    if (isKnown(d.Fuente)) {
+      const src = String(d.Fuente).toLowerCase();
+      if (src.includes('chiletrabajos') || src.includes('chile')) {
+        knownLinks.push('<a class="button-link small" href="#" target="_blank" rel="noopener">ChileTrabajos</a>');
+      }
+      if (src.includes('getonbrd') || src.includes('get on brd')) {
+        knownLinks.push('<a class="button-link small" href="#" target="_blank" rel="noopener">GetOnBrd</a>');
+      }
+      if (src.includes('linkedin')) {
+        knownLinks.push('<a class="button-link small" href="#" target="_blank" rel="noopener">LinkedIn</a>');
+      }
+    }
+    // Para candidatos, mostrar fuente y link original
+    if (!isJob) {
+      const cLink = isKnown(d['Link original']) && String(d['Link original']).startsWith('http') ? `<a class="button-link small" href="${esc(d['Link original'])}" target="_blank" rel="noopener">Original</a>` : '';
+      knownLinks.push(cLink);
+    }
+    return `
+      <tr class="${isClosedRow(e) ? 'closed' : ''}" data-type="${isJob ? 'vacante' : 'candidato'}">
+        <td class="num" data-label="Nº">${esc(d['Nº fila'])}</td>
+        <td data-label="Cargo">
+          <strong>${esc(isJob ? d.Cargo : d.Cargo || d.title || 'Sin cargo')}</strong>
+          <span class="type-badge ${norm(d['Match con perfil'] || '').replace(/\s+/g, '-')}">${isJob ? (d['Match con perfil'] || 'No evaluado') : (d['Match con perfil'] || 'No evaluado')}</span>
+          ${isJob ? '' : `<small class="muted">(${esc(d.Fuente || '')})</small>`}
+        </td>
+        <td data-label="Empresa">${esc(isJob ? d.Empresa : d.Empresa || d.company || 'Empresa desconocida')}</td>
+        <td data-label="Match">${matchBadgeCls(isJob ? (d['Match con perfil'] || 'No evaluado') : (d['Match con perfil'] || 'No evaluado'))}</td>
+        <td data-label="Ranking"><strong>${esc(isJob ? rankingOf(d) : (isClosedCandidato(d) ? 'E' : safe(d.Ranking, UNKNOWN)))}</strong></td>
+        <td data-label="Familia">${esc(isJob ? familiaOf(d) : cFamilia)}</td>
+        <td data-label="Área">${esc(isJob ? areaOf(d) : cArea)}</td>
+        <td data-label="Estado">${esc(displayEstado)}${d.Postulada && d['Postulada el'] ? `<small>${esc(d['Postulada el'])}</small>` : ''}<small class="${reviewStateOf(d)==='stale' ? 'warn' : 'muted'}">${isJob ? reviewLabel(d) : reviewCandidateLabel(d)}</small></td>
+        <td data-label="Modalidad">${esc(isJob ? d.Modalidad : norm(d.Modalidad) || 'No verificado')}${isKnown(d.Tipo) ? `<small>${esc(d.Tipo)}</small>` : ''}</td>
+        <td data-label="Ubicación">${esc(isJob ? d.Ubicación : d['Ubicación'] || d.location || 'Sin ubicación')}</td>
+        <td data-label="Salario">${esc(isJob ? d.Salario : d.Salario || d.salario || 'N/A')}</td>
+        <td data-label="Inclusión / ley">
+          <strong>${esc(isJob ? safe(d['Norma/ley mencionada'], 'No verificado') : safe(d['Norma/ley mencionada'], 'No verificado'))}</strong>
+          <small>Mención: ${esc(isJob ? safe(d['Mención inclusión en oferta'], 'No verificado') : safe(d['Mención inclusión en oferta'], 'No verificado'))} · Cumplimiento: ${esc(isJob ? safe(d['Ley inclusión'] ?? d['Ley inclusión'], 'No verificado') : safe(d['Ley inclusión'], 'No verificado'))}</small>
+        </td>
+        <td class="actions" data-label="Acciones">
+          ${knownLinks.join(' ')}
+          ${isJob ? '' : `<button type="button" class="button-link small" data-detail="${i}" title="Ver detalle">Ver</button>`}
+        </td>
+      </tr>`;
+  }).join('');
+}
+
+// Helper: revisar si candidato está "cerrado"
+function isClosedCandidato(cand) {
+  const e = String(cand.Estado || '').trim();
+  return e === 'Descartada' || e === 'Expirada' || e === 'Cerrada';
+}
+
+// Helper: área de candidato
+function areaOfCandidate(cand) {
+  const hay = norm([cand.Cargo, cand.Empresa, cand.Tags, cand.Resumen, cand.Tipo, cand.Notas].join(' '));
+  if (/(disen|diseñ|ux|ui|figma|grafico|gráfico|branding)/.test(hay)) return 'Diseño';
+  if (/(program|desarroll|developer|software|frontend|front end|backend|back end|full stack|fullstack|react|python|java|node|.net|php|laravel|angular|vue|qa automation|qa automat|automatizaci)/.test(hay)) return 'Programación';
+  if (/(soporte|mesa de ayuda|helpdesk|service desk|infraestructura|redes|sistemas|devops|sre|ciberseguridad|seguridad de la informacion)/.test(hay)) return 'Soporte TI';
+  if (/(datos|data|analista de datos|bi|power bi|ia|machine learning|ml|inteligencia artificial)/.test(hay)) return 'Datos';
+  if (/(administra|inventario|logistica|logística|compras|contab|rrhh|recursos humanos|operacion|operación|bodega)/.test(hay)) return 'Administración';
+  return 'Otro';
+}
+
+// Helper: match candidato
+function conditionMatchCandidate(cand, condition) {
+  if (!condition) return true;
+  const text = norm([cand.Cargo, cand.Empresa, cand.Tags, cand.Resumen, cand.Tipo, cand.Notas].join(' '));
+  const any = (terms) => terms.some((term) => text.includes(norm(term)));
+  if (condition === 'licencia-b') return any(['licencia b', 'licencia clase b', 'licencia de conducir', 'licencia conducir']);
+  if (condition === 'vehiculo') return any(['vehiculo propio', 'vehículo propio', 'movilidad propia']);
+  if (condition === 'traslado') return any(['traslado', 'movilidad', 'viatico', 'viático', 'kilometraje', 'combustible', 'vehiculo propio', 'vehículo propio']);
+  if (condition === 'alojamiento') return any(['alojamiento', 'arriendo', 'vivienda', 'hospedaje', 'casino', 'hotel', 'pensión', 'pension']);
+  if (condition === 'viajes') return any(['viaje', 'viajes', 'viajar', 'traslado', 'region', 'región']);
+  if (condition === 'noche') return any(['noche', 'nocturno', '4x4 noche', '7x7 noche', '24/7']);
+  if (condition === '7x7') return any(['7x7']);
+  if (condition === '7x2') return any(['7x2']);
+  if (condition === 'rotativo') return any(['rotativo', 'rotacion', 'rotación', 'turno', 'turnos', '4x4', '4x3', '5x2', '7x7', '7x2']);
+  if (condition === 'faena') return any(['faena', 'terreno', 'mina', 'minera', 'industrial', 'onsite', 'on-site', 'presencial en terreno']);
+  if (condition === 'salud') return any(['salud', 'fonasa', 'isapre', 'dental', 'vida', 'mutual', 'bienestar', 'medicina']);
+  if (condition === 'seguridad') return any(['seguridad', 'epp', 'prevencion', 'prevención', 'riesgo', 'incendio', 'altura', 'mina', 'industrial']);
+  return true;
+}
+
+// Helper: revisión label para candidato
+function reviewCandidateLabel(cand) {
+  const days = daysSinceReviewCandidate(cand);
+  if (days === null) return 'Sin fecha revisión';
+  if (days === 0) return 'Revisada hoy';
+  if (days === 1) return 'Revisada hace 1 día';
+  return `Revisada hace ${days} días`;
+}
+
+// Helper: días desde revisión para candidato
+function daysSinceReviewCandidate(cand) {
+  const raw = String(cand['Última revisión'] || cand['ultima_revision'] || '').trim();
+  const m = raw.match(/(20\d{2}-\d{2}-\d{2})/);
+  if (!m) return null;
+  const d = new Date(m[1] + 'T00:00:00Z');
+  if (Number.isNaN(d.getTime())) return null;
+  const now = new Date();
+  const today = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+  return Math.floor((today - d) / 86400000);
+}
+
 
 function cvTemplateText() {
   return [
@@ -1364,7 +1647,8 @@ function switchSubtab(name) {
     p.classList.toggle('active', on);
     p.hidden = !on;
   });
-  if (name === 'nuevos') renderCandidates();
+  if (name === 'nuevos') renderMixedTable();
+  else if (name === 'verificadas') renderJobs();
 }
 
 function switchTab(name) {
@@ -1401,7 +1685,16 @@ for (const btn of document.querySelectorAll('.subtab')) {
   });
 }
 markActiveTab(document.querySelector('.tab.active'));
-const tabsNav = document.querySelector('nav[aria-label="Secciones"]');
+
+ // Initial render based on active subtab
+ const activeSubtab = document.querySelector('.subtab.active');
+ if (activeSubtab) {
+   const subtabName = activeSubtab.dataset.subtab;
+   if (subtabName === 'nuevos') renderMixedTable();
+   else renderJobs();
+ }
+
+ const tabsNav = document.querySelector('nav[aria-label="Secciones"]');
 tabsNav?.addEventListener('keydown', (event) => {
   if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
   const tabs = [...tabsNav.querySelectorAll('.tab')];
