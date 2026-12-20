@@ -1622,9 +1622,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de RemoteOK filtrado por ubicación/remoto global; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 RemoteOK activa. Cargo: Licensing Coordinator (Contractor). Empresa: Duolingo. Worldwide remoto, contrato 20h/semana 3 meses. USD 90k-170k (rango listado). Requiere 5+ años en licensing/consumer products/entertainment; coordinación stakeholders/timezones; Slack/trackers.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): rol licensing senior (5+ años), no TI soporte/datos jr; no calce."
     },
     {
       "Cargo": "Tecnico Telecomunicaciones Licencia C Para Santiago",
@@ -1836,9 +1839,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Remotive filtrado por Chile/LATAM/Americas/Worldwide; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Remotive activa (still hiring). Cargo: Remote Office Assistant. Empresa: Coalition Technologies. Worldwide remoto, full-time (PT hours). USD 35.3k-52k/año. Rol admin/bookkeeping/billing/data entry/marketing support; requiere comunicación, organización, 40h semana horario PT; deseable Excel/Sheets/QuickBooks.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): rol administrativo/marketing/bookkeeping, no TI soporte/datos jr; no calce perfil."
     },
     {
       "Cargo": "Inside Sales Contractor",
@@ -5789,9 +5795,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Asistente Administrativo - área de operaciones. Empresa: COMERCIAL ELEMENT. Santiago (San Bernardo), presencial. Full-time. $650.000. Publicada 2026-12-18, expira 2027-03-03. Requiere 2-3 años experiencia tareas similares; técnico logística/adm empresas/RRHH; Excel intermedio.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): rol administrativo-operativo/logística, no TI soporte/datos; no calce."
     },
     {
       "Cargo": "Asistente De Bodega Reemplazo",
@@ -5815,9 +5824,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Asistente de Bodega (Reemplazo). Empresa: Empleos SCL 2026 (Valparaíso). Viña del Mar, presencial. Full-time (2 meses renovable). $580.000. Publicada 2026-12-18, expira 2027-03-03. Requiere experiencia bodega; licencia B vigente indispensable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): rol bodega/logística, no TI; no calce."
     },
     {
       "Cargo": "Chofer Clase B",
@@ -6416,9 +6428,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Arquitecto/a de Integraciones – GCP. Empresa: Factor IT. Santiago, híbrido. Full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 5+ años arquitectura integraciones; GCP (Apigee/PubSub/Cloud Run), APIs/microservicios/EDA, IAM/OAuth2, Terraform/CI/CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): senior arquitectura integraciones GCP (5+ años); no calce junior."
     },
     {
       "Cargo": "Data Analyst (Microsoft + IA)",
@@ -6555,9 +6570,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Applied Scientist. Empresa: NeuralWorks. Santiago, híbrido. Full-time Semi Senior. Salario no informado. Publicada 2026-12-07. Requiere experiencia en evaluación de impacto causal (RCT/DiD/PSM), Python/R intermedio, SQL, inglés lectura papers.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): semi senior ciencia de datos/econometría, Santiago híbrido; no soporte TI junior/datos jr."
     },
     {
       "Cargo": "Senior Big Data Engineer (AWS + Snowflake)",
@@ -6685,9 +6703,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Actuario Sr. Empresa: BNP Paribas Cardif. Santiago híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-02. Requiere 3-4 años en actuariado/productos; Excel avanzado excluyente; inglés intermedio excluyente.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): actuarial senior (3-4 años), Santiago híbrido; no TI soporte/datos jr."
     },
     {
       "Cargo": "Ingeniero de Estudios Actuariales",
@@ -8664,9 +8685,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Arquitecto/a de Infraestructura y Redes – Cisco. Empresa: SONDA. Santiago, híbrido. Full-time Senior. Salario no informado. Publicada 2026-11-03. Requiere experiencia redes Cisco gran escala (>100 sedes), BGP/OSPF/SD-WAN/Meraki, CCNP deseable.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): senior arquitectura redes Cisco; no calce junior."
     },
     {
       "Cargo": "QA Automation Engineer",
@@ -8716,9 +8740,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Analista Calidad Faenadora San Vicente. Empresa: Agrosuper. San Vicente, O'Higgins, presencial. Full-time Semi Senior. USD 1000-1200/mes. Publicada 2026-11-03. Requiere Médico Veterinario o Ing. en Alimentos (excluyente); Excel avanzado; Power BI; presencial Lun-Vie.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): O'Higgins pero rol calidad alimentaria (no TI/soporte/datos), requiere Vet/Ing. Alimentos; no calce."
     },
     {
       "Cargo": "Consultor de Operaciones",
@@ -10577,9 +10604,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Administrador(a) de Contratos, Servicios Industriales - Región del Biobío. Empresa: Rabanal y Stenger. Concepción/Biobío, presencial/terreno, full-time. Salario no publicado. Publicada 2026-12-18, expira 2027-03-03. Requiere 8-10 años administración contratos; Ing. Civil/Industrial/Eléctrica; MS Project/ERP; licencia B.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12 lote 4): rol senior contratos industriales (8-10 años), Biobío presencial; no TI soporte/datos jr."
     },
     {
       "Cargo": "Vendedor Garzon",
