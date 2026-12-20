@@ -3753,9 +3753,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Senior Data Analyst. Empresa: Welo Global. Remoto México, full-time. Salario no divulgado (estimación mercado USD 45k-70k/año). Publicada 2026-12-18, aplicar antes 2027-01-18. Requiere 5-10 años; SQL, Python, ETL/ELT; Power BI/Tableau/Looker; inglés fluido.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): data analyst senior (5-10 años) remoto solo México; no junior/Chile."
     },
     {
       "Cargo": "Hydrus - Voice Contributor - Spanish (Latin America) - Argentina",
@@ -4798,9 +4801,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Jobicy activa. Cargo: Niva – Software Engineer (founding). Empresa: Silver.dev / Niva. Remoto (Brasil o Argentina), full-time. USD 90k-120k/año. Publicada 2026-12-14, aplicar antes 2027-01-13. Requiere 5+ años Ruby on Rails; Python/JS; DB relacionales.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): founding software engineer senior (5+ años) remoto Brasil/Argentina (no Chile); no junior."
     },
     {
       "Cargo": "Magazine Designer",
@@ -6056,9 +6062,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Full-Stack Engineer. Empresa: Cocoon. Remoto (Sudamérica/Centroamérica), full-time Senior. USD 6700-8350/mes. Publicada 2026-12-15. Requiere 7+ años ingeniería software; TypeScript/React; PostgreSQL y Node.js o Java/Spring Boot; experiencia IA/LLM.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack engineer senior (7+ años) remoto LatAm; no junior."
     },
     {
       "Cargo": "Desarrollador/a Back-end – Integraciones (APIs y Eventos)",
@@ -6169,9 +6178,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Tech Lead Salesforce Senior. Empresa: Continuum. Santiago híbrido (3 días presenciales), jornada completa Senior. USD 2900-4200/mes. Publicada 2026-12-17. Requiere 5+ años desarrollo y 2+ liderando; Salesforce en producción (Apex, LWC/Aura, Flows).",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): tech lead Salesforce senior híbrido Santiago; no junior."
     },
     {
       "Cargo": "Tech Lead SAP BTP Senior",
@@ -6195,9 +6207,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Tech Lead SAP BTP Senior. Empresa: Continuum. Santiago híbrido (3 días presenciales), jornada completa Senior. USD 3300-4200/mes. Publicada 2026-12-17. Requiere 6+ años desarrollo y 2+ liderando; SAP BTP en producción (CAP Node.js, SAPUI5/Fiori, HANA Cloud).",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): tech lead SAP BTP senior híbrido Santiago; no junior."
     },
     {
       "Cargo": "Senior Developer AWS & Python",
@@ -6279,9 +6294,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Tech Lead (Full-Stack)+IA Agéntica. Empresa: BC Tecnología. Remoto Chile, full-time Senior. USD 3000-3600/mes. Publicada 2026-12-17. Requiere perfil senior/Tech Lead hands-on; desarrollo full-stack; liderazgo técnico; IA/agentes/LLMs.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): tech lead full-stack senior remoto Chile; no junior."
     },
     {
       "Cargo": "Desarrollador Full-Stack (React, Python, Django)",
@@ -6479,9 +6497,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior Software Engineer – Integraciones (Crawler). Empresa: Checkr. Santiago híbrido (3 días oficina), full-time Senior. USD 3800-4400/mes. Publicada 2026-12-02. Requiere 5+ años backend producción; Python avanzado; redes/HTTP/TLS; inglés B2+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): software engineer senior backend (5+ años) híbrido Santiago; no junior."
     },
     {
       "Cargo": "Data Scientist Senior – AWS / SageMaker / Python",
@@ -9499,9 +9520,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior UX/UI Lead. Empresa: Niuro. Remoto (Sudamérica/Centroamérica/México), full-time Senior. USD 3000-3500/mes. Publicada 2026-11-05. Requiere 5+ años UX/UI; liderazgo hands-on; analítica funnels/A-B testing; inglés B2+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): UX/UI lead senior (5+ años) remoto LatAm; no TI soporte/datos jr."
     },
     {
       "Cargo": "UX/UI Designer",
@@ -9725,9 +9749,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Semi Senior. Empresa: BC Tecnología. Santiago híbrido, freelance contractor Semi Senior. Salario no informado. Publicada 2026-02-03. Requiere 3+ años Product/UX Design; Figma; investigación UX; portafolio.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product designer semi senior (3+ años); no TI soporte/datos."
     },
     {
       "Cargo": "Diseñador UX/UI",
@@ -9780,9 +9807,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Designer Semi Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. USD 2200-2500/mes. Publicada 2025-12-26. Requiere 3+ años UX/UI y productos digitales; portfolio; prototipos/Figma.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product designer semi senior (3+ años); no TI soporte/datos."
     },
     {
       "Cargo": "Jefe de Proyectos de Implementación",
@@ -9951,9 +9981,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Senior E-commerce Project Manager (Shopify + Klaviyo). Empresa: Complete Breakfast. Remoto (Sudamérica/Centroamérica), full-time Senior. USD 3800-4300/mes. Publicada 2026-12-10. Requiere 5+ años PM e-commerce; Shopify y Klaviyo hands-on; inglés C1+.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): e-commerce PM senior (5+ años) remoto LatAm; no TI soporte/datos jr."
     },
     {
       "Cargo": "Product Owner",
@@ -10035,9 +10068,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product and Operations Lead. Empresa: NeuralWorks. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere experiencia en producto/negocios/operaciones/emprendimiento; productos tech; trabajo en terreno.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product/operations lead senior; no TI soporte/datos jr."
     },
     {
       "Cargo": "Product Owner",
@@ -10206,9 +10242,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Scrum Master Senior. Empresa: BC Tecnología. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-11-25. Requiere 5-7 años como Scrum Master (3+ en rol senior/Agile Coach); certificación vigente (CSM/A-CSM/PSM/SAFe/PMI-ACP).",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): scrum master senior (5-7 años) presencial Santiago; no TI soporte/datos jr."
     },
     {
       "Cargo": "Jefe de Proyectos TI",
@@ -10319,9 +10358,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Technical Project Manager. Empresa: Dynamic Devs. Santiago híbrido, full-time. Salario no informado. Publicada 2026-11-18. Requiere 2-3 años en gestión de proyectos/TPM tech; Scrum/Kanban; Jira/Trello/Notion; familiaridad QA/pipelines/cloud/APIs.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): technical project manager (2-3 años) híbrido Santiago; no soporte/datos jr."
     },
     {
       "Cargo": "Business Analyst de Procesos (Agile, Kpis & IA)",
@@ -10693,9 +10735,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Product Delivery Manager (Product Manager Pagos). Empresa: Vita Solutions SPA. Santiago híbrido, full-time Senior. USD 2500-3500/mes. Publicada 2026-09-11. Requiere 4+ años en producto, 2+ en pagos/fintech/infra B2B con APIs; SQL y métricas; inglés avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): product manager pagos senior (4+ años) fintech; no TI soporte/datos jr."
     },
     {
       "Cargo": "Product Owner Salud",
@@ -10837,9 +10882,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: PMO / VMO Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-07-23. Requiere 8+ años PMO/VMO/Gestión Portafolio TI; PMP/PMI-ACP o PRINCE2 (excluyente); CAPEX/OPEX; Power BI.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): PMO/VMO senior (8+ años) híbrido Santiago; no TI soporte/datos jr."
     },
     {
       "Cargo": "Product Owner (PO) | Tech Management – Banca Transaccional",
@@ -10892,9 +10940,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: PMO Senior. Empresa: BC Tecnología. Santiago híbrido, full-time Senior. Salario no informado. Publicada 2026-06-30. Requiere 5+ años como PMO Senior/Project Portfolio Manager; PMP o PRINCE2 (excluyente); Jira/Azure DevOps/MS Project.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): PMO senior (5+ años) híbrido Santiago; no TI soporte/datos jr."
     },
     {
       "Cargo": "Product Owner Retail",
@@ -11034,9 +11085,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Project Manager Operations. Empresa: Signant Health. Remoto (solo residentes en Chile y México), full-time Senior. Salario no informado. Publicada 2026-05-11. Requiere experiencia gestionando proyectos end-to-end en industria regulada (Pharma/Healthcare/CRO); SDLC; Jira/MS Project.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): project manager operations senior (industria regulada) remoto Chile/México; no soporte/datos jr."
     },
     {
       "Cargo": "Gestor de Proyectos / Facilitador",
@@ -11835,9 +11889,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Technical Lead IA (Cloud AWS, Arquitectura & Desarrollo). Empresa: CoyanServices. Remoto Sudamérica, freelance contractor Senior. Salario no informado. Publicada 2026-12-16. Requiere liderazgo técnico IA/Cloud; AWS (Lambda, Bedrock, S3); Python, SQL; arquitectura/CI/CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): technical lead IA/cloud senior remoto LatAm; no junior."
     },
     {
       "Cargo": "Semi Senior Developer Back-end Golang (Bilingüe)",
@@ -12122,9 +12179,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Líder Técnico Full-Stack Senior. Empresa: BC Tecnología. Santiago presencial, full-time Senior. Salario no informado. Publicada 2026-12-10. Requiere 5+ años dev empresarial; 2+ años liderando equipos; .NET 8/Java Spring/TS; SQL Server y Oracle.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): líder técnico full-stack senior (5+ años) presencial Santiago; no junior."
     },
     {
       "Cargo": "Líder Técnico",
