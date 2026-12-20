@@ -35,7 +35,7 @@ jobs:
 
       - name: Build promotables queue
         env:
-          PROMOTABLES_LIMIT: ${{ github.event.inputs.limit || '30' }}
+          PROMOTABLES_LIMIT: ${{ github.event.inputs.limit || '120' }}
           PROMOTABLES_OFFSET: ${{ github.event.inputs.offset || '0' }}
         run: node scripts/build-promotables.mjs "$PROMOTABLES_LIMIT" "$PROMOTABLES_OFFSET"
 

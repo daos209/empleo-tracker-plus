@@ -106,7 +106,12 @@ function saveCandidate(item) {
     'Última detección': today,
     VerificacionEstado: previous?.VerificacionEstado || item.VerificacionEstado || null,
     VerificacionFecha: previous?.VerificacionFecha || item.VerificacionFecha || null,
-    VerificacionNota: previous?.VerificacionNota || item.VerificacionNota || null
+    VerificacionNota: previous?.VerificacionNota || item.VerificacionNota || null,
+    EstadoRevision: previous?.EstadoRevision || item.EstadoRevision || '',
+    FechaRevision: previous?.FechaRevision || item.FechaRevision || '',
+    NotaRevision: previous?.NotaRevision || item.NotaRevision || '',
+    PromovidoAVacanteId: previous?.PromovidoAVacanteId || item.PromovidoAVacanteId || '',
+    PromovidoEl: previous?.PromovidoEl || item.PromovidoEl || ''
   };
   storedCandidates.set(key, record);
   if (!discovered.some((candidate) => candidateKey(candidate) === key)) discovered.push(record);
