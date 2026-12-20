@@ -5911,9 +5911,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Back-end – Integraciones (APIs y Eventos). Empresa: WiTi. Remoto LatAm, full-time Semi Senior. Salario no informado. Publicada 2026-12-18. Requiere 3+ años backend; Node.js+TypeScript; APIs REST; colas/mensajería (Kafka/RabbitMQ/SQS); SQL relacional.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): backend integraciones semi senior (3+ años), remoto LatAm; no junior."
     },
     {
       "Cargo": "Ingeniero(a) Junior de Software y Robótica",
@@ -6122,9 +6125,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack (React, Python, Django). Empresa: Magnet. Santiago presencial, full-time Junior. USD 1800-2100/mes. Publicada 2026-12-17. Requiere 0-3 años (acepta recién egresados con proyectos/prácticas relevantes); React excluyente; Python/Django deseable.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): junior dev (0-3 años) presencial Santiago; rol desarrollo web (no soporte/datos jr) ni O'Higgins/remoto. Acepta recién egresados con proyectos/prácticas relevantes (no es práctica). No promovido."
     },
     {
       "Cargo": "Desarrollador Senior Node.js",
@@ -6174,9 +6180,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Back-end. Empresa: 3IT (Banchile). Santiago híbrido (1 día/mes presencial), full-time Semi Senior. USD 1800-2000/mes. Publicada 2026-12-17. Requiere 3-5 años sector bancario; Java 7, Spring MVC, Oracle WebLogic, REST/SOAP.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): backend bancario 3-5 años; no junior."
     },
     {
       "Cargo": "Lead Front-end Engineer (React/.NET)",
@@ -6556,9 +6565,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist. Empresa: NeuralWorks. Santiago híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-07. Requiere 4+ años Data Scientist/Engineer; Python, SQL avanzado, ML end-to-end.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Data Scientist senior (4+ años); no junior."
     },
     {
       "Cargo": "Applied Scientist",
@@ -6961,9 +6973,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Scientist – Analítica Avanzada. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. USD 2000-2400/mes. Publicada 2026-11-05. Requiere experiencia forecasting series de tiempo en producción; Python sólido, SQL.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): Data Scientist forecasting semi senior; no junior."
     },
     {
       "Cargo": "Data Engineer – Plataforma de Datos",
@@ -7166,9 +7181,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Governance GCP. Empresa: DSAC Chile. Remoto Chile (LATAM). Full-time Senior. Salario no publicado. Publicada 2026-10-24. Requiere 5+ años datos y 3+ en gobierno/calidad de datos; GCP (BigQuery/Dataplex/DLP/IAM), SQL avanzado.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): senior gobierno de datos (5+ años); no junior."
     },
     {
       "Cargo": "Desarrollador .NET ETL",
@@ -7192,9 +7210,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador .NET ETL. Empresa: BC Tecnología. Santiago híbrido, full-time Semi Senior. Salario no publicado. Publicada 2026-10-23. Requiere experiencia .NET/C#, ETL, SQL, stored procedures; deseable SSIS/Azure Data Factory.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): dev .NET/ETL semi senior; no soporte/datos jr."
     },
     {
       "Cargo": "Ingeniero/a de Datos GCP",
@@ -7409,9 +7430,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Data Operational Engineer. Empresa: TIMINING. Santiago híbrido, full-time Semi Senior. Salario no publicado. Publicada 2026-10-14. Requiere 2+ años; pipelines ETL; Python/SQL avanzado; Airflow/Dagster; turnos 24/7.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): semi senior ETL/operación 24/7 (2+ años); no calce."
     },
     {
       "Cargo": "Business Analyst (PO)",
@@ -8707,9 +8731,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack DevOps. Empresa: Agilesoft SpA (Yoursoft). Santiago híbrido (1 día presencial), full-time Semi Senior. Salario no informado. Publicada 2026-11-05. Requiere experiencia sólida Java Spring Boot, Node.js/React, CI/CD, Terraform, Docker/K8s, cloud.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack/devops semi senior; no junior."
     },
     {
       "Cargo": "Arquitecto/a de Infraestructura y Redes – Cisco",
@@ -10921,9 +10948,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica). Empresa: WiTi. Remoto LatAm, full-time Senior. Salario no informado. Publicada 2026-12-18. Requiere 5+ años full stack; React/Next.js/TS; Node.js; uso agentes IA en desarrollo.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack senior (5+ años) IA agéntica, remoto LatAm; no junior."
     },
     {
       "Cargo": "Business Analyst de Procesos & IA",
@@ -11109,9 +11139,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Desarrollador/a Frontend React + TypeScript + Azure. Empresa: RyC Consultores. Santiago Las Condes, híbrido, full-time. Salario no publicado. Publicada 2026-12-10, expira 2027-02-23. Requiere 3+ años frontend; React 18+, TypeScript, testing, Azure DevOps.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): frontend React 3+ años; no junior."
     },
     {
       "Cargo": "Desarrollador A Backend C Net Azure",
@@ -11135,9 +11168,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 ChileTrabajos activa. Cargo: Desarrollador/a Backend C# + .NET + Azure. Empresa: RyC Consultores. Santiago Las Condes, híbrido, full-time. Salario no publicado. Publicada 2026-12-10, expira 2027-02-23. Requiere 3+ años backend .NET/C#; APIs REST; EF Core; Azure; CI/CD.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): backend .NET 3+ años; no junior."
     },
     {
       "Cargo": "Analista De Procesos Y Funcional Jr Proyecto 2027",
@@ -11320,9 +11356,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack. Empresa: nviro. Santiago híbrido, full-time Junior. USD 1400-1800/mes. Publicada 2026-12-14. Requiere al menos 1 año experiencia; JS, SQL (ideal PostgreSQL), Git, Linux, inglés leído/escrito; plus React/Docker/AWS.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): dev full-stack junior (1 año) híbrido Santiago; calce parcial TI pero no soporte/datos jr ni O'Higgins/remoto. No promovido."
     },
     {
       "Cargo": "Product Engineer Trac",
@@ -11398,9 +11437,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a de Software. Empresa: LeytonMedia. Santiago híbrido, full-time Semi Senior. USD 2100-2500/mes. Publicada 2026-12-10. Requiere experiencia en desarrollo (ideal C#/.NET), BD relacionales, APIs REST, Git.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): dev .NET semi senior, híbrido Santiago; no junior."
     },
     {
       "Cargo": "Full-Stack Tech Lead (Nuxt / GCP)",
@@ -11687,9 +11729,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador(a) de Software. Empresa: Outliers capital. Santiago Vitacura híbrido, full-time Junior. USD 1200-1800/mes. Publicada 2026-12-16. Requiere 1-4 años; TypeScript/Node.js (NestJS); SQL/PostgreSQL; experiencia productos financieros; uso herramientas IA.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): junior dev (1-4 años) híbrido Santiago; pide experiencia en finanzas y rol desarrollo (no soporte/datos jr). No promovido."
     },
     {
       "Cargo": "Automation Engineer",
@@ -11742,9 +11787,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack IA. Empresa: 3IT. Santiago Las Condes presencial, full-time Senior. USD 1800-2000/mes. Publicada 2026-12-14. Requiere 4+ años; agentes IA; GCP; Python+Node.js; Next.js.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack IA senior 4+ años; no junior."
     },
     {
       "Cargo": "Ingeniero/a de Software",
@@ -11794,9 +11842,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack. Empresa: 3IT. Santiago Las Condes 100% presencial, full-time Semi Senior. USD 1800-2000/mes. Publicada 2026-12-14. Requiere 4+ años; GCP; Next.js/Vite; Python+Node.js; PostgreSQL/Firestore/BigQuery.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack semi senior 4+ años, presencial Santiago; no junior."
     },
     {
       "Cargo": "Desarrollador Front-end (Next.JS · React)",
@@ -11820,9 +11871,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Front-end (Next.JS · React). Empresa: WiTi. Santiago/Montevideo híbrido, full-time Senior. Salario no publicado. Publicada 2026-12-11. Requiere 5+ años web y 2+ años React/Next.js producción.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): frontend senior 5+ años; no junior."
     },
     {
       "Cargo": "Desarrollador/a de Software",
@@ -11846,9 +11900,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador/a de Software. Empresa: VR Group. Santiago híbrido (beneficio indica remoto desde Chile), full-time Semi Senior. USD 1800-2300/mes. Publicada 2026-12-11. Requiere 2+ años; JS/Java/Python/SQL; Spring Boot indispensable; APIs/microservicios; AWS.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): dev semi senior (2+ años) Spring Boot; modalidad mixta/remoto Chile no compensa seniority/stack."
     },
     {
       "Cargo": "Desarrollador/a Full-Stack Senior (NestJS · AWS · React)",
@@ -11924,9 +11981,12 @@ window.EMPLEO_CANDIDATES = {
       "Primera detección": "2026-12-17",
       "Última detección": "2026-12-18",
       "Notas": "Candidato detectado automáticamente; verificar original, vigencia, requisitos, condiciones, duplicado. No auto-postular.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "Verificado",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 GetOnBoard activa. Cargo: Desarrollador Full-Stack Java + AngularJS. Empresa: 3IT (Banco de Chile). Santiago híbrido (1 semana/mes presencial), full-time Semi Senior. USD 2500-2800/mes. Publicada 2026-12-10. Requiere 3-5 años banca; Angular 17+/AngularJS; Java 7+ Spring; Oracle PLSQL.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): full-stack banca 3-5 años; no junior."
     },
     {
       "Cargo": "Desarrollador(a) Full-Stack Senior",
