@@ -2,7 +2,7 @@
 
 on:
   schedule:
-    - cron: "0 */2 * * *" # cada 2 horas (UTC)
+    - cron: "0 * * * *" # cada 1 hora (UTC)
   workflow_dispatch:
 
 permissions:
