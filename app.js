@@ -1419,13 +1419,63 @@ tabsNav?.addEventListener('keydown', (event) => {
 
 // P1 UI toggles
 const advBtn = $('toggle-advanced-filters');
+const ADV_FILTER_IDS = ['familia','area','modalidad','contrato','scope-ubicacion','inclusion','mencion-inclusion','norma-ley','condition','review-state','sort'];
+const ADV_DEFAULTS = { 'scope-ubicacion':'chile-latam', sort:'porcentaje-desc' };
+function activeAdvancedFilters() {
+  return ADV_FILTER_IDS.filter(id => {
+    const el = $(id); if (!el) return false;
+    const v = (el.value || '').trim();
+    const def = ADV_DEFAULTS[id] ?? '';
+    return v !== def;
+  }).map(id => {
+    const el = $(id);
+    const label = el?.closest('label')?.childNodes?.[0]?.textContent?.trim().replace(/\s+/g,' ') || id;
+    const text = el?.options?.[el.selectedIndex]?.text || el?.value || '';
+    return { id, label, text };
+  });
+}
+function renderActiveFilters() {
+  const box = $('active-filters');
+  const countEl = $('filters-summary-count');
+  const items = activeAdvancedFilters();
+  const n = items.length;
+  if (countEl) countEl.textContent = n ? `(${n} filtro${n===1?'':'s'} avanzado${n===1?'':'s'} activo${n===1?'':'s'})` : '';
+  if (advBtn) {
+    const open = advBtn.getAttribute('aria-expanded') === 'true';
+    advBtn.textContent = open ? `Ocultar filtros${n?` (${n})`:''}` : `Más filtros${n?` (${n})`:''}`;
+  }
+  if (!box) return;
+  box.innerHTML = '';
+  if (!n) { box.hidden = true; return; }
+  box.hidden = false;
+  for (const it of items) {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'filter-chip';
+    chip.dataset.clearFilter = it.id;
+    chip.title = `Quitar filtro: ${it.label}`;
+    chip.textContent = `${it.label}: ${it.text} ×`;
+    box.appendChild(chip);
+  }
+}
 const setAdv = (show) => {
   document.querySelectorAll('[data-advanced="1"]').forEach(el => { el.hidden = !show; });
-  if (advBtn) advBtn.textContent = show ? 'Ocultar filtros avanzados' : 'Mostrar filtros avanzados';
   if (advBtn) advBtn.setAttribute('aria-expanded', show ? 'true' : 'false');
+  renderActiveFilters();
 };
 setAdv(false);
 if (advBtn) advBtn.addEventListener('click', () => setAdv(advBtn.getAttribute('aria-expanded') !== 'true'));
+document.addEventListener('click', (e) => {
+  const chip = e.target.closest('[data-clear-filter]');
+  if (!chip) return;
+  const id = chip.dataset.clearFilter;
+  const el = $(id);
+  if (!el) return;
+  el.value = ADV_DEFAULTS[id] ?? '';
+  renderActiveFilters();
+  saveFilterState('Filtro quitado.');
+  renderJobs();
+});
 const moreBtn = $('toggle-more-presets');
 const moreBox = $('more-presets');
 if (moreBtn && moreBox) moreBtn.addEventListener('click', () => {
@@ -1437,10 +1487,10 @@ $('clear-filters-top')?.addEventListener('click', () => { $('filters')?.reset();
 
 // Filters
 const filters = $('filters');
-filters.addEventListener('input', renderJobs);
-filters.addEventListener('change', () => { saveFilterState(); renderJobs(); });
-filters.addEventListener('reset', () => { clearFilterState('Filtros limpiados.'); setTimeout(renderJobs, 0); });
-for (const button of document.querySelectorAll('[data-preset]')) button.addEventListener('click', () => setPreset(button.dataset.preset));
+filters.addEventListener('input', () => { renderJobs(); renderActiveFilters(); });
+filters.addEventListener('change', () => { saveFilterState(); renderJobs(); renderActiveFilters(); });
+filters.addEventListener('reset', () => { clearFilterState('Filtros limpiados.'); setTimeout(() => { renderJobs(); renderActiveFilters(); }, 0); });
+for (const button of document.querySelectorAll('[data-preset]')) button.addEventListener('click', () => { setPreset(button.dataset.preset); setTimeout(renderActiveFilters, 0); });
 for (const button of document.querySelectorAll('[data-action="go-seguimiento"]')) button.addEventListener('click', () => { const tab = document.querySelector('[data-tab="seguimiento"]'); tab?.click(); });
 $('save-filters').addEventListener('click', () => { saveFilterState('Filtros guardados.'); showToast('Filtros guardados en este navegador.'); });
 $('export-jobs').addEventListener('click', exportJobsCsv);

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
   <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
-  <link rel="stylesheet" href="styles.css?v=537920c273">
+  <link rel="stylesheet" href="styles.css?v=b603a3453c">
 </head>
 <body>
   <script>
@@ -92,7 +92,7 @@
       <div id="stats" class="stats" aria-live="polite"></div>
 
       <details class="filters-wrap" open>
-        <summary>Filtros</summary>
+        <summary class="filters-summary">Filtros <span id="filters-summary-count" class="muted small"></span></summary>
       <form id="filters" class="filters">
         <label class="wide">Buscar
           <input id="search" type="search" placeholder="Nº, cargo, empresa, requisitos, palabra clave, ubicación">
@@ -107,9 +107,13 @@
           <select id="estado"><option value="">Todos</option><option>Abierta</option><option value="Por revisar">Por revisar</option><option>Postulada</option><option value="En proceso">En proceso</option><option>Cerrada</option><option>Expirada</option><option>Descartada</option></select>
         </label>
         <label>Ubicación <input id="ubicacion" type="search" placeholder="Santiago, Rancagua, Chile, LATAM"></label>
-        <div class="filter-actions wide">
-          <button id="toggle-advanced-filters" type="button" class="secondary">Mostrar filtros avanzados</button>
+        <div class="filter-actions wide filter-actions-main">
+          <button id="toggle-advanced-filters" type="button" class="secondary" aria-expanded="false">Más filtros</button>
+          <button type="reset" class="secondary">Limpiar</button>
+          <button id="save-filters" type="button" class="secondary">Guardar filtros</button>
+          <button id="export-jobs" type="button">Exportar CSV</button>
         </div>
+        <div id="active-filters" class="active-filters wide" aria-live="polite"></div>
         <label data-advanced="1">Familia
           <select id="familia"><option value="">Todas</option><option>TI</option><option>Adyacente</option><option value="No TI">No TI</option><option value="No evaluado">No evaluado</option></select>
         </label>
@@ -157,7 +161,6 @@
           </select>
         </label>
 
-        <div class="filter-actions wide" data-advanced="1"><button type="reset">Limpiar</button><button id="save-filters" type="button">Guardar filtros</button><button id="export-jobs" type="button">Exportar CSV</button></div>
       </form>
       </details>
       <p id="filters-status" class="muted" aria-live="polite"></p>
@@ -418,12 +421,12 @@ Saludos cordiales,
   <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
-  <script src="data/jobs.js?v=537920c273"></script>
-  <script src="data/companies.js?v=537920c273"></script>
-  <script src="data/contacts.js?v=537920c273"></script>
-  <script src="data/candidates.js?v=537920c273"></script>
-  <script src="data/source-report.js?v=537920c273"></script>
-  <script src="data/status.js?v=537920c273"></script>
-  <script src="app.js?v=537920c273"></script>
+  <script src="data/jobs.js?v=b603a3453c"></script>
+  <script src="data/companies.js?v=b603a3453c"></script>
+  <script src="data/contacts.js?v=b603a3453c"></script>
+  <script src="data/candidates.js?v=b603a3453c"></script>
+  <script src="data/source-report.js?v=b603a3453c"></script>
+  <script src="data/status.js?v=b603a3453c"></script>
+  <script src="app.js?v=b603a3453c"></script>
 </body>
 </html>
