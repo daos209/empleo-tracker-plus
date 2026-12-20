@@ -927,9 +927,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Technical Manager - Platform Services Mobile Foundations, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; technical manager senior Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Product Marketing Manager - LATAM",
@@ -1266,9 +1269,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sr. AI/ML Engineer (MXC), Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior AI/ML engineer México (no junior/Chile)."
     },
     {
       "Cargo": "Product Owner, Growth",
@@ -1379,9 +1385,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Full Stack Developer (Frontend-Focused) - Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; full stack dev México sin evidencia junior/Chile/O'Higgins."
     },
     {
       "Cargo": "Enterprise Customer Success Manager",
@@ -1434,9 +1443,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Software Engineer, AI Engineer (Brazil), Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior AI/software engineer Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Full Stack Developer (Frontend-Focused) - Brazil",
@@ -1460,9 +1472,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Full Stack Developer (Frontend-Focused) - Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; full stack dev Brasil sin evidencia junior/Chile/O'Higgins."
     },
     {
       "Cargo": "Software Engineer",
@@ -1544,9 +1559,12 @@
       "Primera detección": "2026-12-19",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Public Sector Strategic Account Executive - Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; sales sector público Brasil (no TI)."
     },
     {
       "Cargo": "Product Lead - Infrastructure",
@@ -2121,9 +2139,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sr. Product Marketing Manager, Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; marketing manager senior México (no TI)."
     },
     {
       "Cargo": "Account Executive, LATAM ( English and Portuguese/Spanish speaking)",
@@ -2347,9 +2368,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Principal DevOps Engineer, Brazil/Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; principal DevOps senior (no junior/Chile)."
     },
     {
       "Cargo": "QA Engineer",
@@ -2486,9 +2510,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Associate Quality Analyst - Generative AI Data Quality, Mexico.",
+      "EstadoRevision": "revisado_sin_calce_prioritario",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Revisado 2026-12-20 (V6-12): no verificable por acceso bloqueado; associate QA/data quality AI en México (no Chile/O'Higgins, sin evidencia de calce jr local). No promovido."
     },
     {
       "Cargo": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
@@ -2570,9 +2597,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Product Engineer (AI Driven), Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; product engineer Brasil sin evidencia junior/Chile/O'Higgins."
     },
     {
       "Cargo": "Applied AI Data Scientist (Brazil)",
@@ -3407,9 +3437,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Forward Deployed Engineer, Canada/Mexico/USA.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior engineer (no junior/Chile)."
     },
     {
       "Cargo": "Fuse - AI Engineer, People Operations",
@@ -3491,9 +3524,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Sr. Enterprise Account Executive, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; sales enterprise senior Brasil (no TI)."
     },
     {
       "Cargo": "The Mobile First Company - Senior/Staff Mobile Engineer",
@@ -3656,9 +3692,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: AIS Operations Specialist, Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; operations specialist México (no Chile/O'Higgins)."
     },
     {
       "Cargo": "Sr. VIP Relationship Manager, LatAm",
@@ -3853,9 +3892,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior Salesforce Engineer | Resellers Team, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior Salesforce engineer Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Senior Data Analyst",
@@ -3908,9 +3950,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Hydrus - Voice Contributor - Spanish (Latin America) - Argentina.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; contribución de voz (no TI)."
     },
     {
       "Cargo": "Hydrus - Voice Contributor - Spanish (Mexico)",
@@ -3934,9 +3979,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-19",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Hydrus - Voice Contributor - Spanish (Mexico), Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; contribución de voz (no TI)."
     },
     {
       "Cargo": "Platform Engineer - Compute",
@@ -4763,9 +4811,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior IBM Business Automation Workflow (BAW) Developer, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior IBM BAW developer Brasil (no junior/Chile)."
     },
     {
       "Cargo": "Accountant I - Mexico remote",
@@ -5128,9 +5179,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Account Manager, Brazil/Mexico.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; account manager comercial (no TI)."
     },
     {
       "Cargo": "Stardex - Full Stack Engineer",
@@ -5409,9 +5463,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior IBM Business Automation Workflow (BAW) Developer, Argentina/Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior IBM BAW developer (no junior/Chile)."
     },
     {
       "Cargo": "Product Manager - Administration & Governance",
@@ -5661,9 +5718,12 @@
       "Primera detección": "2026-12-18",
       "Última detección": "2026-12-18",
       "Notas": "Candidato de Jobicy filtrado por LATAM/Chile; no guardado como vacante verificada. Verificar original.",
-      "VerificacionEstado": null,
-      "VerificacionFecha": null,
-      "VerificacionNota": null
+      "VerificacionEstado": "No verificable",
+      "VerificacionFecha": "2026-12-20",
+      "VerificacionNota": "2026-12-20 Bloqueada/manual en cola B (Jobicy). Sin fetch público en esta pasada. Título/metadata: Senior IBM BPM Developer, Brazil.",
+      "EstadoRevision": "descartado_no_calce",
+      "FechaRevision": "2026-12-20",
+      "NotaRevision": "Descartado 2026-12-20 (V6-12): no verificable por acceso bloqueado; senior IBM BPM developer Brasil (no junior/Chile)."
     },
     {
       "Cargo": "AI Scientist (LATAM)",
