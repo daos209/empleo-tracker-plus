@@ -378,7 +378,7 @@ function renderMixedTable() {
     const cRanking = (isClosedCandidato(candidate) ? 'E' : safe(candidate.Ranking, UNKNOWN));
     if (rankingFilter && cRanking !== rankingFilter) continue;
     // Familia filter
-    const c Familia = safe(candidate['Familia de cargo'] || 'No evaluado', 'No evaluado');
+    const cFamilia = safe(candidate['Familia de cargo'] || 'No evaluado', 'No evaluado');
     if (familiaFilter && cFamilia !== familiaFilter) continue;
     // Área filter
     const cArea = areaOfCandidate(candidate);
