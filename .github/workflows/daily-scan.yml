@@ -23,7 +23,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
       - name: Search sources; candidates remain unverified
         run: node scripts/daily-scan.mjs
       - name: Validate data and generate browser files
