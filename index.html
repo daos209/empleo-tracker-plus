@@ -256,7 +256,9 @@
           <input id="profile-location" type="search" placeholder="Ej: Santiago, Rancagua, LATAM">
         </label>
       </div>
+      <input id="subject" type="text" placeholder="Asunto">
       <h3>Otras fuentes inclusivas</h3>
+      <span id="source-report">Fuentes verificadas</span>
       <div id="candidate-results"></div>
       <!-- profile-apply checkbox -->
       <label>
@@ -272,6 +274,18 @@
       <button id="profile-clear">Borrar perfil</button>
       <!-- profile-status status -->
       <div id="profile-status" class="muted"></div>
+      <div id="profile-modality" class="profile-modality-wrapper">
+        <label>Modalidad de búsqueda
+          <select id="profile-modality">
+            <option value="">Todas</option>
+            <option>Remoto</option>
+            <option>Híbrido</option>
+            <option value="Remoto+Hibrido">Remoto + Híbrido</option>
+            <option>Presencial</option>
+            <option value="Remoto + residencia">Remoto + residencia</option>
+          </select>
+        </label>
+      </div>
       <!-- career-examples container -->
       <div id="career-examples"></div>
     <button id="make-mailto" type="button">Crear enlaces `mailto`</button>

@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Buscador de empleo Chile + remoto/LATAM para cualquier carrera, oficio o cargo. Candidatos sin verificar, vacantes, contactos y borradores. Sin información personal incluida.">
+  <title>Empleo Tracker · Búsqueda por carrera u oficio</title>
+  <link rel="stylesheet" href="styles.css?v=8d100f2b63">
+</head>
+<body>
+  <script>
+  (function(){
+    window.__EMPLEO_ERRORS__=[];
+    function logErr(msg,src,line,col,err){
+      var entry={at:new Date().toISOString(),msg:String(msg||''),src:String(src||''),line:line||0,col:col||0,stack:String((err&&err.stack)||'').slice(0,1000)};
+      window.__EMPLEO_ERRORS__.push(entry);
+      try{console.error('[empleo-tracker]', entry.msg, entry.src+':'+entry.line+':'+entry.col, entry.stack);}catch(_){}
+    }
+    window.addEventListener('error', function(e){ logErr(e.message, e.filename, e.lineno, e.colno, e.error); }, true);
+    window.addEventListener('unhandledrejection', function(e){ var r=e.reason||{}; logErr('UnhandledRejection: '+(r.message||r), r.fileName||'', r.lineNumber||0, r.columnNumber||0, r); });
+  })();
+  </script>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <h1>Empleo Tracker</h1>
+    <p>Buscador reutilizable para cualquier carrera, oficio o cargo · Chile + remoto/LATAM · TI, adyacente y no TI</p>
+    <p class="notice"><strong>No auto-postular. No contacto automático. No inventar datos.</strong> Revisar cada vacante, contacto y mensaje antes de actuar. No scraping LinkedIn.</p>
+        <div id="readiness" class="readiness" role="status" aria-live="polite" hidden>
+      <div class="readiness-head"><strong id="readiness-label">Listo para uso</strong><span id="readiness-percent">100 %</span></div>
+      <progress id="readiness-bar" value="100" max="100">100 %</progress>
+      <small><span id="readiness-detail"></span> <span id="readiness-next"></span></small>
+    </div>
+  </header>
+
+  <nav aria-label="Secciones">
+    <button type="button" class="tab active" data-tab="vacantes">Vacantes</button>
+    <button type="button" class="tab" data-tab="seguimiento">Seguimiento</button>
+    <button type="button" class="tab" data-tab="perfil">Mi búsqueda</button>
+    <button type="button" class="tab" data-tab="empresas">Empresas</button>
+    <button type="button" class="tab" data-tab="contactos">Contactos</button>
+    <button type="button" class="tab" data-tab="diario">Cada día</button>
+  </nav>
+
+  <main id="contenido" tabindex="-1">
+    <section id="vacantes" class="panel active" aria-labelledby="vacantes-title">
+      <h2 id="vacantes-title">Vacantes</h2>
+        <div class="filters global-search-bar" aria-label="Búsqueda por cargo o categoría para esta persona">
+      <label>Buscar cargo / categoría (aplica a ambos) <input id="global-search" type="search" placeholder="Ej: soporte TI, contador, enfermería, logística"></label>
+      <label>Categoría rápida
+        <select id="global-category">
+          <option value="">Todas</option>
+          <option value="soporte ti helpdesk informatica sistemas">TI / Soporte / Sistemas</option>
+          <option value="desarrollador software programador web">TI / Desarrollo / Software</option>
+          <option value="datos analista bi qa testing">Datos / QA / Analista</option>
+          <option value="administrativo asistente secretaria oficina contabilidad recursos humanos">Administración / Oficina / RRHH</option>
+          <option value="educacion docente profesor aula">Educación / Docente</option>
+          <option value="salud enfermeria tecnico clinica hospital">Salud</option>
+          <option value="agricultura campo agronomo cosecha">Agricultura / Campo</option>
+          <option value="logistica bodega operaciones conductor mantencion tecnico">Logística / Operaciones / Oficios</option>
+          <option value="ventas comercial atencion cliente">Ventas / Comercial / Atención</option>
+          <option value="publico estado municipal gobierno">Sector público / Estado</option>
+          <option value="inclusion discapacidad">Inclusión / Discapacidad</option>
+          <option value="__other__">Otra (escribir arriba)</option>
+        </select>
+      </label>
+      <div class="filters-actions">
+        <button id="global-search-apply" type="button">Buscar en ambos</button>
+        <button id="global-search-clear" type="button" class="secondary">Limpiar búsqueda</button>
+      </div>
+      <p class="muted" id="global-search-note">Filtra Vacantes verificadas y Nuevos hallazgos al mismo tiempo. Los candidatos siguen siendo “sin verificar”.</p>
+      <p class="muted" id="global-search-summary" aria-live="polite" hidden></p>
+    </div>
+      <details class="help">
+        <summary>Qué significa cada valor</summary>
+        <ul>
+          <li><strong>Match con perfil:</strong> Alto / Medio / Bajo / No evaluado; no promesa de contratación.</li>
+          <li><strong>Ranking:</strong> A/B/C/D/E. Cerrada, expirada o descartada ⇒ E. No auto re-ranking.</li>
+          <li><strong>% ajuste (Porcentaje ingreso):</strong> 0–100 heurístico interno (no probabilidad real de contratación). Sirve para ordenar/priorizar; no es garantía. Cerrada/expirada/descartada ⇒ 0.</li>
+          <li><strong>Familia:</strong> TI / Adyacente / No TI / No evaluado.</li>
+          <li><strong>No verificado:</strong> no inventar salario, renta, contacto, salud, seguridad, traslado, alojamiento, viajes, licencia, ajustes, empleador legal, marca, requisitos, fuente, fecha, match ni cierre.</li>
+          <li><strong>Búsqueda amplia:</strong> se incluyen ofertas generales y empresas sin etiqueta de inclusión; la ausencia de etiqueta no excluye. <code>Ley inclusión=No verificado</code> es un dato pendiente, no un “No”.</li>
+          <li><strong>Ley inclusión=Sí:</strong> evidencia + empleador + tamaño + regla + obligación + credencial de discapacidad vigente; Ley N°21.015 art. 157 bis; empleador legal 100+; 1%; medidas alternativas verificadas.</li>
+          <li><strong>Bloqueo/error:</strong> <code>blocked</code>, <code>captcha</code>, <code>Cargando</code>, <code>Espere</code>, <code>Just a moment</code>, <code>403</code>, <code>404</code>, <code>DNS</code>, <code>TLS</code>, <code>rendering</code>, <code>no_matching</code>, <code>no_verified</code>, <code>source_conflict</code>, <code>query_limit</code>, <code>mcp_missing</code>; no equivale a cerrada ni expirada.</li>
+        </ul>
+      </details>
+    <div class="subtabs" role="tablist" aria-label="Tipo de vacantes">
+          <button type="button" class="subtab active" data-subtab="verificadas">Verificadas</button>
+          <button type="button" class="subtab" data-subtab="nuevos">Nuevos hallazgos</button>
+        </div>
+        <div id="subtab-verificadas" class="subpanel active">
+      <p class="muted">La búsqueda incluye <strong>todas las ofertas y empresas</strong>, estén o no etiquetadas como inclusivas. <strong>Ley inclusión=No verificado</strong> no excluye ni significa que la empresa no contrate personas con discapacidad.</p>
+      <div id="stats" class="stats" aria-live="polite" hidden></div>
+
+      <details class="filters-wrap" open>
+        <summary class="filters-summary">Filtros <span id="filters-summary-count" class="muted small"></span></summary>
+      <form id="filters" class="filters">
+        <label class="wide">Buscar
+          <input id="search" type="search" placeholder="Nº, cargo, empresa, requisitos, palabra clave, ubicación">
+        </label>
+        <label>Match
+          <select id="match"><option value="">Todos</option><option>Alto</option><option>Medio</option><option>Bajo</option><option value="No evaluado">No evaluado</option></select>
+        </label>
+        <label>Ranking
+          <select id="ranking"><option value="">Todos</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select>
+        </label>
+        <label>Estado
+          <select id="estado"><option value="">Todos</option><option>Abierta</option><option value="Por revisar">Por revisar</option><option>Postulada</option><option value="En proceso">En proceso</option><option>Cerrada</option><option>Expirada</option><option>Descartada</option></select>
+        </label>
+        <label>Ciudad/lugar <input id="ubicacion" type="search" placeholder="Santiago, Rancagua, Chile, LATAM"></label>
+        <div class="filter-actions wide filter-actions-main">
+          <button id="toggle-advanced-filters" type="button" class="secondary" aria-expanded="false">Más filtros</button>
+          <button type="reset" class="secondary">Limpiar</button>
+          <button id="save-filters" type="button" class="secondary">Guardar filtros</button>
+          <button id="export-jobs" type="button">Exportar CSV</button>
+        </div>
+                <div class="quick wide" data-advanced="1" aria-label="Presets avanzados">
+          <button type="button" data-preset="all">Todas</button>
+          <button type="button" data-preset="ab">Match=Alto</button>
+          <button type="button" data-preset="a-b">A/B verificados</button>
+          <button type="button" data-preset="ti">TI</button>
+          <button type="button" data-preset="adyacente">Adyacente</button>
+          <button type="button" data-preset="no-ti">No TI</button>
+          <button type="button" data-preset="contrato-sin-honorarios">Sin honorarios</button>
+          <button type="button" data-preset="revisar">Revisar (stale)</button>
+          <button type="button" data-preset="inclusion">Inclusión verificada</button>
+          <button type="button" data-preset="inclusion-unverified">Inclusión no verificada</button>
+          <button type="button" data-preset="mencion-si-ley-noverificada">Mención sí / Ley no verificada</button>
+          <button type="button" data-action="go-seguimiento">Seguimiento</button>
+        </div>
+        <div id="active-filters" class="active-filters wide" aria-live="polite"></div>
+        <label data-advanced="1">Familia
+          <select id="familia"><option value="">Todas</option><option>TI</option><option>Adyacente</option><option value="No TI">No TI</option><option value="No evaluado">No evaluado</option></select>
+        </label>
+        <label data-advanced="1">Área
+          <select id="area"><option value="">Todas</option><option value="Programación">Programación/Dev</option><option value="Diseño">Diseño/UX</option><option value="Soporte TI">Soporte TI</option><option value="Datos">Datos/IA</option><option value="Administración">Administración</option><option value="Otro">Otro</option></select>
+        </label>
+
+        <label data-advanced="1">Modalidad
+          <select id="modalidad"><option value="">Todas</option><option>Remoto</option><option>Híbrido</option><option value="Remoto+Hibrido">Remoto + Híbrido</option><option>Presencial</option><option value="Remoto + residencia">Remoto + residencia</option><option value="No verificado">No verificado</option></select>
+        </label>
+        <label data-advanced="1">Contrato
+          <select id="contrato"><option value="">Todos</option><option value="indefinido">Indefinido</option><option value="plazo-fijo">Plazo fijo</option><option value="proyecto">Proyecto/Temporal</option><option value="honorarios">Honorarios/Boleta</option><option value="sin-honorarios">Sin honorarios (contrato)</option><option value="no-verificado">No verificado</option></select>
+        </label>
+
+        <label data-advanced="1">Ubicación
+          <select id="scope-ubicacion">
+            <option value="chile-latam" selected>Chile/LATAM (default)</option>
+            <option value="global">Global (incluir worldwide)</option>
+          </select>
+        </label>
+        <label data-advanced="1">Inclusión (cumplimiento verificado)
+          <select id="inclusion"><option value="">Todas</option><option value="Sí">Sí verificado</option><option value="No verificado">No verificado</option><option value="No">No</option><option value="No aplica">No aplica</option></select>
+        </label>
+        <label data-advanced="1">Mención inclusión en oferta
+          <select id="mencion-inclusion"><option value="">Todas</option><option value="Sí">Sí (menciona)</option><option value="No">No (revisada, no menciona)</option><option value="No verificado">No verificado (por revisar)</option></select>
+        </label>
+        <label data-advanced="1">Norma/ley mencionada
+          <select id="norma-ley"><option value="">Todas</option><option value="Ley 21.015">Ley 21.015</option><option value="Ley 21.690">Ley 21.690</option><option value="Ley 21.275">Ley 21.275</option><option value="Otra">Otra (mención sin ley específica)</option><option value="No mencionada">No mencionada</option><option value="No verificado">No verificado</option></select>
+        </label>
+        <label data-advanced="1">Condición
+          <select id="condition">
+            <option value="">Todas</option><option value="licencia-b">Licencia B</option><option value="vehiculo">Vehículo propio</option><option value="traslado">Traslado</option><option value="alojamiento">Alojamiento</option><option value="viajes">Viajes</option><option value="noche">Noche</option><option value="7x7">7x7</option><option value="7x2">7x2</option><option value="rotativo">Turnos / rotativo</option><option value="faena">Faena / terreno</option><option value="salud">Salud</option><option value="seguridad">Seguridad</option>
+          </select>
+        </label>
+        <label data-advanced="1">Revisión
+          <select id="review-state">
+            <option value="">Todas</option>
+            <option value="stale">Requiere revisión (+14 días / sin fecha)</option>
+            <option value="recent">Revisada hace &lt;=14 días</option>
+          </select>
+        </label>
+        <label data-advanced="1">Orden
+          <select id="sort">
+            <option value="porcentaje-desc">% ajuste ↓</option><option value="porcentaje-asc">% ajuste ↑</option><option value="ranking-asc">Ranking A→E</option><option value="salario-desc">Salario ↓ (estimado)</option><option value="fecha-publicacion-desc">Publicación reciente</option><option value="numero-asc">Nº fila</option><option value="empresa-asc">Empresa A→Z</option><option value="fecha-desc">Revisión reciente</option>
+          </select>
+        </label>
+
+      </form>
+      </details>
+      <p id="filters-status" class="muted" aria-live="polite"></p>
+
+                        <div class="quick" aria-label="Filtros rápidos">
+        <button type="button" data-preset="open">Abiertas</button>
+        <button type="button" data-preset="prioridad">Prioridad hoy</button>
+        <button type="button" data-preset="ohiggins">O'Higgins</button>
+        <button type="button" data-preset="remoto">Remoto / LATAM</button>
+        <button type="button" data-preset="cerrada">Cerradas</button>
+      </div>
+<p id="result-count" class="muted" aria-live="polite"></p>
+      <div class="action-bar" aria-label="Acciones">
+        <button type="button" data-preset="postular" class="primary">Postular (abiertas)</button>
+        <button id="export-jobs-top" type="button">Exportar CSV</button>
+        <button id="save-filters-top" type="button">Guardar filtros</button>
+        <button id="clear-filters-top" type="button" class="secondary">Limpiar</button>
+      </div>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Familia</th><th>Área</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Inclusión / ley</th><th></th></tr></thead>
+          <tbody id="jobs-body"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="empty" hidden>Sin resultados con estos filtros. Prueba quitar Contrato/Honorarios, ampliar ubicación o usar "Todas (incluye sin etiqueta)". No significa que no exista; no marcar cerrada ni expirada. Prueba otra fuente o método.</p>
+
+        </div>
+
+        <div id="subtab-nuevos" class="subpanel" hidden>
+        <h3 id="nuevos-title">Nuevos hallazgos</h3>
+      <p class="muted">La búsqueda programada corre sola en GitHub Actions y guarda candidatos nuevos para que los veas al día siguiente. Son <strong>candidatos sin verificar</strong>, no vacantes confirmadas: no se agregan a Vacantes, no reciben match/ranking automático y no se postula por ti.</p>
+      <p class="muted">¿Buscas otra carrera, oficio o cargo? Define tu búsqueda en <strong>Mi búsqueda</strong> para filtrar estos candidatos y buscar en vivo con tus propias palabras clave.</p>
+      <div id="candidate-stats" class="stats" aria-live="polite"></div>
+      <div class="toolbar">
+        <button id="refresh-candidates" type="button">Actualizar lista programada</button>
+        <button id="export-candidates" type="button">Exportar candidatos CSV</button>
+        <button id="export-candidate-queue" type="button">Exportar cola revisión CSV</button>
+        <button id="run-live-search" class="primary" type="button">Buscar ahora (en vivo)</button>
+        <button id="edit-profile" type="button">Mi búsqueda / carrera</button>
+        <a class="button" id="run-full-search" href="https://github.com/daos209/empleo-tracker-plus/actions/workflows/daily-scan.yml" target="_blank" rel="noopener">Ejecutar búsqueda completa en GitHub</a>
+      </div>
+      <p id="candidate-live-status" class="muted" role="status">Cargando última ejecución...</p>
+      <div class="toolbar">
+        <label>Buscar candidato <input id="candidate-search" type="search" placeholder="Cargo, empresa, fuente, categoría, ubicación, modalidad"></label>
+        <label class="check"><input id="candidate-only-new" type="checkbox"> Solo primera detección hoy</label>
+        <label class="check"><input id="candidate-hide-seen" type="checkbox"> Ocultar vistos</label>
+        <label class="check"><input id="candidate-only-review" type="checkbox"> Solo para revisar</label>
+        <label class="check"><input id="candidate-dedupe-url" type="checkbox" checked> Deduplicar URL</label>
+        <button id="candidate-clear-local" type="button" class="secondary">Limpiar vistos</button>
+      </div>
+      <p id="candidate-profile-note" class="muted"></p>
+      <p id="candidate-live-status" class="muted" aria-live="polite"></p>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Inclusión / ley</th><th>Fecha</th><th>Fuente</th><th></th></tr></thead>
+          <tbody id="candidate-list"></tbody>
+        </table>
+      </div>
+      <details class="help" open>
+        <summary>Cómo funciona la búsqueda automática y manual</summary>
+        <ul>
+          <li><strong>Automática:</strong> GitHub Actions ejecuta el scan a diario y publica los candidatos nuevos en esta pestaña. No necesitas escribir instrucciones cada día.</li>
+          <li><strong>Mi búsqueda / carrera:</strong> cada persona puede filtrar por su carrera, oficio o cargo y buscar en vivo con sus palabras clave. El perfil queda solo en su navegador.</li>
+          <li><strong>Actualizar lista programada:</strong> vuelve a leer el último archivo publicado, sin ejecutar el scan.</li>
+          <li><strong>Buscar ahora (en vivo):</strong> consulta ahora fuentes remotas compatibles desde tu navegador. Los resultados en vivo no se guardan ni se envían.</li>
+          <li><strong>Búsqueda completa en GitHub:</strong> abre el workflow para ejecutarlo manualmente con todas las fuentes, incluido DuocLaboral. Requiere sesión de GitHub; el botón no envía tu CV ni postula.</li>
+          <li>Un candidato no es una vacante verificada. Abre el original y revisa vigencia, requisitos, condiciones, duplicado e inclusión antes de postular.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="perfil" class="panel" aria-labelledby="perfil-title">
+      <h2 id="perfil-title">Mi búsqueda por carrera, oficio o cargo</h2>
+      <p class="muted">Cada persona puede buscar según lo que sabe hacer. Escribe solo carrera, oficio o palabras clave: no nombre, RUT, teléfono, correo, dirección, salud ni otros datos personales. La búsqueda se guarda únicamente en este navegador y no se envía ni se publica.</p>
+      <div class="filters">
+        <label class="wide">Carrera, oficio o área
+          <input id="profile-career" type="search" maxlength="160" placeholder="Ej: técnico en enfermería, administración, prevención de riesgos, analista programador">
+        </label>
+        <label class="wide">Cargos o palabras clave (separados por coma)
+          <textarea id="profile-keywords" rows="3" maxlength="800" placeholder="Ej: enfermería, nursing, técnico en enfermería, atención de pacientes"></textarea>
+        </label>
+        <label>Ubicación preferida
+          <select id="profile-location">
+            <option value="">Chile + remoto/LATAM</option>
+            <option value="chile">Chile / desde Chile</option>
+            <option value="remoto">Remoto / LATAM</option>
+          </select>
+        </label>
+        <label>Modalidad
+          <select id="profile-modality">
+            <option value="">Todas</option>
+            <option>Remoto</option><option>Híbrido</option><option>Presencial</option><option>No verificado</option>
+          </select>
+        </label>
+        <label class="check wide"><input id="profile-apply" type="checkbox" checked> Aplicar mi búsqueda a la lista de Nuevos</label>
+      </div>
+      <div class="toolbar">
+        <button id="profile-save" class="primary" type="button">Guardar y ver resultados</button>
+        <button id="profile-live" type="button">Buscar ahora con mi perfil</button>
+        <button id="profile-see-jobs" type="button">Buscar en vacantes verificadas</button>
+        <button id="profile-clear" type="button">Limpiar mi búsqueda</button>
+      </div>
+      <p id="profile-status" class="muted" role="status">Cargando...</p>
+      <h3>Ejemplos de carreras y oficios</h3>
+      <p class="muted">Elige un ejemplo y edítalo. No es una lista cerrada; puedes buscar cualquier carrera, oficio o cargo.</p>
+      <div id="career-examples" class="quick" aria-label="Ejemplos de carreras y oficios"></div>
+      <details class="help" open>
+        <summary>Cómo buscar según tu perfil</summary>
+        <ul>
+          <li><strong>Filtro local:</strong> “Guardar y ver resultados” aplica tus palabras a los candidatos de <strong>Nuevos</strong>. No modifica datos ni envía nada.</li>
+          <li><strong>Búsqueda en vivo:</strong> consulta Remotive y Jobicy, fuentes remotas internacionales, con tus palabras clave. Los resultados no se guardan ni se envían; son candidatos sin verificar. Para Chile, revisa <strong>Nuevos</strong> o ejecuta la búsqueda completa.</li>
+          <li><strong>Vacantes verificadas:</strong> busca tu cargo en la pestaña Vacantes. Es un respaldo revisado, no una búsqueda completa de todas las carreras.</li>
+          <li><strong>Automático:</strong> el scan diario sigue guardando candidatos de distintas áreas en <strong>Nuevos</strong>. Tu perfil se aplica al verlos; no se envía al servidor.</li>
+          <li><strong>Privacidad:</strong> el perfil queda en <code>localStorage</code> de tu navegador. No incluyas datos personales; usa solo carrera, oficio y palabras clave.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="empresas" class="panel" aria-labelledby="empresas-title">
+      <h2 id="empresas-title">Empresas</h2>
+      <p class="muted">Empresa objetivo no equivale a vacante abierta. No confundir marca, empleador legal, concesionaria ni contratista. Datos incompletos permanecen <strong>No verificado</strong>.</p>
+      <label>Buscar <input id="company-search" type="search" placeholder="Empresa, rubro, ubicación, web, notas, fuente"></label>
+      <p id="company-count" class="muted"></p>
+      <div id="companies" class="cards"></div>
+    </section>
+
+    <section id="contactos" class="panel" aria-labelledby="contactos-title">
+      <h2 id="contactos-title">Contactos, canales inclusivos y borradores</h2>
+      <p class="muted">Incluye empresas y <strong>canales verificados de empleo inclusivo</strong> (fundaciones, portales y OMIL), con correo y fuente oficial. Selecciona uno o varios destinatarios para crear <strong>borradores `.eml`, `mailto` y CSV</strong>. Revisar destinatario, vacante, match, CV, datos personales, permisos y contenido antes de enviar. No spam, no contacto masivo sin revisión. No hay SMTP ni claves.</p>
+
+      <div id="contact-stats" class="stats"></div>
+      <div class="toolbar">
+        <label>Buscar <input id="contact-search" type="search" placeholder="Empresa, canal, correo, sector, región, requisitos"></label>
+        <label>Mostrar
+          <select id="contact-filter"><option value="">Todos</option><option value="canal">Solo canales inclusivos</option><option value="empresa">Solo empresas</option><option value="email">Con correo verificado</option><option value="no-email">Sin correo verificado</option><option value="hr">Contacto RRHH / nombre</option><option value="whatsapp">WhatsApp listado</option><option value="source">Con fuente</option></select>
+        </label>
+        <button id="select-visible" type="button">Seleccionar visibles con correo</button>
+        <button id="clear-selected" type="button">Limpiar selección</button>
+        <button id="export-contacts" type="button">CSV contactos</button>
+      </div>
+
+      <fieldset class="message-box">
+        <legend>Mensaje para borradores</legend>
+        <label>Asunto <input id="subject" type="text" value="Consulta / envío de curriculum vitae"></label>
+        <label>Mensaje<textarea id="message" rows="10">Estimados/as:
+
+Adjunto mi curriculum vitae. Me interesa conocer si hay oportunidades compatibles con mi perfil.
+
+Quedo atento/a.
+
+Saludos cordiales,
+[Tu nombre]</textarea></label>
+        <label>Nombre de tu CV/archivo (solo local, opcional)
+            <input id="cv-version" type="text" placeholder="Ej: CV Soporte TI v3 (local)">
+          </label>
+          <p class="muted">Se guarda solo en este navegador. No se sube.</p>
+          <label>Adjuntar CV o documento (opcional; cualquier formato: PDF, DOCX, ODT, TXT, imagen, etc.; queda en tu navegador; no se sube)<input id="attachment" type="file"></label>
+        <label class="check"><input id="reviewed" type="checkbox"> Confirmo que revisé destinatarios, mensaje, adjuntos y condiciones; esto no enviará nada.</label>
+      </fieldset>
+
+      <div class="toolbar">
+        <button id="make-mailto" type="button">Crear enlaces `mailto`</button>
+        <button id="make-eml" type="button" disabled>Crear `.eml` por empresa</button>
+        <button id="make-csv-drafts" type="button">CSV borradores</button>
+      </div>
+      <div id="contacts" class="cards"></div>
+      <div id="draft-output" class="cards"></div>
+
+      <details class="panel-sub" style="margin-top:1rem">
+        <summary><strong>Checklist CV + postulación (manual)</strong></summary>
+        <ul>
+          <li>Confirmar que la vacante calza (ubicación/modalidad/contrato/horario) y que el link original está activo.</li>
+          <li>Elegir versión CV local adecuada (sin datos sensibles en repo): nombre en “Nombre de tu CV/archivo”.</li>
+          <li>Adaptar 3–5 bullets del CV al cargo (evidencia real; no inventar experiencia).</li>
+          <li>Revisar borrador: sin PII extra, sin promesas, tono claro, mencionar fuente/link.</li>
+          <li>Adjuntar CV solo al enviar manualmente (el archivo no se sube al repo ni se envía solo).</li>
+          <li>Registrar resultado en Seguimiento (postulada/fecha/próximo paso/recordatorio).</li>
+          <li>Si piden correo/WhatsApp/form externo: revisar destino antes de enviar; no automatizar.</li>
+        </ul>
+        <p class="muted">Regla: ningún envío/postulación automática. El humano confirma cada acción.</p>
+      </details>
+
+      <details class="help" open>
+        <summary>7 canales inclusivos verificados</summary>
+        <p>Fundación Descúbreme, Fundación Empleos Inclusivos, Fundación Neo Inclusión / Empleos Nexo, Fundación Wazú, Fundación Emplea, ExpoInclusión / Incluye Laboral y OMIL Ñuñoa. Cada tarjeta incluye su correo, fuente oficial, requisitos publicados y uso recomendado del correo.</p>
+        <p>Son canales de orientación, intermediación o búsqueda; <strong>no son vacantes confirmadas</strong> y no prueban <code>Ley inclusión=Sí</code> para un empleador. Revisa condiciones y vigencia antes de enviar.</p>
+      </details>
+
+      <h3>Otras fuentes inclusivas</h3>
+      <ul>
+        <li><a href="https://www.empleosnexo.cl/" target="_blank" rel="noopener">Empleos Nexo</a></li>
+        <li><a href="https://www.senadis.gob.cl/" target="_blank" rel="noopener">SENADIS</a></li>
+        <li><a href="https://reinchile.cl/" target="_blank" rel="noopener">ReIN Chile</a></li>
+        <li><a href="https://www.fundalurp.cl/" target="_blank" rel="noopener">Fundalurp</a></li>
+        <li><a href="https://incluyeme.com/cl/" target="_blank" rel="noopener">Incluyeme</a></li>
+        <li><a href="https://cl.jobsora.com/" target="_blank" rel="noopener">Jobsora</a></li>
+        <li><a href="https://avanzainclusion.cl/inclusion-laboral" target="_blank" rel="noopener">AVANZA Inclusión</a></li>
+        <li><a href="https://fundaciontacal.cl/" target="_blank" rel="noopener">Fundación Tacal</a></li>
+        <li><a href="https://espacio-inclusivo.cl/" target="_blank" rel="noopener">Fundación Espacio Inclusivo</a></li>
+        <li><a href="https://talento-inclusivo.kosmoinclusion.cl/" target="_blank" rel="noopener">Talento Inclusivo (Kosmo)</a></li>
+        <li><a href="https://trabajosinclusivos.reqlut.com/trabajo/trabajos-en-chile" target="_blank" rel="noopener">Reqlut Inclusivo</a></li>
+        <li><a href="https://www.bne.gob.cl/ley-de-inclusion-laboral" target="_blank" rel="noopener">BNE Ley de Inclusión Laboral</a></li>
+        <li><a href="https://www.trabajoydiscapacidad.gob.cl/" target="_blank" rel="noopener">Trabajo y Discapacidad (MinTrabajo)</a></li>
+        <li><a href="https://expoinclusion.cl/" target="_blank" rel="noopener">ExpoInclusión</a></li>
+        <li><a href="https://incluyelaboral.cl/" target="_blank" rel="noopener">IncluyeLaboral</a></li>
+        <li><a href="https://fundacioncontrabajo.cl/" target="_blank" rel="noopener">Fundación ConTrabajo</a></li>
+      </ul>
+            </div>
+    </section>
+
+    <section id="seguimiento" class="panel" aria-labelledby="seguimiento-title">
+      <h2 id="seguimiento-title">Seguimiento</h2>
+        <div class="stats" id="seguimiento-stats"></div>
+      <div class="toolbar">
+        <button id="export-seguimiento" type="button">Exportar seguimiento CSV</button>
+      </div>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Estado</th><th>Postulada el</th><th>Próximo paso</th><th>Recordatorio</th><th></th></tr></thead>
+          <tbody id="seguimiento-list"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="diario" class="panel" aria-labelledby="diario-title">
+      <h2 id="diario-title">Cada día</h2>
+      <p>La búsqueda programada corre sola en GitHub Actions, guarda candidatos nuevos y publica la página actualizada. No necesitas escribir instrucciones cada día. Los candidatos quedan separados de las vacantes verificadas; no hay auto-postulación, contacto automático, match inventado ni re-ranking.</p>
+      <div class="cards">
+        <article class="card"><h3>Búsqueda automática</h3><p><code>.github/workflows/daily-scan.yml</code> · diaria · candidatos en <code>data/candidates.json</code></p></article>
+        <article class="card"><h3>Nuevos</h3><p>Pestaña <strong>Nuevos</strong>: revisar candidatos, abrir el original y verificar antes de postular.</p></article>
+        <article class="card"><h3>Mi búsqueda</h3><p>Define carrera, oficio o cargo y palabras clave en <strong>Mi búsqueda</strong>; se guarda solo en tu navegador.</p></article>
+        <article class="card"><h3>Búsqueda manual</h3><p>Botón <strong>Buscar ahora</strong> para consulta en vivo; botón <strong>Ejecutar búsqueda completa</strong> para el workflow con todas las fuentes.</p></article>
+        <article class="card"><h3>GitHub Pages</h3><p><code>.github/workflows/pages.yml</code> publica cada cambio de <code>main</code>.</p></article>
+        <article class="card"><h3>Verificación</h3><p><code>npm test</code></p></article>
+      </div>
+      <h3>Estado por fuente</h3>
+      <p class="muted">Reporte de la última ejecución. Un bloqueo o error no es cierre ni expiración.</p>
+      <div id="source-report-stats" class="stats" aria-live="polite"></div>
+      <div id="source-report" class="cards"></div>
+      <p><a class="button" href="data/source-report.json" target="_blank" rel="noopener">Ver reporte JSON</a></p>
+      <p><a class="button" href="docs/AUTOMATIZACION.md" target="_blank" rel="noopener">Instrucciones</a></p>
+    </section>
+  </main>
+  <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
+  <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script src="data/jobs.js?v=8d100f2b63"></script>
+  <script src="data/companies.js?v=8d100f2b63"></script>
+  <script src="data/contacts.js?v=8d100f2b63"></script>
+  <script src="data/candidates.js?v=8d100f2b63"></script>
+  <script src="data/source-report.js?v=8d100f2b63"></script>
+  <script src="data/status.js?v=8d100f2b63"></script>
+  <script src="app.js?v=8d100f2b63"></script>
+</body>
+</html>

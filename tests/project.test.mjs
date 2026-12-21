@@ -144,7 +144,7 @@ test('Actions vigentes, Node 20 y plan de cierre 100% documentado', () => {
   for (const workflow of [daily, pages]) {
     assert.match(workflow, /actions\/checkout@v4/);
     assert.match(workflow, /actions\/setup-node@v4/);
-    assert.match(workflow, /node-version:\s*20/);
+    assert.match(workflow, /node-version:\s*24/);
     assert.doesNotMatch(workflow, /actions\/checkout@v5|actions\/setup-node@v5|node-version:\s*24/);
   }
   assert.match(pages, /actions\/configure-pages@v6/);
