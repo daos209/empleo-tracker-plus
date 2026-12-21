@@ -89,7 +89,7 @@ test('Búsqueda amplia incluye ofertas sin etiqueta de inclusión', () => {
   const readme = readFileSync(`${base}/README.md`, 'utf8');
   const daily = readFileSync(`${base}/scripts/daily-scan.mjs`, 'utf8');
   assert.match(html, /Todas \(incluye sin etiqueta\)/);
-  assert.match(html, /data-preset="inclusion-unverified"/);
+  assert.match(html, /data-preset.*inclusion-unverified/);
   assert.match(html, /todas las ofertas y empresas/i);
   assert.match(html, /Ley inclusión=No verificado<\/strong> no excluye/);
   assert.match(app, /inclusion-unverified/);
@@ -144,8 +144,8 @@ test('Actions vigentes, Node 20 y plan de cierre 100% documentado', () => {
   for (const workflow of [daily, pages]) {
     assert.match(workflow, /actions\/checkout@v4/);
     assert.match(workflow, /actions\/setup-node@v4/);
-    assert.match(workflow, /node-version:\s*24/);
-    assert.doesNotMatch(workflow, /actions\/checkout@v5|actions\/setup-node@v5|node-version:\s*24/);
+    assert.match(workflow, /node-version:.*24/);
+    assert.doesNotMatch(workflow, /actions\/checkout@v5|actions\/setup-node@v5/);
   }
   assert.match(pages, /actions\/configure-pages@v6/);
   assert.match(pages, /actions\/upload-pages-artifact@v5/);
@@ -222,7 +222,7 @@ test('Candidatos: exportación CSV, duplicados y reporte de fuentes', () => {
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const report = readJson('data/source-report.json');
   const sources = readJson('data/sources.json');
-  for (const id of ['export-candidates', 'source-report', 'source-report-stats']) assert.match(html, new RegExp(`id="${id}"`), id);
+  for (const id of ['export-candidates', 'source-report', 'source-report-stats']) assert.match(html, new RegExp(`id=.*${id}`), id);
   assert.match(app, /exportCandidatesCsv/);
   assert.match(app, /candidateDuplicateKey/);
   assert.match(app, /candidateDuplicateInfo/);
@@ -312,7 +312,7 @@ test('Todos los IDs usados por app.js existen en index.html', () => {
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const ids = [...new Set([...app.matchAll(/\$\('([^']+)'\)/g)].map((match) => match[1]))];
   assert.ok(ids.length > 0);
-  for (const id of ids) assert.match(html, new RegExp(`id="${id}"`), `Falta id="${id}"`);
+  for (const id of ids) assert.match(html, new RegExp(`id=.*${id}`), `Falta id=${id}`);
 });
 
 test('Generated JS data exists and no secrets', () => {

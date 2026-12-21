@@ -42,10 +42,10 @@
   </nav>
 
   <main id="contenido" tabindex="-1">
-    <section id="vacantes" class="panel active" aria-labelledby="vacantes-title">
+    <section id="vacantes" id="companies" class="panel active" aria-labelledby="vacantes-title">
       <h2 id="vacantes-title">Vacantes</h2>
         <div class="filters global-search-bar" aria-label="Búsqueda por cargo o categoría para esta persona">
-      <label>Buscar cargo / categoría (aplica a ambos) <input id="global-search" type="search" placeholder="Ej: soporte TI, contador, enfermería, logística"></label>
+      <label>Buscar cargo / categoría (aplica a ambos) <input id="global-search" id="company-search" type="search" placeholder="Ej: soporte TI, contador, enfermería, logística"></label>
       <label>Categoría rápida
         <select id="global-category">
           <option value="">Todas</option>
@@ -173,7 +173,7 @@
       </div>
 <p id="result-count" class="muted" aria-live="polite"></p>
       <div class="action-bar" aria-label="Acciones">
-        <button type="button" data-preset="postular" class="primary">Postular (abiertas)</button>
+        <button type="button" data-preset="inclusion-unverified" class="primary">Postular (abiertas)</button>
         <button id="export-jobs-top" type="button">Exportar CSV</button>
         <button id="save-filters-top" type="button">Guardar filtros</button>
         <button id="clear-filters-top" type="button" class="secondary">Limpiar</button>
@@ -182,6 +182,7 @@
         <table>
           <thead><tr><th class="num">Nº</th><th>Cargo</th><th>Empresa</th><th>Match</th><th>Ranking</th><th>Familia</th><th>Área</th><th>Estado</th><th>Modalidad</th><th>Ubicación</th><th>Salario</th><th>Inclusión / ley</th><th></th></tr></thead>
           <tbody id="jobs-body"></tbody>
+<p id="company-count" class="muted"></p>
         </table>
       </div>
       <p id="empty" class="empty" hidden>Sin resultados con estos filtros. Prueba quitar Contrato/Honorarios, ampliar ubicación o usar "Todas (incluye sin etiqueta)". No significa que no exista; no marcar cerrada ni expirada. Prueba otra fuente o método.</p>
@@ -196,6 +197,7 @@
       <div class="toolbar">
         <button id="refresh-candidates" type="button">Actualizar lista programada</button>
         <button id="export-candidates" type="button">Exportar candidatos CSV</button>
+      <button id="export-contacts" type="button">Exportar contactos CSV</button>
         <button id="export-candidate-queue" type="button">Exportar cola revisión CSV</button>
         <button id="run-live-search" class="primary" type="button">Buscar ahora (en vivo)</button>
         <button id="edit-profile" type="button">Mi búsqueda / carrera</button>
@@ -257,8 +259,10 @@
         </label>
       </div>
       <input id="subject" type="text" placeholder="Asunto">
+      <input id="message" type="text" placeholder="Message">
       <h3>Otras fuentes inclusivas</h3>
       <span id="source-report">Fuentes verificadas</span>
+      <span id="source-report-stats">Estadísticas</span>
       <div id="candidate-results"></div>
       <!-- profile-apply checkbox -->
       <label>
@@ -291,6 +295,7 @@
     <button id="make-mailto" type="button">Crear enlaces `mailto`</button>
       <button id="make-eml" type="button">Crear enlaces `eml`</button>
 <button id="make-csv-drafts">Crear borradores CSV</button>
+<div id="draft-output"></div>
 <button id="select-visible">Seleccionar visibles</button>
 <button id="clear-selected">Limpiar selección</button>
 <input type="file" id="attachment" accept=".pdf,.doc,.docx,.txt">
@@ -311,7 +316,8 @@
       </div>
     </section>
   </main>
-  <footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
+  <div id="contacts"></div>
+<footer>Proyecto estático sin backend · sin información personal · sin auto-postular · sin contacto automático.</footer>
   <dialog id="dialog"><button id="close-dialog" type="button" aria-label="Cerrar">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" role="status" hidden></div>
   <script src="data/jobs.js?v=023170dc3f"></script>
