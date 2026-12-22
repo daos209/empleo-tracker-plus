@@ -1,5 +1,7 @@
 # Estado y avance para uso
 
+> **Nota 2026-12-22:** este documento conserva el corte histórico v1.1/v1.4. En la UI actual, **Nuevos hallazgos** fue retirado, **Cada día** se llama **Fuentes** (id `diario`, panel propio) y **Contactos** tiene panel propio; `daily-scan` es solo manual y las vacantes verificadas entran por `data/verified-intake/`. Ver `PLAN-PRODUCTO-ABIERTO.md` y `PLAN-DE-AVANCE.md`.
+
 **Última verificación:** 2026-12-18  
 **Versión actual (base estable):** `v1.1.0` (cerrada)
 **Versión en curso:** `v1.2` (plan 10/10 alcance permitido/manual; pendientes externos).

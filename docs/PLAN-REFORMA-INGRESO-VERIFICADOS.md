@@ -138,4 +138,4 @@ npm run gate
 
 - `tests/project.test.mjs` incluye guardrails de la reforma (lote aprobado, evidencia por ítem, dry-run, dedupe, sin auto-postulación/commit) y verifica las 6 vacantes aplicadas (filas 245-250, total 250).
 - `npm run gate` debe seguir en verde antes de publicar.
-- Pendiente de decisión posterior: si se quiere ocultar/renombrar en la UI la sección legada "Nuevos hallazgos" o dejar solo su uso para scan automático. En esta fase no se modificó `app.js`/`index.html`, para no romper los tests funcionales existentes.
+- Resuelto 2026-12-22: **Nuevos hallazgos** fue retirado de la UI; `data/candidates.json` se conserva como historial legado sin mostrarse y `daily-scan.yml` quedó solo manual. La pestaña **Fuentes** (id `diario`) muestra el reporte de fuentes en su propio panel.

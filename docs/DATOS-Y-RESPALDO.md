@@ -4,10 +4,10 @@
 
 | Archivo | Contenido |
 |---|---|
-| `data/jobs.json` | 107 vacantes verificadas. |
-| `data/companies.json` | 222 empresas. |
-| `data/contacts.json` | Contactos y 7 canales inclusivos verificados. |
-| `data/candidates.json` | Candidatos diarios **sin verificar**. |
+| `data/jobs.json` | 250 vacantes verificadas. |
+| `data/companies.json` | 474 empresas. |
+| `data/contacts.json` | Contactos y canales inclusivos verificados con fuente y correo. |
+| `data/candidates.json` | Historial legado de candidatos **sin verificar**; sin vista en la UI desde 2026-12-22. |
 | `data/source-report.json` | Métricas por fuente: candidatos, errores, bloqueos y última ejecución. |
 | `data/status.json` | Estado de avance y porcentaje listo para uso. |
 | `data/sources.json` | Fuentes del scan. |
@@ -56,12 +56,12 @@ Crea `backups/YYYY-MM-DD/` con:
 
 No borrar cerradas/expiradas. No modificar originales. Notion es fuente principal si se usa; este proyecto es respaldo e interfaz estática. Ver [`NOTION.md`](NOTION.md).
 
-## Actualización diaria
+## Actualización diaria y verified-intake
 
-- Automática: `.github/workflows/daily-scan.yml`.
-- Manual: `workflow_dispatch` o botón **Ejecutar búsqueda completa en GitHub**.
-- Local: `npm run scan`.
-- Reporte de fuentes: `npm run report:sources`.
+- Scan legado: `.github/workflows/daily-scan.yml` **solo manual** (`workflow_dispatch`, sin cron desde 2026-12-22).
+- Local: `npm run scan` (legado, historial sin UI).
+- Reporte de fuentes: `npm run report:sources`; visible en la pestaña **Fuentes** (id `diario`).
+- Vacantes verificadas: `data/verified-intake/<lote>.json` → dry-run/`--apply` con `scripts/merge-verified-batch.mjs` (solo con evidencia revisada y confirmación explícita); `ci.yml` valida con dry-run sin aplicar.
 - Windows/OpenCode: ver [`AUTOMATIZACION.md`](AUTOMATIZACION.md).
 
-El scan guarda candidatos sin verificar y métricas de fuentes; no modifica `jobs.json`, no asigna match/ranking/porcentaje, no contacta y no postula.
+El scan legado guarda candidatos sin verificar y métricas de fuentes; no modifica `jobs.json`, no asigna match/ranking/porcentaje, no contacta y no postula. No existe auto-promoción a `data/jobs.json`.

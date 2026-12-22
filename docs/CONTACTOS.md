@@ -15,7 +15,7 @@ Antes de preparar un correo:
 
 ## Canales inclusivos verificados
 
-La sección de contactos incluye **7 canales de empleo inclusivo** con correo y fuente oficial, además de las empresas. El filtro **“Solo canales inclusivos”** permite verlos por separado. No son vacantes confirmadas ni prueban `Ley inclusión=Sí` para un empleador.
+La pestaña **Contactos** (panel propio desde 2026-12-22) incluye **9 canales de empleo inclusivo** con correo y fuente oficial, además de las empresas. El filtro **“Solo canales inclusivos”** permite verlos por separado. No son vacantes confirmadas ni prueban `Ley inclusión=Sí` para un empleador.
 
 | Canal | Correo | Fuente | Uso |
 |---|---|---|---|

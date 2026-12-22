@@ -14,11 +14,11 @@
 4. El workflow `.github/workflows/pages.yml` ejecuta `npm test` y publica.
 5. URL típica: `https://USUARIO.github.io/REPOSITORIO/`.
 
-El workflow `.github/workflows/daily-scan.yml` busca candidatos a diario, ejecuta `npm test` y crea/actualiza un PR en la rama `auto/daily-scan` (sin push directo a `main`). Requiere Actions habilitado y permisos de escritura para `contents` y `pull-requests`.
+El workflow legado `.github/workflows/daily-scan.yml` quedó **solo manual** (`workflow_dispatch`, sin cron); si se ejecuta, busca candidatos, corre `npm test` y crea/actualiza un PR en la rama `auto/daily-scan` (sin push directo a `main`). Requiere Actions habilitado y permisos de escritura para `contents` y `pull-requests`. La vista **Nuevos hallazgos** fue retirada de la UI.
 
-Los workflows legados `auto-triage.yml`, `candidate-pipeline.yml`, `promotables-queue.yml` y `daily-search.yml` usan el perfil base y quedaron **solo con `workflow_dispatch` (sin cron)**. El flujo vigente de vacantes verificadas es `data/verified-intake/` → `scripts/merge-verified-batch.mjs`; `ci.yml` valida ese flujo con dry-run sin aplicar. Ver `docs/AUTOMATIZACION.md` y `docs/PLAN-PRODUCTO-ABIERTO.md`.
+Los workflows legados `auto-triage.yml`, `candidate-pipeline.yml`, `promotables-queue.yml`, `daily-search.yml` y `daily-scan.yml` usan el perfil base o alimentan el historial sin UI y quedaron **solo con `workflow_dispatch` (sin cron)**. El flujo vigente de vacantes verificadas es `data/verified-intake/` → `scripts/merge-verified-batch.mjs`; `ci.yml` valida ese flujo con dry-run sin aplicar. Ver `docs/AUTOMATIZACION.md` y `docs/PLAN-PRODUCTO-ABIERTO.md`.
 
-La CDN de GitHub Pages puede cachear archivos hasta ~10 minutos. Si no ves un cambio, espera o usa **Actualizar lista programada** en la pestaña **Nuevos**.
+La CDN de GitHub Pages puede cachear archivos hasta ~10 minutos. Si no ves un cambio, espera o fuerza recarga (Ctrl+F5). Los botones de lista programada/búsqueda en vivo de candidatos ya no existen.
 
 ### Permisos para PR automáticos (obligatorio)
 

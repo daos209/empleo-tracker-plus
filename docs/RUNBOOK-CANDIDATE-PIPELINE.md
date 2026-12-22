@@ -2,15 +2,19 @@
 
 Objetivo: acelerar hallazgos -> vacantes sin romper reglas. **No auto-promover a `data/jobs.json`.** Evidencia primero.
 
-> **Legado / manual desde 2026-12-22:** este pipeline usa el perfil base (TI/soporte/O'Higgins). Sus workflows `candidate-pipeline.yml`, `auto-triage.yml`, `promotables-queue.yml` y `daily-search.yml` quedaron solo con `workflow_dispatch` (sin cron) y no son el flujo vigente. Las vacantes nuevas verificadas entran por `data/verified-intake/` → `scripts/merge-verified-batch.mjs` (ver `PLAN-REFORMA-INGRESO-VERIFICADOS.md` y `PLAN-PRODUCTO-ABIERTO.md`).
+> **Legado / manual desde 2026-12-22:** este pipeline usa el perfil base (TI/soporte/O'Higgins). Sus workflows `candidate-pipeline.yml`, `auto-triage.yml`, `promotables-queue.yml`, `daily-search.yml` y el scan `daily-scan.yml` quedaron solo con `workflow_dispatch` (sin cron) y no son el flujo vigente. La vista **Nuevos hallazgos** fue retirada de la UI; `data/candidates.json` se conserva como historial sin mostrarse. Las vacantes nuevas verificadas entran por `data/verified-intake/` → `scripts/merge-verified-batch.mjs` (ver `PLAN-REFORMA-INGRESO-VERIFICADOS.md` y `PLAN-PRODUCTO-ABIERTO.md`).
 
 ## Flujo legado / manual (perfil base)
-1. **Descubrimiento** (`daily-scan.yml`, PR): agrega candidatos a `data/candidates.json` (historial legado/auto-scan).
+1. **Descubrimiento legado** (`daily-scan.yml`, manual, PR): si se ejecuta, agrega candidatos a `data/candidates.json` (historial legado/auto-scan) sin mostrarlos en la UI.
 2. **Pipeline legado** (`candidate-pipeline.yml`, manual, PR-only): dedupe report -> promotables -> auto-triage full-pool -> promote-drafts.
 3. **Revisión humana**: abrir `reports/promote-drafts/latest.md` y validar evidencia en fuente original.
 4. **Promoción confirmada**: crear `reports/promote-drafts/approved.json` con borradores aprobados (`approved:true`, `evidenceReviewed:true`) y ejecutar dry-run; luego aplicar solo con confirmación.
 
-## Ruta rápida desde la UI (recomendada para mover 1 o pocos hallazgos)
+## Ruta rápida desde la UI (retirada el 2026-12-22)
+
+> La vista **Vacantes -> Nuevos hallazgos**, **Mover a Vacantes**, **Exportar aprobados JSON** y la búsqueda en vivo ya no existen en `index.html`. Se conserva esta descripción solo como historial; las funciones/scripts legados siguen en el repo para trazabilidad, pero no hay botones activos. Para incorporar vacantes usar `data/verified-intake/` + `scripts/merge-verified-batch.mjs`.
+
+Historial de la ruta retirada:
 1. Abrir **Vacantes -> Nuevos hallazgos**.
 2. En la fila del hallazgo, pulsar **Mover a Vacantes**.
    - Se crea una vacante **local** en `localStorage` (`empleo-tracker-local-promotions-v1`) con `Estado=Por revisar`, badge **Promovido local**, `Ranking=E`, `Porcentaje ingreso=0`, `Cerrada=false` y nota de trazabilidad.

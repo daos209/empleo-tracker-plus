@@ -1,6 +1,6 @@
 # Plan v1.7: producto abierto para cualquier persona
 
-- **Estado:** Planificado (backlog posterior a la reforma de ingreso verificado).
+- **Estado:** En ejecución (V7-1 hecho; V7-7 en curso; resto planificado).
 - **Objetivo:** que Empleo Tracker+ sirva a cualquier persona que busque trabajo en Chile o remoto/LATAM (cualquier carrera, oficio, cargo, región o necesidad de inclusión), no solo al perfil y la zona que originaron el proyecto.
 - **Regla central:** el repositorio guarda datos públicos de vacantes y reglas neutrales; el perfil de cada persona vive solo en su navegador y nunca se publica ni se envía.
 
@@ -40,14 +40,17 @@ Hoy la UI ya permite escribir una búsqueda propia en **Mi búsqueda**, pero var
 ### Estado de avance
 
 - **O1 / V7-1: Hecho (2026-12-22).** `prefillDraftForJob` usa placeholders genéricos sin carrera/región fija; `CAREER_EXAMPLES` mantiene ejemplos de varias ocupaciones (TI, administración, ventas, salud, educación, construcción, logística, gastronomía, RRHH, marketing, legal, laboratorio, producción); test de neutralidad agregado.
-- **O7 / V7-7: En curso.** El test de neutralidad y docs de Actions están listos; faltan pruebas con perfiles de varias ocupaciones/regiones y la guía multiperfil completa.
+- **O7 / V7-7: En curso.** El test de neutralidad y docs de Actions están listos; se sumó el ajuste UI 2026-12-22 (Hallazgos retirado; Contactos y Fuentes con panel propio). Faltan pruebas con perfiles de varias ocupaciones/regiones y la guía multiperfil completa.
 
-## 3.1 Ajuste de GitHub Actions ya aplicado (2026-12-22)
+## 3.1 Ajuste de GitHub Actions y UI ya aplicado (2026-12-22)
 
-- `auto-triage.yml`, `candidate-pipeline.yml`, `promotables-queue.yml` y `daily-search.yml` quedaron **solo manuales (`workflow_dispatch`, sin cron)**: usaban el perfil base y no deben automatizar la búsqueda/triage de una sola persona para todo el producto.
-- `daily-scan.yml` sigue programado como auto-scan de historial legado; no promueve vacantes verificadas.
+- `auto-triage.yml`, `candidate-pipeline.yml`, `promotables-queue.yml`, `daily-search.yml` y `daily-scan.yml` quedaron **solo manuales (`workflow_dispatch`, sin cron)**: los cuatro primeros usaban el perfil base y no deben automatizar la búsqueda/triage de una sola persona; `daily-scan` ya no tiene vista pública.
+- `daily-scan.yml` conserva el historial legado en `data/candidates.json` cuando se ejecuta manualmente; no promueve vacantes verificadas.
+- **Nuevos hallazgos** fue retirado de la UI. `data/candidates.json` y sus scripts se conservan por trazabilidad sin mostrarse; la búsqueda en vivo de candidatos también salió de la UI.
+- **Contactos** y **Fuentes** (antes “Cada día”, id `diario`) tienen secciones `.panel` propias; `#contacts` ya no queda fuera de `main` y `profile-modality` dejó de estar duplicado.
 - `ci.yml` ejecuta dry-run de `scripts/merge-verified-batch.mjs` (sin `--apply`) para validar lotes verificados sin tocar `data/jobs.json`.
-- Pendiente para V7-4: ampliar las fuentes/ocupaciones del scan (hoy ChileTrabajos y GetOnBoard están sesgados a TI) y definir buscadores generales.
+- PRs de bot: se mantiene la aprobación manual de CI por el momento, sin PAT ni GitHub App. Quedan programados `source-backlog.yml` y `agent-review.yml` (semanales), que requieren esa aprobación si abren PR.
+- Pendiente para V7-4: definir el scan/fuentes multiocupación y multirregión con fuentes permitidas; hoy el scan legado sigue sesgado a TI y no alimenta la UI.
 
 ## 4. Orden sugerido de implementación
 

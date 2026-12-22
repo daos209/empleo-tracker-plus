@@ -12,23 +12,22 @@ Tracker estático (GitHub Pages) para buscar y dar seguimiento a vacantes verifi
 **Progreso v1.4:** 100% (6/6 tareas). Detalle en [`docs/PLAN-DE-AVANCE.md`](docs/PLAN-DE-AVANCE.md).
 <!-- README_PROGRESS_END -->
 
-- **Vacantes verificadas:** 182
+- **Vacantes verificadas:** 250
 - **Empresas:** 474
 - **Contactos:** 18
-- **Candidatos (sin verificar):** 450
-- **Fuentes:** 118
-- **Tests:** 20/20
+- **Candidatos (historial legado sin verificar):** 452
+- **Fuentes:** 119
+- **Tests:** 31/31
 - **Último cierre v1.4:** 2026-12-18
 
 ## Qué incluye
 
-- **Vacantes (pestaña única):** subtab **Verificadas** + subtab **Nuevos hallazgos** (candidatos sin verificar).
+- **Vacantes:** solo vacantes verificadas. La vista **Nuevos hallazgos** fue retirada de la UI el 2026-12-22; el historial legado sigue en `data/candidates.json` sin mostrarse.
 - **Filtros/UX (P1):** modo simple por defecto + filtros avanzados; botones rápidos reducidos; barra de acciones (Postular/Exportar/Guardar/Limpiar).
-- **Candidatos:** revisión manual, contador de pendientes, estado "Visto" local, sin auto-postulación/contacto.
-- **Mi búsqueda:** perfil local en navegador; no se envía a GitHub ni se publica.
-- **Empresas/Contactos:** fichas y canales de referencia.
+- **Mi búsqueda:** perfil local en navegador; no se envía a GitHub ni se publica. Sus palabras clave se pueden llevar a **Vacantes**.
+- **Empresas/Contactos:** fichas y canales de referencia en pestañas separadas.
 - **Borradores:** plantillas locales; nada se envía automáticamente.
-- **Cada día:** reporte de fuentes/scan.
+- **Fuentes (antes Cada día):** reporte de fuentes/scan en su propio panel.
 
 ## Uso rápido
 
@@ -42,9 +41,9 @@ Publicación: GitHub Pages con `.github/workflows/pages.yml` (Settings → Pages
 
 ## Actualización diaria
 
-- `.github/workflows/daily-scan.yml` corre 2 veces al día (`0 12,0 * * *` UTC) y por `workflow_dispatch`.
-- Guarda candidatos en `data/candidates.json` como **Candidato sin verificar**.
-- No modifica `data/jobs.json`, no postula y no contacta.
+- Las vacantes verificadas nuevas entran por `data/verified-intake/` y se fusionan solo con confirmación explícita mediante `scripts/merge-verified-batch.mjs`.
+- `.github/workflows/daily-scan.yml` quedó en modo **solo manual** (`workflow_dispatch`); conserva el historial legado en `data/candidates.json` como **Candidato sin verificar**, sin promoción automática.
+- `daily-scan.yml` no modifica `data/jobs.json`, no postula y no contacta.
 
 ## Reglas clave
 

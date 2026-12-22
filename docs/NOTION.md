@@ -25,15 +25,15 @@ Origen posible:
 - La vista principal puede conservar un filtro de match; usar `Todas las ofertas` para revisar el universo completo.
 - La ausencia de etiqueta de inclusión no excluye ni cambia el resto de campos.
 
-## Candidatos automáticos (pestaña Nuevos)
+## Candidatos legados (sin vista pública desde 2026-12-22)
 
-- `data/candidates.json` guarda candidatos diarios detectados por GitHub Actions.
+- `data/candidates.json` conserva el historial de candidatos del scan legado; su vista **Nuevos hallazgos** fue retirada de la UI y `daily-scan.yml` quedó **solo manual**.
 - Son **sin verificar**: `Estado=Candidato sin verificar`, `Ley inclusión=No verificado`, `Match=No evaluado`, `Ranking=No verificado`, `Porcentaje ingreso=null`.
-- Pueden incluir `Categoría` y `Tags` para búsqueda por carrera/oficio; si faltan, se muestran como `No verificado`.
 - No se agregan automáticamente a `Empleo Tracker` ni a `data/jobs.json`; no reciben match/ranking/porcentaje; no se contacta ni postula.
-- Pestaña pública: `https://daos209.github.io/empleo-tracker-plus/` → **Nuevos**. La búsqueda automática corre a diario; la manual se hace con los botones de esa pestaña.
+- Página pública: `https://daos209.github.io/empleo-tracker-plus/` → **Vacantes** verificadas, **Fuentes** (`data/source-report.json`) y **Mi búsqueda** local.
+- Las vacantes verificadas nuevas entran por `data/verified-intake/` → `scripts/merge-verified-batch.mjs` con evidencia revisada y confirmación explícita.
 - Pestaña **Mi búsqueda**: perfil local por carrera, oficio o cargo. Se guarda solo en `localStorage`; no se envía a Notion ni al repositorio. No incluye datos personales.
-- Notion no se sincroniza automáticamente sin una integración/token; no inventar sincronización. Para pasar un candidato al tracker, verificar original y actualizar de forma revisada.
+- Notion no se sincroniza automáticamente sin una integración/token; no inventar sincronización.
 
 ## Exportar
 

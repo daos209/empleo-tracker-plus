@@ -1,5 +1,7 @@
 # Plan y ejecución — Mover candidatos (Nuevos hallazgos) a Vacantes
 
+> **Histórico / retirado (2026-12-22):** la vista **Nuevos hallazgos** y sus botones de promoción local, exportación de aprobados y búsqueda en vivo fueron retirados de la UI. Los scripts legados se conservan por trazabilidad. El flujo vigente es `data/verified-intake/` → `scripts/merge-verified-batch.mjs`. Ver `PLAN-PRODUCTO-ABIERTO.md`.
+
 **Fecha:** 2026-12-21  
 **Estado:** ejecutado y verificado en navegador real (`http://localhost:4173`).  
 **Alcance:** movimiento rápido y reversible de hallazgos a Vacantes en la UI, exportación de aprobados para persistir con trazabilidad y corrección de errores de render que bloqueaban el flujo.

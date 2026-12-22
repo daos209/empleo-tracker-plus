@@ -4,13 +4,14 @@
 
 | Pestaña | Para qué sirve |
 |---|---|
-| **Vacantes** | Buscar y filtrar las 107 vacantes verificadas. |
-| **Nuevos** | Ver candidatos diarios sin verificar y buscar en vivo. |
-| **Mi búsqueda** | Buscar según carrera, oficio o cargo de cada persona. |
+| **Vacantes** | Buscar y filtrar solo las vacantes verificadas. |
+| **Seguimiento** | Registrar estado local de postulaciones y recordatorios. |
+| **Mi búsqueda** | Guardar una búsqueda por carrera, oficio o cargo de cada persona. |
 | **Empresas** | Revisar empresas, sector, región y datos verificados. |
 | **Contactos** | Ver canales, correos, requisitos y crear borradores. |
-| **CV** | Generar una plantilla vacía; el CV real no se sube. |
-| **Cada día** | Revisar la actualización automática y métricas por fuente. |
+| **Fuentes** (antes **Cada día**) | Revisar métricas por fuente en su propio panel; no ejecuta el scan. |
+
+El CV no es una pestaña: `CV_TEMPLATE.md` es una plantilla vacía y el CV real no se sube.
 
 ## Vacantes
 
@@ -22,17 +23,14 @@
 - Exportar el resultado a CSV.
 - Ocultar cerradas/expiradas/descartadas solo en la vista; no se borran de los datos.
 
-## Nuevos
+## Fuentes y hallazgos legados
 
-- **Actualizar lista programada:** relee el último `data/candidates.json` sin ejecutar el scan.
-- **Exportar candidatos CSV:** descarga los candidatos filtrados (sin datos personales).
-- **Buscar ahora (en vivo):** consulta Remotive y Jobicy desde el navegador. Los resultados no se guardan ni se envían.
-- **Mi búsqueda / carrera:** abre el perfil local.
-- **Ejecutar búsqueda completa en GitHub:** abre el workflow para lanzarlo con todas las fuentes. Requiere sesión de GitHub; una página estática no puede lanzar Actions sin token/backend.
-- **Solo primera detección hoy:** filtra los candidatos nuevos del día.
-- **Posible duplicado:** marca empresa + cargo equivalentes; no borra ni fusiona.
+- **Nuevos hallazgos** fue retirado de la interfaz el 2026-12-22. El historial legado sigue en `data/candidates.json` y `scripts/daily-scan.mjs`, pero no se muestra ni se usa para promociones locales.
+- El workflow `daily-scan.yml` quedó **solo manual** (`workflow_dispatch`); si se ejecuta, guarda candidatos sin verificar en `data/candidates.json` y abre un PR, sin modificar `data/jobs.json`.
+- La pestaña **Fuentes** (id interno `diario`) muestra el reporte de `data/source-report.json` en su propio panel. No ejecuta el scan ni promueve vacantes.
+- Las vacantes verificadas nuevas entran por `data/verified-intake/` → `scripts/merge-verified-batch.mjs` con evidencia revisada y confirmación explícita.
 
-Los candidatos son **sin verificar**: no se agregan a `data/jobs.json`, no reciben `Match`, `Ranking` ni `Porcentaje` automático, no se postula y no se contacta. Verifica siempre el original, la vigencia, los requisitos y las condiciones.
+Los candidatos legados son **sin verificar**: no se agregan a `data/jobs.json` ni reciben `Match`, `Ranking` o `Porcentaje` automático. Verifica siempre el original, la vigencia, los requisitos y las condiciones.
 
 ## Mi búsqueda
 
@@ -44,22 +42,21 @@ Cada persona puede escribir:
 
 Botones:
 
-- **Guardar y ver resultados:** filtra los candidatos de **Nuevos** y ordena primero las coincidencias. Los campos `No verificado` no se descartan.
-- **Buscar ahora con mi perfil:** consulta Remotive y Jobicy con las palabras clave priorizadas. No se guarda ni se envía.
-- **Buscar en vacantes verificadas:** lleva la primera palabra clave a **Vacantes**.
-- **Limpiar mi búsqueda:** borra solo el perfil local y los resultados en vivo de la sesión.
+- **Guardar perfil:** guarda la búsqueda solo en este navegador.
+- **Ver vacantes:** lleva la primera palabra clave a **Vacantes** y aplica el filtro de búsqueda.
+- **Borrar perfil:** borra solo el perfil local de este navegador.
 
 **Privacidad:** el perfil se guarda solo en `localStorage` del navegador. No se envía a GitHub, no se publica y no debe incluir nombre, RUT, teléfono, correo, dirección, salud, CV ni otros datos personales. Usa solo carrera, oficio y palabras clave.
 
 **Ejemplos incluidos:** TI/programación, administración/contabilidad, ventas/atención al cliente, salud/enfermería, educación/docencia, construcción/obras, logística/bodega, gastronomía/turismo, RRHH/reclutamiento, marketing/diseño, legal/compliance, laboratorio/calidad y producción/mantenimiento. Son ejemplos editables, no una lista cerrada.
 
-La búsqueda automática de GitHub sigue siendo amplia. No puede conocer el perfil de cada visitante sin backend; por eso el filtro por carrera se aplica **en el navegador de cada persona**. Para cambiar fuentes o términos del scan hay que editar `data/sources.json` / `scripts/daily-scan.mjs`, sin agregar datos personales.
+La búsqueda no tiene backend ni conoce el perfil de cada visitante: se aplica **en el navegador de cada persona**. El scan legado de `scripts/daily-scan.mjs` sigue sesgado a TI y no alimenta las vacantes verificadas; su ampliación multiocupación/multirregión está planificada en V7-4 (`docs/PLAN-PRODUCTO-ABIERTO.md`).
 
 ## Empresas y contactos
 
 - **Empresas:** separar marca, empleador legal, concesionaria o contratista solo si está verificado.
-- **Contactos:** revisar fuente, contacto RRHH, correo y WhatsApp listado.
-- **Canales inclusivos:** 7 canales verificados. Ver [`CONTACTOS.md`](CONTACTOS.md).
+- **Contactos:** pestaña propia con búsqueda, filtro, selección, borradores y listado. Revisar fuente, contacto RRHH, correo y WhatsApp listado.
+- **Canales inclusivos:** canales verificados con fuente y correo. Ver [`CONTACTOS.md`](CONTACTOS.md).
 - Un correo verificado no es una autorización para contacto masivo.
 
 ## Borradores: `.eml`, `mailto` y CSV

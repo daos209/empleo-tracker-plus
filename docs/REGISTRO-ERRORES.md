@@ -98,3 +98,13 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Archivos relacionados:** `docs/PLAN-APROBACION-CI-PRS-BOT.md`, `docs/INSTALACION.md`, `docs/RUNBOOK-CANDIDATE-PIPELINE.md`, `docs/AUTOMATIZACION.md`, `docs/README.md`, `docs/REGISTRO-ERRORES.md`, `tests/project.test.mjs`
 - **Commit/PR:** (pendiente de aceptación para commit/push; PRs #1-#5 con CI pass)
 - **Estado:** cerrado (flujo operativo manual documentado y verificada la aprobación de los 5 PRs)
+
+### 2026-12-22 - Pestañas "Contactos" y "Cada día" sin panel; `#contacts` fuera de main; `profile-modality` duplicado
+- **Entorno:** dev/prod (UI estática)
+- **Síntoma:** al pulsar **Cada día** no se mostraba ningún panel (`#diario` no existía) y **Contactos** dejaba `#contacts` visible fuera de la pestaña; además el selector de modalidad de **Mi búsqueda** no guardaba valor porque `id="profile-modality"` estaba duplicado en un `div` y en el `select`.
+- **Causa raíz:** el HTML había quedado desordenado tras mezclar controles de Contactos y el reporte de fuentes dentro de `#perfil`; `switchTab()` solo alterna `.panel`, pero `#contacts` estaba fuera de `<main>` sin clase `.panel` y no existía `<section id="diario">`. El `div` contenedor de modalidad reutilizaba el id del `select`.
+- **Fix aplicado:** se crearon `<section id="contactos" class="panel">` (con búsqueda, filtro, selección, borradores y `#contacts`) y `<section id="diario" class="panel">` (renombrada **Fuentes**, con `source-report` y `source-report-stats`); se retiró **Nuevos hallazgos** de la UI; se eliminó el id duplicado; se actualizaron listeners/guards de `app.js` y tests de estructura/IDs.
+- **Prevención (regla/check):** test que exige secciones propias para Contactos y Fuentes, prohíbe IDs duplicados y `#contacts` fuera de `<main>`; test de IDs activos en `app.js`; `daily-scan.yml` sin cron.
+- **Archivos relacionados:** `index.html`, `app.js`, `tests/project.test.mjs`, `.github/workflows/daily-scan.yml`, `docs/GUIA-DE-USO.md`, `docs/AUTOMATIZACION.md`, `docs/PLAN-PRODUCTO-ABIERTO.md`
+- **Commit/PR:** (pendiente de aceptación para commit/push)
+- **Estado:** corregido localmente (pendiente commit/push)

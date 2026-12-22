@@ -1,9 +1,7 @@
-﻿name: Daily candidate search
+﻿name: Legacy Daily Candidate Scan (manual)
 
 on:
-  schedule:
-    - cron: "0 12,0 * * *" # 2 veces al día (UTC). Genera PR (sin push directo a main).
-  workflow_dispatch:
+  workflow_dispatch: # Solo manual: la UI "Nuevos hallazgos" fue retirada el 2026-12-22.
 
 permissions:
   contents: write
@@ -43,7 +41,7 @@ jobs:
           title: "chore(candidates): daily scan candidates report"
           commit-message: "chore(candidates): update daily scan candidates"
           body: |
-            Escaneo diario de candidatos (PR-only, sin push directo a main).
+            Escaneo manual legado de candidatos (PR-only, sin push directo a main).
 
             - Actualiza el historial legado/auto-scan de `data/candidates.json` y los reportes de fuentes generados por `scripts/daily-scan.mjs`.
             - Las vacantes verificadas nuevas entran por `data/verified-intake/` y `scripts/merge-verified-batch.mjs`; este workflow no las promueve.

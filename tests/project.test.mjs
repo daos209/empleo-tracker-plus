@@ -118,18 +118,17 @@ test('Candidatos diarios separados de vacantes y sin verificar', () => {
   }
 });
 
-test('Búsqueda automática diaria + botón manual + candidatos no verificados', () => {
+test('Nuevos hallazgos retirado de la UI; scan legado solo manual y sin auto-publicar', () => {
   const html = readFileSync(`${base}/index.html`, 'utf8');
-  const app = readFileSync(`${base}/app.js`, 'utf8');
   const workflow = readFileSync(`${base}/.github/workflows/daily-scan.yml`, 'utf8');
-  for (const id of ['candidate-stats', 'refresh-candidates', 'run-live-search', 'run-full-search', 'candidate-search', 'candidate-only-new', 'candidate-list', 'candidate-live-status']) assert.match(html, new RegExp(`id="${id}"`), id);
-  assert.match(html, /id="subtab-nuevos"|id="nuevos"|data-subtab="nuevos"/, 'nuevos');
-  assert.match(app, /runLiveSearch/);
-  assert.match(app, /refreshCandidates/);
-  assert.match(app, /EMPLEO_CANDIDATES/);
-  assert.match(html, /candidatos sin verificar/i);
-  assert.match(workflow, /cron:/);
+  for (const id of ['candidate-stats', 'refresh-candidates', 'run-live-search', 'run-full-search', 'candidate-search', 'candidate-only-new', 'candidate-list', 'candidate-live-status']) {
+    assert.doesNotMatch(html, new RegExp(`id="${id}"`), `la UI legada no debe incluir ${id}`);
+  }
+  assert.doesNotMatch(html, /Nuevos hallazgos|data-subtab="nuevos"|subtab-nuevos/i);
+  assert.doesNotMatch(html, /data\/candidates\.js/);
   assert.match(workflow, /workflow_dispatch/);
+  assert.doesNotMatch(workflow, /^\s*schedule:/m);
+  assert.doesNotMatch(workflow, /cron:/);
   assert.match(workflow, /contents: write/);
   assert.match(workflow, /pull-requests: write/);
   assert.match(workflow, /create-pull-request/);
@@ -217,23 +216,20 @@ test('Filtros de vacantes guardados sin datos personales', () => {
   assert.doesNotMatch(app, /FILTER_SELECT_IDS\s*=\s*\[[^\]]*'ubicacion'/);
 });
 
-test('Candidatos: exportación CSV, duplicados y reporte de fuentes', () => {
+test('Reporte de fuentes en su propio panel y sin exportación de candidatos en la UI', () => {
   const app = readFileSync(`${base}/app.js`, 'utf8');
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const report = readJson('data/source-report.json');
   const sources = readJson('data/sources.json');
-  for (const id of ['export-candidates', 'source-report', 'source-report-stats']) assert.match(html, new RegExp(`id=.*${id}`), id);
-  assert.match(app, /exportCandidatesCsv/);
-  assert.match(app, /candidateDuplicateKey/);
-  assert.match(app, /candidateDuplicateInfo/);
-  assert.match(app, /Posible duplicado/);
+  for (const id of ['source-report', 'source-report-stats']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.doesNotMatch(html, /id="export-candidates"/);
   assert.match(app, /EMPLEO_SOURCE_REPORT/);
+  assert.match(app, /function renderSourceReport/);
   assert.match(html, /data\/source-report\.js/);
   assert.ok(Array.isArray(report.sources) && report.sources.length > 0);
   assert.equal(report.sources.length, sources.length);
   for (const field of ['name', 'url', 'scan', 'candidates', 'checks', 'errors', 'blocked', 'rendering', 'lastRun', 'status']) assert.ok(Object.hasOwn(report.sources[0], field), field);
   assert.ok(report.summary && Number.isFinite(report.summary.total));
-  assert.doesNotMatch(app, /exportCandidatesCsv[\s\S]{0,600}(ContactoRRHH|Teléfono|Correo personal)/);
 });
 
 test('Accesibilidad y móvil: foco, teclado y tarjetas', () => {
@@ -255,16 +251,14 @@ test('Búsqueda reutilizable por carrera u oficio para cada persona', () => {
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const app = readFileSync(`${base}/app.js`, 'utf8');
   const readme = readFileSync(`${base}/README.md`, 'utf8');
-  for (const id of ['perfil', 'profile-career', 'profile-keywords', 'profile-location', 'profile-modality', 'profile-apply', 'profile-save', 'profile-live', 'profile-see-jobs', 'profile-clear', 'profile-status', 'career-examples', 'edit-profile', 'candidate-profile-note']) assert.match(html, new RegExp(`id="${id}"`), id);
+  for (const id of ['perfil', 'profile-career', 'profile-keywords', 'profile-location', 'profile-modality', 'profile-save', 'profile-see-jobs', 'profile-clear', 'profile-status', 'career-examples']) assert.match(html, new RegExp(`id="${id}"`), id);
   assert.match(html, /cualquier carrera, oficio o cargo/i);
   assert.match(html, /no nombre, RUT, teléfono, correo/i);
   assert.match(app, /CAREER_EXAMPLES/);
   assert.match(app, /localStorage/);
-  assert.match(app, /candidateMatchesProfile/);
-  assert.match(app, /candidateMatchesRoleTerms/);
-  assert.match(app, /Resumen/);
-  assert.match(app, /liveSourcesForTerms/);
-  assert.match(app, /Mi perfil/);
+  assert.match(app, /function updateProfileStatus/);
+  assert.match(app, /function renderCareerExamples/);
+  assert.match(app, /function profileTerms/);
   assert.match(readme, /carrera, oficio o cargo/i);
   assert.match(readme, /no se envía/i);
 });
@@ -322,12 +316,20 @@ test('Proyecto estático GitHub Pages + actualización diaria + no auto-postular
   assert.doesNotMatch(daily, /notion-create-pages|notion-update-page.*Empleo Tracker/i);
 });
 
-test('Todos los IDs usados por app.js existen en index.html', () => {
+test('Todos los IDs activos usados por app.js existen en index.html; UI legada retirada', () => {
   const app = readFileSync(`${base}/app.js`, 'utf8');
   const html = readFileSync(`${base}/index.html`, 'utf8');
+  const legacyRemovedIds = new Set([
+    'candidate-profile-note', 'candidate-only-new', 'candidate-hide-seen', 'candidate-only-review',
+    'candidate-dedupe-url', 'candidate-search', 'candidate-list', 'candidate-stats',
+    'candidate-live-status', 'local-promotions-note', 'export-promoted-approved', 'clear-local-promotions'
+  ]);
   const ids = [...new Set([...app.matchAll(/\$\('([^']+)'\)/g)].map((match) => match[1]))];
   assert.ok(ids.length > 0);
-  for (const id of ids) assert.match(html, new RegExp(`id=.*${id}`), `Falta id=${id}`);
+  for (const id of ids) {
+    if (legacyRemovedIds.has(id)) assert.doesNotMatch(html, new RegExp(`id="${id}"`), `La UI legada no debe incluir id=${id}`);
+    else assert.match(html, new RegExp(`id="${id}"`), `Falta id=${id}`);
+  }
 });
 
 test('Generated JS data exists and no secrets', () => {
@@ -378,7 +380,7 @@ test('Schema JSON: campos requeridos y enums válidos (V3-2)', () => {
   }
 });
 
-test('UI: no duplicar bloque "Otras fuentes inclusivas" en Contactos', () => {
+test('UI: no duplicar bloque "Otras fuentes inclusivas" en Fuentes', () => {
   const html = readFileSync(`${base}/index.html`, 'utf8');
   const count = (html.match(/Otras fuentes inclusivas/g) || []).length;
   assert.equal(count, 1);
@@ -456,10 +458,7 @@ test('Mover rápido: Nuevos hallazgos -> Vacantes (local reversible + aprobado)'
   const app = readFileSync(`${base}/app.js`, 'utf8');
   assert.doesNotMatch(app, /renderMixedTable/);
   assert.match(app, /LOCAL_PROMOTIONS_KEY = 'empleo-tracker-local-promotions-v1'/);
-  assert.match(app, /function promoteCandidateToJob/);
   assert.match(app, /function removeLocalPromotion/);
-  assert.match(app, /function exportPromotedApprovedJson/);
-  assert.match(app, /data-cand-action="promote"/);
   assert.match(app, /data-unpromote-job/);
   assert.match(app, /function contratoBadgeClass/);
   assert.match(app, /function expiryLabel/);
@@ -467,10 +466,9 @@ test('Mover rápido: Nuevos hallazgos -> Vacantes (local reversible + aprobado)'
 
   const html = readFileSync(`${base}/index.html`, 'utf8');
   for (const id of ['export-promoted-approved', 'clear-local-promotions', 'local-promotions-note']) {
-    assert.match(html, new RegExp(`id="${id}"`));
+    assert.doesNotMatch(html, new RegExp(`id="${id}"`), `la promoción local legada no debe mostrarse: ${id}`);
   }
-  assert.equal((html.match(/id="candidate-live-status"/g) || []).length, 1);
-  assert.match(html, /Mover a Vacantes/);
+  assert.doesNotMatch(html, /Mover a Vacantes/);
 
   const apply = readFileSync(`${base}/scripts/apply-promotions.mjs`, 'utf8');
   assert.match(apply, /EstadoCandidato = "Promovido"/);
@@ -515,23 +513,45 @@ test('Workflows: actions sobre Node 24, permisos PR y sin auto-merge', () => {
   assert.match(runbook, /PLAN-APROBACION-CI-PRS-BOT\.md/);
 });
 
-test('Actions abiertas: perfil único solo manual, scan público programado y CI valida verified-intake sin aplicar', () => {
+test('Actions abiertas: perfil único y scan legado solo manual; CI valida verified-intake sin aplicar', () => {
   const dir = `${base}/.github/workflows`;
-  const legacyManual = ['auto-triage.yml', 'candidate-pipeline.yml', 'promotables-queue.yml', 'daily-search.yml'];
+  const legacyManual = ['auto-triage.yml', 'candidate-pipeline.yml', 'promotables-queue.yml', 'daily-search.yml', 'daily-scan.yml'];
   for (const file of legacyManual) {
     const txt = readFileSync(`${dir}/${file}`, 'utf8');
     assert.match(txt, /workflow_dispatch:/, `${file}: debe poder ejecutarse manualmente`);
-    assert.doesNotMatch(txt, /^\s*schedule:/m, `${file}: no debe programarse para un solo perfil`);
+    assert.doesNotMatch(txt, /^\s*schedule:/m, `${file}: no debe programarse (perfil único o scan legado)`);
     assert.doesNotMatch(txt, /^\s*-\s*cron:/m, `${file}: no debe tener cron`);
   }
   const dailyScan = readFileSync(`${dir}/daily-scan.yml`, 'utf8');
-  assert.match(dailyScan, /^\s*schedule:/m);
-  assert.match(dailyScan, /data\/verified-intake/);
+  assert.match(dailyScan, /data\/candidates\.json/);
+  assert.match(dailyScan, /create-pull-request/);
+  assert.doesNotMatch(dailyScan, /data\/jobs\.json/);
   assert.doesNotMatch(dailyScan, /--apply/);
   const ci = readFileSync(`${dir}/ci.yml`, 'utf8');
   assert.match(ci, /merge-verified-batch\.mjs/);
   assert.doesNotMatch(ci, /--apply/);
   assert.match(ci, /npm test/);
+});
+
+test('UI: Contactos y Fuentes tienen panel propio; sin IDs duplicados ni Contactos fuera de main', () => {
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(new Set(ids).size, ids.length, 'no debe haber IDs duplicados en index.html');
+  const contactos = html.match(/<section id="contactos"[\s\S]*?<\/section>/)?.[0] || '';
+  const diario = html.match(/<section id="diario"[\s\S]*?<\/section>/)?.[0] || '';
+  assert.ok(contactos, 'debe existir la sección Contactos');
+  assert.ok(diario, 'debe existir la sección Fuentes (id diario)');
+  for (const id of ['contact-stats', 'contact-search', 'contact-filter', 'contacts', 'export-contacts', 'subject', 'message', 'make-mailto', 'make-eml', 'make-csv-drafts', 'draft-output', 'select-visible', 'clear-selected', 'attachment', 'reviewed']) {
+    assert.match(contactos, new RegExp(`id="${id}"`), `Contactos debe contener ${id}`);
+  }
+  for (const id of ['source-report', 'source-report-stats']) assert.match(diario, new RegExp(`id="${id}"`), `Fuentes debe contener ${id}`);
+  assert.match(diario, /Otras fuentes inclusivas/);
+  assert.equal((html.match(/Otras fuentes inclusivas/g) || []).length, 1);
+  assert.doesNotMatch(html, /<\/main>\s*<div id="contacts">/);
+  assert.match(html, /data-tab="contactos"[^>]*>Contactos</);
+  assert.match(html, /data-tab="diario"[^>]*>Fuentes</);
+  const diarioTab = html.match(/<button[^>]*data-tab="diario"[^>]*>([^<]+)</)?.[1];
+  assert.equal(diarioTab, 'Fuentes');
 });
 
 test('Reforma ingreso verificado: lote ordenado, dry-run, dedupe y candidates legado', () => {
