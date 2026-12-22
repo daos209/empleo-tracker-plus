@@ -502,13 +502,13 @@ Objetivo: que Empleo Tracker+ sirva a cualquier persona que busque trabajo en Ch
 
 | ID | Tarea | Estado | % | Criterio de listo |
 |---|---|---:|---:|---|
-| V7-1 | Neutralizar textos/ejemplos de una sola persona | Planificado | 0% | Borrador de correo y ejemplos sin carrera/región fija; ejemplos de varias ocupaciones; test de neutralidad. |
+| V7-1 | Neutralizar textos/ejemplos de una sola persona | Hecho | 100% | 2026-12-22: borrador de correo en `app.js` con placeholders `[Tu perfil breve...]` y `[Tu disponibilidad...]`, sin carrera/región fija; ejemplos de 13 ocupaciones en `CAREER_EXAMPLES`; test de neutralidad en `tests/project.test.mjs`. |
 | V7-2 | Calce local para cualquier perfil | Planificado | 0% | UI explica que Match/Ranking base son orientativos; cálculo local de afinidad para la búsqueda de cada persona, sin enviar datos. |
 | V7-3 | Búsqueda/filtros multiocupación | Planificado | 0% | Buscar/filtrar por carrera, oficio, cargo, región y modalidad sin depender de TI; contadores consistentes. |
 | V7-4 | Scan y fuentes multiocupación/multirregión | Planificado | 0% | Hallazgos de distintas áreas/regiones; fuentes permitidas revisadas sin bypass; reportes de cobertura. |
 | V7-5 | Ingesta verificada neutral | Planificado | 0% | Lotes y tracker sin perfil único; descartes históricos de candidates no son filtro global; reglas actualizadas. |
 | V7-6 | Onboarding y compartición sin PII | Planificado | 0% | Perfil local exportable/importable sin datos personales; filtros compartibles sin texto libre sensible; guía multiperfil. |
-| V7-7 | QA y documentación multiperfil | Planificado | 0% | Tests con perfiles de varias ocupaciones/regiones; docs actualizadas; gate en verde; sin PII/secretos. |
+| V7-7 | QA y documentación multiperfil | En curso | 20% | Test de neutralidad V7-1 y docs de Actions actualizadas. Faltan tests con perfiles de varias ocupaciones/regiones, guía multiperfil y cobertura del resto del plan. |
 
 Orden sugerido: V7-1 + V7-7 -> V7-2 -> V7-3 -> V7-4 + V7-5 -> V7-6. Cada paso requiere confirmación explícita antes de tocar código/datos y no hace commit/push por sí solo.
 

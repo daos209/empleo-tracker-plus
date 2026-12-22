@@ -269,6 +269,21 @@ test('Búsqueda reutilizable por carrera u oficio para cada persona', () => {
   assert.match(readme, /no se envía/i);
 });
 
+test('V7-1: borrador de correo neutral y ejemplos de perfiles variados', () => {
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  assert.match(app, /\[Tu perfil breve: formación, experiencia o habilidades relevantes para el cargo\]/);
+  assert.match(app, /\[Tu disponibilidad: jornada, ubicación y modalidad \(presencial, híbrida o remota\)\]/);
+  assert.doesNotMatch(app, /Soy Técnico en Computación|VI Región/);
+  const examplesBlock = app.match(/const CAREER_EXAMPLES = \[([\s\S]*?)\n\];/)?.[1] || '';
+  const labels = [...examplesBlock.matchAll(/label:\s*'([^']+)'/g)].map((m) => m[1]);
+  assert.ok(labels.length >= 8, 'debe haber ejemplos de varias ocupaciones');
+  for (const area of ['TI', 'Salud', 'Logística', 'Administración', 'Educación']) {
+    assert.ok(labels.some((label) => label.includes(area)), `falta ejemplo de ${area}`);
+  }
+  assert.match(html, /placeholder="Ej: soporte TI, contador, enfermería, logística"/);
+});
+
 test('Sin información personal ni CV incluido; CV plantilla vacía', () => {
   const source = ['index.html','app.js','README.md','CV_TEMPLATE.md','data/jobs.json','data/companies.json','data/contacts.json','data/candidates.json'].map((f) => readFileSync(`${base}/${f}`, 'utf8')).join('\n');
   assert.doesNotMatch(source, /Daniel Alejandro Órdenes Véliz/i);

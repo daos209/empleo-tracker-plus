@@ -8,7 +8,7 @@
 
 Hoy la UI ya permite escribir una búsqueda propia en **Mi búsqueda**, pero varios elementos siguen sesgados hacia una sola persona:
 
-- El borrador de correo en `app.js` (`prefillDraftForJob`) escribe una presentación fija de soporte TI y VI Región; otra persona no puede usarlo sin editar todo.
+- El borrador de correo en `app.js` (`prefillDraftForJob`) escribía una presentación fija de soporte TI y VI Región; **corregido en V7-1** con placeholders genéricos (`[Tu perfil breve...]`, `[Tu disponibilidad...]`).
 - `Match con perfil`, `Ranking`, `Porcentaje ingreso` y parte de las notas de `data/jobs.json` fueron evaluados para un perfil base (TI/soporte, O'Higgins/remoto). No son un calce universal.
 - El scan, las fuentes priorizadas y muchas notas están sesgadas a TI, junior y O'Higgins; faltan ocupaciones como salud, logística, administración, ventas, educación, construcción, servicios, etc.
 - `data/candidates.json` contiene descartes hechos para un perfil personal; no significan “no sirve para nadie”.
@@ -36,6 +36,11 @@ Hoy la UI ya permite escribir una búsqueda propia en **Mi búsqueda**, pero var
 | O5 | Ingesta verificada neutral | P1 | Los lotes verificados no dependen de un perfil personal; `Match con perfil` puede quedar `No evaluado` o calcularse localmente; los descartes históricos de `candidates.json` no se usan como filtro global. Documentar en `REGLAS-DE-DATOS.md`. |
 | O6 | Onboarding y compartición sin PII | P2 | Perfil local exportable/importable como JSON sin datos personales; filtros compartibles por URL con parámetros permitidos (carrera, región, modalidad) sin texto libre sensible; guía breve para nuevos usuarios y para publicar la página. |
 | O7 | Cobertura de pruebas y documentación | P1 | Tests con perfiles de ejemplo de varias ocupaciones y regiones; documentación actualizada; gate en verde; sin PII/secretos. |
+
+### Estado de avance
+
+- **O1 / V7-1: Hecho (2026-12-22).** `prefillDraftForJob` usa placeholders genéricos sin carrera/región fija; `CAREER_EXAMPLES` mantiene ejemplos de varias ocupaciones (TI, administración, ventas, salud, educación, construcción, logística, gastronomía, RRHH, marketing, legal, laboratorio, producción); test de neutralidad agregado.
+- **O7 / V7-7: En curso.** El test de neutralidad y docs de Actions están listos; faltan pruebas con perfiles de varias ocupaciones/regiones y la guía multiperfil completa.
 
 ## 3.1 Ajuste de GitHub Actions ya aplicado (2026-12-22)
 
