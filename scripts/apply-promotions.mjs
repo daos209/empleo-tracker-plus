@@ -26,6 +26,24 @@ const items = Array.isArray(approvedRaw) ? approvedRaw : (Array.isArray(approved
 const jobs = JSON.parse(fs.readFileSync(`${base}/data/jobs.json`, "utf8").replace(/^\uFEFF/, ""));
 if (!Array.isArray(jobs)) throw new Error("jobs.json debe ser array");
 
+// Candidatos (opcional): al aplicar una promoción desde Nuevos hallazgos se marca el
+// candidato de origen como Promovido con trazabilidad, sin borrar historial.
+const candPath = `${base}/data/candidates.json`;
+let candidateRaw = null;
+let candidateList = [];
+if (fs.existsSync(candPath)) {
+  candidateRaw = JSON.parse(fs.readFileSync(candPath, "utf8").replace(/^\uFEFF/, ""));
+  candidateList = Array.isArray(candidateRaw) ? candidateRaw : (Array.isArray(candidateRaw?.candidates) ? candidateRaw.candidates : []);
+}
+function findCandidateIndexByUrl(url) {
+  const keys = urlKeys(url);
+  if (!keys.length) return -1;
+  return candidateList.findIndex((c) => {
+    const ckeys = [...urlKeys(c?.["Link original"]), ...urlKeys(c?.url), ...urlKeys(c?.link)];
+    return ckeys.some((k) => keys.includes(k));
+  });
+}
+
 const existingByUrl = new Map();
 for (const j of jobs) {
   const cu = canonicalUrl(j["Link original"] || j.url || "");
@@ -36,6 +54,7 @@ let nextFila = Math.max(0, ...jobs.map(j => Number(j["Nº fila"]) || 0)) + 1;
 
 const results = [];
 const toAdd = [];
+const pendingMarks = [];
 for (const item of items) {
   const draft = item.draftJob || item;
   const approved = item.approved === true;
@@ -68,14 +87,34 @@ for (const item of items) {
   merged["Nº fila"] = nextFila++;
   merged["Última revisión"] = today;
   merged.Notas = String(merged.Notas || "").trim() || `Promovido desde borrador aprobado (${today}) con evidencia revisada.`;
+  const candidateSourceUrl = String(item.sourceCandidateUrl || draft?.PromovidoDesdeCandidato?.link || url || "").trim();
+  const candidateIdx = candidateSourceUrl ? findCandidateIndexByUrl(candidateSourceUrl) : -1;
   toAdd.push(merged);
+  pendingMarks.push({ merged, candidateIdx });
   existingByUrl.set(cu, merged);
-  results.push({ status: apply ? "applied" : "ready", id: merged.id, cargo, empresa, url });
+  results.push({ status: apply ? "applied" : "ready", id: merged.id, cargo, empresa, url, candidateIdx });
 }
 
-if (apply && toAdd.length > 0) {
-  jobs.push(...toAdd);
-  fs.writeFileSync(`${base}/data/jobs.json`, JSON.stringify(jobs, null, 2) + "\n", "utf8");
+const marked = [];
+if (apply) {
+  for (const { merged, candidateIdx } of pendingMarks) {
+    if (candidateIdx < 0) continue;
+    const c = candidateList[candidateIdx];
+    if (!c) continue;
+    const already = String(c.EstadoCandidato || "").toLowerCase() === "promovido" && String(c.PromovidoAVacanteId ?? "") === String(merged.id);
+    c.EstadoCandidato = "Promovido";
+    c.PromovidoAVacanteId = merged.id;
+    c.PromovidoEl = c.PromovidoEl || today;
+    marked.push({ candidateIndex: candidateIdx, jobId: merged.id, cargo: c.Cargo, empresa: c.Empresa, alreadyPromoted: already });
+  }
+  if (toAdd.length > 0) {
+    jobs.push(...toAdd);
+    fs.writeFileSync(`${base}/data/jobs.json`, JSON.stringify(jobs, null, 2) + "\n", "utf8");
+  }
+  if (marked.some((m) => !m.alreadyPromoted)) {
+    if (Array.isArray(candidateRaw)) fs.writeFileSync(candPath, JSON.stringify(candidateList, null, 2) + "\n", "utf8");
+    else if (candidateRaw) { candidateRaw.candidates = candidateList; fs.writeFileSync(candPath, JSON.stringify(candidateRaw, null, 2) + "\n", "utf8"); }
+  }
 }
 
 const report = {
@@ -86,8 +125,11 @@ const report = {
   ready: results.filter(r => r.status === "ready").length,
   applied: results.filter(r => r.status === "applied").length,
   skipped: results.filter(r => r.status === "skipped").length,
-  results,
-  note: "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones."
+  wouldMarkCandidates: pendingMarks.filter((x) => x.candidateIdx >= 0).length,
+  candidatesMarked: marked.length,
+  candidateMarks: marked,
+  results: results.map(({ candidateIdx, ...rest }) => ({ ...rest, sourceCandidateMatched: candidateIdx >= 0 })),
+  note: "No auto-promueve. --apply solo escribe si cada item tiene approved:true y evidenceReviewed:true y pasa validaciones. Con --apply, marca como Promovido al candidato de origen (sourceCandidateUrl) sin borrar historial."
 };
 fs.mkdirSync(`${base}/reports`, { recursive: true });
 fs.writeFileSync(`${base}/reports/apply-promotions-latest.json`, JSON.stringify(report, null, 2) + "\n", "utf8");

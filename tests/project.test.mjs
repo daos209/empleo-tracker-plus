@@ -418,3 +418,49 @@ test('Lote B: candidate-pipeline workflow es PR-only y sin auto-promover', () =>
   assert.doesNotMatch(wf, /add-paths:[\s\S]*data\/jobs\.json/);
   assert.doesNotMatch(wf, /apply-promotions/);
 });
+
+test('Mover rápido: Nuevos hallazgos -> Vacantes (local reversible + aprobado)', async () => {
+  const mod = await import('../scripts/lib/candidate-job-schema.mjs');
+  const cand = {
+    Cargo: 'Soporte TI', Empresa: 'ACME', 'Ubicación': 'Rancagua', Modalidad: 'Híbrido', Tipo: 'Full-Time',
+    Fuente: 'Portal', 'Fuente URL': 'https://example.com/api', 'Link original': 'https://example.com/job/1',
+    Publicado: '2026-12-20', Ranking: 'No verificado', 'Porcentaje ingreso': 'No verificado',
+    Tags: 'TI, Junior', Resumen: 'Resumen de prueba', 'Ley inclusión': 'No verificado', 'Norma/ley mencionada': 'No verificado'
+  };
+  const draft = mod.candidateToJobDraft(cand, { today: '2026-12-21', id: 'x', fila: 'L1' });
+  assert.equal(draft.Cargo, 'Soporte TI');
+  assert.equal(draft.Empresa, 'ACME');
+  assert.equal(draft['Link original'], 'https://example.com/job/1');
+  assert.equal(draft.Estado, 'Por revisar');
+  assert.equal(draft.Ranking, 'E');
+  assert.equal(draft['Porcentaje ingreso'], 0);
+  assert.equal(draft.Cerrada, false);
+  assert.match(draft.Notas, /Promovido desde Nuevos hallazgos/);
+  assert.equal(draft.PromovidoDesdeCandidato.link, 'https://example.com/job/1');
+
+  const app = readFileSync(`${base}/app.js`, 'utf8');
+  assert.doesNotMatch(app, /renderMixedTable/);
+  assert.match(app, /LOCAL_PROMOTIONS_KEY = 'empleo-tracker-local-promotions-v1'/);
+  assert.match(app, /function promoteCandidateToJob/);
+  assert.match(app, /function removeLocalPromotion/);
+  assert.match(app, /function exportPromotedApprovedJson/);
+  assert.match(app, /data-cand-action="promote"/);
+  assert.match(app, /data-unpromote-job/);
+  assert.match(app, /function contratoBadgeClass/);
+  assert.match(app, /function expiryLabel/);
+  assert.match(app, /function daysUntil/);
+
+  const html = readFileSync(`${base}/index.html`, 'utf8');
+  for (const id of ['export-promoted-approved', 'clear-local-promotions', 'local-promotions-note']) {
+    assert.match(html, new RegExp(`id="${id}"`));
+  }
+  assert.equal((html.match(/id="candidate-live-status"/g) || []).length, 1);
+  assert.match(html, /Mover a Vacantes/);
+
+  const apply = readFileSync(`${base}/scripts/apply-promotions.mjs`, 'utf8');
+  assert.match(apply, /EstadoCandidato = "Promovido"/);
+  assert.match(apply, /PromovidoAVacanteId = merged\.id/);
+  assert.match(apply, /sourceCandidateUrl/);
+  assert.match(apply, /if \(apply\)/);
+});
+

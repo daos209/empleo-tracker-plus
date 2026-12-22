@@ -196,7 +196,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | Notion sin discrepancias (asistido por chat/MCP) | Mantener local y Notion alineados sin sync automático GitHub→Notion | Dry-run diff por `Nº fila`/`Link original`; aplicar solo cambios confirmados en lotes; registro de fecha/resultado; sin duplicados |
 | Más fuentes LATAM | Aumentar cobertura | 2–3 fuentes nuevas con pruebas y sin romper scan |
 | Historial por vacante | Ver cambios | Registro de cambios verificables por vacante |
-| Filtro remoto Chile/LATAM vs global | Evitar resultados no deseados | Toggle filtro ubicación; por defecto Chile/LATAM |
+| Filtro remoto Chile/LATAM vs global | Evitar resultados no deseados | Toggle filtro ubicación; por defecto se muestran todas las vacantes (incluye worldwide); Chile/LATAM disponible para excluir worldwide |
 | Calidad de candidatos | Menos ruido | Dedupe URL distinta, ocultar visto, descartar local |
 | Vista postulaciones | Seguimiento manual | Lista postuladas + fecha/próximo paso, sin auto-envío |
 | Alertas locales de perfil | Detectar calces | Aviso en navegador para nuevos candidatos que calzan; sin correo |
@@ -210,7 +210,7 @@ El resto (más fuentes LATAM, historial por vacante, sinónimos y más ejemplos)
 | ID | Prioridad | Tarea | Criterio de listo | Estado | % |
 |---|---|---|---|---|---|
 | V2-1 | P0 | Cola de ofertas por verificar (leads, no personas) | Priorizar vacantes activas TI/soporte/dev/remoto Chile; checklist (link activo, duplicado, condiciones, evidencia), marcar verificado/descartado/bloqueado con fecha; solo agregar a jobs.json si calza. El pool es intake, no objetivo. | Hecho para pool actual (450 candidatos clasificados; 0 pendientes manuales; evidencia en `reports/verification-log.md`). Regla continua: todo candidato nuevo entra como sin verificar. | 100% |
-| V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto Chile/LATAM; evita resultados worldwide no deseados | Hecho (UI + filtro local, default Chile/LATAM) | 100% |
+| V2-2 | P0 | Filtro remoto Chile/LATAM vs global | Toggle filtro ubicación; por defecto se muestran todas (incluye worldwide); permite excluir worldwide con Chile/LATAM | Hecho (UI + filtro local; default actualizado a todas para mostrarlas en la tabla) | 100% |
 | V2-3 | P0 | Calidad de candidatos | Dedupe URL distinta, ocultar visto, descartar local, priorización por calce | Hecho (dedupe URL, ocultar vistos/descartados, estado local persistente, limpieza local; priorización por calce por perfil) | 100% |
 | V2-4 | P0 | Notion (solo lectura en repo + sync asistido) | BD Notion como referencia/registro manual: `Empleo Tracker +` (https://www.notion.so/2ed260887a6b80d8a5a0f096f23e94a4); repo sigue siendo fuente para GitHub Pages. Export manual/paquete listo (seguimiento CSV, reportes JSON/MD, sync por chat MCP con confirmación). Sync automático queda fuera por falta de credencial/token en repo (dependencia externa, no evadir). | Hecho (modo manual/asistido; auto-sync bloqueado por credencial externa) | 100% |
 | V2-5 | P1 | Más fuentes Chile (extracción real) | Agregar extraction para fuentes públicas permitidas; registrar SIEMPRE en empresas/fuentes aunque no haya candidato. Fuentes con JS/login/TOS/anti-bot quedan en modo manual/intake (sin evasión). | Hecho (alcance permitido): extractores públicos activos (GetOnBoard/ChileTrabajos/PortalTrabajo/indeed-cl/Remotive/Jobicy/RemoteOK/Arbeitnow). Duoc/LinkedIn/manual-only por TOS/bloqueo; otras pendientes solo como manual/intake. | 100% |

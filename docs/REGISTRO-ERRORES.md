@@ -54,3 +54,25 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Causa raíz:** se usaba `normalizeModality()` sin definirla.
 - **Fix:** se agregó helper `normalizeModality()`.
 - **Prevención:** `node --check` en scripts tocados + revisar referencias a helpers antes de usar.
+
+### 2026-12-21 — Nuevos hallazgos roto por tabla mixta experimental (`renderMixedTable`)
+- **Entorno:** dev/prod (UI estática)
+- **Síntoma:** al pulsar el subtab **Nuevos hallazgos** la consola mostraba `ReferenceError: Cannot access 'combinedCandidates' before initialization` y la vista no renderizaba la tabla de candidatos.
+- **Causa raíz:** `renderMixedTable()` declaraba `const combinedCandidates = combinedCandidates();` (auto-sombra en TDZ) y usaba variables/helpers inexistentes (`cFamilia`, `cArea`, `reviewStateOfCandidate`). Además escribía en `#jobs-body` (panel oculto de Verificadas) en vez de `#candidate-list`.
+- **Impacto:** no se podía revisar ni mover hallazgos desde la UI.
+- **Fix aplicado:** retirada la tabla mixta; `switchSubtab`, init y hash `#nuevos` usan `renderCandidates()` sobre `#candidate-list`.
+- **Prevención (regla/check):** test que prohíbe `renderMixedTable` en `app.js`; verificar el subtab en navegador real con 0 errores de consola.
+- **Archivos relacionados:** `app.js`, `index.html`, `tests/project.test.mjs`, `docs/PLAN-MOVER-CANDIDATOS-A-VACANTES.md`
+- **Commit/PR:** (sin commit; pendiente de aceptación)
+- **Estado:** cerrado
+
+### 2026-12-21 — Detalle de vacante sin helpers (`contratoBadgeClass`, `expiryLabel`, `daysUntil`)
+- **Entorno:** dev/prod (UI estática)
+- **Síntoma:** pulsar **Ver** en cualquier vacante lanzaba `ReferenceError: contratoBadgeClass is not defined` y el diálogo no se abría.
+- **Causa raíz:** `renderDetail()` usaba `contratoBadgeClass`, `expiryLabel` y `daysUntil` desde `d049948` sin definirlas en `app.js`.
+- **Impacto:** no se podía revisar el detalle/evidencia de una vacante ni quitar una promoción local desde el detalle.
+- **Fix aplicado:** helpers definidos en `app.js` (badge de contrato, días hasta expiración y etiqueta de expiración).
+- **Prevención (regla/check):** test que exige las definiciones; prueba de apertura del detalle normal y local en navegador real.
+- **Archivos relacionados:** `app.js`, `tests/project.test.mjs`
+- **Commit/PR:** (sin commit; pendiente de aceptación)
+- **Estado:** cerrado

@@ -74,3 +74,53 @@ export function blankJobDraft({ today, cargo, empresa, ubicacion, modalidad, fue
     Jornada: "No verificado"
   };
 }
+
+// Convierte un candidato (Nuevos hallazgos) en borrador de vacante con esquema válido.
+// No publica nada: el borrador queda "Por revisar" y debe pasar por revisión humana/apply-promotions.
+export function candidateToJobDraft(candidate, { today, id = "", fila = "" } = {}) {
+  const c = candidate || {};
+  const date = today || new Date().toISOString().slice(0, 10);
+  const link = String(c["Link original"] || c.url || c.link || "").trim();
+  const cargo = String(c.Cargo || c.title || "").trim();
+  const empresa = String(c.Empresa || c.company || "").trim();
+  const resumen = String(c.Resumen || "").replace(/\s+/g, " ").trim().slice(0, 400);
+  const notasBase = c.Notas && c.Notas !== "No verificado" ? String(c.Notas).trim() : "";
+  const notas = [
+    `Promovido desde Nuevos hallazgos (${date}). Candidato sin verificar: revisar vigencia, requisitos, condiciones, duplicado y evidencia en la fuente original antes de postular o considerar vacante verificada.`,
+    notasBase,
+    resumen ? `Resumen: ${resumen}` : ""
+  ].filter(Boolean).join(" | ");
+  const base = blankJobDraft({
+    today: date, cargo, empresa,
+    ubicacion: c["Ubicación"] ?? c.location,
+    modalidad: c.Modalidad,
+    fuente: c.Fuente,
+    url: link,
+    fechaPublicacion: c.Publicado || c["Fecha publicación"] || c["Primera detección"]
+  });
+  const pick = (value, allowed, fallback) => (allowed.includes(value) ? value : fallback);
+  return {
+    ...base,
+    id,
+    "Nº fila": fila,
+    Estado: "Por revisar",
+    Seniority: c.Seniority || "No verificado",
+    Tipo: c.Tipo || "No verificado",
+    Salario: c.Salario || "No verificado",
+    "ID oferta": c["ID oferta"] || "No verificado",
+    Requisitos: c.Requisitos || "No verificado",
+    Keywords: c.Tags || c["Categoría"] || "No verificado",
+    "Próximo paso": "Revisar evidencia en fuente original antes de promover",
+    Notas: notas,
+    "Ley inclusión": pick(c["Ley inclusión"], ["Sí", "No", "No verificado", "No aplica"], "No verificado"),
+    "Match con perfil": pick(c["Match con perfil"], ["Alto", "Medio", "Bajo", "No evaluado"], "No evaluado"),
+    Ranking: pick(c.Ranking, ["A", "B", "C", "D", "E"], "E"),
+    "Familia de cargo": pick(c["Familia de cargo"], ["TI", "Adyacente", "No TI", "No evaluado"], "No evaluado"),
+    "Porcentaje ingreso": 0,
+    "Mención inclusión en oferta": pick(c["Mención inclusión en oferta"], ["Sí", "No", "No verificado"], "No verificado"),
+    "Norma/ley mencionada": c["Norma/ley mencionada"] || "No verificado",
+    Jornada: c.Jornada || "No verificado",
+    Origen: "Promovido desde Nuevos hallazgos",
+    PromovidoDesdeCandidato: { link, fuente: c.Fuente || "No verificado", promovidoEl: date }
+  };
+}
