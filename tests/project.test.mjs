@@ -138,20 +138,20 @@ test('Búsqueda automática diaria + botón manual + candidatos no verificados',
   assert.doesNotMatch(workflow, /deploy-pages/);
 });
 
-test('Actions vigentes, Node 20 y plan de cierre 100% documentado', () => {
+test('Actions vigentes, Node 24 y plan de cierre 100% documentado', () => {
   const daily = readFileSync(`${base}/.github/workflows/daily-scan.yml`, 'utf8');
   const pages = readFileSync(`${base}/.github/workflows/pages.yml`, 'utf8');
   for (const workflow of [daily, pages]) {
-    assert.match(workflow, /actions\/checkout@v4/);
-    assert.match(workflow, /actions\/setup-node@v4/);
+    assert.match(workflow, /actions\/checkout@v7/);
+    assert.match(workflow, /actions\/setup-node@v7/);
     assert.match(workflow, /node-version:.*24/);
-    assert.doesNotMatch(workflow, /actions\/checkout@v5|actions\/setup-node@v5/);
+    assert.doesNotMatch(workflow, /actions\/checkout@v[456]|actions\/setup-node@v[456]/);
   }
   assert.match(pages, /actions\/configure-pages@v6/);
   assert.match(pages, /actions\/upload-pages-artifact@v5/);
   assert.match(pages, /actions\/deploy-pages@v5/);
-  assert.match(daily, /create-pull-request/);
-  assert.match(daily, /actions\/upload-artifact@v4/);
+  assert.match(daily, /create-pull-request@v8/);
+  assert.match(daily, /actions\/upload-artifact@v7/);
   assert.ok(existsSync(`${base}/docs/PLAN-DE-AVANCE.md`));
   const plan = readFileSync(`${base}/docs/PLAN-DE-AVANCE.md`, 'utf8');
   const readme = readFileSync(`${base}/README.md`, 'utf8');
@@ -463,4 +463,31 @@ test('Mover rápido: Nuevos hallazgos -> Vacantes (local reversible + aprobado)'
   assert.match(apply, /sourceCandidateUrl/);
   assert.match(apply, /if \(apply\)/);
 });
-
+
+test('Workflows: actions sobre Node 24, permisos PR y sin auto-merge', () => {
+  const dir = `${base}/.github/workflows`;
+  const files = readdirSync(dir).filter((f) => f.endsWith('.yml'));
+  assert.ok(files.length >= 9);
+  for (const file of files) {
+    const txt = readFileSync(`${dir}/${file}`, 'utf8');
+    assert.match(txt, /actions\/checkout@v7/, `${file}: checkout@v7`);
+    assert.match(txt, /actions\/setup-node@v7/, `${file}: setup-node@v7`);
+    assert.match(txt, /node-version:\s*["']?24["']?/, `${file}: Node 24`);
+    assert.doesNotMatch(txt, /actions\/checkout@v[1-6]\b/, `${file}: checkout Node 20/antiguo`);
+    assert.doesNotMatch(txt, /actions\/setup-node@v[1-6]\b/, `${file}: setup-node Node 20/antiguo`);
+    assert.doesNotMatch(txt, /actions\/upload-artifact@v[1-6]\b/, `${file}: upload-artifact Node 20/antiguo`);
+    assert.doesNotMatch(txt, /peter-evans\/create-pull-request@v[1-7]\b/, `${file}: create-pull-request Node 20/antiguo`);
+    if (/peter-evans\/create-pull-request/.test(txt)) {
+      assert.match(txt, /pull-requests:\s*write/, `${file}: requiere pull-requests: write`);
+      assert.match(txt, /contents:\s*write/, `${file}: requiere contents: write`);
+      assert.doesNotMatch(txt, /gh pr merge|--auto\b|enable-pull-request-automerge|auto-merge:\s*true/i, `${file}: sin auto-merge`);
+    }
+  }
+  const candidateWf = readFileSync(`${dir}/candidate-pipeline.yml`, 'utf8');
+  const autoTriageWf = readFileSync(`${dir}/auto-triage.yml`, 'utf8');
+  assert.match(candidateWf, /create-pull-request@v8/);
+  assert.match(autoTriageWf, /create-pull-request@v8/);
+  const install = readFileSync(`${base}/docs/INSTALACION.md`, 'utf8');
+  assert.match(install, /Allow GitHub Actions to create and approve pull requests/);
+  assert.match(install, /can_approve_pull_request_reviews/);
+});

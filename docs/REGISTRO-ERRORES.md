@@ -76,3 +76,14 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Archivos relacionados:** `app.js`, `tests/project.test.mjs`
 - **Commit/PR:** (sin commit; pendiente de aceptación)
 - **Estado:** cerrado
+
+### 2026-12-21 - Auto Triage Candidates (PR) #5 falla al crear PR y avisa Node 20
+- **Entorno:** prod (GitHub Actions, run programado sobre `main` `ebe839c`)
+- **Síntoma:** job `auto-triage` falla con `GitHub Actions is not permitted to create or approve pull requests.` y warning `Node.js 20 is deprecated` para `actions/checkout@v4`, `actions/setup-node@v4` y `peter-evans/create-pull-request@v7`.
+- **Causa raíz:** (1) el repositorio tiene `can_approve_pull_request_reviews: false` en `/actions/permissions/workflow`; `GITHUB_TOKEN` no puede crear PRs aunque el workflow declare `pull-requests: write`. (2) Los workflows seguían en majors con runtime Node 20.
+- **Impacto:** los workflows PR-only (`auto-triage`, `daily-scan`, `candidate-pipeline`, `source-backlog`, `agent-review`) no podían entregar su PR; el aviso de Node 20 anuncia fallo futuro.
+- **Fix aplicado:** setting del repositorio activado vía `gh api` (`default_workflow_permissions=read`, `can_approve_pull_request_reviews=true`); el rerun de **Auto Triage Candidates (PR)** `50939514741` terminó en `success` y creó el PR #1. En local, los workflows se actualizaron a actions con runtime Node 24 (`checkout@v7`, `setup-node@v7`, `upload-artifact@v7`, `create-pull-request@v8`); test y `agent-review` exigen esos majors. El warning Node 20 desaparecerá en los próximos runs cuando se publiquen estos cambios (pendiente de aceptación explícita).
+- **Prevención (regla/check):** test “Workflows: actions sobre Node 24, permisos PR y sin auto-merge” revisa los 9 workflows; `docs/INSTALACION.md` documenta el setting obligatorio y el comando de verificación/activación; no hay PAT ni auto-merge.
+- **Archivos relacionados:** `.github/workflows/*.yml`, `tests/project.test.mjs`, `scripts/agent-review.mjs`, `docs/INSTALACION.md`, `docs/AUTOMATIZACION.md`, `docs/RUNBOOK-CANDIDATE-PIPELINE.md`
+- **Commit/PR:** (workflows sin commit; pendiente de aceptación. PR #1 generado por el rerun de verificación)
+- **Estado:** mitigado (setting activo y PR verificado; falta publicar workflows Node 24)

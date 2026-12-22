@@ -28,7 +28,8 @@ function scanWorkflows() {
     const rel = `.github/workflows/${file}`;
     const txt = read(rel) || '';
     const issues = [];
-    if (txt.includes('actions/checkout@v5') || txt.includes('actions/setup-node@v5')) issues.push('usa actions/*@v5 (revisar aviso Node 20/compatibilidad futura)');
+    if (/actions\/checkout@v[1-6]\b|actions\/setup-node@v[1-6]\b/.test(txt)) issues.push('usa actions/checkout o setup-node Node 20/antiguo (actualizar a @v7, runtime Node 24)');
+    if (/actions\/upload-artifact@v[1-6]\b|peter-evans\/create-pull-request@v[1-7]\b/.test(txt)) issues.push('usa upload-artifact/create-pull-request Node 20/antiguo (actualizar a @v7/@v8)');
     if (!/permissions:/m.test(txt)) issues.push('sin bloque permissions explícito');
     if (/schedule:/m.test(txt) && /push:/m.test(txt) && /branches:\s*\[\s*"?main"?\s*\]/m.test(txt)) issues.push('trigger push a main (revisar si genera ruido/loops)');
     if (/create-pull-request/m.test(txt) && !/add-paths:/m.test(txt)) issues.push('PR automático sin add-paths (revisar alcance)');
@@ -85,7 +86,7 @@ function scanWorkflowInterconnections(workflows) {
 
 function buildRecommendations(workflows, data, interconnections) {
   const recs = [];
-  if (workflows.some(w => w.issues.some(i => i.includes('@v5')))) recs.push('Actualizar actions/checkout y actions/setup-node a versión compatible recomendada (v6 cuando aplique) para reducir warnings futuros.');
+  if (workflows.some(w => w.issues.some(i => /Node 20\/antiguo|@v5/.test(i)))) recs.push('Actualizar actions a versiones con runtime Node 24: checkout@v7, setup-node@v7, upload-artifact@v7, create-pull-request@v8.');
   if (data.newCandidates != null && data.newCandidates > 0) recs.push(`Quedan ${data.newCandidates} candidatos "nuevos" por revisar; revisar PR auto/triage-candidates y/o correr triage manual por lotes.`);
   const riskyScripts = interconnections.scripts.filter(s => s.issues.length);
   if (riskyScripts.length) recs.push('Revisar scripts con riesgo de formato/interconexión en candidates.json: ' + riskyScripts.map(s=>s.file).join(', '));

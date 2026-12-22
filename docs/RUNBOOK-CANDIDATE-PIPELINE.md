@@ -32,6 +32,8 @@ Objetivo: acelerar hallazgos -> vacantes sin romper reglas. **No auto-promover a
 - Promoción aplicar (solo confirmado): `node scripts/apply-promotions.mjs --input reports/promote-drafts/approved.json --apply` (también marca como Promovido al candidato de origen si coincide por URL).
 
 ## Guardrails
+- PR automáticos requieren en GitHub: **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests** activado (si no, falla con `GitHub Actions is not permitted to create or approve pull requests`). Los workflows piden `contents: write` y `pull-requests: write`; ver `docs/INSTALACION.md`.
+- Actions con runtime Node 24: `actions/checkout@v7`, `actions/setup-node@v7`, `actions/upload-artifact@v7`, `peter-evans/create-pull-request@v8`.
 - Sin auto-promoción a `jobs.json`.
 - Sin bypass/login/captcha/anti-bot.
 - Duplicados = evidencia, no borrar.
