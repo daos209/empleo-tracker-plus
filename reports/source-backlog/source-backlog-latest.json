@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-22T02:51:58.446Z",
+  "count": 3,
+  "items": [
+    {
+      "id": "B58",
+      "name": "Empleos Públicos (Servicio Civil)",
+      "url": "https://www.empleospublicos.cl/",
+      "type": "official_public",
+      "priority": "alta",
+      "notes": "Portal oficial Servicio Civil (Chile). Verificar acceso público, filtros por región O'Higgins y calce TI/junior/No TI.",
+      "check": {
+        "ok": false,
+        "status": 403,
+        "finalUrl": "https://www.empleospublicos.cl/",
+        "contentType": "text/html",
+        "blocked": true,
+        "hasJobsHint": false,
+        "title": "403 Forbidden",
+        "evidence": "HTTP 403; final=https://www.empleospublicos.cl/; content-type=text/html; jobsHint=false; blocked=true"
+      },
+      "decision": "requiere_verificacion_asistida",
+      "reason": "Fetch simple recibió 403/WAF; la fuente puede ser pública en navegador. Verificar con webfetch/browser asistido (sin bypass)."
+    },
+    {
+      "id": "B59",
+      "name": "Municipalidad de San Fernando",
+      "url": "https://www.munisanfernando.cl/",
+      "type": "official_municipal",
+      "priority": "alta",
+      "notes": "Municipio O'Higgins. Verificar sección empleos/concursos/OMIL y acceso público.",
+      "check": {
+        "ok": true,
+        "status": 200,
+        "finalUrl": "https://municipalidadsanfernando.cl/",
+        "contentType": "text/html; charset=UTF-8",
+        "blocked": false,
+        "hasJobsHint": true,
+        "title": "Municipalidad de San Fernando - Municipalidad de San Fernando",
+        "evidence": "HTTP 200; final=https://municipalidadsanfernando.cl/; content-type=text/html; charset=UTF-8; jobsHint=true; blocked=false"
+      },
+      "decision": "apta_condicionada_borrador",
+      "reason": "Portal público accesible con señales de empleo/concursos; falta revisión humana de evidencia/calce antes de registrar Bn."
+    },
+    {
+      "id": "B60",
+      "name": "Servicio de Salud O'Higgins",
+      "url": "https://www.saludohiggins.cl/",
+      "type": "official_public",
+      "priority": "alta",
+      "notes": "Salud pública O'Higgins. Verificar sección Trabaje con Nosotros/concursos y acceso público.",
+      "check": {
+        "ok": false,
+        "status": 403,
+        "finalUrl": "https://www.saludohiggins.cl/",
+        "contentType": "text/html; charset=UTF-8",
+        "blocked": true,
+        "hasJobsHint": false,
+        "title": "Just a moment...",
+        "evidence": "HTTP 403; final=https://www.saludohiggins.cl/; content-type=text/html; charset=UTF-8; jobsHint=false; blocked=true"
+      },
+      "decision": "requiere_verificacion_asistida",
+      "reason": "Fetch simple recibió 403/WAF; la fuente puede ser pública en navegador. Verificar con webfetch/browser asistido (sin bypass)."
+    }
+  ]
+}
