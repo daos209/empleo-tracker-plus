@@ -102,7 +102,7 @@ node scripts/ai-job-analyzer.mjs --env-file "C:\Users\daos3\AppData\Local\Temp\o
 
 
 ## Busqueda diaria programada (Opcion B+ / reporte)
-- Config de perfil: `data/search-profile.json` (criterios: remoto Chile/LATAM, O'Higgins, junior/trainee/Ley 21.015, stack TI/soporte, exclusiones).
+- Config de perfil: `data/search-profile.json` (criterios: remoto Chile/LATAM, O'Higgins, junior/trainee/Ley 21.015, stack TI/soporte, exclusiones). **Nota (plan producto abierto):** esta configuración es local/de ejemplo para una búsqueda concreta; no debe convertirse en el perfil único del producto ni incluir datos personales. Ver `docs/PLAN-PRODUCTO-ABIERTO.md`.
 - Script: `node scripts/daily-job-search.mjs`
 - Salida: `reports/daily/job-search-latest.md` (local/ignorado por git en daily reports).
 - Modo: `report_only_no_apply` (no postula, no contacta).

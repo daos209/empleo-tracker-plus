@@ -12,9 +12,9 @@ const readiness = readJson('data/status.json');
 const closed = ['Cerrada', 'Expirada', 'Descartada'];
 
 test('Vacantes verificadas, Nº fila contiguo, sin duplicar Link original', () => {
-  assert.equal(jobs.length, 244);
+  assert.equal(jobs.length, 250);
   const nums = jobs.map((j) => j['Nº fila']).sort((a, b) => a - b);
-  assert.deepEqual(nums, Array.from({ length: 244 }, (_, i) => i + 1));
+  assert.deepEqual(nums, Array.from({ length: 250 }, (_, i) => i + 1));
   const links = jobs.map((j) => j['Link original']).filter((x) => x && x !== 'No verificado');
   assert.equal(new Set(links).size, links.length);
   for (const field of ['Cargo','Empresa','Estado','Modalidad','Ubicación','Turnos','Horas','Rotación','Seniority','Tipo','Salario','Fecha publicación','Fecha expira','Última revisión','Fuente','Link original','ID oferta','Postulantes','Requisitos','Keywords','CV versión','Próximo paso','Notas','Ajustes razonables','Ley inclusión','Licencia requerida','Match con perfil','Ranking','Familia de cargo','Porcentaje ingreso','Renta','Salud','Seguridad','Traslado','Alojamiento','Viajes','Empleador legal','Marca','Fuente URL','Nº empresa']) assert.ok(jobHasField(field), field);
@@ -490,4 +490,81 @@ test('Workflows: actions sobre Node 24, permisos PR y sin auto-merge', () => {
   const install = readFileSync(`${base}/docs/INSTALACION.md`, 'utf8');
   assert.match(install, /Allow GitHub Actions to create and approve pull requests/);
   assert.match(install, /can_approve_pull_request_reviews/);
+  assert.match(install, /action_required/);
+  const botCiPlan = readFileSync(`${base}/docs/PLAN-APROBACION-CI-PRS-BOT.md`, 'utf8');
+  assert.match(botCiPlan, /action_required/);
+  assert.match(botCiPlan, /actions\/runs\/RUN_ID\/approve/);
+  assert.match(botCiPlan, /30 días/);
+  const runbook = readFileSync(`${base}/docs/RUNBOOK-CANDIDATE-PIPELINE.md`, 'utf8');
+  assert.match(runbook, /Aprobación de CI en PRs automáticos/);
+  assert.match(runbook, /PLAN-APROBACION-CI-PRS-BOT\.md/);
+});
+
+test('Actions abiertas: perfil único solo manual, scan público programado y CI valida verified-intake sin aplicar', () => {
+  const dir = `${base}/.github/workflows`;
+  const legacyManual = ['auto-triage.yml', 'candidate-pipeline.yml', 'promotables-queue.yml', 'daily-search.yml'];
+  for (const file of legacyManual) {
+    const txt = readFileSync(`${dir}/${file}`, 'utf8');
+    assert.match(txt, /workflow_dispatch:/, `${file}: debe poder ejecutarse manualmente`);
+    assert.doesNotMatch(txt, /^\s*schedule:/m, `${file}: no debe programarse para un solo perfil`);
+    assert.doesNotMatch(txt, /^\s*-\s*cron:/m, `${file}: no debe tener cron`);
+  }
+  const dailyScan = readFileSync(`${dir}/daily-scan.yml`, 'utf8');
+  assert.match(dailyScan, /^\s*schedule:/m);
+  assert.match(dailyScan, /data\/verified-intake/);
+  assert.doesNotMatch(dailyScan, /--apply/);
+  const ci = readFileSync(`${dir}/ci.yml`, 'utf8');
+  assert.match(ci, /merge-verified-batch\.mjs/);
+  assert.doesNotMatch(ci, /--apply/);
+  assert.match(ci, /npm test/);
+});
+
+test('Reforma ingreso verificado: lote ordenado, dry-run, dedupe y candidates legado', () => {
+  const s = readFileSync(`${base}/scripts/merge-verified-batch.mjs`, 'utf8');
+  assert.match(s, /--apply/);
+  assert.match(s, /approved === true/);
+  assert.match(s, /evidenceReviewed === true/);
+  assert.match(s, /duplicate_url_existing_job_/);
+  assert.match(s, /duplicate_url_in_batch_or_planned_/);
+  assert.match(s, /possible_duplicate_company_cargo/);
+  assert.match(s, /dry-run/);
+  assert.doesNotMatch(s, /git push|create-pull-request/);
+
+  const batch = readJson('data/verified-intake/2026-12-22-ohiggins.json');
+  assert.equal(batch.approved, true);
+  assert.equal(batch.status, 'aprobado');
+  assert.equal(batch.evidenceReviewed, true);
+  assert.equal(batch.items.length, 6);
+  assert.equal(new Set(batch.items.map((item) => item.draftJob['Link original'])).size, 6);
+  for (const item of batch.items) {
+    assert.equal(item.evidenceReviewed, true);
+    assert.ok(item.evidence && item.evidence.url && item.evidence.checkedAt && item.evidence.summary);
+    for (const field of ['Cargo', 'Empresa', 'Link original', 'Fuente', 'Estado', 'Match con perfil', 'Ranking', 'Familia de cargo', 'Porcentaje ingreso']) {
+      assert.ok(Object.hasOwn(item.draftJob, field), `item sin ${field}`);
+    }
+    assert.ok(/^https:\/\//.test(item.draftJob['Link original']));
+    assert.equal(item.evidence.url, item.draftJob['Link original']);
+  }
+
+  const jobs = readJson('data/jobs.json');
+  assert.equal(jobs.length, 250);
+  const batchJobs = jobs.filter((j) => j['Lote verificado'] === batch.batchId);
+  assert.equal(batchJobs.length, 6);
+  assert.deepEqual(batchJobs.map((j) => j['Nº fila']).sort((a, b) => a - b), [245, 246, 247, 248, 249, 250]);
+  for (const item of batch.items) {
+    assert.ok(jobs.some((j) => j['Link original'] === item.draftJob['Link original']), 'el lote aplicado debe estar en jobs');
+  }
+  const candidateRaw = readJson('data/candidates.json');
+  assert.equal(candidateRaw.candidates.length, 452);
+
+  const plan = readFileSync(`${base}/docs/PLAN-REFORMA-INGRESO-VERIFICADOS.md`, 'utf8');
+  assert.match(plan, /data\/verified-intake/);
+  assert.match(plan, /data\/candidates\.json/);
+  assert.match(plan, /merge-verified-batch/);
+  const adr = readFileSync(`${base}/docs/adr/0003-ingreso-verificado-unificado.md`, 'utf8');
+  assert.match(adr, /data\/verified-intake/);
+  const reglas = readFileSync(`${base}/docs/REGLAS-DE-DATOS.md`, 'utf8');
+  assert.match(reglas, /Ingreso de vacantes verificadas/);
+  const pkg = readJson('package.json');
+  assert.equal(pkg.scripts['merge:verified'], 'node scripts/merge-verified-batch.mjs');
 });

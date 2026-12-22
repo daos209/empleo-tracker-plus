@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-22T20:55:02.117Z",
+  "mode": "apply",
+  "totalInput": 6,
+  "ready": 0,
+  "applied": 6,
+  "skipped": 0,
+  "firstNewId": 245,
+  "firstNewFila": 245,
+  "batches": [
+    {
+      "batchId": "2026-12-22-ohiggins",
+      "inputPath": "data/verified-intake/2026-12-22-ohiggins.json",
+      "batchApproved": true,
+      "approved": true,
+      "evidenceReviewed": true,
+      "total": 6,
+      "ready": 0,
+      "applied": 6,
+      "skipped": 0
+    }
+  ],
+  "results": [
+    {
+      "batchId": "2026-12-22-ohiggins",
+      "itemIndex": 0,
+      "status": "applied",
+      "id": 245,
+      "fila": 245,
+      "cargo": "Técnico en Redes y Telecomunicaciones (Bernardo O'Higgins)",
+      "empresa": "GOCAR Ltda.",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-es-redes-y-telecomunicaciones-bernardo-o-higgins-3888440",
+      "warnings": [],
+      "possibleDuplicates": []
+    },
+    {
+      "batchId": "2026-12-22-ohiggins",
+      "itemIndex": 1,
+      "status": "applied",
+      "id": 246,
+      "fila": 246,
+      "cargo": "Técnico Terreno POS (Bernardo O'Higgins)",
+      "empresa": "GOCAR Ltda.",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-terreno-pos-bernardo-o-higgins-3888445",
+      "warnings": [],
+      "possibleDuplicates": []
+    },
+    {
+      "batchId": "2026-12-22-ohiggins",
+      "itemIndex": 2,
+      "status": "applied",
+      "id": 247,
+      "fila": 247,
+      "cargo": "Técnico/a de Soporte TI (Mesa de ayuda y terreno)",
+      "empresa": "Servicios Tecnológicos del Sur",
+      "url": "https://www.chiletrabajos.cl/trabajo/se-busca-tecnico-en-informatica-3945749",
+      "warnings": [],
+      "possibleDuplicates": []
+    },
+    {
+      "batchId": "2026-12-22-ohiggins",
+      "itemIndex": 3,
+      "status": "applied",
+      "id": 248,
+      "fila": 248,
+      "cargo": "Técnico en Informática",
+      "empresa": "Clínica Visión",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-informatica-3819546",
+      "warnings": [],
+      "possibleDuplicates": []
+    },
+    {
+      "batchId": "2026-12-22-ohiggins",
+      "itemIndex": 4,
+      "status": "applied",
+      "id": 249,
+      "fila": 249,
+      "cargo": "Técnico en Informática con apoyo administrativo",
+      "empresa": "Transporte (confidencial)",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-en-informatica-con-apoyo-administrativo-2861653",
+      "warnings": [],
+      "possibleDuplicates": []
+    },
+    {
+      "batchId": "2026-12-22-ohiggins",
+      "itemIndex": 5,
+      "status": "applied",
+      "id": 250,
+      "fila": 250,
+      "cargo": "Técnico en Telecomunicaciones (Instalación Domiciliaria)",
+      "empresa": "XR3",
+      "url": "https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-rancagua-3901461",
+      "warnings": [],
+      "possibleDuplicates": []
+    }
+  ]
+}

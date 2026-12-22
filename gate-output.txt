@@ -36,73 +36,79 @@ VALIDACIÓN DATOS: 28 advertencia(s)
 - data/jobs.json [#167 Nº168]: Norma/ley mencionada no estándar "Ley 21.015 (etiqueta portal ChileTrabajos)"
 - data/jobs.json [#175 Nº176]: Norma/ley mencionada no estándar "Ley 21.015 (etiqueta portal, no verificada en texto)"
 - data/candidates.json [#19]: EstadoRevision/VerificacionEstado no estándar "No verificable"
-VALIDACIÓN DATOS: OK (jobs=244, companies=474, candidates=452, sources=119)
+VALIDACIÓN DATOS: OK (jobs=250, companies=474, candidates=452, sources=119)
 npm notice run empleo-tracker-plus@1.1.0 build
 npm notice run node scripts/build-data.mjs
-244 vacantes · 474 empresas · 18 contactos · 8 candidatos nuevos (452 historial) · 119 fuentes · 100% listo (cache v=9b3052a3a7)
-✔ Vacantes verificadas, Nº fila contiguo, sin duplicar Link original (5.6601ms)
-✔ Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-ranking cerrada/expirada (2.1963ms)
-✔ 474 empresas, N empresa contiguo 1-474 (0.7908ms)
-✔ Contactos no autoenviados; canales inclusivos verificados con fuente y correo (1.2545ms)
-✔ Búsqueda amplia incluye ofertas sin etiqueta de inclusión (3.4509ms)
-✔ Candidatos diarios separados de vacantes y sin verificar (34.8416ms)
-✔ Búsqueda automática diaria + botón manual + candidatos no verificados (3.2576ms)
-✔ Actions vigentes, Node 24 y plan de cierre 100% documentado (3.9934ms)
-✔ README breve y documentación detallada separada (1.9779ms)
-✔ Panel de estado y listo para uso consistente (4.9339ms)
-✔ Filtros de vacantes guardados sin datos personales (1.7723ms)
-✔ Candidatos: exportación CSV, duplicados y reporte de fuentes (4.8315ms)
-✔ Accesibilidad y móvil: foco, teclado y tarjetas (2.167ms)
-✔ Búsqueda reutilizable por carrera u oficio para cada persona (2.652ms)
-✔ Sin información personal ni CV incluido; CV plantilla vacía (29.9609ms)
-✔ Borradores masivos locales: .eml X-Unsent + mailto + CSV; no SMTP/auto-postular/contacto (1.7976ms)
-✔ Proyecto estático GitHub Pages + actualización diaria + no auto-postular (1.1897ms)
-✔ Todos los IDs usados por app.js existen en index.html (10.7088ms)
-✔ Generated JS data exists and no secrets (3.9984ms)
-✔ Schema JSON: campos requeridos y enums válidos (V3-2) (14.4822ms)
-✔ UI: no duplicar bloque "Otras fuentes inclusivas" en Contactos (0.9143ms)
-✔ P0: daily-scan preserva campos de revision/promocion y workflow es PR-only (1.3459ms)
-✔ Lote 2/3: esquema compartido candidato-vacante y borradores seguros (3.3572ms)
-✔ Lote C: apply-promotions es dry-run por defecto y exige aprobacion+evidencia (0.7581ms)
-✔ Lote B: candidate-pipeline workflow es PR-only y sin auto-promover (0.7517ms)
-✔ Mover rápido: Nuevos hallazgos -> Vacantes (local reversible + aprobado) (4.1213ms)
-✔ Workflows: actions sobre Node 24, permisos PR y sin auto-merge (5.2033ms)
-ℹ tests 27
+250 vacantes · 474 empresas · 18 contactos · 8 candidatos nuevos (452 historial) · 119 fuentes · 100% listo (cache v=4d1765a19b)
+✔ Vacantes verificadas, Nº fila contiguo, sin duplicar Link original (5.4491ms)
+✔ Match, Ranking, Familia, Porcentaje válidos; no inventar; no auto re-ranking cerrada/expirada (1.7631ms)
+✔ 474 empresas, N empresa contiguo 1-474 (0.8781ms)
+✔ Contactos no autoenviados; canales inclusivos verificados con fuente y correo (0.9962ms)
+✔ Búsqueda amplia incluye ofertas sin etiqueta de inclusión (2.7463ms)
+✔ Candidatos diarios separados de vacantes y sin verificar (36.3491ms)
+✔ Búsqueda automática diaria + botón manual + candidatos no verificados (3.4644ms)
+✔ Actions vigentes, Node 24 y plan de cierre 100% documentado (3.5974ms)
+✔ README breve y documentación detallada separada (1.8361ms)
+✔ Panel de estado y listo para uso consistente (3.3418ms)
+✔ Filtros de vacantes guardados sin datos personales (2.1112ms)
+✔ Candidatos: exportación CSV, duplicados y reporte de fuentes (4.6983ms)
+✔ Accesibilidad y móvil: foco, teclado y tarjetas (3.4149ms)
+✔ Búsqueda reutilizable por carrera u oficio para cada persona (2.3227ms)
+✔ Sin información personal ni CV incluido; CV plantilla vacía (27.6328ms)
+✔ Borradores masivos locales: .eml X-Unsent + mailto + CSV; no SMTP/auto-postular/contacto (3.7765ms)
+✔ Proyecto estático GitHub Pages + actualización diaria + no auto-postular (1.2893ms)
+✔ Todos los IDs usados por app.js existen en index.html (9.9659ms)
+✔ Generated JS data exists and no secrets (3.9204ms)
+✔ Schema JSON: campos requeridos y enums válidos (V3-2) (12.7157ms)
+✔ UI: no duplicar bloque "Otras fuentes inclusivas" en Contactos (0.7331ms)
+✔ P0: daily-scan preserva campos de revision/promocion y workflow es PR-only (3.3608ms)
+✔ Lote 2/3: esquema compartido candidato-vacante y borradores seguros (2.5622ms)
+✔ Lote C: apply-promotions es dry-run por defecto y exige aprobacion+evidencia (0.6028ms)
+✔ Lote B: candidate-pipeline workflow es PR-only y sin auto-promover (0.5824ms)
+✔ Mover rápido: Nuevos hallazgos -> Vacantes (local reversible + aprobado) (2.6236ms)
+✔ Workflows: actions sobre Node 24, permisos PR y sin auto-merge (4.0473ms)
+✔ Actions abiertas: perfil único solo manual, scan público programado y CI valida verified-intake sin aplicar (2.145ms)
+✔ Reforma ingreso verificado: lote ordenado, dry-run, dedupe y candidates legado (16.5647ms)
+ℹ tests 29
 ℹ suites 0
-ℹ pass 27
+ℹ pass 29
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 387.2754
+ℹ duration_ms 432.2344
 
 === QA GATE ===
 Veredicto: Apto para push (pendiente aceptación explícita)
 Archivos cambiados:
-M .github/workflows/agent-review.yml
- M .github/workflows/auto-triage.yml
+M .github/workflows/auto-triage.yml
  M .github/workflows/candidate-pipeline.yml
  M .github/workflows/ci.yml
  M .github/workflows/daily-scan.yml
  M .github/workflows/daily-search.yml
- M .github/workflows/pages.yml
  M .github/workflows/promotables-queue.yml
- M .github/workflows/source-backlog.yml
- M app.js
+ M data/jobs.js
+ M data/jobs.json
  M docs/AUTOMATIZACION.md
  M docs/INSTALACION.md
+ M docs/MANTENIMIENTO-PERIODICO.md
  M docs/PLAN-DE-AVANCE.md
+ M docs/PLAN-IA-OPCION-B-A.md
+ M docs/README.md
  M docs/REGISTRO-ERRORES.md
+ M docs/REGLAS-DE-DATOS.md
  M docs/RUNBOOK-CANDIDATE-PIPELINE.md
+ M docs/adr/README.md
  M gate-output.txt
  M index.html
- M scripts/agent-review.mjs
- M scripts/apply-promotions.mjs
- M scripts/lib/candidate-job-schema.mjs
- M styles.css
+ M package.json
  M tests/project.test.mjs
-?? docs/MANTENIMIENTO-PERIODICO.md
-?? docs/PLAN-MOVER-CANDIDATOS-A-VACANTES.md
-?? docs/SEO-BASICO.md
+?? data/verified-intake/
+?? docs/PLAN-APROBACION-CI-PRS-BOT.md
+?? docs/PLAN-PRODUCTO-ABIERTO.md
+?? docs/PLAN-REFORMA-INGRESO-VERIFICADOS.md
+?? docs/adr/0003-ingreso-verificado-unificado.md
+?? reports/verified-merge-latest.json
+?? scripts/merge-verified-batch.mjs
 
 Nota: este comando NO hace commit ni push.

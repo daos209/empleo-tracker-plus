@@ -15,7 +15,7 @@ npm run gate
 - Revisar que no haya AssertionErrors
 
 ### 2. Verificar consistencia de datos (3 minutos)
-- [ ] Jobs: 244 vacantes verificadas
+- [ ] Jobs: 250 vacantes verificadas
 - [ ] Companies: 474 empresas (Nº empresa contiguo 1-474)
 - [ ] Candidates: 452 candidatos sin verificar
 - [ ] Fuentes: 119 fuentes activas

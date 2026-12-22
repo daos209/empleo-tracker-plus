@@ -37,7 +37,10 @@ Regla: si un documento no está listado aquí, es borrador/legacy y debe revisar
 ### Planes / análisis (contexto)
 - `PLAN-DE-AVANCE.md` — **vigente** (v1.2 en progreso).
 - `ESTADO.md` — **vigente** (snapshot de estado).
-- `PLAN-IA-OPCION-B-A.md` — plan específico IA (vigente como plan técnico, no ejecutado completo).
+- `PLAN-IA-OPCION-B-A.md` - plan específico IA (vigente como plan técnico, no ejecutado completo).
+- `PLAN-APROBACION-CI-PRS-BOT.md` - registro y plan operativo de aprobación de CI en PRs de `github-actions[bot]` (aprobación manual; opt-in futuro con token).
+- `PLAN-REFORMA-INGRESO-VERIFICADOS.md` - reforma de ingreso verificado unificado por lotes (`data/verified-intake/` → `data/jobs.json`), con `data/candidates.json` como historial legado.
+- `PLAN-PRODUCTO-ABIERTO.md` - plan v1.7: producto utilizable por cualquier persona (cualquier carrera, oficio, región o necesidad de inclusión), sin perfil único ni PII.
 - `PLAN-V1.1.md` — histórico (v1.1 completado).
 - `ANALISIS-RADAR-LABORAL.md` — insumo/análisis de referencia (no fuente de verdad de vacantes).
 - `REFERENCIAS-EXTERNAS-IDEAS.md` - registro de ideas tomadas de proyectos externos (no plan vigente, no canon de datos).

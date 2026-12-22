@@ -1,8 +1,7 @@
-﻿name: Promotables Queue (B)
+﻿name: Legacy Promotables Queue (manual)
 
+# Cola legada con scoring del perfil base. No se programa: solo consulta manual.
 on:
-  schedule:
-    - cron: "0 * * * *" # cada 1 hora (UTC)
   workflow_dispatch:
     inputs:
       limit:

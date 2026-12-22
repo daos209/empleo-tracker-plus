@@ -1,8 +1,8 @@
-﻿name: Auto Triage Candidates (PR)
+﻿name: Legacy Auto Triage Candidates (manual PR)
 
+# Flujo legado de un solo perfil (perfil base). No se programa: solo mantenimiento manual.
+# Las vacantes nuevas verificadas entran por data/verified-intake/ -> data/jobs.json.
 on:
-  schedule:
-    - cron: "30 * * * *"
   workflow_dispatch:
     inputs:
       limit:

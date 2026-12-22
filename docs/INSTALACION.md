@@ -16,6 +16,8 @@
 
 El workflow `.github/workflows/daily-scan.yml` busca candidatos a diario, ejecuta `npm test` y crea/actualiza un PR en la rama `auto/daily-scan` (sin push directo a `main`). Requiere Actions habilitado y permisos de escritura para `contents` y `pull-requests`.
 
+Los workflows legados `auto-triage.yml`, `candidate-pipeline.yml`, `promotables-queue.yml` y `daily-search.yml` usan el perfil base y quedaron **solo con `workflow_dispatch` (sin cron)**. El flujo vigente de vacantes verificadas es `data/verified-intake/` → `scripts/merge-verified-batch.mjs`; `ci.yml` valida ese flujo con dry-run sin aplicar. Ver `docs/AUTOMATIZACION.md` y `docs/PLAN-PRODUCTO-ABIERTO.md`.
+
 La CDN de GitHub Pages puede cachear archivos hasta ~10 minutos. Si no ves un cambio, espera o usa **Actualizar lista programada** en la pestaña **Nuevos**.
 
 ### Permisos para PR automáticos (obligatorio)
@@ -41,6 +43,19 @@ gh api --method PUT repos/USUARIO/REPO/actions/permissions/workflow \
 ```
 
 No se requiere PAT ni secreto adicional. El setting **no** autoriza auto-merge: la revisión y el merge siguen siendo manuales.
+
+### Aprobación de CI en PRs del bot (política de GitHub)
+
+Desde el **2026-06-11**, GitHub exige aprobación de un mantenedor para que los PRs creados por `github-actions[bot]` ejecuten workflows. El run de `CI` (`pull_request`) queda en **`action_required`** (0 jobs, “This workflow is awaiting approval from a maintainer”); no es un fallo del workflow ni se desactiva desde el YAML.
+
+1. Revisar el PR (especialmente `.github/workflows/` y datos) antes de aprobar.
+2. Pulsar **Approve and run** / **Approve workflows to run** en el PR, o aprobar el run por API:
+   ```sh
+   gh api --method POST repos/USUARIO/REPO/actions/runs/RUN_ID/approve
+   ```
+3. Esperar `CI / test` en success (`gh pr checks N`) y mergear manualmente.
+
+Si no se aprueba, el run sigue en `action_required` y a los **30 días** expira y se marca como fallido. Los workflows programados siguen creando/actualizando PRs; lo pendiente es solo el CI del PR. Automatizarlo requeriría un PAT o GitHub App token (secreto adicional), que este proyecto no usa por defecto. Plan y comandos: [`PLAN-APROBACION-CI-PRS-BOT.md`](PLAN-APROBACION-CI-PRS-BOT.md).
 
 ### Versiones de Actions (runtime Node 24)
 

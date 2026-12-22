@@ -86,3 +86,14 @@ Si falta un dato: `No verificado`.
 - No se contacta ni postula desde un candidato.
 
 Ver también [`AUTOMATIZACION.md`](AUTOMATIZACION.md) y [`PLAN-DE-AVANCE.md`](PLAN-DE-AVANCE.md).
+
+## Ingreso de vacantes verificadas (reforma 2026-12-22)
+
+- `data/jobs.json` es el único tracker canónico de vacantes verificadas.
+- Las ofertas nuevas ya revisadas se guardan en lotes ordenados bajo `data/verified-intake/YYYY-MM-DD-<ámbito>.json`, con `evidence` (URL, fecha y resumen) por ítem. No se copian/pegan a mano en `data/candidates.json`.
+- `scripts/merge-verified-batch.mjs` es dry-run por defecto. Con `--apply` solo escribe si el lote tiene `approved: true` y `evidenceReviewed: true`, cada ítem tiene evidencia y pasa validaciones/dedupe por URL normalizada; los posibles duplicados por empresa+cargo se reportan como advertencia. Asigna `id` y `Nº fila` solo al aplicar.
+- Campos opcionales de trazabilidad en la vacante: `Origen`, `Lote verificado`, `Evidencia revisada el`.
+- `data/candidates.json` queda congelado como historial legado/scan automático: no recibe ofertas verificadas por copia/pega manual ni se usa como fuente principal de verificación. No se borra historial.
+- Si falta un dato, usar `No verificado`; no inventar requisitos, fechas, renta, inclusión ni empresa.
+- No auto-postular, no contactar y no hacer commit/push sin aprobación explícita.
+- Ver [`PLAN-REFORMA-INGRESO-VERIFICADOS.md`](PLAN-REFORMA-INGRESO-VERIFICADOS.md) y [`adr/0003-ingreso-verificado-unificado.md`](adr/0003-ingreso-verificado-unificado.md).

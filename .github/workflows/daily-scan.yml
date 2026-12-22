@@ -45,7 +45,8 @@ jobs:
           body: |
             Escaneo diario de candidatos (PR-only, sin push directo a main).
 
-            - Actualiza candidatos/reportes de fuentes generados por `scripts/daily-scan.mjs`.
+            - Actualiza el historial legado/auto-scan de `data/candidates.json` y los reportes de fuentes generados por `scripts/daily-scan.mjs`.
+            - Las vacantes verificadas nuevas entran por `data/verified-intake/` y `scripts/merge-verified-batch.mjs`; este workflow no las promueve.
             - No promueve a `jobs.json` ni postula/contacta.
             - Requiere revisión y merge manual (aceptación = merge).
           add-paths: |

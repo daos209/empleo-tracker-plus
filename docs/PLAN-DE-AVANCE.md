@@ -495,3 +495,21 @@ Guardrails v1.6:
 Notas v1.5:
 - Tracker actual: 186 vacantes / 474 empresas / 18 contactos / 450 candidatos / 119 fuentes.
 - Varias vacantes abiertas siguen sin sueldo numérico publicado (algunas solo en fuentes con login/captcha/anti-bot).
+
+## Plan v1.7 (producto abierto: no solo una persona) - planificado
+
+Objetivo: que Empleo Tracker+ sirva a cualquier persona que busque trabajo en Chile o remoto/LATAM, con cualquier carrera, oficio, región o necesidad de inclusión. El repo guarda datos públicos de vacantes; el perfil de cada persona queda solo en su navegador. Detalle y criterios de aceptación: `docs/PLAN-PRODUCTO-ABIERTO.md`.
+
+| ID | Tarea | Estado | % | Criterio de listo |
+|---|---|---:|---:|---|
+| V7-1 | Neutralizar textos/ejemplos de una sola persona | Planificado | 0% | Borrador de correo y ejemplos sin carrera/región fija; ejemplos de varias ocupaciones; test de neutralidad. |
+| V7-2 | Calce local para cualquier perfil | Planificado | 0% | UI explica que Match/Ranking base son orientativos; cálculo local de afinidad para la búsqueda de cada persona, sin enviar datos. |
+| V7-3 | Búsqueda/filtros multiocupación | Planificado | 0% | Buscar/filtrar por carrera, oficio, cargo, región y modalidad sin depender de TI; contadores consistentes. |
+| V7-4 | Scan y fuentes multiocupación/multirregión | Planificado | 0% | Hallazgos de distintas áreas/regiones; fuentes permitidas revisadas sin bypass; reportes de cobertura. |
+| V7-5 | Ingesta verificada neutral | Planificado | 0% | Lotes y tracker sin perfil único; descartes históricos de candidates no son filtro global; reglas actualizadas. |
+| V7-6 | Onboarding y compartición sin PII | Planificado | 0% | Perfil local exportable/importable sin datos personales; filtros compartibles sin texto libre sensible; guía multiperfil. |
+| V7-7 | QA y documentación multiperfil | Planificado | 0% | Tests con perfiles de varias ocupaciones/regiones; docs actualizadas; gate en verde; sin PII/secretos. |
+
+Orden sugerido: V7-1 + V7-7 -> V7-2 -> V7-3 -> V7-4 + V7-5 -> V7-6. Cada paso requiere confirmación explícita antes de tocar código/datos y no hace commit/push por sí solo.
+
+Ajuste Actions 2026-12-22 (previo a V7): workflows personales `auto-triage.yml`, `candidate-pipeline.yml`, `promotables-queue.yml` y `daily-search.yml` quedaron solo con `workflow_dispatch` (sin cron); `daily-scan.yml` sigue programado como auto-scan legado; `ci.yml` ejecuta dry-run de `scripts/merge-verified-batch.mjs` sin `--apply`. Detalle en `docs/PLAN-PRODUCTO-ABIERTO.md` y `docs/AUTOMATIZACION.md`.

@@ -28,6 +28,9 @@ jobs:
       - name: Consistency check
         run: node scripts/check-consistency.mjs
 
+      - name: Verified intake dry-run (no apply)
+        run: node scripts/merge-verified-batch.mjs
+
       - name: Build + tests
         run: npm test
 

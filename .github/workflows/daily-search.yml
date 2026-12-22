@@ -1,10 +1,8 @@
-﻿name: Daily Job Search
+﻿name: Legacy Daily Profile Search (manual, report only)
 
+# Usa data/search-profile.json (perfil de ejemplo/local). No se programa para no
+# ejecutar la busqueda de una sola persona como si fuera el producto completo.
 on:
-  schedule:
-    - cron: "0 12 * * *" # 09:00 CL approx
-    - cron: "0 18 * * *" # 15:00 CL approx
-    - cron: "0 23 * * *" # 20:00 CL approx
   workflow_dispatch:
 
 permissions:

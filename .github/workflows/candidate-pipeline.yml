@@ -1,8 +1,8 @@
-﻿name: Candidate Pipeline (PR)
+﻿name: Legacy Candidate Pipeline (manual PR)
 
+# Pipeline legado basado en el perfil base. No se programa: solo mantenimiento manual.
+# El flujo vigente de ingreso verificado es data/verified-intake/ -> scripts/merge-verified-batch.mjs.
 on:
-  schedule:
-    - cron: "30 6 * * *"
   workflow_dispatch:
 
 permissions:

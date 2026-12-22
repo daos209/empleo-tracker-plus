@@ -63,7 +63,7 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Fix aplicado:** retirada la tabla mixta; `switchSubtab`, init y hash `#nuevos` usan `renderCandidates()` sobre `#candidate-list`.
 - **Prevención (regla/check):** test que prohíbe `renderMixedTable` en `app.js`; verificar el subtab en navegador real con 0 errores de consola.
 - **Archivos relacionados:** `app.js`, `index.html`, `tests/project.test.mjs`, `docs/PLAN-MOVER-CANDIDATOS-A-VACANTES.md`
-- **Commit/PR:** (sin commit; pendiente de aceptación)
+- **Commit/PR:** `9219f27`
 - **Estado:** cerrado
 
 ### 2026-12-21 — Detalle de vacante sin helpers (`contratoBadgeClass`, `expiryLabel`, `daysUntil`)
@@ -74,7 +74,7 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Fix aplicado:** helpers definidos en `app.js` (badge de contrato, días hasta expiración y etiqueta de expiración).
 - **Prevención (regla/check):** test que exige las definiciones; prueba de apertura del detalle normal y local en navegador real.
 - **Archivos relacionados:** `app.js`, `tests/project.test.mjs`
-- **Commit/PR:** (sin commit; pendiente de aceptación)
+- **Commit/PR:** `9219f27`
 - **Estado:** cerrado
 
 ### 2026-12-21 - Auto Triage Candidates (PR) #5 falla al crear PR y avisa Node 20
@@ -82,8 +82,19 @@ Objetivo: registrar errores para evitar repetición en desarrollo y producción.
 - **Síntoma:** job `auto-triage` falla con `GitHub Actions is not permitted to create or approve pull requests.` y warning `Node.js 20 is deprecated` para `actions/checkout@v4`, `actions/setup-node@v4` y `peter-evans/create-pull-request@v7`.
 - **Causa raíz:** (1) el repositorio tiene `can_approve_pull_request_reviews: false` en `/actions/permissions/workflow`; `GITHUB_TOKEN` no puede crear PRs aunque el workflow declare `pull-requests: write`. (2) Los workflows seguían en majors con runtime Node 20.
 - **Impacto:** los workflows PR-only (`auto-triage`, `daily-scan`, `candidate-pipeline`, `source-backlog`, `agent-review`) no podían entregar su PR; el aviso de Node 20 anuncia fallo futuro.
-- **Fix aplicado:** setting del repositorio activado vía `gh api` (`default_workflow_permissions=read`, `can_approve_pull_request_reviews=true`); el rerun de **Auto Triage Candidates (PR)** `50939514741` terminó en `success` y creó el PR #1. En local, los workflows se actualizaron a actions con runtime Node 24 (`checkout@v7`, `setup-node@v7`, `upload-artifact@v7`, `create-pull-request@v8`); test y `agent-review` exigen esos majors. El warning Node 20 desaparecerá en los próximos runs cuando se publiquen estos cambios (pendiente de aceptación explícita).
+- **Fix aplicado:** setting del repositorio activado vía `gh api` (`default_workflow_permissions=read`, `can_approve_pull_request_reviews=true`); el rerun de **Auto Triage Candidates (PR)** `50939514741` terminó en `success` y creó el PR #1. Los workflows se actualizaron a actions con runtime Node 24 (`checkout@v7`, `setup-node@v7`, `upload-artifact@v7`, `create-pull-request@v8`); test y `agent-review` exigen esos majors. Publicado en `main` `a83bbb0`; runs nuevos verificados con 0 annotations (sin warning Node 20).
 - **Prevención (regla/check):** test “Workflows: actions sobre Node 24, permisos PR y sin auto-merge” revisa los 9 workflows; `docs/INSTALACION.md` documenta el setting obligatorio y el comando de verificación/activación; no hay PAT ni auto-merge.
 - **Archivos relacionados:** `.github/workflows/*.yml`, `tests/project.test.mjs`, `scripts/agent-review.mjs`, `docs/INSTALACION.md`, `docs/AUTOMATIZACION.md`, `docs/RUNBOOK-CANDIDATE-PIPELINE.md`
-- **Commit/PR:** (workflows sin commit; pendiente de aceptación. PR #1 generado por el rerun de verificación)
-- **Estado:** mitigado (setting activo y PR verificado; falta publicar workflows Node 24)
+- **Commit/PR:** `a83bbb0` (workflows); PRs #1-#5 abiertos para revisión manual
+- **Estado:** cerrado (setting activo, workflows publicados y runs nuevos sin warnings)
+
+### 2026-12-22 - CI en PRs de `github-actions[bot]` queda en `action_required` esperando aprobación
+- **Entorno:** prod (GitHub Actions, PRs #1-#5 de ramas `auto/*`)
+- **Síntoma:** el check `CI` de cada PR abierto por el bot aparecía como **Action required** / “This workflow is awaiting approval from a maintainer”; runs con `conclusion=action_required`, 0 jobs y 0s de duración.
+- **Causa raíz:** política de GitHub (changelog 2026-06-11): los PRs creados por `github-actions[bot]` solo ejecutan workflows si un mantenedor con permiso de escritura los aprueba. No es un fallo del workflow ni del repo; no se puede desactivar solo desde YAML usando `GITHUB_TOKEN`.
+- **Impacto:** CI no corría hasta aprobar manualmente; sin aprobación el PR queda sin validación y el run expira/marca fallido a los 30 días. Los workflows programados seguían funcionando y creando PRs.
+- **Fix aplicado:** se aprobaron los 5 runs vigentes vía `POST /repos/daos209/empleo-tracker-plus/actions/runs/{id}/approve` (`50958013096`, `50957874070`, `50957872073`, `50957866234`, `50957863318`); los 5 terminaron en `success` y `gh pr checks` quedó en `pass`. Se eliminó el run obsoleto `50957206389` (commit anterior de PR #1) y `gh run list --status action_required` quedó vacío. No se hizo merge ni auto-merge.
+- **Prevención (regla/check):** runbook e instalación documentan el flujo de aprobación manual (botón **Approve and run** o API) y el límite de 30 días; test de workflows exige que la documentación mencione `action_required` y el plan. Plan y registro completo: `docs/PLAN-APROBACION-CI-PRS-BOT.md`. No se agregó PAT ni GitHub App token (requeriría secreto adicional; evaluar solo si el volumen lo justifica).
+- **Archivos relacionados:** `docs/PLAN-APROBACION-CI-PRS-BOT.md`, `docs/INSTALACION.md`, `docs/RUNBOOK-CANDIDATE-PIPELINE.md`, `docs/AUTOMATIZACION.md`, `docs/README.md`, `docs/REGISTRO-ERRORES.md`, `tests/project.test.mjs`
+- **Commit/PR:** (pendiente de aceptación para commit/push; PRs #1-#5 con CI pass)
+- **Estado:** cerrado (flujo operativo manual documentado y verificada la aprobación de los 5 PRs)
