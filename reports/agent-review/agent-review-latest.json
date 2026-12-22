@@ -1,0 +1,473 @@
+{
+  "generatedAt": "2026-12-22T02:51:57.602Z",
+  "data": {
+    "candidates": 452,
+    "jobs": 244,
+    "companies": 474,
+    "contacts": 18,
+    "newCandidates": 201
+  },
+  "workflows": [
+    {
+      "file": ".github/workflows/agent-review.yml",
+      "hasSchedule": true,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": false,
+      "createsPR": true,
+      "touchesCandidates": false,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/auto-triage.yml",
+      "hasSchedule": true,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": false,
+      "createsPR": true,
+      "touchesCandidates": true,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/candidate-pipeline.yml",
+      "hasSchedule": true,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": false,
+      "createsPR": true,
+      "touchesCandidates": true,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/ci.yml",
+      "hasSchedule": false,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": true,
+      "createsPR": false,
+      "touchesCandidates": false,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/daily-scan.yml",
+      "hasSchedule": true,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": false,
+      "createsPR": true,
+      "touchesCandidates": true,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/daily-search.yml",
+      "hasSchedule": true,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": false,
+      "createsPR": false,
+      "touchesCandidates": false,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "hasSchedule": false,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": true,
+      "createsPR": false,
+      "touchesCandidates": false,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/promotables-queue.yml",
+      "hasSchedule": true,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": false,
+      "createsPR": false,
+      "touchesCandidates": true,
+      "touchesPlan": false
+    },
+    {
+      "file": ".github/workflows/source-backlog.yml",
+      "hasSchedule": true,
+      "hasWorkflowDispatch": true,
+      "issues": [],
+      "writesMain": false,
+      "createsPR": true,
+      "touchesCandidates": false,
+      "touchesPlan": true
+    }
+  ],
+  "interconnections": {
+    "workflows": [
+      {
+        "file": ".github/workflows/agent-review.yml",
+        "hasSchedule": true,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": false,
+        "createsPR": true,
+        "touchesCandidates": false,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/auto-triage.yml",
+        "hasSchedule": true,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": false,
+        "createsPR": true,
+        "touchesCandidates": true,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/candidate-pipeline.yml",
+        "hasSchedule": true,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": false,
+        "createsPR": true,
+        "touchesCandidates": true,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/ci.yml",
+        "hasSchedule": false,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": true,
+        "createsPR": false,
+        "touchesCandidates": false,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/daily-scan.yml",
+        "hasSchedule": true,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": false,
+        "createsPR": true,
+        "touchesCandidates": true,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/daily-search.yml",
+        "hasSchedule": true,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": false,
+        "createsPR": false,
+        "touchesCandidates": false,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/pages.yml",
+        "hasSchedule": false,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": true,
+        "createsPR": false,
+        "touchesCandidates": false,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/promotables-queue.yml",
+        "hasSchedule": true,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": false,
+        "createsPR": false,
+        "touchesCandidates": true,
+        "touchesPlan": false
+      },
+      {
+        "file": ".github/workflows/source-backlog.yml",
+        "hasSchedule": true,
+        "hasWorkflowDispatch": true,
+        "issues": [],
+        "writesMain": false,
+        "createsPR": true,
+        "touchesCandidates": false,
+        "touchesPlan": true
+      }
+    ],
+    "scripts": [
+      {
+        "file": "scripts/agent-review.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json",
+          "companies.json",
+          "contacts.json",
+          "PLAN-DE-AVANCE.md",
+          "promotables"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/apply-promotions.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/auto-triage-candidates.mjs",
+        "touches": [
+          "candidates.json",
+          "promotables"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/backup.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json",
+          "companies.json",
+          "contacts.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/build-promotables.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json",
+          "promotables"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/build-promote-drafts.mjs",
+        "touches": [
+          "jobs.json",
+          "promotables"
+        ],
+        "readsCandidates": false,
+        "writesCandidates": false,
+        "issues": []
+      },
+      {
+        "file": "scripts/check-consistency.mjs",
+        "touches": [
+          "PLAN-DE-AVANCE.md"
+        ],
+        "readsCandidates": false,
+        "writesCandidates": false,
+        "issues": []
+      },
+      {
+        "file": "scripts/daily-scan.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/dedupe-candidates.mjs",
+        "touches": [
+          "candidates.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/mark-promoted-candidates.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/normalize-data.mjs",
+        "touches": [
+          "jobs.json"
+        ],
+        "readsCandidates": false,
+        "writesCandidates": false,
+        "issues": []
+      },
+      {
+        "file": "scripts/review-candidates-lote.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/review-inclusion-batch.mjs",
+        "touches": [
+          "jobs.json"
+        ],
+        "readsCandidates": false,
+        "writesCandidates": false,
+        "issues": []
+      },
+      {
+        "file": "scripts/review-noverificados.mjs",
+        "touches": [
+          "jobs.json"
+        ],
+        "readsCandidates": false,
+        "writesCandidates": false,
+        "issues": []
+      },
+      {
+        "file": "scripts/source-backlog-check.mjs",
+        "touches": [
+          "jobs.json",
+          "PLAN-DE-AVANCE.md"
+        ],
+        "readsCandidates": false,
+        "writesCandidates": false,
+        "issues": []
+      },
+      {
+        "file": "scripts/source-report.mjs",
+        "touches": [
+          "candidates.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/sync-counts.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json",
+          "companies.json",
+          "contacts.json",
+          "PLAN-DE-AVANCE.md"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": true,
+        "issues": [
+          "escribe candidates.json (revisar preservación de campos de revisión/promoción)"
+        ]
+      },
+      {
+        "file": "scripts/sync-plan-progress.mjs",
+        "touches": [
+          "PLAN-DE-AVANCE.md"
+        ],
+        "readsCandidates": false,
+        "writesCandidates": false,
+        "issues": []
+      },
+      {
+        "file": "scripts/validate-data.mjs",
+        "touches": [
+          "candidates.json",
+          "jobs.json",
+          "companies.json"
+        ],
+        "readsCandidates": true,
+        "writesCandidates": false,
+        "issues": []
+      }
+    ]
+  },
+  "coordination": [
+    {
+      "role": "Coordinador/reglas",
+      "files": [
+        "AGENTS.md",
+        ".opencode/agents/*"
+      ],
+      "mode": "define flujo y límites; no ejecuta scraping"
+    },
+    {
+      "role": "Descubrimiento",
+      "files": [
+        ".github/workflows/daily-scan.yml",
+        "scripts/daily-scan.mjs",
+        ".github/workflows/source-backlog.yml",
+        "scripts/source-backlog-check.mjs"
+      ],
+      "mode": "genera PR/reportes; sin push directo a main; sin bypass"
+    },
+    {
+      "role": "Triage/cola",
+      "files": [
+        ".github/workflows/auto-triage.yml",
+        "scripts/auto-triage-candidates.mjs",
+        ".github/workflows/promotables-queue.yml",
+        "scripts/build-promotables.mjs"
+      ],
+      "mode": "PR/artefactos; no promueve a jobs.json"
+    },
+    {
+      "role": "Revisor",
+      "files": [
+        ".github/workflows/agent-review.yml",
+        "scripts/agent-review.mjs"
+      ],
+      "mode": "detecta errores/conflictos/interconexiones; PR"
+    },
+    {
+      "role": "Calidad",
+      "files": [
+        ".github/workflows/ci.yml",
+        "scripts/qa-gate.mjs",
+        "scripts/validate-data.mjs"
+      ],
+      "mode": "gate antes de merge/push"
+    },
+    {
+      "role": "Humano",
+      "files": [
+        "merge PR / git push / confirmación"
+      ],
+      "mode": "aceptación final; promoción a jobs.json solo con evidencia"
+    }
+  ],
+  "recommendations": [
+    "Quedan 201 candidatos \"nuevos\" por revisar; revisar PR auto/triage-candidates y/o correr triage manual por lotes.",
+    "Revisar scripts con riesgo de formato/interconexión en candidates.json: scripts/agent-review.mjs, scripts/apply-promotions.mjs, scripts/auto-triage-candidates.mjs, scripts/backup.mjs, scripts/build-promotables.mjs, scripts/daily-scan.mjs, scripts/dedupe-candidates.mjs, scripts/mark-promoted-candidates.mjs, scripts/review-candidates-lote.mjs, scripts/source-report.mjs, scripts/sync-counts.mjs",
+    "Mantener regla: sin bypass/login/captcha, sin auto-promover a jobs.json, sin auto-merge; PRs como punto de revisión."
+  ]
+}
