@@ -1,6 +1,6 @@
 # Dedupe candidatos
 
-Fecha: 2026-12-20
+Fecha: 2026-12-22
 Modo: report_only
 Candidatos: 452
 Grupos duplicados URL canónica: 0 (0 items)
