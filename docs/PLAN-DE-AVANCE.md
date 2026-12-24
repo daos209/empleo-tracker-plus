@@ -513,3 +513,15 @@ Objetivo: que Empleo Tracker+ sirva a cualquier persona que busque trabajo en Ch
 Orden sugerido: V7-1 + V7-7 -> V7-2 -> V7-3 -> V7-4 + V7-5 -> V7-6. Cada paso requiere confirmación explícita antes de tocar código/datos y no hace commit/push por sí solo.
 
 Ajuste Actions y UI 2026-12-22 (previo a V7-2): workflows personales `auto-triage.yml`, `candidate-pipeline.yml`, `promotables-queue.yml`, `daily-search.yml` y el scan legado `daily-scan.yml` quedaron solo con `workflow_dispatch` (sin cron); se retiró **Nuevos hallazgos** de la UI (historial en `data/candidates.json`), se separaron los paneles **Contactos** y **Fuentes** (id `diario`) y se corrigió el id duplicado `profile-modality`; `ci.yml` ejecuta dry-run de `scripts/merge-verified-batch.mjs` sin `--apply`. Detalle en `docs/PLAN-PRODUCTO-ABIERTO.md` y `docs/AUTOMATIZACION.md`.
+
+<!-- AUTO-SOURCE-BACKLOG:START -->
+## Borradores V6-7b (auto, pendientes confirmación humana)
+
+Generado: 2026-12-24T19:22:07.112Z
+
+> Borrador automático. No integra daily-search ni modifica jobs.json. Requiere revisión humana y confirmación antes de registrar como Bn definitivo.
+
+- **B58 (borrador)** Empleos Públicos (Servicio Civil) — https://www.empleospublicos.cl/ — evidencia: HTTP 403; final=https://www.empleospublicos.cl/; content-type=text/html; jobsHint=false; blocked=true — decisión sugerida: requiere_verificacion_asistida (Fetch simple recibió 403/WAF; la fuente puede ser pública en navegador. Verificar con webfetch/browser asistido (sin bypass).)
+- **B59 (borrador)** Municipalidad de San Fernando — https://www.munisanfernando.cl/ — evidencia: HTTP 200; final=https://municipalidadsanfernando.cl/; content-type=text/html; charset=UTF-8; jobsHint=true; blocked=false — decisión sugerida: apta_condicionada_borrador (Portal público accesible con señales de empleo/concursos; falta revisión humana de evidencia/calce antes de registrar Bn.)
+- **B60 (borrador)** Servicio de Salud O'Higgins — https://www.saludohiggins.cl/ — evidencia: HTTP 403; final=https://www.saludohiggins.cl/; content-type=text/html; charset=UTF-8; jobsHint=false; blocked=true — decisión sugerida: requiere_verificacion_asistida (Fetch simple recibió 403/WAF; la fuente puede ser pública en navegador. Verificar con webfetch/browser asistido (sin bypass).)
+<!-- AUTO-SOURCE-BACKLOG:END -->
