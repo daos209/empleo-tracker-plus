@@ -517,7 +517,7 @@ Ajuste Actions y UI 2026-12-22 (previo a V7-2): workflows personales `auto-triag
 <!-- AUTO-SOURCE-BACKLOG:START -->
 ## Borradores V6-7b (auto, pendientes confirmación humana)
 
-Generado: 2026-12-28T23:10:25.866Z
+Generado: 2026-12-31T20:22:56.485Z
 
 > Borrador automático. No integra daily-search ni modifica jobs.json. Requiere revisión humana y confirmación antes de registrar como Bn definitivo.
 

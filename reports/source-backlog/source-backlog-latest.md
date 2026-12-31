@@ -1,6 +1,6 @@
 # Source Backlog Check (V6-7b)
 
-- Fecha: 2026-12-28T23:10:25.866Z
+- Fecha: 2026-12-31T20:22:56.485Z
 - Modo: verificación pública automática (sin bypass/login/captcha).
 - Salida: borrador para revisión humana. No integra daily-search ni modifica jobs.json.
 
